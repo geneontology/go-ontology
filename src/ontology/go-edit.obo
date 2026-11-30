@@ -623351,7 +623351,7 @@ creation_date: 2026-11-27T14:57:53Z
 id: GO:7770170
 name: symbiont-mediated suppression of host CBASS system
 namespace: biological_process
-def: "A process by which a symbiont inhibits or disrupts the cyclic oligonucleotide-based antiphage signaling system (CBASS) of its host. Bacteria and archaea use CBASS innate immune systems to defend themselves from infection by bacteriophages (phages), and phages have various mechanisms to counter the CBASS system." [PMID:35395152, PMID:36750095, PMID:41846949]
+def: "A process by which a symbiont inhibits or disrupts the cyclic oligonucleotide-based antiphage signaling system (CBASS) of its host. Bacteria and archaea use CBASS antiphage defense systems to defend themselves from infection by bacteriophages (phages), and phages have various mechanisms to counter the CBASS system." [PMID:35395152, PMID:36750095, PMID:42821672]
 synonym: "anti-CBASS" BROAD []
 synonym: "CBASS system evasion by virus" EXACT []
 synonym: "evasion by virus of CBASS system" RELATED []
