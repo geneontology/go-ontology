@@ -623347,6 +623347,22 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 created_by: pg
 creation_date: 2026-11-27T14:57:53Z
 
+[Term]
+id: GO:7770170
+name: symbiont-mediated suppression of host CBASS system
+namespace: biological_process
+def: "A process by which a symbiont inhibits or disrupts the cyclic oligonucleotide-based antiphage signaling system (CBASS) of its host. Bacteria and archaea use CBASS innate immune systems to defend themselves from infection by bacteriophages (phages), and phages have various mechanisms to counter the CBASS system." [PMID:35395152, PMID:36750095, PMID:41846949]
+synonym: "anti-CBASS" BROAD []
+synonym: "CBASS system evasion by virus" EXACT []
+synonym: "evasion by virus of CBASS system" RELATED []
+synonym: "inhibition of host CBASS system by virus" RELATED []
+synonym: "suppression of host CBASS system" EXACT []
+xref: VZ:11768
+is_a: GO:0052031 ! symbiont-mediated perturbation of host defense response
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33019" xsd:anyURI
+created_by: pg
+creation_date: 2026-11-30T19:56:13Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
