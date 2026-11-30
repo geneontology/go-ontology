@@ -1,10 +1,10 @@
 ---
-id: obo:go/releases/2026-11-29go.owl-statistics
+id: obo:go/releases/2026-11-30go.owl-statistics
 ontologies:
 - id: go
-  version: obo:go/releases/2026-11-29go.owl
+  version: obo:go/releases/2026-11-30go.owl
 was_generated_by:
-  started_at_time: '2026-11-29T05:39:09.226377'
+  started_at_time: '2026-11-30T05:55:20.558249'
   was_associated_with: OAK
   acted_on_behalf_of: root
 partitions:
@@ -47,16 +47,16 @@ partitions:
     synonym_statement_count: 94485
     change_summary:
       NodeTextDefinitionChange: 410
-      RemoveMapping: 79
-      MappingCreation: 51
-      NodeDeletion: 45
       EdgeDeletion: 260
       EdgeCreation: 796
-      NodeRename: 316
       NodeUnobsoletion: 263
+      NodeRename: 316
       RemoveSynonym: 163
+      RemoveMapping: 79
+      NodeDeletion: 45
       NewSynonym: 166
       RemoveNodeFromSubset: 25
+      MappingCreation: 51
       NodeObsoletion: 1
       AddNodeToSubset: 2
       All_Obsoletion: 1
@@ -95,15 +95,15 @@ partitions:
     synonym_statement_count: 29970
     change_summary:
       MappingCreation: 6774
-      EdgeDeletion: 153
       EdgeCreation: 100
-      NodeDeletion: 59
-      NodeRename: 78
-      NodeUnobsoletion: 37
       NodeTextDefinitionChange: 141
-      RemoveMapping: 232
+      NodeUnobsoletion: 37
+      NodeRename: 78
       RemoveSynonym: 94
       NewSynonym: 46
+      EdgeDeletion: 153
+      RemoveMapping: 232
+      NodeDeletion: 59
       NodeObsoletionWithDirectReplacement: 1
       RemoveNodeFromSubset: 1
       All_Obsoletion: 1
@@ -129,17 +129,17 @@ partitions:
     distinct_synonym_count: 5136
     synonym_statement_count: 5335
     change_summary:
-      RemoveNodeFromSubset: 1
-      NodeTextDefinitionChange: 30
       NodeDeletion: 9
       EdgeDeletion: 21
-      NodeRename: 6
+      NodeTextDefinitionChange: 30
       EdgeCreation: 15
+      RemoveSynonym: 4
       RemoveMapping: 2
       MappingCreation: 2
-      RemoveSynonym: 4
-      NewSynonym: 4
+      NodeRename: 6
       NodeUnobsoletion: 3
+      NewSynonym: 4
+      RemoveNodeFromSubset: 1
       All_Obsoletion: 0
       All_Synonym: 8
     edge_count: 6685
