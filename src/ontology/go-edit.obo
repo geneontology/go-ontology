@@ -623363,6 +623363,19 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 created_by: pg
 creation_date: 2026-11-30T19:56:13Z
 
+[Term]
+id: GO:7770171
+name: histone H3K4me2 reader activity
+namespace: molecular_function
+def: "A histone reader that recognizes a histone H3 dimethylated at lysine 4." [PMID:19379692, PMID:42976865]
+comment: Comment: Note that the residue position corresponds to the canonical human H3 histone (UniProtKB:P84243); this residue is conserved across all eukaryotes. Residue 1 is the first residue following removal of the initiating Methionine (Met). Note that each histone is encoded by multiple genes, and sequences may vary across different genes within an organism.
+synonym: "H3-K4me2 modified histone binding" NARROW []
+synonym: "H3K4me2 modified histone binding" NARROW []
+is_a: GO:0140006 ! histone H3 reader activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33018" xsd:anyURI
+created_by: pg
+creation_date: 2026-11-30T20:18:03Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
