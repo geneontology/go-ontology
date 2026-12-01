@@ -93036,6 +93036,8 @@ synonym: "10-formyltetrahydrofolate catabolism" EXACT []
 synonym: "10-formyltetrahydrofolate degradation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33022" xsd:anyURI
 is_obsolete: true
+consider: GO:0008864
+consider: GO:0016155
 consider: GO:0035999
 
 [Term]
