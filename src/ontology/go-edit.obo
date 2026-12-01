@@ -92995,14 +92995,16 @@ replaced_by: GO:0061678
 
 [Term]
 id: GO:0009256
-name: 10-formyltetrahydrofolate metabolic process
+name: obsolete 10-formyltetrahydrofolate metabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways involving 10-formyltetrahydrofolate, the formylated derivative of tetrahydrofolate." [GOC:ai]
+def: "OBSOLETE. The chemical reactions and pathways involving 10-formyltetrahydrofolate, the formylated derivative of tetrahydrofolate." [GOC:ai]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "10-formyl-THF metabolic process" EXACT []
 synonym: "10-formyl-THF metabolism" EXACT []
 synonym: "10-formyltetrahydrofolate metabolism" EXACT []
-intersection_of: GO:0008152 ! metabolic process
-intersection_of: has_primary_input_or_output CHEBI:57454 ! 10-formyltetrahydrofolate(2-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33022" xsd:anyURI
+is_obsolete: true
+consider: GO:0035999
 
 [Term]
 id: GO:0009257
@@ -93023,16 +93025,20 @@ replaced_by: GO:0035999
 
 [Term]
 id: GO:0009258
-name: 10-formyltetrahydrofolate catabolic process
+name: obsolete 10-formyltetrahydrofolate catabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the breakdown of 10-formyltetrahydrofolate, the formylated derivative of tetrahydrofolate." [GOC:ai]
+def: "OBSOLETE. The chemical reactions and pathways resulting in the breakdown of 10-formyltetrahydrofolate, the formylated derivative of tetrahydrofolate." [GOC:ai]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "10-formyl-THF catabolic process" EXACT []
 synonym: "10-formyl-THF catabolism" EXACT []
 synonym: "10-formyltetrahydrofolate breakdown" EXACT []
 synonym: "10-formyltetrahydrofolate catabolism" EXACT []
 synonym: "10-formyltetrahydrofolate degradation" EXACT []
-intersection_of: GO:0009056 ! catabolic process
-intersection_of: has_primary_input CHEBI:57454 ! 10-formyltetrahydrofolate(2-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33022" xsd:anyURI
+is_obsolete: true
+consider: GO:0008864
+consider: GO:0016155
+consider: GO:0035999
 
 [Term]
 id: GO:0009259
