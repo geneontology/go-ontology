@@ -7,7 +7,7 @@
 
 ## Right
 - Ontology IRI: `http://purl.obolibrary.org/obo/go.owl`
-- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-11-30/go.owl`
+- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-01/go.owl`
 - Loaded from: `file:/__w/go-ontology/go-ontology/src/ontology/go.ofn`
 
 ### Ontology imports 
@@ -19,7 +19,7 @@
 - [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-07-26" 
 
 #### Added
-- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-11-30" 
+- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-01" 
 
 
 ### 'de novo' NAD+ biosynthetic process `http://purl.obolibrary.org/obo/GO_0034628`
@@ -20003,6 +20003,37 @@
 - [histone H3K4 methyltransferase activity](http://purl.obolibrary.org/obo/GO_0042800) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-9909628" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "Trimethylation of CD274 gene chromatin by MLL1/3 complex" 
 
+
+
+### histone H3K4me2 reader activity `http://purl.obolibrary.org/obo/GO_7770171`
+
+#### Added
+- Class: [histone H3K4me2 reader activity](http://purl.obolibrary.org/obo/GO_7770171) 
+
+- [histone H3K4me2 reader activity](http://purl.obolibrary.org/obo/GO_7770171) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33018"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [histone H3K4me2 reader activity](http://purl.obolibrary.org/obo/GO_7770171) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "pg" 
+
+- [histone H3K4me2 reader activity](http://purl.obolibrary.org/obo/GO_7770171) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-11-30T20:18:03Z" 
+
+- [histone H3K4me2 reader activity](http://purl.obolibrary.org/obo/GO_7770171) [has_narrow_synonym](http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym) "H3-K4me2 modified histone binding" 
+
+- [histone H3K4me2 reader activity](http://purl.obolibrary.org/obo/GO_7770171) [has_narrow_synonym](http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym) "H3K4me2 modified histone binding" 
+
+- [histone H3K4me2 reader activity](http://purl.obolibrary.org/obo/GO_7770171) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "molecular_function" 
+
+- [histone H3K4me2 reader activity](http://purl.obolibrary.org/obo/GO_7770171) [id](http://www.geneontology.org/formats/oboInOwl#id) "GO:7770171" 
+
+- [histone H3K4me2 reader activity](http://purl.obolibrary.org/obo/GO_7770171) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A histone reader that recognizes a histone H3 dimethylated at lysine 4." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:42976865" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:19379692" 
+
+- [histone H3K4me2 reader activity](http://purl.obolibrary.org/obo/GO_7770171) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Comment: Note that the residue position corresponds to the canonical human H3 histone (UniProtKB:P84243); this residue is conserved across all eukaryotes. Residue 1 is the first residue following removal of the initiating Methionine (Met). Note that each histone is encoded by multiple genes, and sequences may vary across different genes within an organism." 
+
+- [histone H3K4me2 reader activity](http://purl.obolibrary.org/obo/GO_7770171) [label](http://www.w3.org/2000/01/rdf-schema#label) "histone H3K4me2 reader activity" 
+
+- [histone H3K4me2 reader activity](http://purl.obolibrary.org/obo/GO_7770171) SubClassOf [histone H3 reader activity](http://purl.obolibrary.org/obo/GO_0140006) 
 
 
 ### histone H3K9 deacetylase activity, NAD-dependent `http://purl.obolibrary.org/obo/GO_0046969`
@@ -48893,6 +48924,45 @@
 
 #### Added
 - [symbiont-mediated perturbation of host systemic acquired resistance](http://purl.obolibrary.org/obo/GO_0052160) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32877"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+
+### symbiont-mediated suppression of host CBASS system `http://purl.obolibrary.org/obo/GO_7770170`
+
+#### Added
+- Class: [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33019"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "pg" 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-11-30T19:56:13Z" 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [has_broad_synonym](http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym) "anti-CBASS" 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "VZ:11768" 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "CBASS system evasion by virus" 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "suppression of host CBASS system" 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "biological_process" 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "evasion by virus of CBASS system" 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "inhibition of host CBASS system by virus" 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [id](http://www.geneontology.org/formats/oboInOwl#id) "GO:7770170" 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A process by which a symbiont inhibits or disrupts the cyclic oligonucleotide-based antiphage signaling system (CBASS) of its host. Bacteria and archaea use CBASS antiphage defense systems to defend themselves from infection by bacteriophages (phages), and phages have various mechanisms to counter the CBASS system." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36750095" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:35395152" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:42821672" 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [label](http://www.w3.org/2000/01/rdf-schema#label) "symbiont-mediated suppression of host CBASS system" 
+
+- [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) SubClassOf [symbiont-mediated perturbation of host defense response](http://purl.obolibrary.org/obo/GO_0052031) 
 
 
 ### symmetric synapse `http://purl.obolibrary.org/obo/GO_0032280`

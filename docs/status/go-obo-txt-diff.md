@@ -1,12 +1,12 @@
 # Textual diff for go.obo
 
 ```diff
---- go-lastrelease.obo	2026-11-30 05:37:12.248597791 +0000
-+++ go.obo	2026-11-30 05:53:35.620919525 +0000
+--- go-lastrelease.obo	2026-12-01 05:39:46.329815944 +0000
++++ go.obo	2026-12-01 05:54:55.215136701 +0000
 @@ -1,5 +1,5 @@
  format-version: 1.2
 -data-version: releases/2026-07-26
-+data-version: releases/2026-11-30
++data-version: releases/2026-12-01
  subsetdef: chebi_ph7_3 "Rhea list of ChEBI terms representing the major species at pH 7.3."
  subsetdef: gocheck_do_not_annotate "Term not to be used for direct annotation"
  subsetdef: gocheck_obsoletion_candidate "Terms planned for obsoletion"
@@ -24,7 +24,7 @@
  property_value: has_ontology_root_term GO:0005575
  property_value: has_ontology_root_term GO:0008150
 -property_value: owl:versionInfo "2026-07-26" xsd:string
-+property_value: owl:versionInfo "2026-11-30" xsd:string
++property_value: owl:versionInfo "2026-12-01" xsd:string
  property_value: terms:license http://creativecommons.org/licenses/by/4.0/
  
  [Term]
@@ -36784,7 +36784,7 @@
  synonym: "sodium channel inactivation inhibitor activity" NARROW []
  synonym: "voltage-gated sodium channel activator activity" NARROW []
  synonym: "voltage-gated sodium channel inactivation inhibitor activity" NARROW []
-@@ -651420,6 +646658,1309 @@
+@@ -651420,6 +646658,1338 @@
  created_by: dragon-ai-agent
  creation_date: 2026-07-22T21:20:31Z
  
@@ -38090,6 +38090,35 @@
 +property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33008" xsd:anyURI
 +created_by: pg
 +creation_date: 2026-11-27T14:57:53Z
++
++[Term]
++id: GO:7770170
++name: symbiont-mediated suppression of host CBASS system
++namespace: biological_process
++def: "A process by which a symbiont inhibits or disrupts the cyclic oligonucleotide-based antiphage signaling system (CBASS) of its host. Bacteria and archaea use CBASS antiphage defense systems to defend themselves from infection by bacteriophages (phages), and phages have various mechanisms to counter the CBASS system." [PMID:35395152, PMID:36750095, PMID:42821672]
++synonym: "anti-CBASS" BROAD []
++synonym: "CBASS system evasion by virus" EXACT []
++synonym: "evasion by virus of CBASS system" RELATED []
++synonym: "inhibition of host CBASS system by virus" RELATED []
++synonym: "suppression of host CBASS system" EXACT []
++xref: VZ:11768
++is_a: GO:0052031 ! symbiont-mediated perturbation of host defense response
++property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33019" xsd:anyURI
++created_by: pg
++creation_date: 2026-11-30T19:56:13Z
++
++[Term]
++id: GO:7770171
++name: histone H3K4me2 reader activity
++namespace: molecular_function
++def: "A histone reader that recognizes a histone H3 dimethylated at lysine 4." [PMID:19379692, PMID:42976865]
++comment: Comment: Note that the residue position corresponds to the canonical human H3 histone (UniProtKB:P84243); this residue is conserved across all eukaryotes. Residue 1 is the first residue following removal of the initiating Methionine (Met). Note that each histone is encoded by multiple genes, and sequences may vary across different genes within an organism.
++synonym: "H3-K4me2 modified histone binding" NARROW []
++synonym: "H3K4me2 modified histone binding" NARROW []
++is_a: GO:0140006 ! histone H3 reader activity
++property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33018" xsd:anyURI
++created_by: pg
++creation_date: 2026-11-30T20:18:03Z
 +
  [Typedef]
  id: ends_during
