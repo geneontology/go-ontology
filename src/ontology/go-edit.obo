@@ -72009,15 +72009,15 @@ is_a: GO:0000278 ! mitotic cell cycle
 id: GO:0007114
 name: cell budding
 namespace: biological_process
-def: "A form of asexual reproduction, occurring in certain bacteria and fungi (e.g. yeasts) and some primitive animals in which an individual arises from a daughter cell formed by pinching off a part of the parent cell. The budlike outgrowths so formed may sometimes remain attached to the parent cell." [ISBN:0198506732]
+def: "A form of asexual reproduction, occurring in certain bacteria and fungi (e.g. yeasts), in which an individual arises from a daughter cell formed by pinching off a part of the parent cell. The budlike outgrowths so formed may sometimes remain attached to the parent cell." [ISBN:0198506732]
 subset: goslim_candida
 subset: goslim_yeast
 synonym: "budding" BROAD []
 is_a: GO:0019954 ! asexual reproduction
-is_a: GO:0022413 ! reproductive process in single-celled organism
 is_a: GO:0051301 ! cell division
 is_a: neverin:33208
 is_a: neverin:4896
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32675" xsd:anyURI
 
 [Term]
 id: GO:0007115
@@ -167595,12 +167595,12 @@ subset: goslim_pombe
 synonym: "ascospore biosynthesis" EXACT []
 synonym: "spore formation" BROAD []
 synonym: "sporulation" BROAD []
-is_a: GO:0022413 ! reproductive process in single-celled organism
 is_a: GO:0043935 ! sexual sporulation resulting in formation of a cellular spore
 is_a: GO:0048468 ! cell development
 is_a: onlyin:4890
 intersection_of: GO:0048646 ! anatomical structure formation involved in morphogenesis
 intersection_of: results_in_formation_of CL:0000607 ! ascospore
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32675" xsd:anyURI
 
 [Term]
 id: GO:0030438
@@ -210128,9 +210128,9 @@ name: actinomycete-type spore formation
 namespace: biological_process
 def: "The process in which differentiated, resting cells are formed from a substrate mycelium; characteristic of many members of the order Actinomycetales." [GOC:ds, ISBN:0122268008]
 is_a: GO:0003006 ! developmental process involved in reproduction
-is_a: GO:0022413 ! reproductive process in single-celled organism
 intersection_of: GO:0043936 ! asexual sporulation resulting in formation of a cellular spore
 intersection_of: results_in_formation_of CL:0002630 ! actinomycete-type spore
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32675" xsd:anyURI
 
 [Term]
 id: GO:0034305
