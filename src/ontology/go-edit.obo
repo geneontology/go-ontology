@@ -69239,10 +69239,13 @@ id: GO:0006839
 name: mitochondrial transport
 namespace: biological_process
 def: "Transport of substances into, out of or within a mitochondrion." [GOC:ai]
+comment: This term should not be used for direct annotation. It should be possible to make a more specific annotation to one of the children of this term.
+subset: gocheck_do_not_annotate
 subset: goslim_drosophila
 intersection_of: GO:0046907 ! intracellular transport
 intersection_of: results_in_transport_to_from_or_in GO:0005739 ! mitochondrion
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22316" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33003" xsd:anyURI
 
 [Term]
 id: GO:0006840
