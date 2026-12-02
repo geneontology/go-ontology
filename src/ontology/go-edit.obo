@@ -57867,8 +57867,10 @@ synonym: "microtubule organising centre" EXACT []
 synonym: "MTOC" EXACT []
 xref: Wikipedia:Microtubule_organizing_center
 is_a: GO:0110165 ! cellular anatomical structure
+is_a: onlyin:2759 {source="PMID:21859859"}
 relationship: part_of GO:0005856 ! cytoskeleton
 relationship: part_of GO:0015630 ! microtubule cytoskeleton
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33027" xsd:anyURI
 
 [Term]
 id: GO:0005816
