@@ -7,7 +7,7 @@
 
 ## Right
 - Ontology IRI: `http://purl.obolibrary.org/obo/go/extensions/go-plus.owl`
-- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-01/extensions/go-plus.owl`
+- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-02/extensions/go-plus.owl`
 - Loaded from: `file:/__w/go-ontology/go-ontology/src/ontology/extensions/go-plus.ofn`
 
 ### Ontology imports 
@@ -19,7 +19,7 @@
 - [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-07-26" 
 
 #### Added
-- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-01" 
+- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-02" 
 
 
 ### 'de novo' NAD+ biosynthetic process `http://purl.obolibrary.org/obo/GO_0034628`
@@ -95557,7 +95557,7 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 - [obsolete 10-formyltetrahydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0009257) EquivalentTo [biosynthetic process](http://purl.obolibrary.org/obo/GO_0009058) and ([has primary output](http://purl.obolibrary.org/obo/RO_0004008) some [10-formyltetrahydrofolate(2-)](http://purl.obolibrary.org/obo/CHEBI_57454)) 
 
-- [obsolete 10-formyltetrahydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0009257) SubClassOf [10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) 
+- [obsolete 10-formyltetrahydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0009257) SubClassOf [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) 
 
 - [obsolete 10-formyltetrahydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0009257) SubClassOf [dicarboxylic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0043650) 
 
@@ -95578,6 +95578,72 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 - [obsolete 10-formyltetrahydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0009257) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term was obsoleted because it represents the same process as folate cycle ; GO:0035999." 
 
 - [obsolete 10-formyltetrahydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0009257) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete 10-formyltetrahydrofolate biosynthetic process" 
+
+
+### obsolete 10-formyltetrahydrofolate catabolic process `http://purl.obolibrary.org/obo/GO_0009258`
+#### Removed
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the breakdown of 10-formyltetrahydrofolate, the formylated derivative of tetrahydrofolate." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) [label](http://www.w3.org/2000/01/rdf-schema#label) "10-formyltetrahydrofolate catabolic process" 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) EquivalentTo [catabolic process](http://purl.obolibrary.org/obo/GO_0009056) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [10-formyltetrahydrofolate(2-)](http://purl.obolibrary.org/obo/CHEBI_57454)) 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) SubClassOf [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) SubClassOf [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) SubClassOf [dicarboxylic acid catabolic process](http://purl.obolibrary.org/obo/GO_0043649) 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) SubClassOf [has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [10-formyltetrahydrofolate(2-)](http://purl.obolibrary.org/obo/CHEBI_57454) 
+
+#### Added
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33022"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [formyltetrahydrofolate deformylase activity](http://purl.obolibrary.org/obo/GO_0008864) 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [formyltetrahydrofolate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0016155) 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [folate cycle](http://purl.obolibrary.org/obo/GO_0035999) 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The chemical reactions and pathways resulting in the breakdown of 10-formyltetrahydrofolate, the formylated derivative of tetrahydrofolate." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a molecular function." 
+
+- [obsolete 10-formyltetrahydrofolate catabolic process](http://purl.obolibrary.org/obo/GO_0009258) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete 10-formyltetrahydrofolate catabolic process" 
+
+
+### obsolete 10-formyltetrahydrofolate metabolic process `http://purl.obolibrary.org/obo/GO_0009256`
+#### Removed
+- [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways involving 10-formyltetrahydrofolate, the formylated derivative of tetrahydrofolate." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) [label](http://www.w3.org/2000/01/rdf-schema#label) "10-formyltetrahydrofolate metabolic process" 
+
+- [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) EquivalentTo [metabolic process](http://purl.obolibrary.org/obo/GO_0008152) and ([has primary input or output](http://purl.obolibrary.org/obo/RO_0004007) some [10-formyltetrahydrofolate(2-)](http://purl.obolibrary.org/obo/CHEBI_57454)) 
+
+- [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) SubClassOf [dicarboxylic acid metabolic process](http://purl.obolibrary.org/obo/GO_0043648) 
+
+- [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) SubClassOf [tetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046653) 
+
+- [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) SubClassOf [has primary input or output](http://purl.obolibrary.org/obo/RO_0004007) some [10-formyltetrahydrofolate(2-)](http://purl.obolibrary.org/obo/CHEBI_57454) 
+
+#### Added
+- [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33022"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [folate cycle](http://purl.obolibrary.org/obo/GO_0035999) 
+
+- [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The chemical reactions and pathways involving 10-formyltetrahydrofolate, the formylated derivative of tetrahydrofolate." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a molecular function." 
+
+- [obsolete 10-formyltetrahydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0009256) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete 10-formyltetrahydrofolate metabolic process" 
 
 
 ### obsolete 17-methylnonadec-1-ene biosynthetic process `http://purl.obolibrary.org/obo/GO_1900883`

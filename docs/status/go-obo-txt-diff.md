@@ -1,12 +1,12 @@
 # Textual diff for go.obo
 
 ```diff
---- go-lastrelease.obo	2026-12-01 05:39:46.329815944 +0000
-+++ go.obo	2026-12-01 05:54:55.215136701 +0000
+--- go-lastrelease.obo	2026-12-02 05:40:49.659445137 +0000
++++ go.obo	2026-12-02 05:57:24.606810594 +0000
 @@ -1,5 +1,5 @@
  format-version: 1.2
 -data-version: releases/2026-07-26
-+data-version: releases/2026-12-01
++data-version: releases/2026-12-02
  subsetdef: chebi_ph7_3 "Rhea list of ChEBI terms representing the major species at pH 7.3."
  subsetdef: gocheck_do_not_annotate "Term not to be used for direct annotation"
  subsetdef: gocheck_obsoletion_candidate "Terms planned for obsoletion"
@@ -24,7 +24,7 @@
  property_value: has_ontology_root_term GO:0005575
  property_value: has_ontology_root_term GO:0008150
 -property_value: owl:versionInfo "2026-07-26" xsd:string
-+property_value: owl:versionInfo "2026-12-01" xsd:string
++property_value: owl:versionInfo "2026-12-02" xsd:string
  property_value: terms:license http://creativecommons.org/licenses/by/4.0/
  
  [Term]
@@ -14213,7 +14213,24 @@
  
  [Term]
  id: GO:0009250
-@@ -100802,19 +96686,20 @@
+@@ -100791,44 +96675,50 @@
+ 
+ [Term]
+ id: GO:0009256
+-name: 10-formyltetrahydrofolate metabolic process
++name: obsolete 10-formyltetrahydrofolate metabolic process
+ namespace: biological_process
+-def: "The chemical reactions and pathways involving 10-formyltetrahydrofolate, the formylated derivative of tetrahydrofolate." [GOC:ai]
++def: "OBSOLETE. The chemical reactions and pathways involving 10-formyltetrahydrofolate, the formylated derivative of tetrahydrofolate." [GOC:ai]
++comment: The reason for obsoletion is that this term represents a molecular function.
+ synonym: "10-formyl-THF metabolic process" EXACT []
+ synonym: "10-formyl-THF metabolism" EXACT []
+ synonym: "10-formyltetrahydrofolate metabolism" EXACT []
+-is_a: GO:0043648 ! dicarboxylic acid metabolic process
+-is_a: GO:0046653 ! tetrahydrofolate metabolic process
++property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33022" xsd:anyURI
++is_obsolete: true
++consider: GO:0035999
  
  [Term]
  id: GO:0009257
@@ -14239,7 +14256,29 @@
  
  [Term]
  id: GO:0009258
-@@ -101996,8 +97881,6 @@
+-name: 10-formyltetrahydrofolate catabolic process
++name: obsolete 10-formyltetrahydrofolate catabolic process
+ namespace: biological_process
+-def: "The chemical reactions and pathways resulting in the breakdown of 10-formyltetrahydrofolate, the formylated derivative of tetrahydrofolate." [GOC:ai]
++def: "OBSOLETE. The chemical reactions and pathways resulting in the breakdown of 10-formyltetrahydrofolate, the formylated derivative of tetrahydrofolate." [GOC:ai]
++comment: The reason for obsoletion is that this term represents a molecular function.
+ synonym: "10-formyl-THF catabolic process" EXACT []
+ synonym: "10-formyl-THF catabolism" EXACT []
+ synonym: "10-formyltetrahydrofolate breakdown" EXACT []
+ synonym: "10-formyltetrahydrofolate catabolism" EXACT []
+ synonym: "10-formyltetrahydrofolate degradation" EXACT []
+-is_a: GO:0009256 ! 10-formyltetrahydrofolate metabolic process
+-is_a: GO:0009397 ! folic acid-containing compound catabolic process
+-is_a: GO:0043649 ! dicarboxylic acid catabolic process
++property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33022" xsd:anyURI
++is_obsolete: true
++consider: GO:0008864
++consider: GO:0016155
++consider: GO:0035999
+ 
+ [Term]
+ id: GO:0009259
+@@ -101996,8 +97886,6 @@
  def: "Catalysis of the transfer of a methyl group from S-adenosyl-L-methionine to cytosine to form 5-methylcytosine in small subunit ribosomal RNA." [GOC:imk, PMID:10026269, PMID:18786544]
  synonym: "rRNA (cytosine-C5-967)-methyltransferase activity" NARROW []
  synonym: "rRNA m5C967 methyltransferase activity" NARROW []
@@ -14248,7 +14287,7 @@
  is_a: GO:0008169 ! C-methyltransferase activity
  is_a: GO:0016434 ! rRNA (cytosine) methyltransferase activity
  
-@@ -102017,8 +97900,6 @@
+@@ -102017,8 +97905,6 @@
  synonym: "N-acyl-D-mannosamine kinase activity" RELATED [EC:2.7.1.60]
  xref: EC:2.7.1.60
  xref: MetaCyc:N-ACYLMANNOSAMINE-KINASE-RXN
@@ -14257,7 +14296,7 @@
  xref: RHEA:23832
  xref: RHEA:25253
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
-@@ -102566,7 +98447,7 @@
+@@ -102566,7 +98452,7 @@
  synonym: "reduced nicotinamide adenine dinucleotide biosynthesis" EXACT []
  synonym: "reduced nicotinamide adenine dinucleotide biosynthetic process" EXACT []
  is_a: GO:0006164 ! purine nucleotide biosynthetic process
@@ -14266,7 +14305,7 @@
  is_a: GO:0019674 ! NAD+ metabolic process
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21577" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29050" xsd:anyURI
-@@ -105328,7 +101209,6 @@
+@@ -105328,7 +101214,6 @@
  synonym: "purine alkaloid synthesis" EXACT []
  is_a: GO:0009821 ! alkaloid biosynthetic process
  is_a: GO:0046446 ! purine alkaloid metabolic process
@@ -14274,7 +14313,7 @@
  
  [Term]
  id: GO:0009712
-@@ -107495,16 +103375,6 @@
+@@ -107495,16 +103380,6 @@
  synonym: "very-long-chain beta-ketoacyl-CoA synthase" EXACT []
  xref: EC:2.3.1.199
  xref: MetaCyc:RXN-7697
@@ -14291,7 +14330,7 @@
  xref: RHEA:32727
  xref: RHEA:36515
  xref: RHEA:36519
-@@ -107532,6 +103402,7 @@
+@@ -107532,6 +103407,7 @@
  xref: RHEA:37095
  xref: RHEA:37243
  xref: RHEA:39291
@@ -14299,7 +14338,7 @@
  xref: RHEA:85827
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  property_value: skos:exactMatch EC:2.3.1.199
-@@ -107562,6 +103433,7 @@
+@@ -107562,6 +103438,7 @@
  property_value: skos:narrowMatch RHEA:37095
  property_value: skos:narrowMatch RHEA:37243
  property_value: skos:narrowMatch RHEA:39291
@@ -14307,7 +14346,7 @@
  property_value: skos:narrowMatch RHEA:85827
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24752" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25805" xsd:anyURI
-@@ -108180,11 +104052,10 @@
+@@ -108180,11 +104057,10 @@
  xref: EC:4.2.1.92
  xref: MetaCyc:RXN1F-19
  xref: RHEA:25074
@@ -14320,7 +14359,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -108219,13 +104090,6 @@
+@@ -108219,13 +104095,6 @@
  alt_id: GO:0016439
  def: "Catalysis of the reaction: a uridine in RNA = a pseudouridine in RNA. Conversion of uridine in an RNA molecule to pseudouridine by rotation of the C1'-N-1 glycosidic bond of uridine in RNA to a C1'-C5." [GOC:mah, RHEA:48348]
  comment: Note that this term should not be confused with 'pseudouridylate synthase activity ; GO:0004730', which refers to the formation of free pseudouridine from uracil and ribose-5-phosphate.
@@ -14334,7 +14373,7 @@
  xref: RHEA:48348
  xref: RHEA:56644
  is_a: GO:0016866 ! intramolecular transferase activity
-@@ -109825,10 +105689,8 @@
+@@ -109825,10 +105694,8 @@
  comment: This term was made obsolete because it represents multiple processes that are represented elsewhere in the process ontology.
  synonym: "adenine, hypoxanthine and their nucleoside salvage" EXACT []
  is_obsolete: true
@@ -14347,7 +14386,7 @@
  
  [Term]
  id: GO:0010141
-@@ -109838,10 +105700,9 @@
+@@ -109838,10 +105705,9 @@
  comment: This term was made obsolete because it represents multiple processes that are represented elsewhere in the process ontology.
  synonym: "guanine, xanthine and their nucleoside salvage" EXACT []
  is_obsolete: true
@@ -14361,7 +14400,7 @@
  
  [Term]
  id: GO:0010142
-@@ -111145,7 +107006,7 @@
+@@ -111145,7 +107011,7 @@
  id: GO:0010278
  name: chloroplast outer membrane translocon
  namespace: cellular_component
@@ -14370,7 +14409,7 @@
  is_a: GO:0098796 ! membrane protein complex
  relationship: part_of GO:0009707 ! chloroplast outer membrane
  
-@@ -111461,6 +107322,7 @@
+@@ -111461,6 +107327,7 @@
  name: acetylglutamate kinase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of acetylglutamate kinase." [PMID:16377628]
@@ -14378,7 +14417,7 @@
  is_a: GO:0019207 ! kinase regulator activity
  relationship: regulates GO:0003991 ! acetylglutamate kinase activity
  
-@@ -111500,7 +107362,6 @@
+@@ -111500,7 +107367,6 @@
  xref: EC:1.13.11.54
  xref: KEGG_REACTION:R07364
  xref: MetaCyc:R147-RXN
@@ -14386,7 +14425,7 @@
  xref: RHEA:24504
  is_a: GO:0016702 ! oxidoreductase activity, acting on single donors with incorporation of molecular oxygen, incorporation of two atoms of oxygen
  property_value: skos:exactMatch EC:1.13.11.54
-@@ -112565,7 +108426,6 @@
+@@ -112565,7 +108431,6 @@
  synonym: "3,4-dihydroxy-5-polyprenylbenzoic acid O-methyltransferase activity" EXACT [EC:2.1.1.114]
  xref: EC:2.1.1.114
  xref: MetaCyc:RXN-9281
@@ -14394,7 +14433,7 @@
  xref: RHEA:14121
  xref: RHEA:44452
  xref: RHEA:44480
-@@ -113537,6 +109397,7 @@
+@@ -113537,6 +109402,7 @@
  name: telomerase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of telomerase." [GOC:dph, GOC:krc, GOC:tb]
@@ -14402,7 +14441,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0003720 ! telomerase activity
  
-@@ -114061,7 +109922,6 @@
+@@ -114061,7 +109927,6 @@
  namespace: biological_process
  def: "An process which modulate the frequency, rate or extent of starch biosynthesis, the chemical reactions and pathways resulting in the formation of starch." [GOC:tb]
  is_a: GO:0010962 ! regulation of glucan biosynthetic process
@@ -14410,7 +14449,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0019252 ! starch biosynthetic process
  relationship: regulates GO:0019252 ! starch biosynthetic process
-@@ -114565,10 +110425,13 @@
+@@ -114565,10 +110430,13 @@
  
  [Term]
  id: GO:0010630
@@ -14427,7 +14466,7 @@
  
  [Term]
  id: GO:0010631
-@@ -115275,6 +111138,7 @@
+@@ -115275,6 +111143,7 @@
  name: acetyltransferase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of an acetyltransferase, an enzyme which catalyzes the transfer of an acetyl group to an acceptor molecule." [GOC:dph, GOC:jp, GOC:tb, PMID:23912279]
@@ -14435,7 +14474,7 @@
  synonym: "acetyltransferase stimulator activity" EXACT [GOC:dph, GOC:jp, GOC:tb]
  is_a: GO:0008047 ! enzyme activator activity
  relationship: positively_regulates GO:0016407 ! acetyltransferase activity
-@@ -116856,6 +112720,7 @@
+@@ -116856,6 +112725,7 @@
  name: cyclase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of an enzyme that catalyzes a ring closure reaction." [GOC:dph, GOC:tb]
@@ -14443,7 +14482,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: regulates GO:0009975 ! cyclase activity
  
-@@ -116864,6 +112729,7 @@
+@@ -116864,6 +112734,7 @@
  name: cyclase inhibitor activity
  namespace: molecular_function
  def: "Binds to and decreases the activity of an enzyme that catalyzes a ring closure reaction." [GOC:dph, GOC:tb]
@@ -14451,7 +14490,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  is_a: GO:0010851 ! cyclase regulator activity
  relationship: negatively_regulates GO:0009975 ! cyclase activity
-@@ -116873,6 +112739,7 @@
+@@ -116873,6 +112744,7 @@
  name: cyclase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of an enzyme that catalyzes a ring closure reaction." [GOC:dph, GOC:tb]
@@ -14459,7 +14498,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  is_a: GO:0010851 ! cyclase regulator activity
  relationship: positively_regulates GO:0009975 ! cyclase activity
-@@ -116882,6 +112749,7 @@
+@@ -116882,6 +112754,7 @@
  name: adenylate cyclase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of adenylate cyclase." [GOC:dph, GOC:tb]
@@ -14467,7 +14506,7 @@
  is_a: GO:0010851 ! cyclase regulator activity
  relationship: regulates GO:0004016 ! adenylate cyclase activity
  
-@@ -116890,7 +112758,7 @@
+@@ -116890,7 +112763,7 @@
  name: adenylate cyclase inhibitor activity
  namespace: molecular_function
  def: "Binds to and decreases the activity of adenylate cyclase." [GOC:dph, GOC:tb]
@@ -14476,7 +14515,7 @@
  is_a: GO:0010852 ! cyclase inhibitor activity
  is_a: GO:0010854 ! adenylate cyclase regulator activity
  relationship: negatively_regulates GO:0004016 ! adenylate cyclase activity
-@@ -116900,8 +112768,7 @@
+@@ -116900,8 +112773,7 @@
  name: adenylate cyclase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of adenylate cyclase." [GOC:dph, GOC:tb]
@@ -14486,7 +14525,7 @@
  is_a: GO:0010853 ! cyclase activator activity
  is_a: GO:0010854 ! adenylate cyclase regulator activity
  relationship: positively_regulates GO:0004016 ! adenylate cyclase activity
-@@ -116922,6 +112789,7 @@
+@@ -116922,6 +112794,7 @@
  name: calcium-dependent protein kinase regulator activity
  namespace: molecular_function
  def: "Modulates the activity of a calcium-dependent protein kinase, an enzyme which phosphorylates a protein in a calcium-dependent manner." [GOC:dph, GOC:tb]
@@ -14494,7 +14533,7 @@
  is_a: GO:0019887 ! protein kinase regulator activity
  relationship: regulates GO:0009931 ! calcium-dependent protein serine/threonine kinase activity
  
-@@ -116930,6 +112798,7 @@
+@@ -116930,6 +112803,7 @@
  name: calcium-dependent cysteine-type endopeptidase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of a calcium-dependent cysteine-type endopeptidase, any enzyme that hydrolyzes peptide bonds in polypeptides by a mechanism in which the sulfhydryl group of a cysteine residue at the active center acts as a nucleophile in a calcium-dependent manner." [GOC:dph, GOC:tb]
@@ -14502,7 +14541,7 @@
  is_a: GO:0004869 ! cysteine-type endopeptidase inhibitor activity
  
  [Term]
-@@ -117836,12 +113705,14 @@
+@@ -117836,12 +113710,14 @@
  
  [Term]
  id: GO:0010943
@@ -14519,7 +14558,7 @@
  
  [Term]
  id: GO:0010944
-@@ -117863,9 +113734,6 @@
+@@ -117863,9 +113739,6 @@
  synonym: "coenzyme A pyrophosphatase activity" RELATED []
  xref: EC:3.6.1.77
  xref: MetaCyc:RXN-10811
@@ -14529,7 +14568,7 @@
  xref: RHEA:49976
  xref: RHEA:49980
  xref: RHEA:50016
-@@ -121240,7 +117108,6 @@
+@@ -121240,7 +117113,6 @@
  synonym: "PAPS:N-desulfoheparin sulfotransferase activity" RELATED [EC:2.8.2.8]
  xref: EC:2.8.2.8
  xref: MetaCyc:HEPARITIN-SULFOTRANSFERASE-RXN
@@ -14537,7 +14576,7 @@
  xref: RHEA:21980
  is_a: GO:0034483 ! heparan sulfate sulfotransferase activity
  property_value: skos:exactMatch EC:2.8.2.8
-@@ -121269,8 +117136,6 @@
+@@ -121269,8 +117141,6 @@
  synonym: "uridine diphosphate glucuronic acid:acceptor glucuronosyltransferase activity" RELATED [EC:2.4.1.135]
  xref: EC:2.4.1.135
  xref: MetaCyc:2.4.1.135-RXN
@@ -14546,7 +14585,7 @@
  xref: RHEA:24168
  is_a: GO:0015020 ! glucuronosyltransferase activity
  property_value: skos:exactMatch EC:2.4.1.135
-@@ -121288,10 +117153,6 @@
+@@ -121288,10 +117158,6 @@
  synonym: "heparin-alpha-glucosaminide N-acetyltransferase activity" RELATED []
  xref: EC:2.3.1.78
  xref: MetaCyc:2.3.1.78-RXN
@@ -14557,7 +14596,7 @@
  xref: RHEA:15125
  is_a: GO:0008080 ! N-acetyltransferase activity
  property_value: skos:exactMatch EC:2.3.1.78
-@@ -121363,26 +117224,6 @@
+@@ -121363,26 +117229,6 @@
  synonym: "uridine diphosphoglucuronyltransferase activity" RELATED [EC:2.4.1.17]
  xref: EC:2.4.1.17
  xref: MetaCyc:UDP-GLUCURONOSYLTRANSFERASE-RXN
@@ -14584,7 +14623,7 @@
  xref: RHEA:21032
  xref: RHEA:30631
  xref: RHEA:31483
-@@ -121656,10 +117497,6 @@
+@@ -121656,10 +117502,6 @@
  synonym: "protein disulfide oxidoreductase activity" EXACT []
  synonym: "protein disulfide-oxidoreductase activity" EXACT []
  synonym: "protein disulphide oxidoreductase activity" EXACT []
@@ -14595,7 +14634,7 @@
  is_a: GO:0015036 ! disulfide oxidoreductase activity
  is_a: GO:0140096 ! catalytic activity, acting on a protein
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20219" xsd:anyURI
-@@ -121671,10 +117508,6 @@
+@@ -121671,10 +117513,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: substrate with reduced sulfide groups = substrate with oxidized disulfide bonds." [GOC:curators]
  synonym: "disulphide oxidoreductase activity" EXACT []
@@ -14606,7 +14645,7 @@
  is_a: GO:0016667 ! oxidoreductase activity, acting on a sulfur group of donors
  
  [Term]
-@@ -121685,7 +117518,6 @@
+@@ -121685,7 +117523,6 @@
  synonym: "glutaredoxin" BROAD []
  synonym: "glutathione disulphide oxidoreductase activity" EXACT []
  synonym: "glutathione oxidoreductase activity" BROAD []
@@ -14614,7 +14653,7 @@
  is_a: GO:0015036 ! disulfide oxidoreductase activity
  
  [Term]
-@@ -121917,11 +117749,13 @@
+@@ -121917,11 +117754,13 @@
  
  [Term]
  id: GO:0015056
@@ -14632,7 +14671,7 @@
  
  [Term]
  id: GO:0015057
-@@ -122032,6 +117866,7 @@
+@@ -122032,6 +117871,7 @@
  name: alpha-amylase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of alpha-amylase." [GOC:mah]
@@ -14640,7 +14679,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0004556 ! alpha-amylase activity
  
-@@ -122057,7 +117892,6 @@
+@@ -122057,7 +117897,6 @@
  synonym: "L-arginine:glycine amidinotransferase activity" RELATED [EC:2.1.4.1]
  xref: EC:2.1.4.1
  xref: MetaCyc:GLYCINE-AMIDINOTRANSFERASE-RXN
@@ -14648,7 +14687,7 @@
  xref: RHEA:13201
  is_a: GO:0015067 ! amidinotransferase activity
  property_value: skos:exactMatch EC:2.1.4.1
-@@ -122151,15 +117985,10 @@
+@@ -122151,15 +117990,10 @@
  def: "Enables the transfer of a proton from one side of a membrane to the other." [GOC:ai]
  synonym: "hydrogen ion transmembrane transporter activity" EXACT []
  synonym: "proton transporter activity" EXACT []
@@ -14666,7 +14705,7 @@
  
  [Term]
  id: GO:0015079
-@@ -122171,8 +118000,10 @@
+@@ -122171,8 +118005,10 @@
  synonym: "potassium transporter activity" EXACT []
  synonym: "potassium uptake permease activity" RELATED []
  synonym: "potassium uptake transmembrane transporter activity" RELATED []
@@ -14677,7 +14716,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
  
  [Term]
-@@ -122191,8 +118022,10 @@
+@@ -122191,8 +118027,10 @@
  alt_id: GO:0022816
  def: "Enables the transfer of sodium ions (Na+) from one side of a membrane to the other." [GOC:ai, GOC:BHF]
  synonym: "sodium transporter activity" EXACT []
@@ -14688,7 +14727,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24076" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
  
-@@ -122214,9 +118047,10 @@
+@@ -122214,9 +118052,10 @@
  namespace: molecular_function
  def: "Enables the transfer of calcium (Ca) ions from one side of a membrane to the other." [GOC:dgf]
  xref: MetaCyc:TRANS-RXN-144
@@ -14700,7 +14739,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26941" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
  
-@@ -122286,11 +118120,6 @@
+@@ -122286,11 +118125,6 @@
  def: "Enables the transfer of ferrous iron (Fe(II) or Fe2+) ions from one side of a membrane to the other." [ISBN:0198506732]
  synonym: "ferrous iron uptake transmembrane transporter activity" RELATED []
  xref: MetaCyc:TRANS-RXN-8
@@ -14712,7 +14751,7 @@
  is_a: GO:0005381 ! iron ion transmembrane transporter activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26941" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
-@@ -122310,12 +118139,6 @@
+@@ -122310,12 +118144,6 @@
  namespace: molecular_function
  def: "Enables the transfer of magnesium (Mg) ions from one side of a membrane to the other." [GOC:dgf]
  xref: MetaCyc:TRANS-RXN-141
@@ -14725,7 +14764,7 @@
  is_a: GO:0046873 ! metal ion transmembrane transporter activity
  relationship: part_of GO:1903830 ! magnesium ion transmembrane transport
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26941" xsd:anyURI
-@@ -122410,9 +118233,10 @@
+@@ -122410,9 +118238,10 @@
  namespace: molecular_function
  def: "Enables the transfer of bicarbonate from one side of a membrane to the other. Bicarbonate is the hydrogencarbonate ion, HCO3-." [GOC:ai]
  synonym: "hydrogencarbonate transmembrane transporter activity" EXACT []
@@ -14737,7 +14776,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26780" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
  
-@@ -122436,11 +118260,10 @@
+@@ -122436,11 +118265,10 @@
  synonym: "chloride ion transmembrane transporter activity" EXACT [GOC:pr]
  synonym: "chloride transporting ATPase activity" NARROW []
  synonym: "chloride-transporting ATPase activity" NARROW []
@@ -14751,7 +14790,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20821" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
  
-@@ -122466,11 +118289,10 @@
+@@ -122466,11 +118294,10 @@
  name: iodide transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of iodide ions from one side of a membrane to the other." [GOC:ai]
@@ -14765,7 +14804,7 @@
  
  [Term]
  id: GO:0015112
-@@ -122521,10 +118343,6 @@
+@@ -122521,10 +118348,6 @@
  def: "Enables the transfer of sulfate ions, SO4(2-), from one side of a membrane to the other." [GOC:ai]
  synonym: "sulfate permease activity" RELATED []
  synonym: "sulphate transporter activity" EXACT []
@@ -14776,7 +14815,7 @@
  is_a: GO:1901682 ! sulfur compound transmembrane transporter activity
  relationship: part_of GO:1902358 ! sulfate transmembrane transport
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
-@@ -122592,12 +118410,6 @@
+@@ -122592,12 +118415,6 @@
  name: bile acid transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of bile acid from one side of a membrane to the other. Bile acids are any of a group of steroid carboxylic acids occurring in bile, where they are present as the sodium salts of their amides with glycine or taurine." [GOC:ai]
@@ -14789,7 +14828,7 @@
  is_a: GO:0046943 ! carboxylic acid transmembrane transporter activity
  is_a: GO:0170055 ! lipid transmembrane transporter activity
  relationship: part_of GO:0015721 ! bile acid and bile salt transport
-@@ -122615,9 +118427,6 @@
+@@ -122615,9 +118432,6 @@
  name: bilirubin transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of bilirubin from one side of a membrane to the other. Bilirubin is a linear tetrapyrrole produced in the reticuloendothelial system from biliverdin and transported to the liver as a complex with serum albumin. In the liver, bilirubin is converted to bilirubin bisglucuronide, which is excreted in the bile." [GOC:ai, ISBN:0198547684]
@@ -14799,7 +14838,7 @@
  is_a: GO:0005310 ! dicarboxylic acid transmembrane transporter activity
  relationship: part_of GO:0015723 ! bilirubin transport
  
-@@ -122637,8 +118446,6 @@
+@@ -122637,8 +118451,6 @@
  namespace: molecular_function
  def: "Enables the transfer of lactate from one side of a membrane to the other. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; L(+)-lactate is formed by anaerobic glycolysis in animal tissues, and DL-lactate is found in sour milk, molasses and certain fruit juices." [GOC:ai, ISBN:0198506732]
  synonym: "monocarboxylate (lactate, pyruvate, mevalonate) uptake/efflux porter activity" RELATED []
@@ -14808,7 +14847,7 @@
  is_a: GO:0008028 ! monocarboxylic acid transmembrane transporter activity
  relationship: part_of GO:0035873 ! lactate transmembrane transport
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24076" xsd:anyURI
-@@ -122667,9 +118474,6 @@
+@@ -122667,9 +118479,6 @@
  namespace: molecular_function
  def: "Enables the transfer of prostaglandins from one side of a membrane to the other. A prostaglandin is any of a group of biologically active metabolites which contain a cyclopentane ring due to the formation of a bond between two carbons of a fatty acid. They have a wide range of biological activities." [GOC:ai]
  synonym: "prostaglandin/thromboxane transporter activity" BROAD []
@@ -14818,7 +14857,7 @@
  is_a: GO:0071714 ! icosanoid transmembrane transporter activity
  relationship: part_of GO:0015732 ! prostaglandin transport
  
-@@ -122698,7 +118502,6 @@
+@@ -122698,7 +118507,6 @@
  name: glucuronate transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of glucuronate from one side of a membrane to the other. Glucuronate is the uronic acid formally derived from glucose by oxidation of the hydroxymethylene group at C-6 to a carboxyl group." [GOC:ai]
@@ -14826,7 +14865,7 @@
  is_a: GO:0015133 ! uronic acid transmembrane transporter activity
  relationship: part_of GO:0015738 ! glucuronate transmembrane transport
  
-@@ -122716,7 +118519,6 @@
+@@ -122716,7 +118524,6 @@
  namespace: molecular_function
  def: "Enables the transfer of citrate, 2-hydroxy-1,2,3-propanetricarboxylate, from one side of a membrane to the other." [GOC:ai]
  synonym: "tricarboxylate transport protein" RELATED [TC:2.A.29.7.2]
@@ -14834,7 +14873,7 @@
  xref: TC:2.A.29.7.2
  is_a: GO:0015142 ! tricarboxylic acid transmembrane transporter activity
  relationship: part_of GO:0015746 ! citrate transport
-@@ -122739,7 +118541,6 @@
+@@ -122739,7 +118546,6 @@
  namespace: molecular_function
  def: "Enables the transfer of alpha-ketoglutarate from one side of a membrane to the other. Alpha-ketoglutarate (or oxoglutarate) is a compound with important roles in carbohydrate and amino acid metabolism, especially in transamination reactions and as a component of the TCA cycle." [GOC:ai, ISBN:0198547684]
  synonym: "2-oxoglutarate transporter activity" EXACT []
@@ -14842,7 +14881,7 @@
  is_a: GO:0005310 ! dicarboxylic acid transmembrane transporter activity
  relationship: part_of GO:0015742 ! alpha-ketoglutarate transport
  
-@@ -122767,8 +118568,6 @@
+@@ -122767,8 +118573,6 @@
  namespace: molecular_function
  def: "Enables the transfer of tricarboxylic acids from one side of a membrane to the other. Tricarboxylic acid are organic acids with three COOH groups." [GOC:ai]
  synonym: "sodium:dicarboxylate/tricarboxylate symporter activity" NARROW []
@@ -14851,7 +14890,7 @@
  is_a: GO:0046943 ! carboxylic acid transmembrane transporter activity
  relationship: part_of GO:0035674 ! tricarboxylic acid transmembrane transport
  
-@@ -122778,9 +118577,6 @@
+@@ -122778,9 +118582,6 @@
  namespace: molecular_function
  def: "Enables the transfer of urate from one side of a membrane to the other. Urate is the anion of uric acid, 2,6,8-trioxypurine, the end product of purine metabolism in certain mammals and the main excretory product in uricotelic animals." [GOC:ai]
  synonym: "uric acid transmembrane transporter activity" EXACT []
@@ -14861,7 +14900,7 @@
  is_a: GO:1901702 ! salt transmembrane transporter activity
  relationship: part_of GO:0015747 ! urate transport
  
-@@ -122832,8 +118628,6 @@
+@@ -122832,8 +118633,6 @@
  name: hexose transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of a hexose sugar, a monosaccharide with 6 carbon atoms, from one side of a membrane to the other." [GOC:ai, GOC:mtg_transport, ISBN:0815340729]
@@ -14870,7 +14909,7 @@
  is_a: GO:0015145 ! monosaccharide transmembrane transporter activity
  relationship: part_of GO:0008645 ! hexose transmembrane transport
  
-@@ -122925,8 +118719,6 @@
+@@ -122925,8 +118724,6 @@
  name: polysaccharide transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of polysaccharides from one side of a membrane to the other. A polysaccharide is a polymer of many (typically more than 10) monosaccharide residues linked glycosidically." [GOC:ai, GOC:mtg_transport, ISBN:0815340729]
@@ -14879,7 +14918,7 @@
  is_a: GO:0015144 ! carbohydrate transmembrane transporter activity
  is_a: GO:0022884 ! macromolecule transmembrane transporter activity
  relationship: part_of GO:0015774 ! polysaccharide transport
-@@ -122976,7 +118768,6 @@
+@@ -122976,7 +118773,6 @@
  namespace: molecular_function
  def: "Enables the transfer of a polyol from one side of a membrane to the other. A polyol is any polyhydric alcohol." [ISBN:0198506732]
  synonym: "sugar/polyol channel activity" NARROW []
@@ -14887,7 +14926,7 @@
  is_a: GO:0022857 ! transmembrane transporter activity
  relationship: part_of GO:0015791 ! polyol transmembrane transport
  
-@@ -122995,9 +118786,11 @@
+@@ -122995,9 +118791,11 @@
  name: glycerol transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of glycerol from one side of a membrane to the other. Glycerol is 1,2,3-propanetriol, a sweet, hygroscopic, viscous liquid, widely distributed in nature as a constituent of many lipids." [GOC:ai]
@@ -14899,7 +14938,7 @@
  
  [Term]
  id: GO:0015169
-@@ -123028,49 +118821,6 @@
+@@ -123028,49 +118826,6 @@
  synonym: "amino acid/choline transmembrane transporter activity" NARROW []
  synonym: "general amino acid permease activity" RELATED []
  synonym: "hydroxy/aromatic amino acid permease activity" RELATED []
@@ -14949,7 +14988,7 @@
  is_a: GO:0022857 ! transmembrane transporter activity
  relationship: part_of GO:0003333 ! amino acid transmembrane transport
  
-@@ -123080,7 +118830,6 @@
+@@ -123080,7 +118835,6 @@
  namespace: molecular_function
  def: "Enables the transfer of acidic amino acids from one side of a membrane to the other. Acidic amino acids have side chains with a negative charge at pH 7.3." [GOC:ai, GOC:mtg_transport, ISBN:0815340729]
  synonym: "acidic amino acid transporter activity" BROAD []
@@ -14957,7 +14996,7 @@
  is_a: GO:0015171 ! amino acid transmembrane transporter activity
  relationship: part_of GO:0015800 ! acidic amino acid transport
  
-@@ -123105,8 +118854,6 @@
+@@ -123105,8 +118859,6 @@
  synonym: "basic amino acid permease activity" EXACT []
  synonym: "basic amino acid transporter activity" BROAD []
  synonym: "cationic amino acid transmembrane transporter activity" RELATED []
@@ -14966,7 +15005,7 @@
  is_a: GO:0015171 ! amino acid transmembrane transporter activity
  relationship: part_of GO:1990822 ! basic amino acid transmembrane transport
  
-@@ -123136,8 +118883,6 @@
+@@ -123136,8 +118888,6 @@
  namespace: molecular_function
  def: "Enables the transfer of an L-amino acid from one side of a membrane to the other. L-amino acids are the L-enantiomers of amino acids." [GOC:ai, GOC:jsg, GOC:mah, GOC:mtg_transport, ISBN:0815340729]
  synonym: "L-amino acid transporter activity" BROAD []
@@ -14975,7 +15014,7 @@
  is_a: GO:0015171 ! amino acid transmembrane transporter activity
  is_a: GO:0046943 ! carboxylic acid transmembrane transporter activity
  relationship: part_of GO:1902475 ! L-alpha-amino acid transmembrane transport
-@@ -123183,7 +118928,6 @@
+@@ -123183,7 +118933,6 @@
  def: "Enables the transfer of L-cystine from one side of a membrane to the other." [GOC:curators, GOC:mtg_transport, ISBN:0198506732, ISBN:0815340729]
  synonym: "cystine/diaminopimelate porter activity" NARROW []
  synonym: "L-cystine transporter activity" BROAD []
@@ -14983,7 +15022,7 @@
  is_a: GO:0000099 ! sulfur amino acid transmembrane transporter activity
  is_a: GO:0015179 ! L-amino acid transmembrane transporter activity
  is_a: GO:0072349 ! modified amino acid transmembrane transporter activity
-@@ -123292,7 +119036,6 @@
+@@ -123292,7 +119041,6 @@
  synonym: "L-proline permease activity" RELATED []
  synonym: "L-proline transporter activity" BROAD []
  synonym: "proline/glycine/betaine:hydrogen/sodium symporter activity" NARROW []
@@ -14991,7 +15030,7 @@
  is_a: GO:0015175 ! neutral L-amino acid transmembrane transporter activity
  is_a: GO:0015179 ! L-amino acid transmembrane transporter activity
  relationship: part_of GO:0035524 ! proline transmembrane transport
-@@ -123334,7 +119077,6 @@
+@@ -123334,7 +119082,6 @@
  synonym: "L-tryptophan permease activity" EXACT []
  synonym: "L-tryptophan transporter activity" BROAD []
  synonym: "valine/tyrosine/tryptophan permease activity" NARROW []
@@ -14999,7 +15038,7 @@
  is_a: GO:0015173 ! aromatic amino acid transmembrane transporter activity
  is_a: GO:0015179 ! L-amino acid transmembrane transporter activity
  relationship: part_of GO:0015827 ! tryptophan transport
-@@ -123376,9 +119118,10 @@
+@@ -123376,9 +119123,10 @@
  alt_id: GO:0015287
  def: "Enables the transfer of urea from one side of a membrane to the other. Urea is the water soluble compound H2N-CO-NH2." [ISBN:0198506732]
  synonym: "urea transporter activity" BROAD []
@@ -15011,7 +15050,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
  
  [Term]
-@@ -123395,8 +119138,6 @@
+@@ -123395,8 +119143,6 @@
  name: adenine transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of adenine, 6-aminopurine, from one side of a membrane to the other." [GOC:curators]
@@ -15020,7 +15059,7 @@
  is_a: GO:0005345 ! purine nucleobase transmembrane transporter activity
  relationship: part_of GO:0015853 ! adenine transport
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27278" xsd:anyURI
-@@ -123490,7 +119231,6 @@
+@@ -123490,7 +119236,6 @@
  name: pyrimidine nucleotide transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of a pyrimidine nucleotide, any compound consisting of a pyrimidine nucleoside esterified with (ortho)phosphate, from one side of a membrane to the other." [GOC:ai]
@@ -15028,7 +15067,7 @@
  is_a: GO:0015215 ! nucleotide transmembrane transporter activity
  relationship: part_of GO:0006864 ! pyrimidine nucleotide transport
  
-@@ -123512,10 +119252,6 @@
+@@ -123512,10 +119257,6 @@
  def: "Enables the transfer of choline from one side of a membrane to the other. Choline (2-hydroxyethyltrimethylammonium) is an amino alcohol that occurs widely in living organisms as a constituent of certain types of phospholipids and in the neurotransmitter acetylcholine." [GOC:ai]
  synonym: "amino acid/choline transmembrane transporter activity" NARROW []
  synonym: "choline permease activity" EXACT []
@@ -15039,7 +15078,7 @@
  is_a: GO:0022857 ! transmembrane transporter activity
  relationship: part_of GO:0015871 ! choline transport
  
-@@ -123575,10 +119311,6 @@
+@@ -123575,10 +119316,6 @@
  namespace: molecular_function
  def: "Enables the transfer of carnitine across a membrane. Carnitine is a compound that participates in the transfer of acyl groups across the inner mitochondrial membrane." [GOC:ai]
  synonym: "vitamin Bt transporter activity" EXACT []
@@ -15050,7 +15089,7 @@
  is_a: GO:0015651 ! quaternary ammonium group transmembrane transporter activity
  is_a: GO:0072349 ! modified amino acid transmembrane transporter activity
  relationship: part_of GO:1902603 ! carnitine transmembrane transport
-@@ -123587,10 +119319,11 @@
+@@ -123587,10 +119324,11 @@
  id: GO:0015227
  name: O-acyl-L-carnitine transmembrane transporter activity
  namespace: molecular_function
@@ -15063,7 +15102,7 @@
  
  [Term]
  id: GO:0015228
-@@ -123598,8 +119331,6 @@
+@@ -123598,8 +119336,6 @@
  namespace: molecular_function
  def: "Enables the transfer of coenzyme A from one side of a membrane to the other. Coenzyme A, 3'-phosphoadenosine-(5')diphospho(4')pantatheine, is an acyl carrier in many acylation and acyl-transfer reactions in which the intermediate is a thiol ester." [GOC:ai]
  synonym: "coenzyme A transporter activity" BROAD []
@@ -15072,7 +15111,7 @@
  is_a: GO:0015605 ! organophosphate ester transmembrane transporter activity
  is_a: GO:0015932 ! nucleobase-containing compound transmembrane transporter activity
  is_a: GO:1901682 ! sulfur compound transmembrane transporter activity
-@@ -123612,7 +119343,6 @@
+@@ -123612,7 +119348,6 @@
  def: "Enables the transfer of L-ascorbate from one side of a membrane to the other. L-ascorbate, (2R)-2-[(1S)-1,2-dihydroxyethyl]-4-hydroxy-5-oxo-2,5-dihydrofuran-3-olate, is vitamin C and has co-factor and anti-oxidant activities in many species." [ISBN:0198506732]
  synonym: "L-ascorbate transporter activity" EXACT []
  synonym: "vitamin C transporter activity" EXACT []
@@ -15080,7 +15119,7 @@
  is_a: GO:0015145 ! monosaccharide transmembrane transporter activity
  is_a: GO:0046943 ! carboxylic acid transmembrane transporter activity
  is_a: GO:0090482 ! vitamin transmembrane transporter activity
-@@ -123650,11 +119380,6 @@
+@@ -123650,11 +119385,6 @@
  def: "Enables the transfer of heme from one side of a membrane to the other." [PMID:29549126]
  synonym: "haem transporter activity" EXACT []
  synonym: "heme transporter activity" BROAD []
@@ -15092,7 +15131,7 @@
  is_a: GO:0022857 ! transmembrane transporter activity
  relationship: part_of GO:0015886 ! heme transport
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/19472" xsd:anyURI
-@@ -123684,10 +119409,7 @@
+@@ -123684,10 +119414,7 @@
  synonym: "thiamine permease activity" EXACT []
  synonym: "thiamine uptake transmembrane transporter activity" RELATED []
  synonym: "vitamin B1 transporter activity" EXACT []
@@ -15103,7 +15142,7 @@
  relationship: part_of GO:0071934 ! thiamine transmembrane transport
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
  
-@@ -123730,10 +119452,6 @@
+@@ -123730,10 +119457,6 @@
  synonym: "fatty acyl transporter activity" EXACT []
  synonym: "fatty-acyl group transporter activity" BROAD []
  synonym: "peroxisomal fatty acyl transporter" NARROW []
@@ -15114,7 +15153,7 @@
  is_a: GO:0008028 ! monocarboxylic acid transmembrane transporter activity
  is_a: GO:0170055 ! lipid transmembrane transporter activity
  relationship: part_of GO:0015908 ! fatty acid transport
-@@ -123768,13 +119486,6 @@
+@@ -123768,13 +119491,6 @@
  def: "Enables the energy-independent facilitated diffusion of water through a transmembrane aqueous pore or channel." [GOC:mtg_transport, ISBN:0815340729]
  synonym: "aquaporin" NARROW []
  xref: MetaCyc:TRANS-RXN-145
@@ -15128,7 +15167,7 @@
  is_a: GO:0005372 ! water transmembrane transporter activity
  is_a: GO:0015267 ! channel activity
  property_value: skos:broadMatch RHEA:29667
-@@ -123787,7 +119498,6 @@
+@@ -123787,7 +119503,6 @@
  namespace: molecular_function
  def: "Enables the facilitated diffusion of a hydrogen ion (by an energy-independent process) involving passage through a transmembrane aqueous pore or channel without evidence for a carrier-mediated mechanism." [GOC:mtg_transport, GOC:pr, ISBN:0815340729]
  synonym: "hydrogen ion channel activity" EXACT []
@@ -15136,7 +15175,7 @@
  is_a: GO:0005261 ! monoatomic cation channel activity
  is_a: GO:0015078 ! proton transmembrane transporter activity
  property_value: skos:broadMatch RHEA:34979
-@@ -123810,10 +119520,6 @@
+@@ -123810,10 +119525,6 @@
  namespace: molecular_function
  def: "Enables the energy-independent facilitated diffusion of glycerol through a transmembrane aqueous pore or channel." [GOC:mtg_transport, ISBN:0815340729]
  xref: MetaCyc:TRANS-RXN-131
@@ -15147,7 +15186,7 @@
  is_a: GO:0015168 ! glycerol transmembrane transporter activity
  is_a: GO:0015267 ! channel activity
  property_value: skos:broadMatch RHEA:29675
-@@ -123917,8 +119623,6 @@
+@@ -123917,8 +119628,6 @@
  name: urea channel activity
  namespace: molecular_function
  def: "Enables the energy-independent facilitated diffusion of urea through a transmembrane aqueous pore or channel." [GOC:mtg_transport]
@@ -15156,7 +15195,7 @@
  is_a: GO:0015204 ! urea transmembrane transporter activity
  is_a: GO:0015267 ! channel activity
  property_value: skos:broadMatch RHEA:32799
-@@ -123939,11 +119643,6 @@
+@@ -123939,11 +119648,6 @@
  synonym: "pore activity" BROAD []
  synonym: "pore class transporter activity" RELATED []
  synonym: "substrate-specific channel activity" RELATED []
@@ -15168,7 +15207,7 @@
  xref: TC:1
  is_a: GO:0022803 ! passive transmembrane transporter activity
  
-@@ -123952,8 +119651,6 @@
+@@ -123952,8 +119656,6 @@
  name: calcium-activated potassium channel activity
  namespace: molecular_function
  def: "Enables the transmembrane transfer of a potassium cation by a channel that opens when a calcium cation has been bound by the channel complex or one of its constituent parts." [GOC:dph, GOC:mtg_transport]
@@ -15177,7 +15216,7 @@
  is_a: GO:0005227 ! calcium-activated cation channel activity
  is_a: GO:0005267 ! potassium channel activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24605" xsd:anyURI
-@@ -123967,11 +119664,11 @@
+@@ -123967,11 +119669,11 @@
  
  [Term]
  id: GO:0015272
@@ -15192,7 +15231,7 @@
  
  [Term]
  id: GO:0015274
-@@ -123999,11 +119696,6 @@
+@@ -123999,11 +119701,6 @@
  def: "Enables the transmembrane transfer of an ion by a channel that opens when a specific ligand has been bound by the channel complex or one of its constituent parts." [GOC:mtg_transport, ISBN:0815340729]
  synonym: "ionotropic receptor activity" NARROW [GOC:bf, GOC:sart]
  synonym: "ligand-gated ion channel activity" BROAD []
@@ -15204,7 +15243,7 @@
  is_a: GO:0005216 ! monoatomic ion channel activity
  is_a: GO:0022834 ! ligand-gated channel activity
  
-@@ -124025,7 +119717,6 @@
+@@ -124025,7 +119722,6 @@
  def: "Enables the transmembrane transfer of a calcium ion by a channel that opens when a specific intracellular ligand has been bound by the channel complex or one of its constituent parts." [GOC:mah]
  synonym: "calcium-release channel activity" EXACT []
  synonym: "intracellular ligand-gated calcium channel activity" RELATED []
@@ -15212,7 +15251,7 @@
  is_a: GO:0005217 ! intracellularly ligand-gated monoatomic ion channel activity
  is_a: GO:0099604 ! ligand-gated calcium channel activity
  
-@@ -124034,7 +119725,6 @@
+@@ -124034,7 +119730,6 @@
  name: store-operated calcium channel activity
  namespace: molecular_function
  def: "A ligand-gated ion channel activity which transports calcium in response to emptying of intracellular calcium stores." [GOC:dph, GOC:tb, PMID:15788710]
@@ -15220,7 +15259,7 @@
  is_a: GO:0005262 ! calcium channel activity
  
  [Term]
-@@ -124044,7 +119734,6 @@
+@@ -124044,7 +119739,6 @@
  def: "Enables the transmembrane transfer of a sodium ion by a channel that opens when a specific ligand has been bound by the channel complex or one of its constituent parts." [GOC:mah]
  synonym: "acid-sensing ion channel activity" NARROW [GOC:fj]
  synonym: "epithelial sodium channel" NARROW [GOC:fj]
@@ -15228,7 +15267,7 @@
  is_a: GO:0005272 ! sodium channel activity
  is_a: GO:0099094 ! ligand-gated monoatomic cation channel activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28941" xsd:anyURI
-@@ -124086,11 +119775,6 @@
+@@ -124086,11 +119780,6 @@
  def: "Enables the transfer of substances, sized less than 1000 Da, from one side of a membrane to the other. The transmembrane portions of porins consist exclusively of beta-strands which form a beta-barrel. They are found in the outer membranes of Gram-negative bacteria, mitochondria, plastids and possibly acid-fast Gram-positive bacteria." [GOC:mtg_transport, ISBN:0815340729, PMID:10839820, TC:1.B.1.-.-]
  synonym: "outer membrane exporter porin" NARROW []
  synonym: "porin" EXACT []
@@ -15240,7 +15279,7 @@
  xref: Wikipedia:Porin_(protein)
  is_a: GO:0022829 ! wide pore channel activity
  
-@@ -124128,18 +119812,6 @@
+@@ -124128,18 +119817,6 @@
  synonym: "porter activity" EXACT []
  synonym: "porters" EXACT []
  synonym: "secondary carrier-type facilitators" EXACT []
@@ -15259,7 +15298,7 @@
  xref: TC:2.A
  is_a: GO:0022804 ! active transmembrane transporter activity
  
-@@ -124212,9 +119884,6 @@
+@@ -124212,9 +119889,6 @@
  synonym: "porter" BROAD []
  synonym: "solute:solute antiporter activity" EXACT []
  synonym: "solute:solute exchange" RELATED []
@@ -15269,7 +15308,7 @@
  is_a: GO:0015291 ! secondary active transmembrane transporter activity
  
  [Term]
-@@ -124542,8 +120211,6 @@
+@@ -124542,8 +120216,6 @@
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: peptide(out) + H+(out) = peptide(in) + H+(in), up its concentration gradient. The transporter binds the solute and undergoes a series of conformational changes. Transport works equally well in either direction and is driven by hydrogen ion movement." [GOC:mtg_transport, TC:2.A.17.-.-]
  synonym: "peptide:hydrogen symporter activity" EXACT []
  xref: MetaCyc:RXN-14653
@@ -15278,7 +15317,7 @@
  xref: RHEA:37047
  is_a: GO:0015295 ! solute:proton symporter activity
  is_a: GO:1904680 ! peptide transmembrane transporter activity
-@@ -124650,12 +120317,6 @@
+@@ -124650,12 +120322,6 @@
  synonym: "siderophore transmembrane transporter activity" RELATED []
  synonym: "siderophore transporter activity" RELATED []
  synonym: "siderophore-iron transporter activity" RELATED []
@@ -15291,7 +15330,7 @@
  xref: TC:2.A.1.16.1
  xref: TC:2.A.1.16.2
  xref: TC:2.A.1.16.3
-@@ -124736,8 +120397,6 @@
+@@ -124736,8 +120402,6 @@
  name: thyroid hormone transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of thyroid hormones from one side of a membrane to the other. Thyroid hormone are any of the compounds secreted by the thyroid gland, largely thyroxine and triiodothyronine." [GOC:ai]
@@ -15300,7 +15339,7 @@
  is_a: GO:0015291 ! secondary active transmembrane transporter activity
  relationship: part_of GO:0070327 ! thyroid hormone transport
  
-@@ -124822,7 +120481,6 @@
+@@ -124822,7 +120486,6 @@
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: dicarboxylate(out) + Na+(out) = dicarboxylate(in) + Na+(in). In low-affinity transport the transporter is able to bind the solute only if it is present at very high concentrations." [TC:2.A.47.1.1]
  synonym: "low affinity sodium:dicarboxylate cotransporter activity" BROAD []
  synonym: "low affinity sodium:dicarboxylate symporter activity" EXACT []
@@ -15308,7 +15347,7 @@
  is_a: GO:0017153 ! sodium:dicarboxylate symporter activity
  
  [Term]
-@@ -124832,7 +120490,6 @@
+@@ -124832,7 +120495,6 @@
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: dicarboxylate(out) + Na+(out) = dicarboxylate(in) + Na+(in). In high-affinity transport the transporter is able to bind the solute even if it is only present at very low concentrations." [TC:2.A.47.1.4]
  synonym: "high affinity sodium:dicarboxylate cotransporter activity" BROAD []
  synonym: "high affinity sodium:dicarboxylate symporter activity" EXACT []
@@ -15316,7 +15355,7 @@
  is_a: GO:0017153 ! sodium:dicarboxylate symporter activity
  
  [Term]
-@@ -124882,8 +120539,6 @@
+@@ -124882,8 +120544,6 @@
  namespace: molecular_function
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: oxoglutarate(out) + malate(in) = oxoglutarate(in) + malate(out)." [TC:2.A.29.2.1]
  synonym: "2-oxoglutarate/malate carrier protein" EXACT [Wikipedia:Mitochondrial_carrier]
@@ -15325,7 +15364,7 @@
  xref: RHEA:71587
  is_a: GO:0015139 ! alpha-ketoglutarate transmembrane transporter activity
  is_a: GO:0015140 ! malate transmembrane transporter activity
-@@ -124897,7 +120552,6 @@
+@@ -124897,7 +120557,6 @@
  namespace: molecular_function
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: Ca2+(in) + cation(out) = Ca2+(out) + cation(in)." [TC:2.A.19.-.-]
  synonym: "calcium:cation antiporter activity" BROAD []
@@ -15333,7 +15372,7 @@
  is_a: GO:0015085 ! calcium ion transmembrane transporter activity
  is_a: GO:0140828 ! metal cation:monoatomic cation antiporter activity
  
-@@ -124907,7 +120561,6 @@
+@@ -124907,7 +120566,6 @@
  namespace: molecular_function
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: Ca2+(in) + H+(out) = Ca2+(out) + H+(in)." [RHEA:71799, TC:2.A.19.2.-]
  synonym: "calcium:hydrogen antiporter activity" EXACT []
@@ -15341,7 +15380,7 @@
  xref: RHEA:71799
  is_a: GO:0015368 ! calcium:monoatomic cation antiporter activity
  is_a: GO:0051139 ! metal cation:proton antiporter activity
-@@ -124920,7 +120573,6 @@
+@@ -124920,7 +120578,6 @@
  namespace: molecular_function
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: solute(out) + Na+(out) = solute(in) + Na+(in)." [GOC:ai]
  synonym: "proline/glycine/betaine:hydrogen/sodium symporter activity" NARROW []
@@ -15349,7 +15388,7 @@
  is_a: GO:0015081 ! sodium ion transmembrane transporter activity
  is_a: GO:0015294 ! solute:monoatomic cation symporter activity
  
-@@ -124970,8 +120622,6 @@
+@@ -124970,8 +120627,6 @@
  namespace: molecular_function
  alt_id: GO:0015656
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: glycine(out) + Na+(out) = glycine(in) + Na+(in)." [GOC:ai]
@@ -15358,7 +15397,7 @@
  xref: RHEA:68228
  is_a: GO:0005295 ! neutral L-amino acid:sodium symporter activity
  is_a: GO:0005343 ! organic acid:sodium symporter activity
-@@ -125010,8 +120660,6 @@
+@@ -125010,8 +120665,6 @@
  name: sodium:chloride symporter activity
  namespace: molecular_function
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: Na+(out) + Cl-(out) = Na+(in) + Cl-(in)." [TC:2.A.30.4.-]
@@ -15367,7 +15406,7 @@
  is_a: GO:0015373 ! monoatomic anion:sodium symporter activity
  is_a: GO:0015377 ! chloride:monoatomic cation symporter activity
  
-@@ -125022,8 +120670,6 @@
+@@ -125022,8 +120675,6 @@
  alt_id: GO:0022820
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: K+(out) + Cl-(out) = K+(in) + Cl-(in)." [TC:2.A.30.1.5]
  synonym: "potassium ion symporter activity" BROAD []
@@ -15376,7 +15415,7 @@
  xref: RHEA:72427
  xref: TC:2.A.30.1.5
  is_a: GO:0015079 ! potassium ion transmembrane transporter activity
-@@ -125049,8 +120695,6 @@
+@@ -125049,8 +120700,6 @@
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: sulfate(out) + Na+(out) = sulfate(in) + Na+(in)." [TC:2.A.47.1.2]
  synonym: "sodium:sulfate cotransporter activity" BROAD []
  synonym: "sodium:sulphate symporter activity" EXACT []
@@ -15385,7 +15424,7 @@
  is_a: GO:0008271 ! secondary active sulfate transmembrane transporter activity
  is_a: GO:0015370 ! solute:sodium symporter activity
  
-@@ -125079,15 +120723,6 @@
+@@ -125079,15 +120728,6 @@
  synonym: "sodium:hydrogen exchange activity" EXACT []
  synonym: "sodium:hydrogen exchanger" EXACT []
  xref: MetaCyc:TRANS-RXN-129
@@ -15401,7 +15440,7 @@
  xref: RHEA:29251
  is_a: GO:0015081 ! sodium ion transmembrane transporter activity
  is_a: GO:0051139 ! metal cation:proton antiporter activity
-@@ -125293,7 +120928,6 @@
+@@ -125293,7 +120933,6 @@
  synonym: "manganese-transporting ATPase activity" RELATED [EC:7.2.2.5]
  xref: EC:7.2.2.5
  xref: MetaCyc:3.6.3.35-RXN
@@ -15409,7 +15448,7 @@
  xref: RHEA:17365
  is_a: GO:0005384 ! manganese ion transmembrane transporter activity
  is_a: GO:0019829 ! ATPase-coupled monoatomic cation transmembrane transporter activity
-@@ -125528,10 +121162,6 @@
+@@ -125528,10 +121167,6 @@
  synonym: "vitamin B12-transporting ATPase activity" BROAD []
  xref: EC:7.6.2.8
  xref: MetaCyc:3.6.3.33-RXN
@@ -15420,7 +15459,7 @@
  xref: RHEA:17873
  is_a: GO:0090482 ! vitamin transmembrane transporter activity
  is_a: GO:0140359 ! ABC-type transporter activity
-@@ -125555,7 +121185,6 @@
+@@ -125555,7 +121190,6 @@
  synonym: "oligopeptide-transporting ATPase activity" RELATED [EC:7.4.2.6]
  xref: EC:7.4.2.6
  xref: MetaCyc:3.6.3.23-RXN
@@ -15428,7 +15467,7 @@
  xref: RHEA:14429
  xref: RHEA:29763
  is_a: GO:0035673 ! oligopeptide transmembrane transporter activity
-@@ -125770,9 +121399,6 @@
+@@ -125770,9 +121404,6 @@
  synonym: "ATPase-coupled bile acid transmembrane transporter activity" RELATED []
  synonym: "bile acid porter activity" NARROW []
  synonym: "bile acid-exporting ATPase activity" NARROW []
@@ -15438,7 +15477,7 @@
  xref: RHEA:50048
  xref: TC:3.A.1.207.2
  is_a: GO:0015125 ! bile acid transmembrane transporter activity
-@@ -125796,8 +121422,6 @@
+@@ -125796,8 +121427,6 @@
  synonym: "peptide antigen-transporting ATPase activity" EXACT []
  xref: EC:7.4.2.14
  xref: MetaCyc:3.6.3.43-RXN
@@ -15447,7 +15486,7 @@
  xref: RHEA:65972
  xref: TC:3.A.1.209.1
  is_a: GO:0015440 ! ABC-type peptide transporter activity
-@@ -125811,6 +121435,7 @@
+@@ -125811,6 +121440,7 @@
  name: ABC-type cadmium transporter activity
  namespace: molecular_function
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: ATP + H2O + Cd (cytosol) = ADP + phosphate + Cd (vacuole)." [PMID:12455987]
@@ -15455,7 +15494,7 @@
  synonym: "ATP-dependent cadmium transmembrane transporter activity" RELATED []
  synonym: "ATPase-coupled cadmium transmembrane transporter activity" RELATED []
  synonym: "cadmium ABC transporter" EXACT []
-@@ -125820,7 +121445,9 @@
+@@ -125820,7 +121450,9 @@
  is_a: GO:0015086 ! cadmium ion transmembrane transporter activity
  is_a: GO:0019829 ! ATPase-coupled monoatomic cation transmembrane transporter activity
  is_a: GO:0140359 ! ABC-type transporter activity
@@ -15465,7 +15504,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -125902,10 +121529,6 @@
+@@ -125902,10 +121534,6 @@
  synonym: "protoheme IX ABC transporter activity" RELATED []
  xref: EC:7.6.2.5
  xref: MetaCyc:3.6.3.41-RXN
@@ -15476,7 +15515,7 @@
  xref: RHEA:19261
  is_a: GO:0015232 ! heme transmembrane transporter activity
  is_a: GO:0140359 ! ABC-type transporter activity
-@@ -126072,7 +121695,6 @@
+@@ -126072,7 +121700,6 @@
  def: "Primary active carrier-mediated transport of a protein across a membrane, driven by the hydrolysis of the diphosphate bond of inorganic pyrophosphate, ATP, or another nucleoside triphosphate. The transport protein may or may not be transiently phosphorylated, but the substrate is not phosphorylated." [GOC:mtg_transport, ISBN:0815340729]
  synonym: "P-P-bond-hydrolysis-driven protein transmembrane transporter activity" RELATED []
  synonym: "protein translocase activity" EXACT []
@@ -15484,7 +15523,7 @@
  is_a: GO:0008320 ! transmembrane protein transporter activity
  is_a: GO:0042626 ! ATPase-coupled transmembrane transporter activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21271" xsd:anyURI
-@@ -126087,6 +121709,10 @@
+@@ -126087,6 +121714,10 @@
  xref: EC:7.2.4.2
  xref: EC:7.2.4.3
  xref: EC:7.2.4.4
@@ -15495,7 +15534,7 @@
  xref: TC:3.B
  is_a: GO:0015399 ! primary active transmembrane transporter activity
  intersection_of: GO:0015399 ! primary active transmembrane transporter activity
-@@ -126096,6 +121722,11 @@
+@@ -126096,6 +121727,11 @@
  property_value: skos:narrowMatch EC:7.2.4.2
  property_value: skos:narrowMatch EC:7.2.4.3
  property_value: skos:narrowMatch EC:7.2.4.4
@@ -15507,7 +15546,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28070" xsd:anyURI
  
  [Term]
-@@ -126141,6 +121772,7 @@
+@@ -126141,6 +121777,7 @@
  name: potassium channel regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a potassium channel." [GOC:dos, GOC:mah]
@@ -15515,7 +15554,7 @@
  synonym: "potassium channel gating activity" EXACT []
  is_a: GO:0099106 ! ion channel regulator activity
  relationship: regulates GO:0005267 ! potassium channel activity
-@@ -126160,7 +121792,7 @@
+@@ -126160,7 +121797,7 @@
  id: GO:0015462
  name: ABC-type protein transporter activity
  namespace: molecular_function
@@ -15524,7 +15563,7 @@
  comment: Enzymes with this activity include bacterial enzymes dedicated to the secretion of one or several closely related proteins belonging to the toxin, protease and lipase families, for example alpha-hemolysin, cyclolysin, colicin V, siderophores, bacteriocin, subtilin, competence factor and pediocin (from EC:7.4.2.5).
  synonym: "ABC-type protein transmembrane transporter activity" EXACT []
  synonym: "ATPase-coupled protein transmembrane transporter activity" RELATED []
-@@ -126171,6 +121803,7 @@
+@@ -126171,6 +121808,7 @@
  is_a: GO:0015450 ! protein-transporting ATPase activity
  is_a: GO:0140359 ! ABC-type transporter activity
  property_value: skos:broadMatch EC:7.4.2.5
@@ -15532,7 +15571,7 @@
  
  [Term]
  id: GO:0015464
-@@ -126215,7 +121848,6 @@
+@@ -126215,7 +121853,6 @@
  synonym: "G-protein enhanced inward rectifier potassium channel activity" EXACT []
  synonym: "G-protein-activated inward rectifier potassium channel activity" EXACT []
  synonym: "G-protein-enhanced inward rectifier potassium channel activity" EXACT []
@@ -15540,7 +15579,7 @@
  is_a: GO:0005242 ! inward rectifier potassium channel activity
  
  [Term]
-@@ -126495,7 +122127,6 @@
+@@ -126495,7 +122132,6 @@
  synonym: "gamma-aminobutyric acid permease activity" EXACT []
  synonym: "gamma-aminobutyric acid:hydrogen symporter activity" EXACT []
  xref: MetaCyc:TRANS-RXN-57
@@ -15548,7 +15587,7 @@
  xref: RHEA:28915
  is_a: GO:0005280 ! amino acid:proton symporter activity
  is_a: GO:0015185 ! gamma-aminobutyric acid transmembrane transporter activity
-@@ -126877,8 +122508,6 @@
+@@ -126877,8 +122513,6 @@
  synonym: "sialic acid permease activity" RELATED []
  synonym: "sialic acid:hydrogen symporter activity" EXACT []
  xref: MetaCyc:TRANS-RXN-25
@@ -15557,7 +15596,7 @@
  xref: RHEA:28987
  is_a: GO:0015136 ! sialic acid transmembrane transporter activity
  is_a: GO:0015295 ! solute:proton symporter activity
-@@ -127374,7 +123003,6 @@
+@@ -127374,7 +123008,6 @@
  name: iron chelate transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of an iron chelate from one side of a membrane to the other. An iron chelate is a heterocyclic compound having a metal ion attached by coordinate bonds to at least two nonmetal ions." [PMID:17660286]
@@ -15565,7 +15604,7 @@
  is_a: GO:0022857 ! transmembrane transporter activity
  relationship: part_of GO:0033214 ! siderophore-iron import into cell
  
-@@ -127522,6 +123150,7 @@
+@@ -127522,6 +123155,7 @@
  is_a: GO:0008094 ! ATP-dependent activity, acting on DNA
  relationship: has_part GO:0003677 ! DNA binding
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21612" xsd:anyURI
@@ -15573,7 +15612,7 @@
  
  [Term]
  id: GO:0015617
-@@ -127538,8 +123167,6 @@
+@@ -127538,8 +123172,6 @@
  name: ferric-enterobactin transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of ferric-enterobactin from one side of a membrane to the other." [GOC:ai]
@@ -15582,7 +15621,7 @@
  is_a: GO:0015343 ! siderophore-iron transmembrane transporter activity
  relationship: part_of GO:0015685 ! ferric-enterobactin import into cell
  
-@@ -127895,7 +123522,6 @@
+@@ -127895,7 +123527,6 @@
  synonym: "branched-chain aliphatic amino acid transporter activity" EXACT []
  synonym: "leucine/valine/isoleucine permease activity" RELATED []
  synonym: "valine/tyrosine/tryptophan permease activity" RELATED []
@@ -15590,7 +15629,7 @@
  is_a: GO:0046943 ! carboxylic acid transmembrane transporter activity
  relationship: part_of GO:0015803 ! branched-chain amino acid transport
  
-@@ -127948,12 +123574,6 @@
+@@ -127948,12 +123579,6 @@
  name: alcohol transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of an alcohol from one side of a membrane to the other. An alcohol is any carbon compound that contains a hydroxyl group." [ISBN:0198506732]
@@ -15603,7 +15642,7 @@
  is_a: GO:0022857 ! transmembrane transporter activity
  
  [Term]
-@@ -128299,7 +123919,6 @@
+@@ -128299,7 +123924,6 @@
  namespace: biological_process
  def: "OBSOLETE. The directed movement of organic anions into, out of or within a cell, or between cells, by means of some agent such as a transporter or pore. Organic anions are atoms or small molecules with a negative charge which contain carbon in covalent linkage." [GOC:ai, GOC:krc]
  comment: The reason for obsoletion is that this term was an unnecessary grouping term.
@@ -15611,7 +15650,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30715" xsd:anyURI
  is_obsolete: true
  replaced_by: GO:0055085
-@@ -129500,7 +125119,6 @@
+@@ -129500,7 +125124,6 @@
  comment: Note that this term is not intended for use in annotating lateral movement within membranes.
  synonym: "purine nucleoside membrane transport" EXACT []
  synonym: "purine nucleoside transport" BROAD [GOC:vw]
@@ -15619,7 +15658,7 @@
  is_a: GO:1901642 ! nucleoside transmembrane transport
  
  [Term]
-@@ -129747,7 +125365,6 @@
+@@ -129747,7 +125370,6 @@
  synonym: "vitamin B1 transport" EXACT []
  is_a: GO:0051180 ! vitamin transport
  is_a: GO:0071705 ! nitrogen compound transport
@@ -15627,7 +15666,7 @@
  
  [Term]
  id: GO:0015889
-@@ -130149,7 +125766,6 @@
+@@ -130149,7 +125771,6 @@
  synonym: "coenzyme A metabolism" EXACT []
  is_a: GO:0006753 ! nucleoside phosphate metabolic process
  is_a: GO:0006790 ! sulfur compound metabolic process
@@ -15635,7 +15674,7 @@
  
  [Term]
  id: GO:0015937
-@@ -130172,7 +125788,6 @@
+@@ -130172,7 +125793,6 @@
  xref: Reactome:R-HSA-196783 "Coenzyme A biosynthesis"
  is_a: GO:0015936 ! coenzyme A metabolic process
  is_a: GO:0044272 ! sulfur compound biosynthetic process
@@ -15643,7 +15682,7 @@
  is_a: GO:1901293 ! nucleoside phosphate biosynthetic process
  property_value: skos:narrowMatch MetaCyc:COA-PWY
  property_value: skos:narrowMatch MetaCyc:COA-PWY-1
-@@ -130195,7 +125810,6 @@
+@@ -130195,7 +125815,6 @@
  synonym: "coenzyme A degradation" EXACT []
  is_a: GO:0015936 ! coenzyme A metabolic process
  is_a: GO:0044273 ! sulfur compound catabolic process
@@ -15651,7 +15690,7 @@
  is_a: GO:1901292 ! nucleoside phosphate catabolic process
  
  [Term]
-@@ -130322,17 +125936,18 @@
+@@ -130322,17 +125941,18 @@
  id: GO:0015948
  name: methanogenesis
  namespace: biological_process
@@ -15674,7 +15713,7 @@
  
  [Term]
  id: GO:0015949
-@@ -130828,7 +126443,7 @@
+@@ -130828,7 +126448,7 @@
  name: phospholipase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a phospholipase, an enzyme that catalyzes of the hydrolysis of a glycerophospholipid." [GOC:ai]
@@ -15683,7 +15722,7 @@
  is_a: GO:0060229 ! lipase activator activity
  relationship: positively_regulates GO:0004620 ! glycerophospholipase activity
  
-@@ -130837,6 +126452,7 @@
+@@ -130837,6 +126457,7 @@
  name: phospholipase A2 activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of the enzyme phospholipase A2." [GOC:ai]
@@ -15691,7 +15730,7 @@
  is_a: GO:0016004 ! phospholipase activator activity
  relationship: positively_regulates GO:0004623 ! A2-type glycerophospholipase activity
  
-@@ -131095,7 +126711,6 @@
+@@ -131095,7 +126716,6 @@
  synonym: "maleylacetone isomerase activity" RELATED [EC:5.2.1.2]
  xref: EC:5.2.1.2
  xref: MetaCyc:MALEYLACETOACETATE-ISOMERASE-RXN
@@ -15699,7 +15738,7 @@
  xref: RHEA:14817
  xref: UM-BBD_reactionID:r0106
  is_a: GO:0016859 ! cis-trans isomerase activity
-@@ -132406,7 +128021,6 @@
+@@ -132406,7 +128026,6 @@
  xref: EC:4.2.1.49
  xref: KEGG_REACTION:R02914
  xref: MetaCyc:UROCANATE-HYDRATASE-RXN
@@ -15707,7 +15746,7 @@
  xref: RHEA:13101
  is_a: GO:0016836 ! hydro-lyase activity
  property_value: skos:exactMatch EC:4.2.1.49
-@@ -132500,7 +128114,6 @@
+@@ -132500,7 +128119,6 @@
  synonym: "phytate 3-phosphatase activity" EXACT []
  xref: EC:3.1.3.8
  xref: MetaCyc:RXN0-1001
@@ -15715,7 +15754,7 @@
  xref: RHEA:16989
  is_a: GO:0004446 ! inositol hexakisphosphate phosphatase activity
  property_value: skos:broadMatch EC:3.1.3.62
-@@ -132722,8 +128335,6 @@
+@@ -132722,8 +128340,6 @@
  synonym: "thyroid oxidase 2 activity" NARROW [EC:1.6.3.1]
  synonym: "thyroid oxidase activity" NARROW [EC:1.6.3.1]
  xref: EC:1.6.3.1
@@ -15724,7 +15763,7 @@
  xref: RHEA:11260
  xref: RHEA:11264
  is_a: GO:0050664 ! oxidoreductase activity, acting on NAD(P)H, oxygen as acceptor
-@@ -132738,16 +128349,6 @@
+@@ -132738,16 +128354,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: NAD(P)H + O2 = NAD(P)H + O2-." [GOC:ai, PMID:10806195]
  synonym: "cytochrome B-245" RELATED []
@@ -15741,7 +15780,7 @@
  is_a: GO:0050664 ! oxidoreductase activity, acting on NAD(P)H, oxygen as acceptor
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24728" xsd:anyURI
  
-@@ -132756,6 +128357,7 @@
+@@ -132756,6 +128362,7 @@
  name: superoxide-generating NADPH oxidase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of the enzyme superoxide-generating NADPH oxidase." [GOC:ai]
@@ -15749,7 +15788,7 @@
  synonym: "neutrophil cytosol factor 2" NARROW []
  is_a: GO:0008047 ! enzyme activator activity
  relationship: positively_regulates GO:0106292 ! superoxide-generating NADPH oxidase activity
-@@ -132872,7 +128474,7 @@
+@@ -132872,7 +128479,7 @@
  name: vesicle-mediated transport
  namespace: biological_process
  alt_id: GO:0006899
@@ -15758,7 +15797,7 @@
  subset: goslim_candida
  subset: goslim_chembl
  subset: goslim_drosophila
-@@ -132888,6 +128490,7 @@
+@@ -132888,6 +128495,7 @@
  is_a: GO:0006810 ! transport
  is_a: GO:0009987 ! cellular process
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25421" xsd:anyURI
@@ -15766,7 +15805,7 @@
  
  [Term]
  id: GO:0016197
-@@ -132988,8 +128591,6 @@
+@@ -132988,8 +128596,6 @@
  synonym: "S-COMT (soluble form of catechol-O-methyltransferase)" RELATED [EC:2.1.1.6]
  xref: EC:2.1.1.6
  xref: MetaCyc:CATECHOL-O-METHYLTRANSFERASE-RXN
@@ -15775,7 +15814,7 @@
  xref: RHEA:17877
  xref: RHEA:51268
  xref: RHEA:72243
-@@ -133050,9 +128651,6 @@
+@@ -133050,9 +128656,6 @@
  name: AMP binding
  namespace: molecular_function
  def: "Binding to AMP, adenosine monophosphate." [GOC:curators]
@@ -15785,7 +15824,7 @@
  is_a: GO:0032559 ! adenyl ribonucleotide binding
  is_a: GO:0043168 ! anion binding
  is_a: GO:0043169 ! cation binding
-@@ -133114,9 +128712,6 @@
+@@ -133114,9 +128717,6 @@
  xref: EC:2.6.1.7
  xref: MetaCyc:RXN-21858
  xref: MetaCyc:RXN-21859
@@ -15795,7 +15834,7 @@
  xref: RHEA:65560
  xref: RHEA:65884
  is_a: GO:0008483 ! transaminase activity
-@@ -133152,10 +128747,6 @@
+@@ -133152,10 +128752,6 @@
  synonym: "long-chain fatty acid delta6-desaturase activity" RELATED [EC:1.14.19.3]
  xref: EC:1.14.19.3
  xref: MetaCyc:1.14.19.3-RXN
@@ -15806,7 +15845,7 @@
  xref: RHEA:47140
  xref: RHEA:47144
  is_a: GO:0016215 ! acyl-CoA desaturase activity
-@@ -133236,7 +128827,6 @@
+@@ -133236,7 +128832,6 @@
  synonym: "omega-amino acid--pyruvate aminotransferase activity" RELATED [EC:2.6.1.18]
  xref: EC:2.6.1.18
  xref: MetaCyc:2.6.1.18-RXN
@@ -15814,7 +15853,7 @@
  xref: RHEA:14077
  is_a: GO:0140385 ! amino acid transaminase activity
  property_value: skos:exactMatch EC:2.6.1.18
-@@ -133285,6 +128875,7 @@
+@@ -133285,6 +128880,7 @@
  name: sphingomyelin phosphodiesterase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of the enzyme sphingomyelin phosphodiesterase." [GOC:ai]
@@ -15822,7 +15861,7 @@
  synonym: "neutral sphingomyelinase activator" EXACT []
  is_a: GO:0060229 ! lipase activator activity
  relationship: positively_regulates GO:0004767 ! sphingomyelin phosphodiesterase activity
-@@ -133304,8 +128895,6 @@
+@@ -133304,8 +128900,6 @@
  namespace: molecular_function
  def: "Catalysis of the synthesis of the HKK-1 carbohydrate epitope; adds a sulfate group to a precursor, GlcA-beta-(1->3)-Gal-beta-(1->4)-GlcNAc-beta-(1->R), forming sulfo-3GlcA-beta-(1->3)-Gal-beta-(1->4)-GlcNAc-beta-(1->R)." [PMID:9478973]
  synonym: "HNK-1 sulphotransferase activity" EXACT []
@@ -15831,7 +15870,7 @@
  is_a: GO:0008146 ! sulfotransferase activity
  
  [Term]
-@@ -133428,6 +129017,7 @@
+@@ -133428,6 +129022,7 @@
  name: channel regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a channel. A channel catalyzes energy-independent facilitated diffusion, mediated by passage of a solute through a transmembrane aqueous pore or channel." [GOC:mah]
@@ -15839,7 +15878,7 @@
  is_a: GO:0141108 ! transporter regulator activity
  relationship: regulates GO:0015267 ! channel activity
  
-@@ -133436,6 +129026,7 @@
+@@ -133436,6 +129031,7 @@
  name: channel inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents, or reduces the activity of a channel." [GOC:mah]
@@ -15847,7 +15886,7 @@
  is_a: GO:0016247 ! channel regulator activity
  is_a: GO:0141110 ! transporter inhibitor activity
  relationship: negatively_regulates GO:0015267 ! channel activity
-@@ -133453,10 +129044,6 @@
+@@ -133453,10 +129049,6 @@
  synonym: "sulphamidase activity" RELATED [EC:3.10.1.1]
  xref: EC:3.10.1.1
  xref: MetaCyc:N-SULFOGLUCOSAMINE-SULFOHYDROLASE-RXN
@@ -15858,7 +15897,7 @@
  xref: RHEA:17881
  is_a: GO:0016826 ! hydrolase activity, acting on sulfur-nitrogen bonds
  property_value: skos:exactMatch EC:3.10.1.1
-@@ -133551,7 +129138,6 @@
+@@ -133551,7 +129143,6 @@
  def: "OBSOLETE. The chemical reactions and pathways involving selenocysteine, an essential component of glutathione peroxidase and some other proteins." [GOC:curators, ISBN:0198506732]
  comment: This term was obsoleted because it is an unnecessary grouping term.
  synonym: "selenocysteine metabolism" EXACT []
@@ -15866,7 +15905,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31172" xsd:anyURI
  is_obsolete: true
  consider: GO:0016260
-@@ -133568,6 +129154,7 @@
+@@ -133568,6 +129159,7 @@
  synonym: "selenocysteine synthesis" EXACT []
  xref: MetaCyc:PWY-6281
  xref: MetaCyc:PWY0-901
@@ -15874,7 +15913,7 @@
  is_a: GO:0008652 ! amino acid biosynthetic process
  is_a: GO:0042398 ! modified amino acid biosynthetic process
  is_a: GO:0170038 ! proteinogenic amino acid biosynthetic process
-@@ -133621,8 +129208,6 @@
+@@ -133621,8 +129213,6 @@
  synonym: "uridine diphosphogalactose-mucin beta-(1->3)-galactosyltransferase activity" RELATED [EC:2.4.1.122]
  xref: EC:2.4.1.122
  xref: MetaCyc:RXN-18266
@@ -15883,7 +15922,7 @@
  xref: RHEA:15621
  xref: RHEA:36763
  xref: RHEA:56196
-@@ -133763,18 +129348,6 @@
+@@ -133763,18 +129353,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: S-adenosyl-L-methionine + (protein)-arginine = S-adenosyl-L-homocysteine + (protein)-N-methyl-arginine." [GOC:mah, PMID:12351636, PMID:31284549]
  synonym: "PRMT activity" EXACT []
@@ -15902,7 +15941,7 @@
  is_a: GO:0008276 ! protein methyltransferase activity
  is_a: GO:0016273 ! arginine N-methyltransferase activity
  
-@@ -133805,10 +129378,6 @@
+@@ -133805,10 +129383,6 @@
  name: lysine N-methyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the transfer of a methyl group from S-adenosyl-L-methionine to the epsilon-amino group of a lysine residue." [GOC:mah]
@@ -15913,7 +15952,7 @@
  is_a: GO:0008170 ! N-methyltransferase activity
  is_a: GO:0008757 ! S-adenosylmethionine-dependent methyltransferase activity
  
-@@ -133819,17 +129388,6 @@
+@@ -133819,17 +129393,6 @@
  def: "Catalysis of the transfer of a methyl group from S-adenosyl-L-methionine to the epsilon-amino group of a lysine residue in a protein substrate." [PMID:12054878]
  synonym: "protein (lysine) methyltransferase activity" EXACT []
  synonym: "protein lysine methylase activity" EXACT []
@@ -15931,7 +15970,7 @@
  xref: RHEA:51000
  xref: RHEA:51736
  xref: RHEA:54192
-@@ -133921,8 +129479,6 @@
+@@ -133921,8 +129484,6 @@
  xref: EC:2.3.1.42
  xref: KEGG_REACTION:R01013
  xref: MetaCyc:2.3.1.42-RXN
@@ -15940,7 +15979,7 @@
  xref: RHEA:17657
  xref: RHEA:40715
  is_a: GO:0016413 ! O-acetyltransferase activity
-@@ -133937,7 +129493,6 @@
+@@ -133937,7 +129498,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: an acyl-CoA + H2O = a carboxylate + CoA + H+." [RHEA:70423]
  synonym: "CoA hydrolase activity" BROAD []
@@ -15948,7 +15987,7 @@
  xref: RHEA:19741
  xref: RHEA:28542
  xref: RHEA:31511
-@@ -134055,7 +129610,6 @@
+@@ -134055,7 +129615,6 @@
  xref: MetaCyc:RXN-10727
  xref: MetaCyc:RXN-7902
  xref: MetaCyc:RXN-9549
@@ -15956,7 +15995,7 @@
  xref: RHEA:15057
  xref: RHEA:30115
  xref: RHEA:30119
-@@ -134091,8 +129645,6 @@
+@@ -134091,8 +129650,6 @@
  def: "Catalysis of the hydrolysis of a lipid." [GOC:mah, ISBN:0198506732]
  subset: goslim_chembl
  subset: goslim_drosophila
@@ -15965,7 +16004,7 @@
  is_a: GO:0016788 ! hydrolase activity, acting on ester bonds
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21843" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28339" xsd:anyURI
-@@ -134135,17 +129687,15 @@
+@@ -134135,17 +129692,15 @@
  subset: goslim_plant_ribbon
  subset: goslim_yeast
  synonym: "phosphokinase activity" EXACT []
@@ -15985,7 +16024,7 @@
  synonym: "phosphatidylinositol 3-kinase activity, class I" NARROW []
  synonym: "phosphatidylinositol 3-kinase activity, class II" NARROW []
  synonym: "phosphatidylinositol 3-kinase activity, class III" NARROW []
-@@ -134158,16 +129708,6 @@
+@@ -134158,16 +129713,6 @@
  xref: EC:2.7.1.137
  xref: KEGG_REACTION:R03362
  xref: MetaCyc:1-PHOSPHATIDYLINOSITOL-3-KINASE-RXN
@@ -16002,7 +16041,7 @@
  xref: RHEA:12709
  is_a: GO:0052742 ! phosphatidylinositol kinase activity
  relationship: part_of GO:0036092 ! phosphatidylinositol-3-phosphate biosynthetic process
-@@ -134175,6 +129715,7 @@
+@@ -134175,6 +129720,7 @@
  property_value: skos:exactMatch RHEA:12709
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28336" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
@@ -16010,7 +16049,7 @@
  
  [Term]
  id: GO:0016304
-@@ -134224,11 +129765,12 @@
+@@ -134224,11 +129770,12 @@
  
  [Term]
  id: GO:0016308
@@ -16024,7 +16063,7 @@
  synonym: "1-phosphatidylinositol-4-phosphate kinase activity" BROAD []
  synonym: "1-phosphatidylinositol-4-phosphate kinase, class IA" NARROW []
  synonym: "1-phosphatidylinositol-4-phosphate kinase, class IB" NARROW []
-@@ -134244,9 +129786,6 @@
+@@ -134244,9 +129791,6 @@
  xref: EC:2.7.1.68
  xref: KEGG_REACTION:R03469
  xref: MetaCyc:2.7.1.68-RXN
@@ -16034,7 +16073,7 @@
  xref: RHEA:14425
  xref: RHEA:40363
  xref: RHEA:40367
-@@ -134259,20 +129798,20 @@
+@@ -134259,20 +129803,20 @@
  property_value: skos:narrowMatch RHEA:65356
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28336" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
@@ -16058,7 +16097,7 @@
  xref: RHEA:12280
  xref: RHEA:55992
  is_a: GO:0052742 ! phosphatidylinositol kinase activity
-@@ -134281,6 +129820,7 @@
+@@ -134281,6 +129825,7 @@
  property_value: skos:narrowMatch RHEA:55992
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28336" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
@@ -16066,7 +16105,7 @@
  
  [Term]
  id: GO:0016310
-@@ -134309,8 +129849,6 @@
+@@ -134309,8 +129854,6 @@
  name: inositol bisphosphate phosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: myo-inositol bisphosphate + H2O = myo-inositol phosphate + phosphate." [GOC:hb]
@@ -16075,7 +16114,7 @@
  xref: RHEA:57840
  is_a: GO:0052745 ! inositol phosphate phosphatase activity
  property_value: skos:exactMatch RHEA:57840
-@@ -134339,9 +129877,6 @@
+@@ -134339,9 +129882,6 @@
  synonym: "PtdIns(3,4,5)P3 3-phosphatase activity" EXACT [GOC:mah, PMID:15249580]
  xref: EC:3.1.3.67
  xref: MetaCyc:3.1.3.67-RXN
@@ -16085,7 +16124,7 @@
  xref: RHEA:25017
  xref: RHEA:43552
  xref: RHEA:43560
-@@ -134362,8 +129897,6 @@
+@@ -134362,8 +129902,6 @@
  synonym: "inositol polyphosphate 4-phosphatase type II activity" RELATED [EC:3.1.3.66]
  xref: EC:3.1.3.66
  xref: MetaCyc:3.1.3.66-RXN
@@ -16094,7 +16133,7 @@
  xref: RHEA:17193
  is_a: GO:0034596 ! phosphatidylinositol phosphate 4-phosphatase activity
  is_a: GO:0106017 ! phosphatidylinositol-3,4-bisphosphate phosphatase activity
-@@ -134379,7 +129912,7 @@
+@@ -134379,7 +129917,7 @@
  namespace: biological_process
  def: "The process in which photoreceptors are arranged in ommatidia in the dorsal and ventral fields to be mirror images. The polarity is established in the imaginal discs concurrently with cell fate specification." [PMID:10725247]
  is_a: GO:0007389 ! pattern specification process
@@ -16103,7 +16142,7 @@
  
  [Term]
  id: GO:0016319
-@@ -134755,7 +130288,6 @@
+@@ -134755,7 +130293,6 @@
  namespace: molecular_function
  def: "Combining with activin to initiate a change in cell activity; upon ligand binding, binds to and catalyses the phosphorylation of a type I activin receptor." [GOC:mah, PMID:8622651]
  synonym: "type II activin receptor activity" EXACT []
@@ -16111,7 +16150,7 @@
  is_a: GO:0017002 ! activin receptor activity
  property_value: skos:broadMatch EC:2.7.11.30
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28520" xsd:anyURI
-@@ -134787,8 +130319,6 @@
+@@ -134787,8 +130324,6 @@
  name: pristanoyl-CoA oxidase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: (2S)-pristanoyl-CoA + O2 = (2E)-pristenoyl-CoA + H2O2." [RHEA:40459]
@@ -16120,7 +16159,7 @@
  xref: RHEA:40459
  is_a: GO:0003997 ! acyl-CoA oxidase activity
  property_value: skos:exactMatch RHEA:40459
-@@ -134805,7 +130335,6 @@
+@@ -134805,7 +130340,6 @@
  synonym: "NG,NG-dimethylarginine dimethylaminohydrolase activity" RELATED [EC:3.5.3.18]
  xref: EC:3.5.3.18
  xref: MetaCyc:DIMETHYLARGININASE-RXN
@@ -16128,7 +16167,7 @@
  xref: RHEA:17305
  is_a: GO:0016813 ! hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amidines
  property_value: skos:exactMatch EC:3.5.3.18
-@@ -134827,10 +130356,6 @@
+@@ -134827,10 +130361,6 @@
  synonym: "prostaglandin dehydrogenase activity" RELATED [EC:1.1.1.141]
  xref: EC:1.1.1.141
  xref: MetaCyc:1.1.1.141-RXN
@@ -16139,7 +16178,7 @@
  xref: RHEA:11876
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.1.1.141
-@@ -134842,10 +130367,6 @@
+@@ -134842,10 +130372,6 @@
  name: CoA-ligase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: substrate + ATP + CoASH = AMP + diphosphate + substrate-CoA." [GOC:ai]
@@ -16150,7 +16189,7 @@
  is_a: GO:0016878 ! acid-thiol ligase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31616" xsd:anyURI
  
-@@ -134854,7 +130375,6 @@
+@@ -134854,7 +130380,6 @@
  name: carnitine O-acyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the transfer of an acyl group to an oxygen atom on the carnitine molecule." [GOC:ai]
@@ -16158,7 +16197,7 @@
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  
  [Term]
-@@ -134863,13 +130383,6 @@
+@@ -134863,13 +130388,6 @@
  namespace: molecular_function
  def: "Catalysis of the transfer of an acetyl group to an acceptor molecule." [GOC:ai]
  synonym: "acetylase activity" EXACT []
@@ -16172,7 +16211,7 @@
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  
  [Term]
-@@ -134888,7 +130401,6 @@
+@@ -134888,7 +130406,6 @@
  namespace: molecular_function
  def: "Catalysis of the transfer of a palmitoyl (CH3-[CH2]14-CO-) group to an acceptor molecule." [GOC:ai]
  comment: Note that this term should not be confused with 'palmitoleoyltransferase activity ; GO:1990698'.
@@ -16180,7 +16219,7 @@
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27365" xsd:anyURI
  
-@@ -134898,9 +130410,6 @@
+@@ -134898,9 +130415,6 @@
  namespace: molecular_function
  def: "OBSOLETE. Catalysis of the transfer of an acyl group to a nitrogen atom on the acceptor molecule." [GOC:ai]
  comment: This term was obsoleted because it represents an unnecessary grouping class that lacks an EC cross-reference and leads to misclassification of children.
@@ -16190,7 +16229,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31814" xsd:anyURI
  is_obsolete: true
  replaced_by: GO:0016747
-@@ -134910,8 +130419,6 @@
+@@ -134910,8 +130424,6 @@
  name: acylglycerol O-acyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the transfer of an acyl group to an oxygen atom on the acylglycerol molecule." [GOC:ai]
@@ -16199,7 +16238,7 @@
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  
  [Term]
-@@ -134976,9 +130483,6 @@
+@@ -134976,9 +130488,6 @@
  name: O-palmitoyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the transfer of a palmitoyl group to an oxygen atom on the acceptor molecule." [GOC:ai]
@@ -16209,7 +16248,7 @@
  is_a: GO:0016409 ! palmitoyltransferase activity
  
  [Term]
-@@ -135077,11 +130581,6 @@
+@@ -135077,11 +130586,6 @@
  synonym: "tRNA (cytidine-5-)-methyltransferase activity" EXACT []
  synonym: "tRNA (cytosine-5-)-methyltransferase activity" EXACT []
  xref: EC:2.1.1.202
@@ -16221,7 +16260,7 @@
  xref: RHEA:21124
  xref: RHEA:42940
  xref: RHEA:42944
-@@ -135276,6 +130775,7 @@
+@@ -135276,6 +130780,7 @@
  namespace: biological_process
  def: "Mutations occurring somatically that result in amino acid changes in the rearranged V regions of immunoglobulins." [GOC:add, ISBN:0781735149, PMID:11205330, PMID:11205333, PMID:14975236, PMID:7813007]
  synonym: "somatic hypermutation of antibody genes" EXACT []
@@ -16229,7 +16268,7 @@
  is_a: GO:0002566 ! somatic diversification of immune receptors via somatic mutation
  is_a: GO:0016445 ! somatic diversification of immunoglobulins
  
-@@ -135365,8 +130865,8 @@
+@@ -135365,8 +130870,8 @@
  name: pyrophosphatase activity
  namespace: molecular_function
  def: "Catalysis of the hydrolysis of a pyrophosphate bond (diphosphate bond) between two phosphate groups." [GOC:curators, https://en.wikipedia.org/wiki/Pyrophosphatase]
@@ -16239,7 +16278,7 @@
  
  [Term]
  id: GO:0016463
-@@ -135396,7 +130896,7 @@
+@@ -135396,7 +130901,7 @@
  id: GO:0016464
  name: chloroplast protein-transporting ATPase activity
  namespace: molecular_function
@@ -16248,7 +16287,7 @@
  synonym: "AAA chloroplast protein-transporting ATPase" EXACT []
  synonym: "ATPase-coupled chloroplast protein transporter activity" EXACT []
  xref: EC:7.4.2.4
-@@ -135404,6 +130904,7 @@
+@@ -135404,6 +130909,7 @@
  is_a: GO:0015450 ! protein-transporting ATPase activity
  property_value: skos:exactMatch EC:7.4.2.4
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
@@ -16256,7 +16295,7 @@
  
  [Term]
  id: GO:0016465
-@@ -135579,6 +131080,7 @@
+@@ -135579,6 +131085,7 @@
  name: tryptophan hydroxylase activator activity
  namespace: molecular_function
  def: "Increases the activity of the enzyme tryptophase hydroxylase." [GOC:ai]
@@ -16264,7 +16303,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  relationship: positively_regulates GO:0004510 ! tryptophan 5-monooxygenase activity
  
-@@ -135667,23 +131169,6 @@
+@@ -135667,23 +131174,6 @@
  synonym: "oxidoreductase activity, acting on other substrates" NARROW []
  synonym: "redox activity" EXACT []
  xref: EC:1.-.-.-
@@ -16288,7 +16327,7 @@
  is_a: GO:0003824 ! catalytic activity
  property_value: skos:exactMatch EC:1.-.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -135793,8 +131278,8 @@
+@@ -135793,8 +131283,8 @@
  name: peptidase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a peptidase." [GOC:ai]
@@ -16298,7 +16337,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  is_a: GO:0061134 ! peptidase regulator activity
  relationship: positively_regulates GO:0008233 ! peptidase activity
-@@ -135804,6 +131289,7 @@
+@@ -135804,6 +131294,7 @@
  name: peptidase activator activity involved in apoptotic process
  namespace: molecular_function
  def: "Binds to and increases the activity of a peptidase that is involved in the apoptotic process." [GOC:BHF, GOC:mah, GOC:mtg_apoptosis, GOC:rl]
@@ -16306,7 +16345,7 @@
  synonym: "apoptotic protease activator activity" NARROW []
  is_a: GO:0016504 ! peptidase activator activity
  intersection_of: GO:0016504 ! peptidase activator activity
-@@ -136091,9 +131577,6 @@
+@@ -136091,9 +131582,6 @@
  namespace: molecular_function
  def: "Directly binding to and delivering copper ions to a target protein." [PMID:10790544, PMID:11739376]
  synonym: "copper carrier activity" EXACT []
@@ -16316,7 +16355,7 @@
  is_a: GO:0016530 ! metallochaperone activity
  relationship: has_part GO:0005507 ! copper ion binding
  
-@@ -136132,12 +131615,12 @@
+@@ -136132,12 +131620,12 @@
  alt_id: GO:0003752
  alt_id: GO:0003753
  def: "Modulates the activity of a cyclin-dependent protein serine/threonine kinase, enzymes of the protein kinase family that are regulated through association with cyclins and other proteins." [GOC:pr, GOC:rn, PMID:7877684, PMID:9442875]
@@ -16330,7 +16369,7 @@
  is_a: GO:0019914 ! cyclin-dependent protein kinase regulator activity
  relationship: regulates GO:0004693 ! cyclin-dependent protein serine/threonine kinase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21631" xsd:anyURI
-@@ -136854,7 +132337,6 @@
+@@ -136854,7 +132342,6 @@
  def: "Catalysis of an oxidation-reduction (redox) reaction in which a CH-OH group act as a hydrogen or electron donor and reduces a hydrogen or electron acceptor." [GOC:ai]
  synonym: "oxidoreductase activity, acting on the CH-OH group of donors, other acceptors" NARROW []
  xref: EC:1.1.-.-
@@ -16338,7 +16377,7 @@
  is_a: GO:0016491 ! oxidoreductase activity
  property_value: skos:exactMatch EC:1.1.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -136873,10 +132355,6 @@
+@@ -136873,10 +132360,6 @@
  def: "Catalysis of an oxidation-reduction (redox) reaction in which a CH-OH group acts as a hydrogen or electron donor and reduces NAD+ or NADP." [EC:1.1.1.-]
  xref: EC:1.1.1.-
  xref: MetaCyc:RXN-12898
@@ -16349,7 +16388,7 @@
  xref: RHEA:25968
  is_a: GO:0016614 ! oxidoreductase activity, acting on CH-OH group of donors
  property_value: skos:exactMatch EC:1.1.1.-
-@@ -136923,7 +132401,6 @@
+@@ -136923,7 +132406,6 @@
  namespace: molecular_function
  def: "Catalysis of an oxidation-reduction (redox) reaction in which an aldehyde or ketone (oxo) group acts as a hydrogen or electron donor and reduces NAD or NADP." [GOC:jl]
  xref: EC:1.2.1.-
@@ -16357,7 +16396,7 @@
  is_a: GO:0016903 ! oxidoreductase activity, acting on the aldehyde or oxo group of donors
  property_value: skos:exactMatch EC:1.2.1.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -136976,9 +132453,6 @@
+@@ -136976,9 +132458,6 @@
  def: "Catalysis of an oxidation-reduction (redox) reaction in which an aldehyde or ketone (oxo) group acts as a hydrogen or electron donor and reduces a disulfide." [GOC:jl]
  synonym: "oxidoreductase activity, acting on the aldehyde or oxo group of donors, disulphide as acceptor" EXACT []
  xref: EC:1.2.4.-
@@ -16367,7 +16406,7 @@
  is_a: GO:0016903 ! oxidoreductase activity, acting on the aldehyde or oxo group of donors
  property_value: skos:exactMatch EC:1.2.4.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -137011,7 +132485,6 @@
+@@ -137011,7 +132490,6 @@
  def: "Catalysis of an oxidation-reduction (redox) reaction in which a CH-CH group acts as a hydrogen or electron donor and reduces a hydrogen or electron acceptor." [EC:1.3.-.-]
  synonym: "oxidoreductase activity, acting on the CH-CH group of donors, other acceptors" NARROW []
  xref: EC:1.3.-.-
@@ -16375,7 +16414,7 @@
  is_a: GO:0016491 ! oxidoreductase activity
  property_value: skos:exactMatch EC:1.3.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -137022,9 +132495,6 @@
+@@ -137022,9 +132500,6 @@
  namespace: molecular_function
  def: "Catalysis of an oxidation-reduction (redox) reaction in which a CH-CH group acts as a hydrogen or electron donor and reduces NAD or NADP." [EC:1.3.1.-]
  xref: EC:1.3.1.-
@@ -16385,7 +16424,7 @@
  is_a: GO:0016627 ! oxidoreductase activity, acting on the CH-CH group of donors
  property_value: skos:exactMatch EC:1.3.1.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -137274,7 +132744,6 @@
+@@ -137274,7 +132749,6 @@
  namespace: molecular_function
  def: "Catalysis of an oxidation-reduction (redox) reaction in which a CH-NH group acts as a hydrogen or electron donor and reduces quinone or similar compound." [GOC:jl]
  xref: EC:1.5.5.-
@@ -16393,7 +16432,7 @@
  is_a: GO:0016645 ! oxidoreductase activity, acting on the CH-NH group of donors
  property_value: skos:exactMatch EC:1.5.5.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -137298,8 +132767,6 @@
+@@ -137298,8 +132772,6 @@
  synonym: "oxidoreductase activity, acting on NADH or NADPH" RELATED []
  synonym: "oxidoreductase activity, acting on NADH or NADPH, other acceptor" NARROW []
  xref: EC:1.6.-.-
@@ -16402,7 +16441,7 @@
  is_a: GO:0016491 ! oxidoreductase activity
  property_value: skos:exactMatch EC:1.6.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -137456,7 +132923,6 @@
+@@ -137456,7 +132928,6 @@
  synonym: "oxidoreductase activity, acting on sulfur group of donors, other acceptors" NARROW []
  synonym: "oxidoreductase activity, acting on sulphur group of donors" EXACT []
  xref: EC:1.8.-.-
@@ -16410,7 +16449,7 @@
  is_a: GO:0016491 ! oxidoreductase activity
  property_value: skos:exactMatch EC:1.8.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -137505,7 +132971,6 @@
+@@ -137505,7 +132976,6 @@
  def: "Catalysis of an oxidation-reduction (redox) reaction in which a sulfur-containing group acts as a hydrogen or electron donor and reduces disulfide." [GOC:jl]
  synonym: "oxidoreductase activity, acting on sulphur group of donors, disulphide as acceptor" EXACT []
  xref: EC:1.8.4.-
@@ -16418,7 +16457,7 @@
  is_a: GO:0016667 ! oxidoreductase activity, acting on a sulfur group of donors
  property_value: skos:exactMatch EC:1.8.4.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -137820,33 +133285,6 @@
+@@ -137820,33 +133290,6 @@
  synonym: "oxidoreductase activity, acting on single donors with incorporation of molecular oxygen, miscellaneous" NARROW []
  synonym: "oxygenase" BROAD []
  xref: EC:1.13.-.-
@@ -16452,7 +16491,7 @@
  is_a: GO:0016491 ! oxidoreductase activity
  property_value: skos:exactMatch EC:1.13.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -137857,15 +133295,6 @@
+@@ -137857,15 +133300,6 @@
  namespace: molecular_function
  def: "Catalysis of an oxidation-reduction (redox) reaction in which hydrogen or electrons are transferred from one donor, and two oxygen atoms is incorporated into a donor." [GOC:mah]
  xref: EC:1.13.11.-
@@ -16468,7 +16507,7 @@
  is_a: GO:0016701 ! oxidoreductase activity, acting on single donors with incorporation of molecular oxygen
  is_a: GO:0051213 ! dioxygenase activity
  property_value: skos:exactMatch EC:1.13.11.-
-@@ -137899,7 +133328,6 @@
+@@ -137899,7 +133333,6 @@
  def: "Catalysis of an oxidation-reduction (redox) reaction in which hydrogen or electrons are transferred from each of two donors, and molecular oxygen is reduced or incorporated into a donor." [EC:1.14.-.-]
  synonym: "oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, miscellaneous" NARROW []
  xref: EC:1.14.-.-
@@ -16476,7 +16515,7 @@
  is_a: GO:0016491 ! oxidoreductase activity
  property_value: skos:exactMatch EC:1.14.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -137914,8 +133342,6 @@
+@@ -137914,8 +133347,6 @@
  synonym: "2-oxoglutarate dioxygenase activity" EXACT []
  synonym: "oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, 2-oxoglutarate as one donor, and incorporation of one atom each of oxygen into both donors" EXACT []
  xref: EC:1.14.11.-
@@ -16485,7 +16524,7 @@
  is_a: GO:0016705 ! oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen
  is_a: GO:0051213 ! dioxygenase activity
  property_value: skos:exactMatch EC:1.14.11.-
-@@ -137959,10 +133385,6 @@
+@@ -137959,10 +133390,6 @@
  def: "Catalysis of an oxidation-reduction (redox) reaction in which hydrogen or electrons are transferred from NADH or NADPH and one other donor, and one atom of oxygen is incorporated into one donor." [EC:1.14.13.-]
  synonym: "oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, NADH or NADPH as one donor, and incorporation of one atom of oxygen" RELATED []
  xref: EC:1.14.13.-
@@ -16496,7 +16535,7 @@
  is_a: GO:0004497 ! monooxygenase activity
  is_a: GO:0016705 ! oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen
  property_value: skos:exactMatch EC:1.14.13.-
-@@ -138047,8 +133469,6 @@
+@@ -138047,8 +133474,6 @@
  xref: EC:1.14.14.-
  xref: EC:1.14.14.1
  xref: MetaCyc:UNSPECIFIC-MONOOXYGENASE-RXN
@@ -16505,7 +16544,7 @@
  xref: RHEA:17149
  xref: RHEA:51984
  xref: RHEA:68160
-@@ -138193,7 +133613,6 @@
+@@ -138193,7 +133618,6 @@
  synonym: "oxidoreductase activity, oxidizing metal ions" RELATED []
  synonym: "oxidoreductase activity, reducing metal ions" RELATED []
  xref: EC:1.16.-.-
@@ -16513,7 +16552,7 @@
  is_a: GO:0016491 ! oxidoreductase activity
  property_value: skos:exactMatch EC:1.16.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20675" xsd:anyURI
-@@ -138386,11 +133805,6 @@
+@@ -138386,11 +133810,6 @@
  subset: goslim_prokaryote
  subset: goslim_yeast
  xref: EC:2.-.-.-
@@ -16525,7 +16564,7 @@
  is_a: GO:0003824 ! catalytic activity
  property_value: skos:exactMatch EC:2.-.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -138451,10 +133865,6 @@
+@@ -138451,10 +133870,6 @@
  subset: goslim_drosophila
  synonym: "transferase activity, transferring acyl groups" EXACT []
  xref: EC:2.3.-.-
@@ -16536,7 +16575,7 @@
  is_a: GO:0016740 ! transferase activity
  property_value: skos:exactMatch EC:2.3.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20486" xsd:anyURI
-@@ -138468,8 +133878,6 @@
+@@ -138468,8 +133883,6 @@
  synonym: "transferase activity, transferring acyl groups other than amino-acyl groups" EXACT []
  synonym: "transferase activity, transferring groups other than amino-acyl groups" RELATED [EC:2.3.1.-]
  xref: EC:2.3.1.-
@@ -16545,7 +16584,7 @@
  is_a: GO:0016746 ! acyltransferase activity
  property_value: skos:exactMatch EC:2.3.1.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20486" xsd:anyURI
-@@ -138574,8 +133982,6 @@
+@@ -138574,8 +133987,6 @@
  synonym: "transglycosidase activity" EXACT []
  synonym: "transglycosylase activity" EXACT []
  xref: EC:2.4.-.-
@@ -16554,7 +16593,7 @@
  is_a: GO:0016740 ! transferase activity
  property_value: skos:exactMatch EC:2.4.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -138624,7 +134030,6 @@
+@@ -138624,7 +134035,6 @@
  synonym: "uridine diphosphoglucose-cellulose glucosyltransferase activity" RELATED [EC:2.4.1.12]
  xref: EC:2.4.1.12
  xref: MetaCyc:CELLULOSE-SYNTHASE-UDP-FORMING-RXN
@@ -16562,7 +16601,7 @@
  xref: RHEA:19929
  xref: RHEA:63060
  is_a: GO:0016759 ! cellulose synthase activity
-@@ -138677,8 +134082,6 @@
+@@ -138677,8 +134087,6 @@
  def: "Catalysis of the transfer of a pentosyl group from one compound (donor) to another (acceptor)." [GOC:jl]
  synonym: "transferase activity, transferring pentosyl groups" EXACT []
  xref: EC:2.4.2.-
@@ -16571,7 +16610,7 @@
  is_a: GO:0016757 ! glycosyltransferase activity
  property_value: skos:exactMatch EC:2.4.2.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20486" xsd:anyURI
-@@ -138704,10 +134107,6 @@
+@@ -138704,10 +134112,6 @@
  subset: goslim_drosophila
  synonym: "transferase activity, transferring alkyl or aryl groups, other than methyl groups" EXACT []
  xref: EC:2.5.1.-
@@ -16582,7 +16621,7 @@
  is_a: GO:0016740 ! transferase activity
  property_value: skos:exactMatch EC:2.5.1.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -138732,7 +134131,6 @@
+@@ -138732,7 +134136,6 @@
  synonym: "spermine synthetase activity" RELATED [EC:2.5.1.22]
  xref: EC:2.5.1.22
  xref: MetaCyc:SPERMINE-SYNTHASE-RXN
@@ -16590,7 +16629,7 @@
  xref: RHEA:19973
  is_a: GO:0016765 ! transferase activity, transferring alkyl or aryl (other than methyl) groups
  property_value: skos:exactMatch EC:2.5.1.22
-@@ -138768,7 +134166,6 @@
+@@ -138768,7 +134171,6 @@
  comment: Note that this term encompasses all kinase activities, as well as activities that transfer other phosphorus-containing groups such as diphosphate or nucleotides.
  subset: goslim_chembl
  xref: EC:2.7.-.-
@@ -16598,7 +16637,7 @@
  is_a: GO:0016740 ! transferase activity
  property_value: skos:exactMatch EC:2.7.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -138780,8 +134177,6 @@
+@@ -138780,8 +134182,6 @@
  def: "Catalysis of the transfer of a phosphorus-containing group from one compound (donor) to an alcohol group (acceptor)." [EC:2.7.1.-]
  subset: goslim_drosophila
  xref: EC:2.7.1.-
@@ -16607,7 +16646,7 @@
  is_a: GO:0016772 ! transferase activity, transferring phosphorus-containing groups
  property_value: skos:exactMatch EC:2.7.1.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -138837,7 +134232,6 @@
+@@ -138837,7 +134237,6 @@
  subset: goslim_metagenomics
  subset: goslim_yeast
  xref: EC:2.7.7.-
@@ -16615,7 +16654,7 @@
  is_a: GO:0016772 ! transferase activity, transferring phosphorus-containing groups
  property_value: skos:exactMatch EC:2.7.7.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -138848,10 +134242,6 @@
+@@ -138848,10 +134247,6 @@
  namespace: molecular_function
  def: "Catalysis of the transfer of a substituted phosphate group, other than diphosphate or nucleotidyl residues, from one compound (donor) to a another (acceptor)." [EC:2.7.8.-]
  xref: EC:2.7.8.-
@@ -16626,7 +16665,7 @@
  is_a: GO:0016772 ! transferase activity, transferring phosphorus-containing groups
  property_value: skos:exactMatch EC:2.7.8.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -138884,13 +134274,6 @@
+@@ -138884,13 +134279,6 @@
  def: "Catalysis of the transfer of sulfur atoms from one compound (donor) to another (acceptor)." [EC:2.8.1.-, GOC:ai]
  synonym: "sulphurtransferase activity" EXACT []
  xref: EC:2.8.1.-
@@ -16640,7 +16679,7 @@
  is_a: GO:0016782 ! transferase activity, transferring sulphur-containing groups
  property_value: skos:exactMatch EC:2.8.1.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -138941,15 +134324,6 @@
+@@ -138941,15 +134329,6 @@
  subset: goslim_prokaryote
  subset: goslim_yeast
  xref: EC:3.-.-.-
@@ -16656,7 +16695,7 @@
  is_a: GO:0003824 ! catalytic activity
  property_value: skos:exactMatch EC:3.-.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -138962,10 +134336,6 @@
+@@ -138962,10 +134341,6 @@
  subset: goslim_chembl
  synonym: "esterase activity" EXACT []
  xref: EC:3.1.-.-
@@ -16667,7 +16706,7 @@
  is_a: GO:0016787 ! hydrolase activity
  property_value: skos:exactMatch EC:3.1.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -138996,10 +134366,6 @@
+@@ -138996,10 +134371,6 @@
  synonym: "phosphatase" RELATED []
  synonym: "phosphoric monoester hydrolase activity" EXACT []
  xref: EC:3.1.3.-
@@ -16678,7 +16717,7 @@
  is_a: GO:0042578 ! phosphoric ester hydrolase activity
  property_value: skos:exactMatch EC:3.1.3.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25755" xsd:anyURI
-@@ -139011,7 +134377,6 @@
+@@ -139011,7 +134382,6 @@
  namespace: molecular_function
  def: "Catalysis of the hydrolysis of a triphosphoester to give a triphosphate group and a free hydroxyl group." [EC:3.1.5.-]
  xref: EC:3.1.5.-
@@ -16686,7 +16725,7 @@
  is_a: GO:0042578 ! phosphoric ester hydrolase activity
  property_value: skos:exactMatch EC:3.1.5.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139071,9 +134436,6 @@
+@@ -139071,9 +134441,6 @@
  synonym: "glycosylase" NARROW []
  synonym: "N-glycosylase" NARROW []
  xref: EC:3.2.-.-
@@ -16696,7 +16735,7 @@
  is_a: GO:0016787 ! hydrolase activity
  property_value: skos:exactMatch EC:3.2.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139116,7 +134478,6 @@
+@@ -139116,7 +134483,6 @@
  namespace: molecular_function
  def: "Catalysis of the hydrolysis of an ether bond, -O-." [EC:3.3.2.-, GOC:ai]
  xref: EC:3.3.2.-
@@ -16704,7 +16743,7 @@
  is_a: GO:0016801 ! hydrolase activity, acting on ether bonds
  property_value: skos:exactMatch EC:3.3.2.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139148,10 +134509,6 @@
+@@ -139148,10 +134514,6 @@
  xref: EC:3.4.13.21
  xref: MetaCyc:3.4.13.18-RXN
  xref: MetaCyc:3.4.13.21-RXN
@@ -16715,7 +16754,7 @@
  is_a: GO:0008238 ! exopeptidase activity
  property_value: skos:exactMatch EC:3.4.13.-
  property_value: skos:narrowMatch EC:3.4.13.18
-@@ -139206,7 +134563,6 @@
+@@ -139206,7 +134568,6 @@
  subset: goslim_drosophila
  synonym: "hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in other compounds" NARROW []
  xref: EC:3.5.-.-
@@ -16723,7 +16762,7 @@
  is_a: GO:0016787 ! hydrolase activity
  property_value: skos:exactMatch EC:3.5.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139217,8 +134573,6 @@
+@@ -139217,8 +134578,6 @@
  namespace: molecular_function
  def: "Catalysis of the hydrolysis of any non-peptide carbon-nitrogen bond in a linear amide." [EC:3.5.1.-]
  xref: EC:3.5.1.-
@@ -16732,7 +16771,7 @@
  is_a: GO:0016810 ! hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds
  property_value: skos:exactMatch EC:3.5.1.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139229,7 +134583,6 @@
+@@ -139229,7 +134588,6 @@
  namespace: molecular_function
  def: "Catalysis of the hydrolysis of any non-peptide carbon-nitrogen bond in a cyclic amide." [EC:3.5.2.-]
  xref: EC:3.5.2.-
@@ -16740,7 +16779,7 @@
  is_a: GO:0016810 ! hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds
  property_value: skos:exactMatch EC:3.5.2.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139291,9 +134644,6 @@
+@@ -139291,9 +134649,6 @@
  namespace: molecular_function
  def: "Catalysis of the hydrolysis of any acid anhydride which contains phosphorus." [GOC:jl]
  xref: EC:3.6.1.-
@@ -16750,7 +16789,7 @@
  is_a: GO:0016817 ! hydrolase activity, acting on acid anhydrides
  property_value: skos:exactMatch EC:3.6.1.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139412,8 +134762,6 @@
+@@ -139412,8 +134767,6 @@
  subset: goslim_prokaryote
  subset: goslim_yeast
  xref: EC:4.-.-.-
@@ -16759,7 +16798,7 @@
  is_a: GO:0003824 ! catalytic activity
  property_value: skos:exactMatch EC:4.-.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139425,9 +134773,6 @@
+@@ -139425,9 +134778,6 @@
  def: "Catalysis of the cleavage of C-C bonds by other means than by hydrolysis or oxidation, or conversely adding a group to a double bond." [GOC:jl]
  synonym: "other carbon-carbon lyase activity" NARROW []
  xref: EC:4.1.-.-
@@ -16769,7 +16808,7 @@
  is_a: GO:0016829 ! lyase activity
  property_value: skos:exactMatch EC:4.1.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139439,10 +134784,6 @@
+@@ -139439,10 +134789,6 @@
  def: "Catalysis of the nonhydrolytic addition or removal of a carboxyl group to or from a compound." [GOC:curators]
  synonym: "decarboxylase activity" EXACT []
  xref: EC:4.1.1.-
@@ -16780,7 +16819,7 @@
  is_a: GO:0016830 ! carbon-carbon lyase activity
  property_value: skos:exactMatch EC:4.1.1.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139455,9 +134796,6 @@
+@@ -139455,9 +134801,6 @@
  def: "Catalysis of the cleavage of a C-C bond in a molecule containing a hydroxyl group and a carbonyl group to form two smaller molecules, each being an aldehyde or a ketone." [GOC:curators]
  synonym: "aldolase activity" BROAD []
  xref: EC:4.1.2.-
@@ -16790,7 +16829,7 @@
  is_a: GO:0016830 ! carbon-carbon lyase activity
  property_value: skos:exactMatch EC:4.1.2.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139501,7 +134839,6 @@
+@@ -139501,7 +134844,6 @@
  namespace: molecular_function
  def: "Catalysis of the cleavage of a carbon-oxygen bond by elimination of water." [EC:4.2.1.-]
  xref: EC:4.2.1.-
@@ -16798,7 +16837,7 @@
  is_a: GO:0016835 ! carbon-oxygen lyase activity
  property_value: skos:exactMatch EC:4.2.1.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139617,9 +134954,6 @@
+@@ -139617,9 +134959,6 @@
  def: "Catalysis of the elimination of hydrogen sulfide or substituted H2S." [EC:4.4.-.-]
  synonym: "carbon-sulphur lyase activity" EXACT []
  xref: EC:4.4.-.-
@@ -16808,7 +16847,7 @@
  is_a: GO:0016829 ! lyase activity
  property_value: skos:exactMatch EC:4.4.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139738,9 +135072,6 @@
+@@ -139738,9 +135077,6 @@
  subset: goslim_yeast
  synonym: "other isomerase activity" NARROW []
  xref: EC:5.-.-.-
@@ -16818,7 +16857,7 @@
  is_a: GO:0003824 ! catalytic activity
  property_value: skos:exactMatch EC:5.-.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139783,7 +135114,6 @@
+@@ -139783,7 +135119,6 @@
  namespace: molecular_function
  def: "Catalysis of a reaction that alters the configuration of one or more chiral centers in a carbohydrate molecule." [EC:5.1.3.-, GOC:mah]
  xref: EC:5.1.3.-
@@ -16826,7 +16865,7 @@
  is_a: GO:0016854 ! racemase and epimerase activity
  property_value: skos:exactMatch EC:5.1.3.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139816,7 +135146,6 @@
+@@ -139816,7 +135151,6 @@
  synonym: "intramolecular isomerase activity" EXACT []
  synonym: "intramolecular oxidoreductase activity, other intramolecular oxidoreductases" NARROW []
  xref: EC:5.3.-.-
@@ -16834,7 +16873,7 @@
  is_a: GO:0016853 ! isomerase activity
  property_value: skos:exactMatch EC:5.3.-.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -139850,7 +135179,6 @@
+@@ -139850,7 +135184,6 @@
  def: "Catalysis of an oxidation-reduction (redox) reaction in which the hydrogen donor and acceptor are the same molecule, one or more carbon-carbon double bonds in the molecule are rearranged, and no oxidized product appears." [EC:5.3.3.-, GOC:mah]
  synonym: "intramolecular isomerase activity, transposing C=C bonds" EXACT []
  xref: EC:5.3.3.-
@@ -16842,7 +16881,7 @@
  is_a: GO:0016860 ! intramolecular oxidoreductase activity
  property_value: skos:exactMatch EC:5.3.3.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -140130,29 +135458,6 @@
+@@ -140130,29 +135463,6 @@
  synonym: "ATP hydrolase activity" EXACT []
  synonym: "ATP monophosphatase activity" RELATED []
  synonym: "ATP phosphohydrolase activity" EXACT []
@@ -16872,7 +16911,7 @@
  xref: RHEA:13065
  is_a: GO:0017111 ! ribonucleoside triphosphate phosphatase activity
  relationship: part_of GO:0140657 ! ATP-dependent activity
-@@ -140171,7 +135476,6 @@
+@@ -140171,7 +135481,6 @@
  synonym: "endodeoxyribonuclease activity, producing 5' phosphomonoesters" EXACT []
  synonym: "endodeoxyribonuclease activity, producing 5'-phosphomonoesters" EXACT []
  xref: EC:3.1.21.-
@@ -16880,7 +16919,7 @@
  is_a: GO:0004520 ! DNA endonuclease activity
  is_a: GO:0016788 ! hydrolase activity, acting on ester bonds
  property_value: skos:exactMatch EC:3.1.21.-
-@@ -140224,8 +135528,6 @@
+@@ -140224,8 +135533,6 @@
  synonym: "endoribonuclease activity, producing 3'-phosphomonoesters" EXACT []
  synonym: "endoribonuclease activity, producing other than 5'-phosphomonoesters" EXACT []
  xref: EC:3.1.27.-
@@ -16889,7 +16928,7 @@
  is_a: GO:0004521 ! RNA endonuclease activity
  is_a: GO:0016788 ! hydrolase activity, acting on ester bonds
  property_value: skos:exactMatch EC:3.1.27.-
-@@ -140279,8 +135581,6 @@
+@@ -140279,8 +135586,6 @@
  synonym: "exoribonuclease activity, producing 5' phosphomonoesters" EXACT []
  synonym: "exoribonuclease activity, producing 5'-phosphomonoesters" EXACT []
  xref: EC:3.1.13.-
@@ -16898,7 +16937,7 @@
  is_a: GO:0004532 ! RNA exonuclease activity
  property_value: skos:exactMatch EC:3.1.13.-
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24408" xsd:anyURI
-@@ -140472,7 +135772,6 @@
+@@ -140472,7 +135777,6 @@
  synonym: "G-protein coupled acetylcholine receptor activity" EXACT []
  synonym: "metabotropic acetylcholine receptor activity" EXACT []
  synonym: "muscarinic acetylcholine receptor activity" EXACT []
@@ -16906,7 +16945,7 @@
  is_a: GO:0008227 ! G protein-coupled amine receptor activity
  is_a: GO:0015464 ! acetylcholine receptor activity
  is_a: GO:0099528 ! G protein-coupled neurotransmitter receptor activity
-@@ -140644,8 +135943,9 @@
+@@ -140644,8 +135948,9 @@
  comment: This term was made obsolete because it represents a gene product and not a molecular function.
  synonym: "ligand-dependent thyroid hormone receptor interactor activity" EXACT []
  synonym: "TRIP4" RELATED []
@@ -16917,7 +16956,7 @@
  
  [Term]
  id: GO:0016925
-@@ -140712,7 +136012,6 @@
+@@ -140712,7 +136017,6 @@
  synonym: "extracellular-glycine-gated chloride channel activity" EXACT []
  synonym: "glycine receptor" BROAD []
  synonym: "glycine-inhibited chloride channel activity" RELATED []
@@ -16925,7 +16964,7 @@
  is_a: GO:0005237 ! inhibitory extracellular ligand-gated monoatomic ion channel activity
  is_a: GO:0005254 ! chloride channel activity
  is_a: GO:0016933 ! extracellularly glycine-gated ion channel activity
-@@ -140948,7 +136247,7 @@
+@@ -140948,7 +136252,7 @@
  id: GO:0016973
  name: poly(A)+ mRNA export from nucleus
  namespace: biological_process
@@ -16934,7 +16973,7 @@
  synonym: "poly(A) mRNA export from nucleus" EXACT []
  synonym: "poly(A)+ mRNA export from cell nucleus" EXACT []
  synonym: "poly(A)+ mRNA export out of nucleus" EXACT []
-@@ -141154,10 +136453,9 @@
+@@ -141154,10 +136458,9 @@
  xref: MetaCyc:RXN-14957
  xref: MetaCyc:RXN-14959
  xref: MetaCyc:RXN0-949
@@ -16946,7 +16985,7 @@
  property_value: skos:exactMatch EC:2.8.1.8
  property_value: skos:exactMatch MetaCyc:RXN0-949
  property_value: skos:exactMatch RHEA:16585
-@@ -141442,8 +136740,6 @@
+@@ -141442,8 +136745,6 @@
  def: "Catalysis of the reaction: phosphomyosin + H2O = myosin + phosphate." [EC:3.1.3.16]
  synonym: "myosin phosphatase myosin binding" RELATED []
  synonym: "myosin phosphatase, intrinsic catalyst activity" EXACT []
@@ -16955,7 +16994,7 @@
  is_a: GO:0004722 ! protein serine/threonine phosphatase activity
  property_value: skos:broadMatch EC:3.1.3.16
  
-@@ -141452,6 +136748,7 @@
+@@ -141452,6 +136753,7 @@
  name: myosin phosphatase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates of the activity of myosin phosphatase." [GOC:ai, PMID:10491107]
@@ -16963,7 +17002,7 @@
  synonym: "myosin phosphatase, intrinsic regulator activity" NARROW []
  is_a: GO:0019888 ! protein phosphatase regulator activity
  relationship: regulates GO:0017018 ! myosin phosphatase activity
-@@ -141602,11 +136899,6 @@
+@@ -141602,11 +136904,6 @@
  synonym: "glycosphingolipid ceramide deacylase" BROAD [EC:3.5.1.23]
  xref: EC:3.5.1.23
  xref: MetaCyc:CERAMIDASE-RXN
@@ -16975,7 +17014,7 @@
  xref: RHEA:20856
  xref: RHEA:38891
  xref: RHEA:41267
-@@ -141790,13 +137082,6 @@
+@@ -141790,13 +137087,6 @@
  comment: Note that this term is meant to be used for nuclear pore proteins. For importins and exportins, consider 'nuclear import signal receptor activity' or 'nuclear export signal receptor activity', respectively.
  synonym: "nuclear pore activity" RELATED []
  synonym: "nucleocytoplasmic transporter activity" EXACT []
@@ -16989,7 +17028,7 @@
  is_a: GO:0005198 ! structural molecule activity
  intersection_of: GO:0005198 ! structural molecule activity
  intersection_of: occurs_in GO:0005643 ! nuclear pore
-@@ -141816,7 +137101,6 @@
+@@ -141816,7 +137106,6 @@
  xref: EC:3.1.1.31
  xref: KEGG_REACTION:R02035
  xref: MetaCyc:6PGLUCONOLACT-RXN
@@ -16997,7 +17036,7 @@
  xref: RHEA:12556
  is_a: GO:0052689 ! carboxylic ester hydrolase activity
  property_value: skos:exactMatch EC:3.1.1.31
-@@ -141876,8 +137160,6 @@
+@@ -141876,8 +137165,6 @@
  synonym: "Lewis(Le) blood group gene-dependent alpha-(1->3/4)-L-fucosyltransferase activity" NARROW [EC:2.4.1.65]
  xref: EC:2.4.1.65
  xref: MetaCyc:2.4.1.65-RXN
@@ -17006,7 +17045,7 @@
  xref: RHEA:23628
  xref: RHEA:48328
  xref: RHEA:48824
-@@ -141910,7 +137192,6 @@
+@@ -141910,7 +137197,6 @@
  synonym: "S-methyl-5-thioadenosine:phosphate S-methyl-5-thio-alpha-D-ribosyl-transferase activity" RELATED [EC:2.4.2.28]
  xref: EC:2.4.2.28
  xref: MetaCyc:5-METHYLTHIOADENOSINE-PHOSPHORYLASE-RXN
@@ -17014,7 +17053,7 @@
  xref: RHEA:11852
  is_a: GO:0004731 ! purine-nucleoside phosphorylase activity
  property_value: skos:exactMatch EC:2.4.2.28
-@@ -141953,8 +137234,6 @@
+@@ -141953,8 +137239,6 @@
  xref: EC:3.5.1.99
  xref: MetaCyc:RXN-10756
  xref: MetaCyc:RXN6666-2
@@ -17023,7 +17062,7 @@
  xref: RHEA:26136
  xref: RHEA:26506
  is_a: GO:0016811 ! hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amides
-@@ -141972,7 +137251,6 @@
+@@ -141972,7 +137256,6 @@
  namespace: molecular_function
  def: "Catalysis of the cleavage of the N-C1' glycosidic bond between the damaged DNA base and the deoxyribose sugar, releasing a free base and leaving an apyrimidinic (AP) site. Enzymes with this activity recognize and remove uracil bases present in single-stranded DNA." [GOC:elh, PMID:9224623]
  synonym: "single-strand selective monofunctional uracil-DNA glycosylase activity" EXACT []
@@ -17031,7 +17070,7 @@
  is_a: GO:0004844 ! uracil DNA N-glycosylase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25051" xsd:anyURI
  
-@@ -142089,6 +137367,7 @@
+@@ -142089,6 +137372,7 @@
  name: sodium channel regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a sodium channel." [GOC:mah]
@@ -17039,7 +17078,7 @@
  is_a: GO:0099106 ! ion channel regulator activity
  relationship: regulates GO:0005272 ! sodium channel activity
  
-@@ -142097,7 +137376,7 @@
+@@ -142097,7 +137381,7 @@
  name: chloride channel regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a chloride channel." [GOC:mah]
@@ -17048,7 +17087,7 @@
  is_a: GO:0099106 ! ion channel regulator activity
  relationship: regulates GO:0005254 ! chloride channel activity
  
-@@ -142142,7 +137421,6 @@
+@@ -142142,7 +137426,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: ATP + H+ + L-glutamate + NADPH = ADP + L-glutamate 5-semialdehyde + NADP+ + phosphate." [RHEA:33207]
  synonym: "D1-pyrroline-5-carboxylate synthetase activity" EXACT []
@@ -17056,7 +17095,7 @@
  xref: RHEA:33207
  is_a: GO:0016620 ! oxidoreductase activity, acting on the aldehyde or oxo group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch RHEA:33207
-@@ -142197,18 +137475,15 @@
+@@ -142197,18 +137480,15 @@
  id: GO:0017089
  name: glycolipid transfer activity
  namespace: molecular_function
@@ -17078,7 +17117,7 @@
  
  [Term]
  id: GO:0017090
-@@ -142259,7 +137534,6 @@
+@@ -142259,7 +137539,6 @@
  synonym: "heparan sulfate 6-O-sulfotransferase activity" EXACT []
  synonym: "heparan sulphate 6-O-sulphotransferase activity" EXACT []
  synonym: "heparin 6-O-sulfotransferase activity" RELATED []
@@ -17086,7 +17125,7 @@
  xref: RHEA:56604
  is_a: GO:0034483 ! heparan sulfate sulfotransferase activity
  property_value: skos:exactMatch RHEA:56604
-@@ -142306,7 +137580,6 @@
+@@ -142306,7 +137585,6 @@
  synonym: "very-long-chain acyl-CoA dehydrogenase activity" EXACT []
  xref: EC:1.3.8.9
  xref: MetaCyc:RXN-13451
@@ -17094,7 +17133,7 @@
  xref: RHEA:19181
  xref: RHEA:47232
  xref: RHEA:48216
-@@ -142422,13 +137695,6 @@
+@@ -142422,13 +137700,6 @@
  namespace: molecular_function
  def: "Catalysis of the cleavage of a 5' flap structure in DNA, but not other DNA structures; processes the 5' ends of Okazaki fragments in lagging strand DNA synthesis." [PMID:9778254]
  synonym: "5' flap endonuclease activity" EXACT []
@@ -17108,7 +17147,7 @@
  is_a: GO:0016888 ! DNA endonuclease activity, producing 5'-phosphomonoesters
  is_a: GO:0048256 ! flap endonuclease activity
  
-@@ -142460,12 +137726,6 @@
+@@ -142460,12 +137731,6 @@
  synonym: "type L nucleoside diphosphatase" NARROW [EC:3.6.1.6]
  xref: EC:3.6.1.6
  xref: MetaCyc:NUCLEOSIDE-DIPHOSPHATASE-RXN
@@ -17121,7 +17160,7 @@
  xref: RHEA:36799
  is_a: GO:0016462 ! pyrophosphatase activity
  property_value: skos:exactMatch EC:3.6.1.6
-@@ -142491,12 +137751,6 @@
+@@ -142491,12 +137756,6 @@
  synonym: "nucleoside-triphosphatase activity" BROAD []
  xref: EC:3.6.1.15
  xref: MetaCyc:NUCLEOSIDE-TRIPHOSPHATASE-RXN
@@ -17134,7 +17173,7 @@
  xref: RHEA:23680
  xref: RHEA:64900
  xref: RHEA:65580
-@@ -142527,8 +137781,6 @@
+@@ -142527,8 +137786,6 @@
  synonym: "hydropyrimidine dehydrogenase activity" RELATED [EC:1.3.1.2]
  xref: EC:1.3.1.2
  xref: MetaCyc:1.3.1.2-RXN
@@ -17143,7 +17182,7 @@
  xref: RHEA:18093
  is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.3.1.2
-@@ -142637,7 +137889,6 @@
+@@ -142637,7 +137894,6 @@
  alt_id: GO:0019986
  def: "Catalysis of the insertion of a dCMP residue opposite a template abasic site in DNA." [PMID:10535901]
  synonym: "deoxycytidyl transferase activity, template-dependent" NARROW []
@@ -17151,7 +17190,7 @@
  is_a: GO:0016779 ! nucleotidyltransferase activity
  
  [Term]
-@@ -142857,7 +138108,6 @@
+@@ -142857,7 +138113,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: a 5,6-dihydrouridine in tRNA + NAD(P)+ = a uridine in tRNA + H+ + NAD(P)H." [PMID:11983710, PMID:22123979]
  xref: MetaCyc:RXN0-1281
@@ -17159,7 +17198,7 @@
  xref: RHEA:23624
  xref: RHEA:53336
  xref: RHEA:53340
-@@ -142953,7 +138203,6 @@
+@@ -142953,7 +138208,6 @@
  xref: EC:3.5.1.92
  xref: KEGG_REACTION:R02973
  xref: MetaCyc:3.5.1.92-RXN
@@ -17167,7 +17206,7 @@
  xref: RHEA:13445
  is_a: GO:0016811 ! hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amides
  property_value: skos:exactMatch EC:3.5.1.92
-@@ -142965,7 +138214,6 @@
+@@ -142965,7 +138219,6 @@
  name: inositol-1,3,4-trisphosphate 4-phosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: D-myo-inositol 1,3,4-trisphosphate + H2O = myo-inositol 1,3-bisphosphate + phosphate." [GOC:ai]
@@ -17175,7 +17214,7 @@
  xref: RHEA:43392
  is_a: GO:0046030 ! inositol trisphosphate phosphatase activity
  property_value: skos:exactMatch RHEA:43392
-@@ -142973,11 +138221,13 @@
+@@ -142973,11 +138226,13 @@
  
  [Term]
  id: GO:0017162
@@ -17193,7 +17232,7 @@
  
  [Term]
  id: GO:0017163
-@@ -143043,8 +138293,6 @@
+@@ -143043,8 +138298,6 @@
  xref: EC:3.5.2.9
  xref: KEGG_REACTION:R00251
  xref: MetaCyc:5-OXOPROLINASE-ATP-HYDROLYSING-RXN
@@ -17202,7 +17241,7 @@
  xref: RHEA:10348
  xref: Wikipedia:5-oxoprolinase_(ATP-hydrolysing)
  is_a: GO:0016812 ! hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in cyclic amides
-@@ -143083,7 +138331,6 @@
+@@ -143083,7 +138336,6 @@
  xref: EC:1.13.11.20
  xref: KEGG_REACTION:R00893
  xref: MetaCyc:CYSTEINE-DIOXYGENASE-RXN
@@ -17210,7 +17249,7 @@
  xref: RHEA:20441
  is_a: GO:0016702 ! oxidoreductase activity, acting on single donors with incorporation of molecular oxygen, incorporation of two atoms of oxygen
  property_value: skos:exactMatch EC:1.13.11.20
-@@ -143102,7 +138349,6 @@
+@@ -143102,7 +138354,6 @@
  xref: EC:2.1.1.20
  xref: KEGG_REACTION:R00367
  xref: MetaCyc:GLYCINE-N-METHYLTRANSFERASE-RXN
@@ -17218,7 +17257,7 @@
  xref: RHEA:19937
  is_a: GO:0008170 ! N-methyltransferase activity
  is_a: GO:0008757 ! S-adenosylmethionine-dependent methyltransferase activity
-@@ -143160,7 +138406,6 @@
+@@ -143160,7 +138411,6 @@
  xref: EC:6.3.1.14
  xref: KEGG_REACTION:R03613
  xref: MetaCyc:DIPHTINE--AMMONIA-LIGASE-RXN
@@ -17226,7 +17265,7 @@
  xref: RHEA:19753
  is_a: GO:0016880 ! acid-ammonia (or amide) ligase activity
  property_value: skos:exactMatch EC:6.3.1.14
-@@ -143284,7 +138529,6 @@
+@@ -143284,7 +138534,6 @@
  xref: EC:2.3.1.17
  xref: KEGG_REACTION:R00487
  xref: MetaCyc:ASPARTATE-N-ACETYLTRANSFERASE-RXN
@@ -17234,7 +17273,7 @@
  xref: RHEA:14165
  is_a: GO:0140085 ! L-amino-acid N-acetyltransferase activity
  property_value: skos:exactMatch EC:2.3.1.17
-@@ -143617,7 +138861,6 @@
+@@ -143617,7 +138866,6 @@
  synonym: "S-adenosylmethionine:calmodulin (lysine) N-methyltransferase activity" RELATED [EC:2.1.1.60]
  xref: EC:2.1.1.60
  xref: MetaCyc:2.1.1.60-RXN
@@ -17242,7 +17281,7 @@
  xref: RHEA:21556
  is_a: GO:0016279 ! protein-lysine N-methyltransferase activity
  property_value: skos:exactMatch EC:2.1.1.60
-@@ -145615,6 +140858,7 @@
+@@ -145615,6 +140863,7 @@
  name: urease activator activity
  namespace: molecular_function
  def: "Increases the activity of urease by promoting the incorporation of nickel into the active site." [GOC:mah, PMID:16244137]
@@ -17250,7 +17289,7 @@
  synonym: "urease activase activity" EXACT []
  is_a: GO:0008047 ! enzyme activator activity
  relationship: positively_regulates GO:0009039 ! urease activity
-@@ -147247,10 +142491,12 @@
+@@ -147247,10 +142496,12 @@
  
  [Term]
  id: GO:0018422
@@ -17266,7 +17305,7 @@
  
  [Term]
  id: GO:0018423
-@@ -147261,7 +142507,6 @@
+@@ -147261,7 +142512,6 @@
  synonym: "protein-leucine O-methyltransferase activity" EXACT []
  xref: EC:2.1.1.233
  xref: MetaCyc:RXN-12317
@@ -17274,7 +17313,7 @@
  xref: RHEA:48544
  is_a: GO:0003880 ! protein C-terminal carboxyl O-methyltransferase activity
  is_a: GO:0008757 ! S-adenosylmethionine-dependent methyltransferase activity
-@@ -147532,6 +142777,7 @@
+@@ -147532,6 +142782,7 @@
  xref: RHEA:45796
  xref: RHEA:45844
  xref: RHEA:45848
@@ -17282,7 +17321,7 @@
  xref: UM-BBD_reactionID:r0202
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.1.1.36
-@@ -147577,6 +142823,7 @@
+@@ -147577,6 +142828,7 @@
  property_value: skos:narrowMatch RHEA:45796
  property_value: skos:narrowMatch RHEA:45844
  property_value: skos:narrowMatch RHEA:45848
@@ -17290,7 +17329,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25814" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
-@@ -147988,7 +143235,6 @@
+@@ -147988,7 +143240,6 @@
  synonym: "p-hydroxybenzaldehyde dehydrogenase activity" RELATED [EC:1.2.1.64]
  xref: EC:1.2.1.64
  xref: MetaCyc:HYDROXYBENZALDEHYDE-OXIDATION-NAD-RXN
@@ -17298,7 +17337,7 @@
  xref: RHEA:20305
  xref: UM-BBD_reactionID:r0273
  is_a: GO:0004029 ! aldehyde dehydrogenase (NAD+) activity
-@@ -150898,12 +146144,13 @@
+@@ -150898,12 +146149,13 @@
  synonym: "TMT" RELATED [EC:2.1.1.9]
  xref: EC:2.1.1.9
  xref: MetaCyc:THIOL-S-METHYLTRANSFERASE-RXN
@@ -17313,7 +17352,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -151179,7 +146426,6 @@
+@@ -151179,7 +146431,6 @@
  xref: EC:3.1.2.12
  xref: KEGG_REACTION:R00527
  xref: MetaCyc:S-FORMYLGLUTATHIONE-HYDROLASE-RXN
@@ -17321,7 +17360,7 @@
  xref: RHEA:14961
  xref: UM-BBD_reactionID:r0241
  is_a: GO:0016790 ! thiolester hydrolase activity
-@@ -151760,11 +147006,13 @@
+@@ -151760,11 +147011,13 @@
  synonym: "L-DEX activity" RELATED [EC:3.8.1.2]
  xref: EC:3.8.1.2
  xref: RHEA:11192
@@ -17335,7 +17374,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28188" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
-@@ -151780,6 +147028,8 @@
+@@ -151780,6 +147033,8 @@
  xref: RHEA:11044
  xref: RHEA:25189
  xref: RHEA:30051
@@ -17344,7 +17383,7 @@
  xref: UM-BBD_enzymeID:r0004
  xref: UM-BBD_enzymeID:r1028
  is_a: GO:0019120 ! hydrolase activity, acting on halide bonds, in C-halide compounds
-@@ -151787,6 +147037,8 @@
+@@ -151787,6 +147042,8 @@
  property_value: skos:exactMatch RHEA:11044
  property_value: skos:narrowMatch RHEA:25189
  property_value: skos:narrowMatch RHEA:30051
@@ -17353,7 +17392,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -151802,12 +147054,26 @@
+@@ -151802,12 +147059,26 @@
  xref: RHEA:19081
  xref: RHEA:25185
  xref: RHEA:67720
@@ -17380,7 +17419,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -152103,13 +147369,6 @@
+@@ -152103,13 +147374,6 @@
  xref: EC:4.2.1.150
  xref: EC:4.2.1.74
  xref: MetaCyc:ENOYL-COA-HYDRAT-RXN
@@ -17394,7 +17433,7 @@
  xref: RHEA:16105
  xref: RHEA:30547
  xref: RHEA:31075
-@@ -153570,9 +148829,11 @@
+@@ -153570,9 +148834,11 @@
  def: "OBSOLETE. (Was not defined before being made obsolete)." [GOC:jl]
  comment: This term was made obsolete because its use of 'and' was causing violations to the true-path rule.
  synonym: "methionine and threonine metabolic process" EXACT []
@@ -17407,7 +17446,7 @@
  
  [Term]
  id: GO:0018928
-@@ -154322,7 +149583,6 @@
+@@ -154322,7 +149588,6 @@
  name: guanyl nucleotide binding
  namespace: molecular_function
  def: "Binding to a guanyl nucleotide, consisting of guanosine esterified with (ortho)phosphate." [ISBN:0198506732]
@@ -17415,7 +17454,7 @@
  is_a: GO:0017076 ! purine nucleotide binding
  
  [Term]
-@@ -155374,30 +150634,6 @@
+@@ -155374,30 +150639,6 @@
  def: "Catalysis of the removal of damaged bases by cleaving the N-C1' glycosidic bond between the target damaged DNA base and the deoxyribose sugar. The reaction releases a free base and leaves an apurinic/apyrimidinic (AP) site." [GOC:elh, PMID:11554296]
  synonym: "DNA glycosylase activity" EXACT []
  synonym: "endonuclease VIII activity" RELATED []
@@ -17446,7 +17485,7 @@
  is_a: GO:0016799 ! hydrolase activity, hydrolyzing N-glycosyl compounds
  is_a: GO:0140097 ! catalytic activity, acting on DNA
  
-@@ -155416,9 +150652,6 @@
+@@ -155416,9 +150657,6 @@
  name: myristoyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the transfer of a myristoyl (CH3-[CH2]12-CO-) group to an acceptor molecule." [GOC:ai]
@@ -17456,7 +17495,7 @@
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  
  [Term]
-@@ -155438,6 +150671,7 @@
+@@ -155438,6 +150676,7 @@
  xref: RHEA:80367
  xref: RHEA:80371
  xref: RHEA:80375
@@ -17464,7 +17503,7 @@
  xref: UM-BBD_reactionID:r0394
  is_a: GO:0004029 ! aldehyde dehydrogenase (NAD+) activity
  property_value: skos:exactMatch EC:1.2.1.29
-@@ -155449,6 +150683,7 @@
+@@ -155449,6 +150688,7 @@
  property_value: skos:narrowMatch RHEA:80367
  property_value: skos:narrowMatch RHEA:80371
  property_value: skos:narrowMatch RHEA:80375
@@ -17472,7 +17511,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27180" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
-@@ -155713,7 +150948,6 @@
+@@ -155713,7 +150953,6 @@
  synonym: "DOHH activity" RELATED [EC:1.14.99.29]
  xref: EC:1.14.99.29
  xref: MetaCyc:DEOXYHYPUSINE-MONOOXYGENASE-RXN
@@ -17480,7 +17519,7 @@
  xref: RHEA:14101
  is_a: GO:0004497 ! monooxygenase activity
  is_a: GO:0016705 ! oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen
-@@ -155737,7 +150971,6 @@
+@@ -155737,7 +150976,6 @@
  synonym: "multisubstrate deoxyribonucleoside kinase activity" RELATED [EC:2.7.1.145]
  xref: EC:2.7.1.145
  xref: MetaCyc:2.7.1.145-RXN
@@ -17488,7 +17527,7 @@
  xref: RHEA:12140
  xref: RHEA:28206
  is_a: GO:0019205 ! nucleobase-containing compound kinase activity
-@@ -155856,19 +151089,21 @@
+@@ -155856,19 +151094,21 @@
  
  [Term]
  id: GO:0019144
@@ -17516,7 +17555,7 @@
  
  [Term]
  id: GO:0019145
-@@ -156096,8 +151331,6 @@
+@@ -156096,8 +151336,6 @@
  synonym: "mannokinase (phosphorylating)" RELATED [EC:2.7.1.7]
  xref: EC:2.7.1.7
  xref: MetaCyc:MANNKIN-RXN
@@ -17525,7 +17564,7 @@
  xref: RHEA:11028
  is_a: GO:0004396 ! hexokinase activity
  property_value: skos:exactMatch EC:2.7.1.7
-@@ -156260,9 +151493,6 @@
+@@ -156260,9 +151498,6 @@
  synonym: "reductase, trans-enoyl coenzyme A" RELATED [EC:1.3.1.38]
  xref: EC:1.3.1.38
  xref: MetaCyc:TRANSENOYLCOARED-RXN
@@ -17535,7 +17574,7 @@
  xref: RHEA:33763
  xref: RHEA:35351
  xref: RHEA:35363
-@@ -156299,6 +151529,13 @@
+@@ -156299,6 +151534,13 @@
  xref: RHEA:39539
  xref: RHEA:39551
  xref: RHEA:39563
@@ -17549,7 +17588,7 @@
  is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.3.1.38
  property_value: skos:exactMatch RHEA:33763
-@@ -156337,6 +151574,13 @@
+@@ -156337,6 +151579,13 @@
  property_value: skos:narrowMatch RHEA:39539
  property_value: skos:narrowMatch RHEA:39551
  property_value: skos:narrowMatch RHEA:39563
@@ -17563,7 +17602,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -156416,7 +151660,7 @@
+@@ -156416,7 +151665,7 @@
  id: GO:0019172
  name: glyoxalase III activity
  namespace: molecular_function
@@ -17572,7 +17611,7 @@
  comment: Note that this term was reinstated from obsolete. Also note that this enzymatic activity converts methylglyoxal to D-lactate in a single glutathione (GSH)-independent step. The other known route for this conversion is the two-step GSH-dependent pathway catalyzed by EC:4.4.1.5 (lactoylglutathione lyase) and EC:3.1.2.6 (hydroxyacylglutathione hydrolase).
  synonym: "(R)-lactate hydro-lyase" EXACT []
  synonym: "D-lactate dehydratase" EXACT []
-@@ -156635,8 +151879,6 @@
+@@ -156635,8 +151884,6 @@
  name: transmembrane receptor protein kinase activity
  namespace: molecular_function
  def: "Combining with a signal and transmitting the signal from one side of the membrane to the other to initiate a change in cell activity by catalysis of the reaction: a protein + ATP = a phosphoprotein + ADP." [GOC:mah]
@@ -17581,7 +17620,7 @@
  is_a: GO:0004672 ! protein kinase activity
  is_a: GO:0004888 ! transmembrane signaling receptor activity
  
-@@ -156659,9 +151901,6 @@
+@@ -156659,9 +151906,6 @@
  name: carbohydrate phosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: carbohydrate phosphate + H2O = carbohydrate + phosphate." [GOC:mah]
@@ -17591,7 +17630,7 @@
  is_a: GO:0016791 ! phosphatase activity
  
  [Term]
-@@ -156686,14 +151925,6 @@
+@@ -156686,14 +151930,6 @@
  name: nucleoside kinase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: ATP + nucleoside = ADP + nucleoside monophosphate." [GOC:ai]
@@ -17606,7 +17645,7 @@
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
  is_a: GO:0019205 ! nucleobase-containing compound kinase activity
  relationship: part_of GO:0009165 ! nucleotide biosynthetic process
-@@ -156704,6 +151935,7 @@
+@@ -156704,6 +151940,7 @@
  name: kinase regulator activity
  namespace: molecular_function
  def: "Modulates the activity of a kinase, an enzyme which catalyzes of the transfer of a phosphate group, usually from ATP, to a substrate molecule." [GOC:ai]
@@ -17614,7 +17653,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: regulates GO:0016301 ! kinase activity
  
-@@ -156712,6 +151944,7 @@
+@@ -156712,6 +151949,7 @@
  name: phosphatase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a phosphatase, an enzyme which catalyzes of the removal of a phosphate group from a substrate molecule." [GOC:ai]
@@ -17622,7 +17661,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: has_part GO:0019902 ! phosphatase binding
  relationship: regulates GO:0016791 ! phosphatase activity
-@@ -156721,6 +151954,7 @@
+@@ -156721,6 +151959,7 @@
  name: kinase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a kinase, an enzyme which catalyzes of the transfer of a phosphate group, usually from ATP, to a substrate molecule." [GOC:ai]
@@ -17630,7 +17669,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  is_a: GO:0019207 ! kinase regulator activity
  relationship: positively_regulates GO:0016301 ! kinase activity
-@@ -156730,7 +151964,7 @@
+@@ -156730,7 +151969,7 @@
  name: kinase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of a kinase." [GOC:mah]
@@ -17639,7 +17678,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  is_a: GO:0019207 ! kinase regulator activity
  relationship: negatively_regulates GO:0016301 ! kinase activity
-@@ -156740,11 +151974,7 @@
+@@ -156740,11 +151979,7 @@
  name: phosphatase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a phosphatase." [GOC:ai]
@@ -17652,7 +17691,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  is_a: GO:0019208 ! phosphatase regulator activity
  relationship: positively_regulates GO:0016791 ! phosphatase activity
-@@ -156754,6 +151984,7 @@
+@@ -156754,6 +151989,7 @@
  name: phosphatase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of a phosphatase." [GOC:ai]
@@ -17660,7 +17699,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  is_a: GO:0019208 ! phosphatase regulator activity
  relationship: negatively_regulates GO:0016791 ! phosphatase activity
-@@ -156764,7 +151995,6 @@
+@@ -156764,7 +152000,6 @@
  namespace: molecular_function
  def: "Catalysis of the hydrolysis of an acetyl group from a substrate molecule." [GOC:jl]
  subset: goslim_pir
@@ -17668,7 +17707,7 @@
  is_a: GO:0160215 ! deacylase activity
  property_value: skos:broadMatch EC:2.3.1.-
  property_value: skos:broadMatch EC:3.1.1.-
-@@ -157001,9 +152231,6 @@
+@@ -157001,9 +152236,6 @@
  namespace: molecular_function
  def: "Catalysis of the removal of an amino group from a substrate, producing a substituted or nonsubstituted ammonia (NH4+/NH2R)." [GOC:jl]
  subset: goslim_pir
@@ -17678,7 +17717,7 @@
  is_a: GO:0016810 ! hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds
  
  [Term]
-@@ -157220,15 +152447,19 @@
+@@ -157220,15 +152452,19 @@
  
  [Term]
  id: GO:0019255
@@ -17704,7 +17743,7 @@
  
  [Term]
  id: GO:0019256
-@@ -157306,7 +152537,6 @@
+@@ -157306,7 +152542,6 @@
  synonym: "N-acetylneuraminate catabolism" EXACT []
  synonym: "N-acetylneuraminate degradation" EXACT []
  xref: MetaCyc:P441-PWY
@@ -17712,7 +17751,7 @@
  is_a: GO:0046348 ! amino sugar catabolic process
  is_a: GO:0046395 ! carboxylic acid catabolic process
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31361" xsd:anyURI
-@@ -157451,12 +152681,14 @@
+@@ -157451,12 +152686,14 @@
  
  [Term]
  id: GO:0019276
@@ -17731,7 +17770,7 @@
  
  [Term]
  id: GO:0019277
-@@ -157471,7 +152703,6 @@
+@@ -157471,7 +152708,6 @@
  xref: MetaCyc:PWY-5514
  xref: MetaCyc:PWY-8013
  is_a: GO:0009226 ! nucleotide-sugar biosynthetic process
@@ -17739,7 +17778,7 @@
  is_a: GO:0046349 ! amino sugar biosynthetic process
  property_value: skos:narrowMatch MetaCyc:PWY-5512
  property_value: skos:narrowMatch MetaCyc:PWY-5514
-@@ -157806,12 +153037,13 @@
+@@ -157806,12 +153042,13 @@
  
  [Term]
  id: GO:0019301
@@ -17758,7 +17797,7 @@
  xref: MetaCyc:PWY-6713
  xref: MetaCyc:PWY-6714
  xref: MetaCyc:RHAMCAT-PWY
-@@ -157820,6 +153052,7 @@
+@@ -157820,6 +153057,7 @@
  property_value: skos:narrowMatch MetaCyc:PWY-6714
  property_value: skos:narrowMatch MetaCyc:RHAMCAT-PWY
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31634" xsd:anyURI
@@ -17766,7 +17805,7 @@
  
  [Term]
  id: GO:0019302
-@@ -157904,16 +153137,24 @@
+@@ -157904,16 +153142,24 @@
  
  [Term]
  id: GO:0019309
@@ -17793,7 +17832,7 @@
  
  [Term]
  id: GO:0019310
-@@ -157990,12 +153231,14 @@
+@@ -157990,12 +153236,14 @@
  id: GO:0019316
  name: D-allose catabolic process
  namespace: biological_process
@@ -17809,7 +17848,7 @@
  
  [Term]
  id: GO:0019317
-@@ -158330,6 +153573,8 @@
+@@ -158330,6 +153578,8 @@
  synonym: "cysteine biosynthesis" EXACT []
  synonym: "cysteine formation" EXACT []
  synonym: "cysteine synthesis" EXACT []
@@ -17818,7 +17857,7 @@
  xref: MetaCyc:CYSTSYN-PWY
  xref: MetaCyc:HOMOCYSDEGR-PWY
  xref: MetaCyc:PWY-6308
-@@ -158341,6 +153586,7 @@
+@@ -158341,6 +153591,7 @@
  is_a: GO:0000097 ! sulfur amino acid biosynthetic process
  is_a: GO:0009070 ! serine family amino acid biosynthetic process
  is_a: GO:0170038 ! proteinogenic amino acid biosynthetic process
@@ -17826,7 +17865,7 @@
  property_value: skos:narrowMatch MetaCyc:CYSTSYN-PWY
  property_value: skos:narrowMatch MetaCyc:HOMOCYSDEGR-PWY
  property_value: skos:narrowMatch MetaCyc:PWY-6308
-@@ -158351,6 +153597,7 @@
+@@ -158351,6 +153602,7 @@
  property_value: skos:narrowMatch MetaCyc:PWY-I9
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31281" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31525" xsd:anyURI
@@ -17834,7 +17873,7 @@
  
  [Term]
  id: GO:0019345
-@@ -158369,17 +153616,18 @@
+@@ -158369,17 +153621,18 @@
  
  [Term]
  id: GO:0019346
@@ -17859,7 +17898,7 @@
  
  [Term]
  id: GO:0019347
-@@ -158496,13 +153744,13 @@
+@@ -158496,13 +153749,13 @@
  name: obsolete nicotinate nucleotide biosynthetic process from tryptophan
  namespace: biological_process
  def: "OBSOLETE. The chemical reactions and pathways resulting in the formation of nicotinate nucleotide from other compounds, including tryptophan." [GOC:curators]
@@ -17875,7 +17914,7 @@
  
  [Term]
  id: GO:0019357
-@@ -158530,15 +153778,16 @@
+@@ -158530,15 +153783,16 @@
  
  [Term]
  id: GO:0019359
@@ -17896,7 +17935,7 @@
  
  [Term]
  id: GO:0019360
-@@ -158551,7 +153800,6 @@
+@@ -158551,7 +153805,6 @@
  synonym: "nicotinamide nucleotide synthesis from niacinamide" EXACT []
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31932" xsd:anyURI
  is_obsolete: true
@@ -17904,7 +17943,7 @@
  
  [Term]
  id: GO:0019361
-@@ -158814,45 +154062,55 @@
+@@ -158814,45 +154067,55 @@
  id: GO:0019385
  name: methanogenesis, from acetate
  namespace: biological_process
@@ -17969,7 +18008,7 @@
  
  [Term]
  id: GO:0019389
-@@ -159225,6 +154483,7 @@
+@@ -159225,6 +154488,7 @@
  xref: MetaCyc:PWY-5274
  xref: MetaCyc:PWY-5285
  xref: MetaCyc:PWY-7927
@@ -17977,7 +18016,7 @@
  is_a: GO:0006790 ! sulfur compound metabolic process
  property_value: skos:narrowMatch MetaCyc:P222-PWY
  property_value: skos:narrowMatch MetaCyc:PWY-5274
-@@ -159257,7 +154516,7 @@
+@@ -159257,7 +154521,7 @@
  synonym: "dissimilatory sulphate reduction" EXACT []
  xref: MetaCyc:DISSULFRED-PWY
  xref: Wikipedia:Sulfate-reducing_microorganism
@@ -17986,7 +18025,7 @@
  is_a: GO:0009061 ! anaerobic respiration
  relationship: has_part GO:0018551 ! dissimilatory sulfite reductase (NADH) activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26582" xsd:anyURI
-@@ -159772,11 +155031,12 @@
+@@ -159772,11 +155036,12 @@
  id: GO:0019464
  name: glycine decarboxylation via glycine cleavage system
  namespace: biological_process
@@ -18000,7 +18039,7 @@
  
  [Term]
  id: GO:0019465
-@@ -159954,6 +155214,7 @@
+@@ -159954,6 +155219,7 @@
  xref: MetaCyc:PWY-6328
  xref: MetaCyc:PWY0-461
  xref: MetaCyc:PWY66-425
@@ -18008,7 +18047,7 @@
  is_a: GO:0009063 ! amino acid catabolic process
  is_a: GO:0170040 ! proteinogenic amino acid catabolic process
  property_value: skos:narrowMatch MetaCyc:LYSDEGII-PWY
-@@ -160366,7 +155627,6 @@
+@@ -160366,7 +155632,6 @@
  synonym: "methionine regeneration" NARROW []
  synonym: "methionine salvage from methylthioadenosine" EXACT [GOC:mah]
  synonym: "methionine salvage pathway" EXACT []
@@ -18016,7 +18055,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31318" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31525" xsd:anyURI
  is_obsolete: true
-@@ -160479,7 +155739,6 @@
+@@ -160479,7 +155744,6 @@
  synonym: "L-threonine catabolism to glycine" EXACT [GOC:bf, GOC:mah]
  synonym: "L-threonine degradation to glycine" EXACT [GOC:bf, GOC:mah]
  synonym: "threonine catabolic process to glycine" BROAD [GOC:bf]
@@ -18024,7 +18063,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30202" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30734" xsd:anyURI
  is_obsolete: true
-@@ -161013,17 +156272,23 @@
+@@ -161013,17 +156277,23 @@
  id: GO:0019563
  name: glycerol catabolic process
  namespace: biological_process
@@ -18050,7 +18089,7 @@
  
  [Term]
  id: GO:0019564
-@@ -161277,8 +156542,11 @@
+@@ -161277,8 +156547,11 @@
  namespace: biological_process
  def: "The anaerobic chemical reactions and pathways resulting in the breakdown of glycerol, yielding energy in the form of ATP." [GOC:mah]
  synonym: "glycerol fermentation" EXACT []
@@ -18062,7 +18101,7 @@
  
  [Term]
  id: GO:0019589
-@@ -161312,10 +156580,11 @@
+@@ -161312,10 +156585,11 @@
  
  [Term]
  id: GO:0019592
@@ -18076,7 +18115,7 @@
  synonym: "mannitol catabolism" EXACT []
  synonym: "mannitol degradation" EXACT []
  xref: MetaCyc:MANNIDEG-PWY
-@@ -161326,6 +156595,7 @@
+@@ -161326,6 +156600,7 @@
  property_value: skos:narrowMatch MetaCyc:PWY-3861
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28527" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31587" xsd:anyURI
@@ -18084,7 +18123,7 @@
  
  [Term]
  id: GO:0019593
-@@ -161350,14 +156620,18 @@
+@@ -161350,14 +156625,18 @@
  
  [Term]
  id: GO:0019595
@@ -18106,7 +18145,7 @@
  
  [Term]
  id: GO:0019596
-@@ -161772,7 +157046,6 @@
+@@ -161772,7 +157051,6 @@
  xref: MetaCyc:P165-PWY
  is_a: GO:0044282 ! small molecule catabolic process
  is_a: GO:0046415 ! urate metabolic process
@@ -18114,7 +18153,7 @@
  
  [Term]
  id: GO:0019629
-@@ -161886,10 +157159,12 @@
+@@ -161886,10 +157164,12 @@
  name: organophosphate metabolic process
  namespace: biological_process
  def: "The chemical reactions and pathways involving organophosphates, any phosphate-containing organic compound." [ISBN:0198506732]
@@ -18127,7 +18166,7 @@
  
  [Term]
  id: GO:0019638
-@@ -161932,7 +157207,6 @@
+@@ -161932,7 +157212,6 @@
  synonym: "glucuronate breakdown to xylulose 5-phosphate" EXACT []
  synonym: "glucuronate catabolic process to xylulose 5-phosphate" EXACT []
  synonym: "glucuronate degradation to xylulose 5-phosphate" EXACT []
@@ -18135,7 +18174,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28494" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28597" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31932" xsd:anyURI
-@@ -162018,6 +157292,7 @@
+@@ -162018,6 +157297,7 @@
  xref: MetaCyc:PWY-1622
  xref: MetaCyc:PWY-1861
  is_a: GO:0046292 ! formaldehyde metabolic process
@@ -18143,7 +18182,7 @@
  property_value: skos:narrowMatch MetaCyc:P185-PWY
  property_value: skos:narrowMatch MetaCyc:PWY-1622
  property_value: skos:narrowMatch MetaCyc:PWY-1861
-@@ -162377,7 +157652,7 @@
+@@ -162377,7 +157657,7 @@
  synonym: "oxidized nicotinamide adenine dinucleotide metabolic process" EXACT []
  synonym: "oxidized nicotinamide adenine dinucleotide metabolism" EXACT []
  is_a: GO:0006163 ! purine nucleotide metabolic process
@@ -18152,7 +18191,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21577" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23467" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29050" xsd:anyURI
-@@ -162406,14 +157681,16 @@
+@@ -162406,14 +157686,16 @@
  xref: MetaCyc:PWY-3282
  xref: MetaCyc:PWY-6963
  xref: MetaCyc:PWY-6964
@@ -18170,7 +18209,7 @@
  
  [Term]
  id: GO:0019677
-@@ -162765,13 +158042,6 @@
+@@ -162765,13 +158047,6 @@
  def: "Catalysis of the transfer of a palmitoyl (systematic name, hexadecanoyl) group to a sulfur atom on the cysteine of a protein molecule, in the reaction hexadecanoyl-CoA + L-cysteinyl-[protein] = CoA + S-hexadecanoyl-L-cysteinyl-[protein]." [GOC:ai, GOC:pr, RHEA:36683]
  synonym: "protein-cysteine S-palmitoleyltransferase activity" RELATED []
  xref: EC:2.3.1.225
@@ -18184,7 +18223,7 @@
  xref: RHEA:36683
  xref: RHEA:67388
  is_a: GO:0016409 ! palmitoyltransferase activity
-@@ -162786,8 +158056,6 @@
+@@ -162786,8 +158061,6 @@
  name: protein-cysteine S-acyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the transfer of an acyl group to a sulfur atom on the cysteine of a protein molecule." [GOC:ai, RHEA:63372]
@@ -18193,7 +18232,7 @@
  xref: RHEA:63372
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  is_a: GO:0140096 ! catalytic activity, acting on a protein
-@@ -163409,7 +158677,6 @@
+@@ -163409,7 +158682,6 @@
  synonym: "APG8 ligase activity" EXACT []
  synonym: "Atg8 ligase activity" NARROW []
  synonym: "Atg8-like ligase activity" EXACT []
@@ -18201,7 +18240,7 @@
  is_a: GO:0061659 ! ubiquitin-like protein ligase activity
  
  [Term]
-@@ -163421,7 +158688,6 @@
+@@ -163421,7 +158693,6 @@
  synonym: "APG12 ligase activity" NARROW []
  synonym: "Atg12 conjugating enzyme activity" NARROW []
  synonym: "Atg12 ligase activity" NARROW []
@@ -18209,7 +18248,7 @@
  is_a: GO:0019787 ! ubiquitin-like protein transferase activity
  
  [Term]
-@@ -163467,7 +158733,6 @@
+@@ -163467,7 +158738,6 @@
  namespace: molecular_function
  def: "Catalysis of the activation of the small ubiquitin-related modifier ISG15, through the formation of an ATP-dependent high-energy thiolester bond." [GOC:mah]
  synonym: "UBE1L" NARROW []
@@ -18217,7 +18256,7 @@
  is_a: GO:0008641 ! ubiquitin-like modifier activating enzyme activity
  
  [Term]
-@@ -163499,10 +158764,6 @@
+@@ -163499,10 +158769,6 @@
  namespace: molecular_function
  def: "An isopeptidase activity that cleaves NEDD8 from a target protein to which it is conjugated." [GOC:mah, PMID:25628956]
  synonym: "NEDD8-specific protease activity" EXACT []
@@ -18228,7 +18267,7 @@
  is_a: GO:0019783 ! ubiquitin-like protein peptidase activity
  
  [Term]
-@@ -163511,27 +158772,26 @@
+@@ -163511,27 +158777,26 @@
  namespace: molecular_function
  def: "A thiol-dependent isopeptidase activity that cleaves ISG15 from a target protein to which it is conjugated." [GOC:mah, PMID:30213559]
  synonym: "ISG15-specific protease activity" EXACT []
@@ -18263,7 +18302,7 @@
  
  [Term]
  id: GO:0019787
-@@ -163549,8 +158809,6 @@
+@@ -163549,8 +158814,6 @@
  synonym: "small protein conjugating enzyme activity" NARROW []
  synonym: "ubiquitin-like conjugating enzyme activity" NARROW []
  synonym: "ubiquitin-like-protein ligase activity" NARROW []
@@ -18272,7 +18311,7 @@
  is_a: GO:0016755 ! aminoacyltransferase activity
  is_a: GO:0140096 ! catalytic activity, acting on a protein
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24697" xsd:anyURI
-@@ -163566,15 +158824,6 @@
+@@ -163566,15 +158829,6 @@
  synonym: "Hub1 conjugating enzyme activity" RELATED []
  synonym: "NEDD8 conjugating enzyme activity" RELATED []
  synonym: "RUB1 conjugating enzyme activity" RELATED []
@@ -18288,7 +18327,7 @@
  is_a: GO:0019787 ! ubiquitin-like protein transferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30964" xsd:anyURI
  
-@@ -163587,142 +158836,6 @@
+@@ -163587,142 +158841,6 @@
  def: "Catalysis of the transfer of SUMO from one protein to another via the reaction X-SUMO + Y = Y-SUMO + X, where both X-SUMO and Y-SUMO are covalent linkages." [GOC:rn, PMID:11031248, PMID:11265250]
  synonym: "SMT3 conjugating enzyme" RELATED []
  synonym: "SUMO conjugating enzyme activity" RELATED []
@@ -18431,7 +18470,7 @@
  is_a: GO:0019787 ! ubiquitin-like protein transferase activity
  
  [Term]
-@@ -163817,7 +158930,6 @@
+@@ -163817,7 +158935,6 @@
  xref: EC:1.14.11.7
  xref: KEGG_REACTION:R03218
  xref: MetaCyc:PROCOLLAGEN-PROLINE-3-DIOXYGENASE-RXN
@@ -18439,7 +18478,7 @@
  xref: RHEA:22872
  is_a: GO:0019798 ! procollagen-proline dioxygenase activity
  is_a: GO:0031544 ! peptidyl-proline 3-dioxygenase activity
-@@ -163941,7 +159053,6 @@
+@@ -163941,7 +159058,6 @@
  synonym: "N-acyl-L-aspartate amidohydrolase activity" RELATED [EC:3.5.1.15]
  xref: EC:3.5.1.15
  xref: MetaCyc:ASPARTOACYLASE-RXN
@@ -18447,7 +18486,7 @@
  xref: RHEA:10872
  xref: RHEA:59408
  is_a: GO:0016811 ! hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amides
-@@ -163994,7 +159105,7 @@
+@@ -163994,7 +159110,7 @@
  id: GO:0019813
  name: type III site-specific deoxyribonuclease complex
  namespace: cellular_component
@@ -18456,7 +18495,7 @@
  synonym: "type III restriction enzyme complex" EXACT []
  is_a: GO:1905347 ! endodeoxyribonuclease complex
  relationship: part_of GO:0005737 ! cytoplasm
-@@ -164133,6 +159244,7 @@
+@@ -164133,6 +159249,7 @@
  name: aspartic-type endopeptidase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of aspartic-type endopeptidases." [GOC:ai]
@@ -18464,7 +18503,7 @@
  synonym: "aspartic protease inhibitor activity" NARROW []
  is_a: GO:0004866 ! endopeptidase inhibitor activity
  relationship: negatively_regulates GO:0004190 ! aspartic-type endopeptidase activity
-@@ -164147,8 +159259,6 @@
+@@ -164147,8 +159264,6 @@
  synonym: "cation ABC transporter" NARROW []
  synonym: "cation-transporting ATPase activity" EXACT []
  synonym: "plasma membrane cation-transporting ATPase" NARROW []
@@ -18473,7 +18512,7 @@
  is_a: GO:0008324 ! monoatomic cation transmembrane transporter activity
  is_a: GO:0022853 ! active monoatomic ion transmembrane transporter activity
  is_a: GO:0042626 ! ATPase-coupled transmembrane transporter activity
-@@ -164198,6 +159308,7 @@
+@@ -164198,6 +159313,7 @@
  name: phospholipase A2 inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of phospholipase A2." [GOC:ai]
@@ -18481,7 +18520,7 @@
  is_a: GO:0004859 ! phospholipase inhibitor activity
  relationship: negatively_regulates GO:0004623 ! A2-type glycerophospholipase activity
  
-@@ -164424,7 +159535,7 @@
+@@ -164424,7 +159540,7 @@
  name: calcium channel inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents, or reduces the activity of a calcium channel." [GOC:mah]
@@ -18490,7 +18529,7 @@
  is_a: GO:0005246 ! calcium channel regulator activity
  is_a: GO:0008200 ! ion channel inhibitor activity
  relationship: negatively_regulates GO:0005262 ! calcium channel activity
-@@ -164543,6 +159654,7 @@
+@@ -164543,6 +159659,7 @@
  name: chloride channel inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents, or reduces the activity of a chloride channel." [GOC:mah]
@@ -18498,7 +18537,7 @@
  is_a: GO:0008200 ! ion channel inhibitor activity
  is_a: GO:0017081 ! chloride channel regulator activity
  relationship: negatively_regulates GO:0005254 ! chloride channel activity
-@@ -164552,8 +159664,7 @@
+@@ -164552,8 +159669,7 @@
  name: potassium channel inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents, or reduces the activity of a potassium channel." [GOC:mah]
@@ -18508,7 +18547,7 @@
  is_a: GO:0008200 ! ion channel inhibitor activity
  is_a: GO:0015459 ! potassium channel regulator activity
  relationship: negatively_regulates GO:0005267 ! potassium channel activity
-@@ -164564,6 +159675,7 @@
+@@ -164564,6 +159680,7 @@
  namespace: molecular_function
  alt_id: GO:0019868
  def: "Binds to and stops, prevents, or reduces the activity of a sodium channel." [GOC:mah]
@@ -18516,7 +18555,7 @@
  is_a: GO:0008200 ! ion channel inhibitor activity
  is_a: GO:0017080 ! sodium channel regulator activity
  relationship: negatively_regulates GO:0005272 ! sodium channel activity
-@@ -164637,14 +159749,14 @@
+@@ -164637,14 +159754,14 @@
  name: obsolete diaminopimelate biosynthetic process
  namespace: biological_process
  def: "OBSOLETE. The chemical reactions and pathways resulting in the formation of diaminopimelate, both as an intermediate in lysine biosynthesis and as a component (as meso-diaminopimelate) of the peptidoglycan of Gram-negative bacterial cell walls." [GOC:ma, ISBN:0198547684]
@@ -18533,7 +18572,7 @@
  
  [Term]
  id: GO:0019878
-@@ -164721,6 +159833,7 @@
+@@ -164721,6 +159838,7 @@
  namespace: biological_process
  def: "The process in which an antigen-presenting cell expresses antigen (peptide or lipid) of exogenous origin on its cell surface in association with an MHC protein complex." [GOC:add, ISBN:0781735149, PMID:15771591, PMID:15928678]
  synonym: "antigen presentation, exogenous antigen" EXACT []
@@ -18541,7 +18580,7 @@
  is_a: GO:0019882 ! antigen processing and presentation
  
  [Term]
-@@ -164756,6 +159869,7 @@
+@@ -164756,6 +159874,7 @@
  name: protein kinase regulator activity
  namespace: molecular_function
  def: "Modulates the activity of a protein kinase, an enzyme which phosphorylates a protein." [GOC:ai]
@@ -18549,7 +18588,7 @@
  is_a: GO:0019207 ! kinase regulator activity
  relationship: has_part GO:0019901 ! protein kinase binding
  relationship: regulates GO:0004672 ! protein kinase activity
-@@ -164769,6 +159883,7 @@
+@@ -164769,6 +159888,7 @@
  alt_id: GO:0030359
  alt_id: GO:0030362
  def: "Binds to and modulates the activity of a protein phosphatase." [GOC:ai]
@@ -18557,7 +18596,7 @@
  synonym: "calcineurin regulator activity" NARROW [GOC:dph, GOC:rl]
  synonym: "calcineurin, intrinsic regulator activity" NARROW [GOC:dph, GOC:rl]
  synonym: "protein phosphatase 2 regulator activity" NARROW [GOC:dph, GOC:rl]
-@@ -164783,7 +159898,6 @@
+@@ -164783,7 +159903,6 @@
  synonym: "protein phosphatase type 2B, intrinsic regulator activity" NARROW []
  synonym: "protein phosphatase type 4 regulator activity" NARROW []
  synonym: "protein phosphatase type 4, intrinsic regulator activity" NARROW []
@@ -18565,7 +18604,7 @@
  is_a: GO:0019208 ! phosphatase regulator activity
  relationship: has_part GO:0019903 ! protein phosphatase binding
  relationship: regulates GO:0004721 ! phosphoprotein phosphatase activity
-@@ -164918,6 +160032,7 @@
+@@ -164918,6 +160037,7 @@
  def: "Binding to a syntaxin, a SNAP receptor involved in the docking of vesicles." [ISBN:0198506732]
  is_a: GO:0000149 ! SNARE binding
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31404" xsd:anyURI
@@ -18573,7 +18612,7 @@
  
  [Term]
  id: GO:0019907
-@@ -164992,6 +160107,7 @@
+@@ -164992,6 +160112,7 @@
  name: cyclin-dependent protein kinase regulator activity
  namespace: molecular_function
  def: "Modulation of the activity of the enzyme cyclin-dependent protein kinase activating kinase." [GOC:ai]
@@ -18581,7 +18620,7 @@
  synonym: "cyclin-dependent protein kinase activating kinase, intrinsic regulator activity" NARROW []
  is_a: GO:0019887 ! protein kinase regulator activity
  relationship: regulates GO:0097472 ! cyclin-dependent protein kinase activity
-@@ -165312,9 +160428,6 @@
+@@ -165312,9 +160433,6 @@
  def: "Catalysis of the activation of the proteolytically processed small ubiquitin-related modifier SUMO, through the formation of an ATP-dependent high-energy thiolester bond." [GOC:rn, PMID:10187858, PMID:11265250]
  synonym: "SMT3 activating enzyme" EXACT []
  synonym: "SUMO E1 activator enzyme" EXACT []
@@ -18591,7 +18630,7 @@
  is_a: GO:0008641 ! ubiquitin-like modifier activating enzyme activity
  
  [Term]
-@@ -165626,7 +160739,6 @@
+@@ -165626,7 +160744,6 @@
  name: diacylglycerol binding
  namespace: molecular_function
  def: "Binding to a diacylglycerol, a diester of glycerol and two fatty acids." [GOC:ma]
@@ -18599,7 +18638,7 @@
  is_a: GO:0008289 ! lipid binding
  
  [Term]
-@@ -165849,8 +160961,6 @@
+@@ -165849,8 +160966,6 @@
  synonym: "hemoglobin uptake" EXACT []
  is_a: GO:0006898 ! receptor-mediated endocytosis
  is_a: GO:0015031 ! protein transport
@@ -18608,7 +18647,7 @@
  
  [Term]
  id: GO:0020030
-@@ -165920,7 +161030,6 @@
+@@ -165920,7 +161035,6 @@
  namespace: molecular_function
  def: "Binding to a heme, a compound composed of iron complexed in a porphyrin (tetrapyrrole) ring." [GOC:ai]
  synonym: "haem binding" EXACT []
@@ -18616,7 +18655,7 @@
  is_a: GO:0046906 ! tetrapyrrole binding
  
  [Term]
-@@ -169409,7 +164518,7 @@
+@@ -169409,7 +164523,7 @@
  name: olfactory bulb interneuron differentiation
  namespace: biological_process
  def: "The process in which a neuroblast acquires specialized features of an interneuron residing in the olfactory bulb." [GO_REF:0000021, GOC:cls, GOC:dgh, GOC:dph, GOC:jid, PMID:12626695]
@@ -18625,7 +18664,7 @@
  relationship: part_of GO:0021772 ! olfactory bulb development
  
  [Term]
-@@ -169425,7 +164534,7 @@
+@@ -169425,7 +164539,7 @@
  name: olfactory bulb interneuron development
  namespace: biological_process
  def: "The process whose specific outcome is the progression of an interneuron residing in the olfactory bulb, from its initial commitment, to the fully functional differentiated cell." [GO_REF:0000021, GOC:cls, GOC:dgh, GOC:dph, GOC:jid, PMID:12626695]
@@ -18634,7 +18673,7 @@
  relationship: part_of GO:0021889 ! olfactory bulb interneuron differentiation
  
  [Term]
-@@ -171450,8 +166559,6 @@
+@@ -171450,8 +166564,6 @@
  namespace: molecular_function
  def: "Enables the transmembrane transfer of a cation by a voltage-gated channel. A cation is a positively charged ion. A voltage-gated channel is a channel whose open state is dependent on the voltage across the membrane in which it is embedded." [GOC:mtg_transport, ISBN:0815340729]
  synonym: "voltage-gated cation channel activity" BROAD []
@@ -18643,7 +18682,7 @@
  is_a: GO:0005244 ! voltage-gated monoatomic ion channel activity
  is_a: GO:0005261 ! monoatomic cation channel activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24479" xsd:anyURI
-@@ -171495,8 +166602,6 @@
+@@ -171495,8 +166607,6 @@
  synonym: "serotonin-gated cation channel activity" NARROW []
  synonym: "serotonin-gated cation-selective channel activity" BROAD []
  synonym: "serotonin-gated monoatomic cation-selective channel activity" EXACT []
@@ -18652,7 +18691,7 @@
  is_a: GO:0022824 ! transmitter-gated monoatomic ion channel activity
  is_a: GO:0099094 ! ligand-gated monoatomic cation channel activity
  is_a: GO:0099589 ! serotonin receptor activity
-@@ -171545,20 +166650,28 @@
+@@ -171545,20 +166655,28 @@
  id: GO:0022855
  name: protein-N(PI)-phosphohistidine-glucose phosphotransferase system transporter activity
  namespace: molecular_function
@@ -18683,7 +18722,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31586" xsd:anyURI
  
  [Term]
-@@ -171578,27 +166691,6 @@
+@@ -171578,27 +166696,6 @@
  synonym: "substrate-specific transporter activity" RELATED []
  synonym: "uptake permease activity" RELATED []
  synonym: "uptake transmembrane transporter activity" RELATED []
@@ -18711,7 +18750,7 @@
  is_a: GO:0005215 ! transporter activity
  relationship: part_of GO:0055085 ! transmembrane transport
  
-@@ -171650,10 +166742,14 @@
+@@ -171650,10 +166747,14 @@
  id: GO:0022869
  name: protein-N(PI)-phosphohistidine-lactose phosphotransferase system transporter activity
  namespace: molecular_function
@@ -18727,7 +18766,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31586" xsd:anyURI
  
  [Term]
-@@ -171692,20 +166788,28 @@
+@@ -171692,20 +166793,28 @@
  id: GO:0022872
  name: protein-N(PI)-phosphohistidine-mannitol phosphotransferase system transmembrane transporter activity
  namespace: molecular_function
@@ -18758,7 +18797,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31586" xsd:anyURI
  
  [Term]
-@@ -171726,10 +166830,14 @@
+@@ -171726,10 +166835,14 @@
  id: GO:0022875
  name: protein-N(PI)-phosphohistidine-galactitol phosphotransferase system transmembrane transporter activity
  namespace: molecular_function
@@ -18774,7 +18813,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31586" xsd:anyURI
  
  [Term]
-@@ -171746,10 +166854,14 @@
+@@ -171746,10 +166859,14 @@
  id: GO:0022877
  name: protein-N(PI)-phosphohistidine-fructose phosphotransferase system transporter activity
  namespace: molecular_function
@@ -18790,7 +18829,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31586" xsd:anyURI
  
  [Term]
-@@ -171772,10 +166884,14 @@
+@@ -171772,10 +166889,14 @@
  id: GO:0022879
  name: protein-N(PI)-phosphohistidine-trehalose phosphotransferase system transporter activity
  namespace: molecular_function
@@ -18806,7 +18845,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31586" xsd:anyURI
  
  [Term]
-@@ -173173,14 +168289,13 @@
+@@ -173173,14 +168294,13 @@
  synonym: "NAD-specific malate dehydrogenase activity" RELATED [EC:1.1.1.37]
  xref: EC:1.1.1.37
  xref: MetaCyc:MALATE-DEH-RXN
@@ -18823,7 +18862,7 @@
  
  [Term]
  id: GO:0030061
-@@ -173547,8 +168662,8 @@
+@@ -173547,8 +168667,8 @@
  name: regulation of endocytosis
  namespace: biological_process
  def: "Any process that modulates the frequency, rate or extent of endocytosis." [GOC:curators]
@@ -18833,7 +18872,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0006897 ! endocytosis
  relationship: regulates GO:0006897 ! endocytosis
-@@ -173974,9 +169089,6 @@
+@@ -173974,9 +169094,6 @@
  synonym: "uridine diphosphoacetylglucosamine-alpha-mannoside beta1->6-acetylglucosaminyltransferase activity" RELATED [EC:2.4.1.155]
  xref: EC:2.4.1.155
  xref: MetaCyc:2.4.1.155-RXN
@@ -18843,7 +18882,7 @@
  xref: RHEA:16921
  is_a: GO:0008375 ! acetylglucosaminyltransferase activity
  is_a: GO:0140103 ! catalytic activity, acting on a glycoprotein
-@@ -174060,7 +169172,6 @@
+@@ -174060,7 +169177,6 @@
  synonym: "protein transport into mitochondrial matrix" EXACT []
  synonym: "TOM-TIM23-PAM presequence matrix import pathway" EXACT []
  is_a: GO:0044743 ! protein transmembrane import into intracellular organelle
@@ -18851,7 +18890,7 @@
  is_a: GO:0170036 ! import into the mitochondrion
  is_a: GO:7770058 ! mitochondrial protein import pathway
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29962" xsd:anyURI
-@@ -174155,7 +169266,6 @@
+@@ -174155,7 +169271,6 @@
  synonym: "uridine diphosphoxylose-protein xylosyltransferase activity" RELATED [EC:2.4.2.26]
  xref: EC:2.4.2.26
  xref: MetaCyc:2.4.2.26-RXN
@@ -18859,7 +18898,7 @@
  xref: RHEA:50192
  is_a: GO:0035252 ! UDP-xylosyltransferase activity
  is_a: GO:0140096 ! catalytic activity, acting on a protein
-@@ -174202,6 +169312,7 @@
+@@ -174202,6 +169317,7 @@
  name: regulation of proteolysis
  namespace: biological_process
  def: "Any process that modulates the frequency, rate or extent of the hydrolysis of a peptide bond or bonds within a protein." [GOC:mah]
@@ -18867,7 +18906,7 @@
  synonym: "regulation of peptidolysis" EXACT []
  is_a: GO:0051246 ! regulation of protein metabolic process
  intersection_of: GO:0065007 ! biological regulation
-@@ -175007,6 +170118,7 @@
+@@ -175007,6 +170123,7 @@
  namespace: biological_process
  def: "The process in which a relatively unspecialized myeloid precursor cell acquires the specialized features of a monocyte." [GOC:mah]
  synonym: "monocyte cell differentiation" EXACT []
@@ -18875,7 +18914,7 @@
  is_a: GO:0002573 ! myeloid leukocyte differentiation
  is_a: GO:1903131 ! mononuclear cell differentiation
  
-@@ -175083,7 +170195,7 @@
+@@ -175083,7 +170200,7 @@
  namespace: molecular_function
  alt_id: GO:0010576
  def: "A molecular function regulator that modulates a catalytic activity." [GOC:pdt]
@@ -18884,7 +18923,7 @@
  subset: goslim_agr
  subset: goslim_candida
  subset: goslim_chembl
-@@ -175104,10 +170216,8 @@
+@@ -175104,10 +170221,8 @@
  name: nitric-oxide synthase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of nitric oxide synthase." [GOC:mah]
@@ -18896,7 +18935,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: has_part GO:0050998 ! nitric-oxide synthase binding
  relationship: regulates GO:0004517 ! nitric-oxide synthase activity
-@@ -175243,6 +170353,7 @@
+@@ -175243,6 +170358,7 @@
  name: guanylate cyclase regulator activity
  namespace: molecular_function
  def: "Modulates the activity of guanylate cyclase." [GOC:mah]
@@ -18904,7 +18943,7 @@
  is_a: GO:0010851 ! cyclase regulator activity
  relationship: regulates GO:0004383 ! guanylate cyclase activity
  
-@@ -175251,6 +170362,7 @@
+@@ -175251,6 +170367,7 @@
  name: guanylate cyclase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of guanylate cyclase." [GOC:mah]
@@ -18912,7 +18951,7 @@
  synonym: "guanylin" NARROW []
  is_a: GO:0010853 ! cyclase activator activity
  is_a: GO:0030249 ! guanylate cyclase regulator activity
-@@ -175261,6 +170373,7 @@
+@@ -175261,6 +170378,7 @@
  name: guanylate cyclase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of guanylate cyclase." [GOC:mah]
@@ -18920,7 +18959,7 @@
  is_a: GO:0010852 ! cyclase inhibitor activity
  is_a: GO:0030249 ! guanylate cyclase regulator activity
  relationship: negatively_regulates GO:0004383 ! guanylate cyclase activity
-@@ -175439,7 +170552,6 @@
+@@ -175439,7 +170557,6 @@
  synonym: "NADPH-glyoxylate reductase activity" RELATED []
  xref: EC:1.1.1.79
  xref: MetaCyc:GLYOXYLATE-REDUCTASE-NADP+-RXN
@@ -18928,7 +18967,7 @@
  xref: RHEA:10992
  xref: Wikipedia:Glyoxylate_reductase_(NADP+)
  is_a: GO:0106345 ! glyoxylate reductase activity
-@@ -175543,7 +170655,6 @@
+@@ -175543,7 +170660,6 @@
  xref: EC:6.3.3.2
  xref: KEGG_REACTION:R02301
  xref: MetaCyc:5-FORMYL-THF-CYCLO-LIGASE-RXN
@@ -18936,7 +18975,7 @@
  xref: RHEA:10488
  is_a: GO:0016882 ! cyclo-ligase activity
  property_value: skos:exactMatch EC:6.3.3.2
-@@ -175717,8 +170828,6 @@
+@@ -175717,8 +170833,6 @@
  namespace: molecular_function
  def: "Any of a group of peptide cofactors of enzymes for the lysosomal degradation of sphingolipids. They stimulate various enzymes, including glucosylceramidase, galactosylceramidase, cerebroside-sulfatase, alpha-galactosidase, beta-galactosidase, and sphingomyelin phosphodiesterase." [ISBN:0198506732]
  synonym: "saposin" NARROW []
@@ -18945,7 +18984,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  
  [Term]
-@@ -175726,6 +170835,7 @@
+@@ -175726,6 +170840,7 @@
  name: protein serine/threonine kinase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of a protein serine/threonine kinase." [GOC:mah]
@@ -18953,7 +18992,7 @@
  is_a: GO:0004860 ! protein kinase inhibitor activity
  relationship: negatively_regulates GO:0004674 ! protein serine/threonine kinase activity
  
-@@ -175734,6 +170844,7 @@
+@@ -175734,6 +170849,7 @@
  name: protein tyrosine kinase inhibitor activity
  namespace: molecular_function
  def: "Stops, prevents or reduces the activity of a protein tyrosine kinase." [GOC:mah]
@@ -18961,7 +19000,7 @@
  is_a: GO:0004860 ! protein kinase inhibitor activity
  relationship: negatively_regulates GO:0004713 ! protein tyrosine kinase activity
  
-@@ -175742,6 +170853,7 @@
+@@ -175742,6 +170858,7 @@
  name: transmembrane receptor protein tyrosine kinase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of a transmembrane receptor protein tyrosine kinase." [GOC:mah]
@@ -18969,7 +19008,7 @@
  is_a: GO:0030292 ! protein tyrosine kinase inhibitor activity
  is_a: GO:0030547 ! signaling receptor inhibitor activity
  relationship: negatively_regulates GO:0004714 ! transmembrane receptor protein tyrosine kinase activity
-@@ -175751,6 +170863,7 @@
+@@ -175751,6 +170868,7 @@
  name: receptor signaling protein tyrosine kinase inhibitor activity
  namespace: molecular_function
  def: "Stops, prevents or reduces the activity of a receptor signaling protein tyrosine kinase." [GOC:mah]
@@ -18977,7 +19016,7 @@
  synonym: "receptor signalling protein tyrosine kinase inhibitor activity" EXACT []
  is_a: GO:0030292 ! protein tyrosine kinase inhibitor activity
  
-@@ -175759,6 +170872,7 @@
+@@ -175759,6 +170877,7 @@
  name: protein kinase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a protein kinase, an enzyme which phosphorylates a protein." [GOC:ai]
@@ -18985,7 +19024,7 @@
  is_a: GO:0019209 ! kinase activator activity
  is_a: GO:0019887 ! protein kinase regulator activity
  relationship: positively_regulates GO:0004672 ! protein kinase activity
-@@ -175768,6 +170882,7 @@
+@@ -175768,6 +170887,7 @@
  name: protein tyrosine kinase activator activity
  namespace: molecular_function
  def: "Increases the activity of a protein tyrosine kinase, an enzyme which phosphorylates a tyrosyl phenolic group on a protein." [GOC:ai, ISBN:0198506732]
@@ -18993,7 +19032,7 @@
  is_a: GO:0030295 ! protein kinase activator activity
  relationship: positively_regulates GO:0004713 ! protein tyrosine kinase activity
  
-@@ -175776,6 +170891,7 @@
+@@ -175776,6 +170896,7 @@
  name: transmembrane receptor protein tyrosine kinase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a transmembrane receptor protein tyrosine kinase." [GOC:mah]
@@ -19001,7 +19040,7 @@
  is_a: GO:0030296 ! protein tyrosine kinase activator activity
  is_a: GO:0030546 ! signaling receptor activator activity
  relationship: positively_regulates GO:0004714 ! transmembrane receptor protein tyrosine kinase activity
-@@ -175785,6 +170901,7 @@
+@@ -175785,6 +170906,7 @@
  name: receptor signaling protein tyrosine kinase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a receptor signaling protein tyrosine kinase." [GOC:mah]
@@ -19009,7 +19048,7 @@
  synonym: "receptor signalling protein tyrosine kinase activator activity" EXACT []
  is_a: GO:0030296 ! protein tyrosine kinase activator activity
  
-@@ -175851,7 +170968,6 @@
+@@ -175851,7 +170973,6 @@
  namespace: molecular_function
  def: "Catalysis of the endohydrolysis of (1->4)-beta-D-glycosidic bonds of heparan sulfate chains in heparan sulfate proteoglycan." [EC:3.2.1.166, PMID:10916150]
  xref: EC:3.2.1.166
@@ -19017,7 +19056,7 @@
  is_a: GO:0004553 ! hydrolase activity, hydrolyzing O-glycosyl compounds
  property_value: skos:exactMatch EC:3.2.1.166
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30910" xsd:anyURI
-@@ -176116,12 +171232,15 @@
+@@ -176116,12 +171237,15 @@
  
  [Term]
  id: GO:0030331
@@ -19036,7 +19075,7 @@
  
  [Term]
  id: GO:0030332
-@@ -176176,6 +171295,7 @@
+@@ -176176,6 +171300,7 @@
  name: DNA polymerase processivity factor activity
  namespace: molecular_function
  def: "An enzyme regulator activity that increases the processivity of polymerization by DNA polymerase, by allowing the polymerase to move rapidly along DNA while remaining topologically bound to it." [GOC:mah, PMID:7903401, PMID:8087839]
@@ -19044,7 +19083,7 @@
  synonym: "processivity clamp" EXACT []
  synonym: "sliding clamp" NARROW [GOC:jh2, PMID:23012374]
  is_a: GO:0008047 ! enzyme activator activity
-@@ -176264,9 +171384,6 @@
+@@ -176264,9 +171389,6 @@
  def: "Catalysis of the hydroxylation of C-24 of 1-alpha,25-hydroxycholecalciferol (25-hydroxyvitamin D3; calcitriol)." [PMID:8506296]
  synonym: "1,25-(OH)2D3 24-hydroxylase activity" EXACT [PMID:8506296]
  synonym: "calcitriol 24-hydroxylase activity" EXACT [GOC:mah]
@@ -19054,7 +19093,7 @@
  xref: RHEA:24964
  is_a: GO:0070576 ! vitamin D 24-hydroxylase activity
  property_value: skos:exactMatch RHEA:24964
-@@ -176282,8 +171399,6 @@
+@@ -176282,8 +171404,6 @@
  synonym: "vitamin D3 25-hydroxylase activity" EXACT []
  xref: EC:1.14.14.24
  xref: MetaCyc:RXN-9829
@@ -19063,7 +19102,7 @@
  xref: RHEA:32903
  is_a: GO:0008395 ! steroid hydroxylase activity
  relationship: part_of GO:1901755 ! vitamin D3 biosynthetic process
-@@ -176327,7 +171442,6 @@
+@@ -176327,7 +171447,6 @@
  name: inositol-1,3,4,5,6-pentakisphosphate 3-phosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: 1D-myo-inositol 1,3,4,5,6-pentakisphosphate + H2O = 1D-myo-inositol 1,4,5,6-tetrakisphosphate + phosphate." [RHEA:77143]
@@ -19071,7 +19110,7 @@
  xref: RHEA:77143
  is_a: GO:0052827 ! inositol pentakisphosphate phosphatase activity
  property_value: skos:broadMatch EC:3.1.3.62
-@@ -176350,6 +171464,7 @@
+@@ -176350,6 +171469,7 @@
  name: fibroblast growth factor receptor antagonist activity
  namespace: molecular_function
  def: "Interacts with the fibroblast growth factor receptor to reduce the action of another ligand, the agonist." [GOC:mah]
@@ -19079,7 +19118,7 @@
  synonym: "FGF receptor antagonist activity" EXACT []
  synonym: "FGFR antagonist activity" EXACT []
  is_a: GO:0005104 ! fibroblast growth factor receptor binding
-@@ -176424,7 +171539,6 @@
+@@ -176424,7 +171544,6 @@
  namespace: molecular_function
  def: "Catalysis of the conversion of precursor Z to molybdopterin, the final step in molybdopterin biosynthesis." [PMID:18154309, PMID:8514783]
  xref: EC:2.8.1.12
@@ -19087,7 +19126,7 @@
  xref: RHEA:26333
  is_a: GO:0016783 ! sulfurtransferase activity
  property_value: skos:exactMatch EC:2.8.1.12
-@@ -176551,7 +171665,6 @@
+@@ -176551,7 +171670,6 @@
  def: "Catalysis of the reaction: L-serine = D-serine." [RHEA:10980]
  xref: EC:5.1.1.18
  xref: MetaCyc:5.1.1.18-RXN
@@ -19095,7 +19134,7 @@
  xref: RHEA:10980
  is_a: GO:0047661 ! amino-acid racemase activity
  property_value: skos:exactMatch EC:5.1.1.18
-@@ -176629,11 +171742,15 @@
+@@ -176629,11 +171747,15 @@
  
  [Term]
  id: GO:0030389
@@ -19114,7 +19153,7 @@
  
  [Term]
  id: GO:0030391
-@@ -176644,7 +171761,6 @@
+@@ -176644,7 +171766,6 @@
  synonym: "fructosamine biosynthesis" EXACT []
  synonym: "fructosamine formation" EXACT []
  synonym: "fructosamine synthesis" EXACT []
@@ -19122,7 +19161,7 @@
  is_a: GO:0046349 ! amino sugar biosynthetic process
  
  [Term]
-@@ -176655,7 +171771,6 @@
+@@ -176655,7 +171776,6 @@
  synonym: "fructosamine breakdown" EXACT []
  synonym: "fructosamine catabolism" EXACT []
  synonym: "fructosamine degradation" EXACT []
@@ -19130,7 +19169,7 @@
  is_a: GO:0046348 ! amino sugar catabolic process
  
  [Term]
-@@ -176664,8 +171779,8 @@
+@@ -176664,8 +171784,8 @@
  namespace: biological_process
  def: "The chemical reactions and pathways involving fructoselysine, a fructose molecule containing a lysine group in place of a hydroxyl group." [GOC:ai]
  synonym: "fructoselysine metabolism" EXACT []
@@ -19140,7 +19179,7 @@
  
  [Term]
  id: GO:0030394
-@@ -176886,7 +172001,6 @@
+@@ -176886,7 +172006,6 @@
  xref: EC:4.3.1.4
  xref: KEGG_REACTION:R02302
  xref: MetaCyc:4.3.1.4-RXN
@@ -19148,7 +19187,7 @@
  xref: RHEA:22736
  is_a: GO:0016841 ! ammonia-lyase activity
  property_value: skos:exactMatch EC:4.3.1.4
-@@ -176905,6 +172019,7 @@
+@@ -176905,6 +172024,7 @@
  name: peptidase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of a peptidase, any enzyme that catalyzes the hydrolysis peptide bonds." [GOC:jl]
@@ -19156,7 +19195,7 @@
  synonym: "protease inhibitor activity" NARROW [GOC:mah]
  is_a: GO:0004857 ! enzyme inhibitor activity
  is_a: GO:0061134 ! peptidase regulator activity
-@@ -177068,7 +172183,6 @@
+@@ -177068,7 +172188,6 @@
  synonym: "L-kynurenine hydrolase activity" RELATED [EC:3.7.1.3]
  xref: EC:3.7.1.3
  xref: MetaCyc:KYNURENINASE-RXN
@@ -19164,7 +19203,7 @@
  xref: RHEA:16813
  xref: RHEA:25143
  is_a: GO:0016823 ! hydrolase activity, acting on carbon-carbon bonds, in ketonic substances
-@@ -177862,11 +172976,12 @@
+@@ -177862,11 +172981,12 @@
  name: regulation of axon extension
  namespace: biological_process
  def: "Any process that modulates the rate, direction or extent of axon extension." [GOC:curators]
@@ -19178,7 +19217,7 @@
  
  [Term]
  id: GO:0030517
-@@ -178115,6 +173230,7 @@
+@@ -178115,6 +173235,7 @@
  name: signaling receptor regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a receptor." [GOC:ceb]
@@ -19186,7 +19225,7 @@
  synonym: "receptor regulator activity" BROAD []
  is_a: GO:0098772 ! molecular function regulator activity
  relationship: regulates GO:0038023 ! signaling receptor activity
-@@ -178124,6 +173240,7 @@
+@@ -178124,6 +173245,7 @@
  name: signaling receptor activator activity
  namespace: molecular_function
  def: "The function of interacting (directly or indirectly) with receptors such that the proportion of receptors in the active form is increased." [GOC:ceb]
@@ -19194,7 +19233,7 @@
  synonym: "receptor activator activity" BROAD []
  synonym: "signalling receptor activator activity" EXACT []
  is_a: GO:0030545 ! signaling receptor regulator activity
-@@ -178135,6 +173252,7 @@
+@@ -178135,6 +173257,7 @@
  name: signaling receptor inhibitor activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a signaling receptor." [GOC:ceb]
@@ -19202,7 +19241,7 @@
  synonym: "receptor inhibitor activity" BROAD []
  is_a: GO:0030545 ! signaling receptor regulator activity
  is_a: GO:0140678 ! molecular function inhibitor activity
-@@ -178145,6 +173263,7 @@
+@@ -178145,6 +173268,7 @@
  name: acetylcholine receptor regulator activity
  namespace: molecular_function
  def: "Interacting (directly or indirectly) with acetylcholine receptors such that the proportion of receptors in the active form is changed." [GOC:mah]
@@ -19210,7 +19249,7 @@
  is_a: GO:0099602 ! neurotransmitter receptor regulator activity
  relationship: regulates GO:0015464 ! acetylcholine receptor activity
  
-@@ -178153,6 +173272,7 @@
+@@ -178153,6 +173277,7 @@
  name: acetylcholine receptor activator activity
  namespace: molecular_function
  def: "Interacting (directly or indirectly) with acetylcholine receptors such that the proportion of receptors in the active form is increased." [GOC:mah]
@@ -19218,7 +19257,7 @@
  is_a: GO:0030546 ! signaling receptor activator activity
  is_a: GO:0030548 ! acetylcholine receptor regulator activity
  relationship: positively_regulates GO:0015464 ! acetylcholine receptor activity
-@@ -178162,6 +173282,7 @@
+@@ -178162,6 +173287,7 @@
  name: acetylcholine receptor inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of an acetylcholine receptor." [GOC:mah]
@@ -19226,7 +19265,7 @@
  is_a: GO:0030547 ! signaling receptor inhibitor activity
  is_a: GO:0030548 ! acetylcholine receptor regulator activity
  relationship: negatively_regulates GO:0015464 ! acetylcholine receptor activity
-@@ -178182,10 +173303,6 @@
+@@ -178182,10 +173308,6 @@
  synonym: "3',5'-cAMP binding" EXACT []
  synonym: "adenosine 3',5'-cyclophosphate binding" EXACT []
  synonym: "cyclic AMP binding" EXACT []
@@ -19237,7 +19276,7 @@
  is_a: GO:0030551 ! cyclic nucleotide binding
  is_a: GO:0032559 ! adenyl ribonucleotide binding
  is_a: GO:0043168 ! anion binding
-@@ -178558,7 +173675,6 @@
+@@ -178558,7 +173680,6 @@
  synonym: "methionine synthase-methylcob(I)alamin,S-adenosylhomocysteine:NADP+ oxidoreductase activity" RELATED [EC:1.16.1.8]
  xref: EC:1.16.1.8
  xref: MetaCyc:2.1.1.135-RXN
@@ -19245,7 +19284,7 @@
  xref: RHEA:20752
  xref: RHEA:23908
  is_a: GO:0016723 ! oxidoreductase activity, acting on metal ions, NAD or NADP as acceptor
-@@ -178613,11 +173729,14 @@
+@@ -178613,11 +173734,14 @@
  
  [Term]
  id: GO:0030592
@@ -19263,7 +19302,7 @@
  
  [Term]
  id: GO:0030593
-@@ -179425,12 +174544,6 @@
+@@ -179425,12 +174549,6 @@
  synonym: "protein binding, bridging" EXACT []
  synonym: "protein recruiting activity" RELATED []
  synonym: "protein-protein adaptor" NARROW []
@@ -19276,7 +19315,7 @@
  is_a: GO:0060090 ! molecular adaptor activity
  relationship: has_part GO:0005515 ! protein binding
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18655" xsd:anyURI
-@@ -179639,6 +174752,7 @@
+@@ -179639,6 +174757,7 @@
  namespace: molecular_function
  alt_id: GO:0005083
  def: "Binds to and modulates the activity of a GTPase." [GOC:mah]
@@ -19284,7 +19323,7 @@
  synonym: "small GTPase regulator activity" RELATED []
  synonym: "small GTPase regulatory/interacting protein activity" RELATED []
  is_a: GO:0060589 ! nucleoside-triphosphatase regulator activity
-@@ -179723,21 +174837,20 @@
+@@ -179723,21 +174842,20 @@
  
  [Term]
  id: GO:0030701
@@ -19313,7 +19352,7 @@
  
  [Term]
  id: GO:0030703
-@@ -180003,7 +175116,6 @@
+@@ -180003,7 +175121,6 @@
  xref: EC:6.2.1.16
  xref: KEGG_REACTION:R01357
  xref: MetaCyc:ACETOACETATE--COA-LIGASE-RXN
@@ -19321,7 +19360,7 @@
  xref: RHEA:16117
  is_a: GO:0016405 ! CoA-ligase activity
  property_value: skos:exactMatch EC:6.2.1.16
-@@ -180110,7 +175222,6 @@
+@@ -180110,7 +175227,6 @@
  xref: EC:2.1.1.22
  xref: KEGG_REACTION:R02144
  xref: MetaCyc:CARNOSINE-N-METHYLTRANSFERASE-RXN
@@ -19329,7 +19368,7 @@
  xref: RHEA:14205
  is_a: GO:0008757 ! S-adenosylmethionine-dependent methyltransferase activity
  property_value: skos:exactMatch EC:2.1.1.22
-@@ -180549,7 +175660,6 @@
+@@ -180549,7 +175665,6 @@
  xref: EC:2.1.1.87
  xref: KEGG_REACTION:R02862
  xref: MetaCyc:PYRIDINE-N-METHYLTRANSFERASE-RXN
@@ -19337,7 +19376,7 @@
  xref: RHEA:16893
  is_a: GO:0008757 ! S-adenosylmethionine-dependent methyltransferase activity
  property_value: skos:exactMatch EC:2.1.1.87
-@@ -181031,8 +176141,6 @@
+@@ -181031,8 +176146,6 @@
  xref: MetaCyc:2.1.1.137-RXN
  xref: MetaCyc:RXN-21028
  xref: MetaCyc:RXN-22330
@@ -19346,7 +19385,7 @@
  xref: RHEA:69432
  xref: RHEA:69460
  xref: RHEA:69464
-@@ -181292,8 +176400,10 @@
+@@ -181292,8 +176405,10 @@
  synonym: "regulation of nucleotide biosynthesis" EXACT []
  synonym: "regulation of nucleotide formation" EXACT []
  synonym: "regulation of nucleotide synthesis" EXACT []
@@ -19358,7 +19397,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0009165 ! nucleotide biosynthetic process
  relationship: regulates GO:0009165 ! nucleotide biosynthetic process
-@@ -181312,8 +176422,10 @@
+@@ -181312,8 +176427,10 @@
  synonym: "negative regulation of nucleotide formation" EXACT []
  synonym: "negative regulation of nucleotide synthesis" EXACT []
  is_a: GO:0009890 ! negative regulation of biosynthetic process
@@ -19370,7 +19409,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: negatively_regulates GO:0009165 ! nucleotide biosynthetic process
  relationship: negatively_regulates GO:0009165 ! nucleotide biosynthetic process
-@@ -181333,8 +176445,9 @@
+@@ -181333,8 +176450,9 @@
  synonym: "up-regulation of nucleotide biosynthetic process" EXACT []
  synonym: "upregulation of nucleotide biosynthetic process" EXACT []
  is_a: GO:0009891 ! positive regulation of biosynthetic process
@@ -19381,7 +19420,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: positively_regulates GO:0009165 ! nucleotide biosynthetic process
  relationship: positively_regulates GO:0009165 ! nucleotide biosynthetic process
-@@ -181347,8 +176460,10 @@
+@@ -181347,8 +176465,10 @@
  synonym: "regulation of nucleotide breakdown" EXACT []
  synonym: "regulation of nucleotide catabolism" EXACT []
  synonym: "regulation of nucleotide degradation" EXACT []
@@ -19393,7 +19432,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0009166 ! nucleotide catabolic process
  relationship: regulates GO:0009166 ! nucleotide catabolic process
-@@ -181366,8 +176481,10 @@
+@@ -181366,8 +176486,10 @@
  synonym: "negative regulation of nucleotide catabolism" EXACT []
  synonym: "negative regulation of nucleotide degradation" EXACT []
  is_a: GO:0009895 ! negative regulation of catabolic process
@@ -19405,7 +19444,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: negatively_regulates GO:0009166 ! nucleotide catabolic process
  relationship: negatively_regulates GO:0009166 ! nucleotide catabolic process
-@@ -181386,8 +176503,9 @@
+@@ -181386,8 +176508,9 @@
  synonym: "up-regulation of nucleotide catabolic process" EXACT []
  synonym: "upregulation of nucleotide catabolic process" EXACT []
  is_a: GO:0009896 ! positive regulation of catabolic process
@@ -19416,7 +19455,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: positively_regulates GO:0009166 ! nucleotide catabolic process
  relationship: positively_regulates GO:0009166 ! nucleotide catabolic process
-@@ -183154,6 +178272,8 @@
+@@ -183154,6 +178277,8 @@
  is_a: GO:0034976 ! response to endoplasmic reticulum stress
  is_a: GO:0035556 ! intracellular signal transduction
  relationship: part_of GO:0034620 ! cellular response to unfolded protein
@@ -19425,7 +19464,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28057" xsd:anyURI
  
  [Term]
-@@ -183191,7 +178311,7 @@
+@@ -183191,7 +178316,7 @@
  synonym: "protein retrotranslocation, ER to cytosol" EXACT [GOC:bf]
  synonym: "retrograde protein transport, endoplasmic reticulum to cytosol" EXACT []
  is_a: GO:0015031 ! protein transport
@@ -19434,7 +19473,7 @@
  
  [Term]
  id: GO:0030971
-@@ -183247,7 +178367,6 @@
+@@ -183247,7 +178372,6 @@
  is_a: GO:0043169 ! cation binding
  is_a: GO:0043178 ! alcohol binding
  is_a: GO:1901363 ! heterocyclic compound binding
@@ -19442,7 +19481,7 @@
  
  [Term]
  id: GO:0030976
-@@ -183264,7 +178383,6 @@
+@@ -183264,7 +178388,6 @@
  is_a: GO:0043169 ! cation binding
  is_a: GO:0050997 ! quaternary ammonium group binding
  is_a: GO:1901363 ! heterocyclic compound binding
@@ -19450,7 +19489,7 @@
  
  [Term]
  id: GO:0030977
-@@ -183583,7 +178701,7 @@
+@@ -183583,7 +178706,7 @@
  name: extracellular matrix
  namespace: cellular_component
  alt_id: GO:0005578
@@ -19459,7 +19498,7 @@
  subset: goslim_chembl
  subset: goslim_drosophila
  subset: goslim_euk_cellular_processes_ribbon
-@@ -183595,6 +178713,7 @@
+@@ -183595,6 +178718,7 @@
  xref: NIF_Subcellular:nlx_subcell_20090513
  xref: Wikipedia:Extracellular_matrix
  is_a: GO:0030312 ! external encapsulating structure
@@ -19467,7 +19506,7 @@
  
  [Term]
  id: GO:0031013
-@@ -183956,7 +179075,7 @@
+@@ -183956,7 +179080,7 @@
  namespace: biological_process
  alt_id: GO:0070924
  alt_id: GO:0140458
@@ -19476,7 +19515,7 @@
  synonym: "chromatin silencing by small RNA" RELATED []
  synonym: "heterochromatin assembly by small RNA" NARROW []
  synonym: "heterochromatin assembly involved in chromatin silencing by small RNA" RELATED []
-@@ -184223,8 +179342,6 @@
+@@ -184223,8 +179347,6 @@
  synonym: "NIFS" RELATED [EC:2.8.1.7]
  synonym: "SufS" RELATED [EC:2.8.1.7]
  xref: EC:2.8.1.7
@@ -19485,7 +19524,7 @@
  xref: RHEA:43892
  is_a: GO:0016783 ! sulfurtransferase activity
  property_value: skos:exactMatch EC:2.8.1.7
-@@ -185472,8 +180589,6 @@
+@@ -185472,8 +180594,6 @@
  name: phosphatidylcholine binding
  namespace: molecular_function
  def: "Binding to a phosphatidylcholine, a glycophospholipid in which a phosphatidyl group is esterified to the hydroxyl group of choline." [GOC:mah, ISBN:0198506732]
@@ -19494,7 +19533,7 @@
  is_a: GO:0005543 ! phospholipid binding
  is_a: GO:0043169 ! cation binding
  is_a: GO:0050997 ! quaternary ammonium group binding
-@@ -186742,9 +181857,9 @@
+@@ -186742,9 +181862,9 @@
  synonym: "forespore-specific spindle pole body remodeling" EXACT []
  synonym: "prospore-specific spindle pole body remodeling" EXACT []
  synonym: "sporulation-specific spindle pole body remodeling" EXACT []
@@ -19506,7 +19545,7 @@
  
  [Term]
  id: GO:0031323
-@@ -187558,7 +182673,7 @@
+@@ -187558,7 +182678,7 @@
  synonym: "Elg1-RFC" EXACT []
  synonym: "Elg1-RLC" EXACT []
  synonym: "RFC (Elg1)" EXACT []
@@ -19515,7 +19554,7 @@
  relationship: part_of GO:0005694 ! chromosome
  
  [Term]
-@@ -188711,7 +183826,7 @@
+@@ -188711,7 +183831,7 @@
  id: GO:0031500
  name: Tea1 cell-end complex
  namespace: cellular_component
@@ -19524,7 +19563,7 @@
  is_a: GO:0005875 ! microtubule associated complex
  relationship: part_of GO:0000133 ! polarisome
  
-@@ -188777,15 +183892,17 @@
+@@ -188777,15 +183897,17 @@
  
  [Term]
  id: GO:0031506
@@ -19546,7 +19585,7 @@
  
  [Term]
  id: GO:0031507
-@@ -188877,12 +183994,12 @@
+@@ -188877,12 +183999,12 @@
  synonym: "telomeric heterochromatin formation" RELATED []
  synonym: "telomeric silencing" EXACT [GOC:bf]
  is_a: GO:0140719 ! constitutive heterochromatin formation
@@ -19560,7 +19599,7 @@
  
  [Term]
  id: GO:0031510
-@@ -189247,7 +184364,6 @@
+@@ -189247,7 +184369,6 @@
  name: peptidyl-proline 3-dioxygenase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: peptidyl L-proline + 2-oxoglutarate + O2 = peptidyl trans-3-hydroxy-L-proline + succinate + CO2." [GOC:mah]
@@ -19568,7 +19607,7 @@
  is_a: GO:0031543 ! peptidyl-proline dioxygenase activity
  
  [Term]
-@@ -189257,13 +184373,6 @@
+@@ -189257,13 +184378,6 @@
  def: "Catalysis of the reaction: peptidyl L-proline + 2-oxoglutarate + O2 = peptidyl trans-4-hydroxy-L-proline + succinate + CO2." [GOC:mah]
  synonym: "HIF-type prolyl 4-hydroxylase" NARROW []
  synonym: "prolyl 4-hydroxylase" BROAD []
@@ -19582,7 +19621,7 @@
  xref: RHEA:48936
  xref: RHEA:63484
  is_a: GO:0031543 ! peptidyl-proline dioxygenase activity
-@@ -190693,7 +185802,7 @@
+@@ -190693,7 +185807,7 @@
  id: GO:0031680
  name: G-protein beta/gamma-subunit complex
  namespace: cellular_component
@@ -19591,7 +19630,7 @@
  comment: See also the cellular component term 'heterotrimeric G-protein complex ; GO:0005834'.
  synonym: "G-beta/G-gamma complex" EXACT []
  synonym: "heterotrimeric G-protein GTPase, beta-subunit" NARROW []
-@@ -193128,7 +188237,6 @@
+@@ -193128,7 +188242,6 @@
  synonym: "medium-chain fatty-acid-CoA ligase activity" EXACT [GOC:bf]
  synonym: "medium-chain-fatty-acid-CoA ligase activity" EXACT []
  xref: EC:6.2.1.2
@@ -19599,7 +19638,7 @@
  xref: RHEA:33623
  xref: RHEA:33631
  xref: RHEA:43740
-@@ -193162,32 +188270,29 @@
+@@ -193162,32 +188275,29 @@
  synonym: "very-long-chain fatty acid activation" RELATED []
  synonym: "very-long-chain fatty acid-CoA ligase activity" EXACT []
  synonym: "very-long-chain-fatty-acid-CoA ligase activity" EXACT []
@@ -19637,7 +19676,7 @@
  
  [Term]
  id: GO:0031958
-@@ -193218,21 +188323,27 @@
+@@ -193218,21 +188328,27 @@
  
  [Term]
  id: GO:0031961
@@ -19671,7 +19710,7 @@
  
  [Term]
  id: GO:0031963
-@@ -193398,13 +188509,14 @@
+@@ -193398,13 +188514,14 @@
  name: vesicle
  namespace: cellular_component
  alt_id: GO:0031988
@@ -19687,7 +19726,7 @@
  
  [Term]
  id: GO:0031983
-@@ -193468,7 +188580,7 @@
+@@ -193468,7 +188585,7 @@
  id: GO:0031990
  name: mRNA export from nucleus in response to heat stress
  namespace: biological_process
@@ -19696,7 +19735,7 @@
  synonym: "mRNA export from cell nucleus during heat stress" EXACT []
  synonym: "mRNA export from nucleus during heat stress" RELATED [GOC:dph, GOC:tb]
  is_a: GO:0006406 ! mRNA export from nucleus
-@@ -194117,7 +189229,6 @@
+@@ -194117,7 +189234,6 @@
  name: bile acid binding
  namespace: molecular_function
  def: "Binding to a bile acid, a steroid carboxylic acids occurring in bile." [GOC:rph]
@@ -19704,7 +19743,7 @@
  is_a: GO:0033293 ! monocarboxylic acid binding
  
  [Term]
-@@ -195656,7 +190767,7 @@
+@@ -195656,7 +190772,7 @@
  alt_id: GO:0006320
  alt_id: GO:0006321
  alt_id: GO:0006322
@@ -19713,7 +19752,7 @@
  synonym: "Class I transposition" EXACT []
  synonym: "retrotransposon transposition" EXACT []
  synonym: "RNA-mediated transposition" EXACT [GOC:dph, GOC:tb]
-@@ -195936,7 +191047,6 @@
+@@ -195936,7 +191052,6 @@
  namespace: molecular_function
  def: "Enables the transfer of riboflavin from one side of a membrane to the other. Riboflavin (vitamin B2) is a water-soluble B-complex vitamin, converted in the cell to FMN and FAD, cofactors required for the function of flavoproteins." [GOC:rn, PMID:16204239]
  synonym: "riboflavin transporter activity" RELATED []
@@ -19721,7 +19760,7 @@
  is_a: GO:0090482 ! vitamin transmembrane transporter activity
  relationship: part_of GO:0032218 ! riboflavin transport
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
-@@ -196487,9 +191597,10 @@
+@@ -196487,9 +191602,10 @@
  name: purine nucleotide salvage
  namespace: biological_process
  def: "Any process which produces a purine nucleotide from derivatives of it, without de novo synthesis." [GOC:jp]
@@ -19733,7 +19772,7 @@
  
  [Term]
  id: GO:0032262
-@@ -196505,24 +191616,40 @@
+@@ -196505,24 +191621,40 @@
  name: GMP salvage
  namespace: biological_process
  def: "Any process which produces guanosine monophosphate from derivatives of it, without de novo synthesis." [GOC:mah]
@@ -19774,7 +19813,7 @@
  
  [Term]
  id: GO:0032266
-@@ -196531,7 +191658,6 @@
+@@ -196531,7 +191663,6 @@
  def: "Binding to phosphatidylinositol-3-phosphate, a derivative of phosphatidylinositol in which the inositol ring is phosphorylated at the 3' position." [GOC:bf, PMID:10209156, PMID:11395417, PMID:11557775]
  synonym: "phosphatidylinositol 3-phosphate binding" EXACT []
  synonym: "PtdIns-3-P binding" EXACT []
@@ -19782,7 +19821,7 @@
  is_a: GO:1901981 ! phosphatidylinositol phosphate binding
  
  [Term]
-@@ -196670,7 +191796,7 @@
+@@ -196670,7 +191801,7 @@
  id: GO:0032280
  name: symmetric synapse
  namespace: cellular_component
@@ -19791,7 +19830,7 @@
  comment: The term 'symmetric' in this name refers only to gross morphology. There is no implication of functional symmetry.
  synonym: "Gray's type II synapse" EXACT []
  is_a: GO:0098984 ! neuron to neuron synapse
-@@ -197922,7 +193048,7 @@
+@@ -197922,7 +193053,7 @@
  id: GO:0032393
  name: MHC class I receptor activity
  namespace: molecular_function
@@ -19800,7 +19839,7 @@
  comment: Note that this term is intended for annotation of gene products that act as receptors for MHC class I protein complexes, not for components of the MHC class I protein complexes themselves.
  synonym: "alpha-beta T cell receptor activity" RELATED []
  synonym: "gamma-delta T cell receptor activity" RELATED []
-@@ -197930,6 +193056,7 @@
+@@ -197930,6 +193061,7 @@
  is_a: GO:0004888 ! transmembrane signaling receptor activity
  is_a: GO:0140375 ! immune receptor activity
  relationship: has_part GO:0042288 ! MHC class I protein binding
@@ -19808,7 +19847,7 @@
  
  [Term]
  id: GO:0032394
-@@ -198523,26 +193650,6 @@
+@@ -198523,26 +193655,6 @@
  name: histone demethylase activity
  namespace: molecular_function
  def: "Catalysis of the removal of a methyl group from a histone." [GOC:mah]
@@ -19835,7 +19874,7 @@
  is_a: GO:0140457 ! protein demethylase activity
  is_a: GO:0140993 ! histone modifying activity
  
-@@ -198556,8 +193663,6 @@
+@@ -198556,8 +193668,6 @@
  synonym: "histone demethylase activity (H3K4-specific)" EXACT []
  synonym: "histone H3-K4 demethylase activity" EXACT []
  synonym: "histone H3-methyl-lysine-4 demethylase activity" EXACT []
@@ -19844,7 +19883,7 @@
  is_a: GO:0141052 ! histone H3 demethylase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21089" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30578" xsd:anyURI
-@@ -198571,9 +193676,6 @@
+@@ -198571,9 +193681,6 @@
  synonym: "histone demethylase activity (H3-K9 specific)" EXACT []
  synonym: "histone H3-K49 demethylase activity" EXACT []
  synonym: "histone H3-methyl-lysine-9 demethylase activity" EXACT []
@@ -19854,7 +19893,7 @@
  is_a: GO:0141052 ! histone H3 demethylase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21089" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30578" xsd:anyURI
-@@ -198590,15 +193692,18 @@
+@@ -198590,15 +193697,18 @@
  
  [Term]
  id: GO:0032456
@@ -19875,7 +19914,7 @@
  created_by: sp
  creation_date: 2013-06-18T10:52:50Z
  
-@@ -198608,14 +193713,14 @@
+@@ -198608,14 +193718,14 @@
  namespace: biological_process
  def: "The directed movement of membrane-bounded vesicles from peripheral endocytic compartments back to the plasma membrane where they are recycled for further rounds of transport." [GOC:ecd, PMID:16473635]
  synonym: "direct endocytic recycling" EXACT []
@@ -19892,7 +19931,7 @@
  
  [Term]
  id: GO:0032459
-@@ -199182,28 +194287,31 @@
+@@ -199182,28 +194292,31 @@
  id: GO:0032509
  name: endosome transport via multivesicular body sorting pathway
  namespace: biological_process
@@ -19928,7 +19967,7 @@
  
  [Term]
  id: GO:0032515
-@@ -199504,7 +194612,6 @@
+@@ -199504,7 +194617,6 @@
  synonym: "sulphiredoxin activity" EXACT []
  xref: EC:1.8.98.2
  xref: MetaCyc:1.8.98.2-RXN
@@ -19936,7 +19975,7 @@
  xref: RHEA:17545
  is_a: GO:0016209 ! antioxidant activity
  is_a: GO:0016667 ! oxidoreductase activity, acting on a sulfur group of donors
-@@ -199518,10 +194625,10 @@
+@@ -199518,10 +194630,10 @@
  namespace: biological_process
  def: "The chemical reactions and pathways resulting in the formation of a protein in a mitochondrion. This is a ribosome-mediated process in which the information in messenger RNA (mRNA) is used to specify the sequence of amino acids in the protein; the mitochondrion has its own ribosomes and transfer RNAs, and uses a genetic code that differs from the nuclear code." [GOC:curators]
  subset: goslim_yeast
@@ -19951,7 +19990,7 @@
  synonym: "mitochondrial protein translation" EXACT []
  xref: Reactome:R-HSA-5368287 "Mitochondrial translation"
  is_a: GO:0006412 ! translation
-@@ -199529,7 +194636,8 @@
+@@ -199529,7 +194641,8 @@
  intersection_of: occurs_in GO:0005739 ! mitochondrion
  intersection_of: part_of GO:0140053 ! mitochondrial gene expression
  relationship: occurs_in GO:0005739 ! mitochondrion
@@ -19961,7 +20000,7 @@
  
  [Term]
  id: GO:0032544
-@@ -199770,8 +194878,6 @@
+@@ -199770,8 +194883,6 @@
  synonym: "ATP-dependent 5' to 3' RNA helicase activity" EXACT []
  synonym: "ATP-dependent 5'-3' RNA helicase activity" EXACT []
  xref: EC:5.6.2.5
@@ -19970,7 +20009,7 @@
  is_a: GO:0003724 ! RNA helicase activity
  property_value: skos:exactMatch EC:5.6.2.5
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21612" xsd:anyURI
-@@ -203177,7 +198283,6 @@
+@@ -203177,7 +198288,6 @@
  name: lead ion binding
  namespace: molecular_function
  def: "Binding to lead (Pb) ions." [GOC:mah]
@@ -19978,7 +20017,7 @@
  is_a: GO:0046872 ! metal ion binding
  
  [Term]
-@@ -203927,11 +199032,13 @@
+@@ -203927,11 +199037,13 @@
  xref: EC:1.1.1.431
  xref: MetaCyc:RXN-8773
  xref: RHEA:27445
@@ -19993,7 +20032,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30910" xsd:anyURI
  
  [Term]
-@@ -203946,9 +199053,11 @@
+@@ -203946,9 +199058,11 @@
  xref: MetaCyc:RXN-8772
  xref: RHEA:25229
  xref: SABIO-RK:1858
@@ -20006,7 +20045,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -204155,14 +199264,14 @@
+@@ -204155,14 +199269,14 @@
  
  [Term]
  id: GO:0032882
@@ -20027,7 +20066,7 @@
  
  [Term]
  id: GO:0032883
-@@ -204173,7 +199282,6 @@
+@@ -204173,7 +199287,6 @@
  synonym: "regulation of chitin biosynthesis" RELATED []
  synonym: "regulation of chitin formation" EXACT []
  synonym: "regulation of chitin synthesis" EXACT []
@@ -20035,7 +20074,7 @@
  is_a: GO:0032885 ! regulation of polysaccharide biosynthetic process
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0006031 ! chitin biosynthetic process
-@@ -205347,16 +200455,10 @@
+@@ -205347,16 +200460,10 @@
  name: membrane insertase activity
  namespace: molecular_function
  def: "Binds transmembrane domain-containing proteins and mediates their integration into a membrane." [PMID:14739936, PMID:29809151, PMID:30415835, PMID:32459176]
@@ -20053,7 +20092,7 @@
  
  [Term]
  id: GO:0032978
-@@ -205376,10 +200478,11 @@
+@@ -205376,10 +200483,11 @@
  synonym: "insertion of proteins into the mitochondrial membrane from the inner side" EXACT []
  synonym: "protein insertion into mitochondrial inner membrane from matrix side" EXACT []
  synonym: "protein insertion into mitochondrial membrane from inner side" EXACT []
@@ -20067,7 +20106,7 @@
  
  [Term]
  id: GO:0032980
-@@ -206844,7 +201947,6 @@
+@@ -206844,7 +201952,6 @@
  synonym: "regulation of purine nucleotide catabolism" EXACT []
  synonym: "regulation of purine nucleotide degradation" EXACT []
  is_a: GO:0030811 ! regulation of nucleotide catabolic process
@@ -20075,7 +20114,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0006195 ! purine nucleotide catabolic process
  relationship: regulates GO:0006195 ! purine nucleotide catabolic process
-@@ -206859,7 +201961,6 @@
+@@ -206859,7 +201966,6 @@
  synonym: "negative regulation of purine nucleotide degradation" EXACT []
  is_a: GO:0030812 ! negative regulation of nucleotide catabolic process
  is_a: GO:0033121 ! regulation of purine nucleotide catabolic process
@@ -20083,7 +20122,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: negatively_regulates GO:0006195 ! purine nucleotide catabolic process
  relationship: negatively_regulates GO:0006195 ! purine nucleotide catabolic process
-@@ -206874,7 +201975,6 @@
+@@ -206874,7 +201980,6 @@
  synonym: "positive regulation of purine nucleotide degradation" EXACT []
  is_a: GO:0030813 ! positive regulation of nucleotide catabolic process
  is_a: GO:0033121 ! regulation of purine nucleotide catabolic process
@@ -20091,7 +20130,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: positively_regulates GO:0006195 ! purine nucleotide catabolic process
  relationship: positively_regulates GO:0006195 ! purine nucleotide catabolic process
-@@ -207092,12 +202192,15 @@
+@@ -207092,12 +202197,15 @@
  
  [Term]
  id: GO:0033142
@@ -20110,7 +20149,7 @@
  
  [Term]
  id: GO:0033143
-@@ -207338,7 +202441,7 @@
+@@ -207338,7 +202446,7 @@
  id: GO:0033165
  name: interphotoreceptor matrix
  namespace: cellular_component
@@ -20119,7 +20158,7 @@
  is_a: GO:0140047 ! specialized extracellular matrix
  
  [Term]
-@@ -207552,8 +202655,6 @@
+@@ -207552,8 +202660,6 @@
  xref: EC:2.7.8.27
  xref: KEGG_REACTION:R08969
  xref: MetaCyc:2.7.8.27-RXN
@@ -20128,7 +20167,7 @@
  xref: RHEA:18765
  xref: RHEA:43320
  is_a: GO:0016780 ! phosphotransferase activity, for other substituted phosphate groups
-@@ -207594,8 +202695,6 @@
+@@ -207594,8 +202700,6 @@
  synonym: "calcineurin activity" NARROW []
  synonym: "calcium- and calmodulin-dependent protein phosphatase activity" EXACT []
  synonym: "calcium/calmodulin-dependent protein phosphatase activity" EXACT []
@@ -20137,7 +20176,7 @@
  is_a: GO:0004723 ! calcium-dependent protein serine/threonine phosphatase activity
  property_value: skos:broadMatch EC:3.1.3.16
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28520" xsd:anyURI
-@@ -207666,8 +202765,6 @@
+@@ -207666,8 +202770,6 @@
  comment: This term was made obsolete because it represents two reactions, and should be two separate terms.
  synonym: "inositol heptakisphosphate 4-kinase or 6-kinase activity" EXACT []
  is_obsolete: true
@@ -20146,7 +20185,7 @@
  
  [Term]
  id: GO:0033200
-@@ -208735,7 +203832,6 @@
+@@ -208735,7 +203837,6 @@
  def: "Enables the transfer of dehydroascorbate, 5-(1,2-dihydroxyethyl)furan-2,3,4(5H)-trione, from one side of a membrane to the other." [GOC:curators]
  synonym: "dehydroascorbate transporter activity" EXACT []
  synonym: "dehydroascorbic acid transporter activity" RELATED []
@@ -20154,7 +20193,7 @@
  is_a: GO:0090482 ! vitamin transmembrane transporter activity
  relationship: part_of GO:0070837 ! dehydroascorbic acid transport
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
-@@ -209095,11 +204191,14 @@
+@@ -209095,11 +204196,14 @@
  
  [Term]
  id: GO:0033331
@@ -20172,7 +20211,7 @@
  
  [Term]
  id: GO:0033332
-@@ -209112,7 +204211,6 @@
+@@ -209112,7 +204216,6 @@
  synonym: "ent-kaurene synthesis" EXACT []
  xref: MetaCyc:PWY-5032
  xref: MetaCyc:PWY-6653
@@ -20180,7 +20219,7 @@
  is_a: GO:0046246 ! terpene biosynthetic process
  property_value: skos:narrowMatch MetaCyc:PWY-5032
  property_value: skos:narrowMatch MetaCyc:PWY-6653
-@@ -209311,21 +204409,25 @@
+@@ -209311,21 +204414,25 @@
  id: GO:0033353
  name: L-methionine cycle
  namespace: biological_process
@@ -20210,7 +20249,7 @@
  
  [Term]
  id: GO:0033354
-@@ -209879,7 +204981,6 @@
+@@ -209879,7 +204986,6 @@
  synonym: "zeatin formation" EXACT []
  synonym: "zeatin synthesis" EXACT []
  is_a: GO:0009691 ! cytokinin biosynthetic process
@@ -20218,7 +20257,7 @@
  
  [Term]
  id: GO:0033399
-@@ -210934,20 +206035,24 @@
+@@ -210934,20 +206040,24 @@
  
  [Term]
  id: GO:0033498
@@ -20247,7 +20286,7 @@
  synonym: "galactose breakdown via UDP-galactose" EXACT []
  synonym: "galactose catabolic process via UDP-galactose, Leloir pathway" NARROW []
  synonym: "galactose catabolism via UDP-galactose" EXACT []
-@@ -210958,8 +206063,10 @@
+@@ -210958,8 +206068,10 @@
  is_a: GO:0019388 ! galactose catabolic process
  is_a: GO:0019637 ! organophosphate metabolic process
  is_a: GO:1901135 ! carbohydrate derivative metabolic process
@@ -20258,7 +20297,7 @@
  
  [Term]
  id: GO:0033500
-@@ -211302,9 +206409,11 @@
+@@ -211302,9 +206414,11 @@
  id: GO:0033528
  name: S-methylmethionine cycle
  namespace: biological_process
@@ -20271,7 +20310,7 @@
  
  [Term]
  id: GO:0033529
-@@ -211650,20 +206759,13 @@
+@@ -211650,20 +206764,13 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: Removal of an acetyl group from a lysine residue in a protein." [PMID:27296530, RHEA:58108]
  synonym: "protein deacetylase activity" EXACT []
@@ -20293,7 +20332,7 @@
  
  [Term]
  id: GO:0033559
-@@ -211680,9 +206782,6 @@
+@@ -211680,9 +206787,6 @@
  name: folate reductase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: 7,8-dihydrofolate + NADP+ = folate + NADPH + H+." [GOC:pde]
@@ -20303,7 +20342,7 @@
  xref: RHEA:31103
  is_a: GO:0016646 ! oxidoreductase activity, acting on the CH-NH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch RHEA:31103
-@@ -212300,6 +207399,7 @@
+@@ -212300,6 +207404,7 @@
  name: membrane protein proteolysis
  namespace: biological_process
  def: "The proteolytic cleavage of a transmembrane protein leading to the release of its intracellular or ecto-domains." [GOC:pde]
@@ -20311,7 +20350,7 @@
  is_a: GO:0006508 ! proteolysis
  
  [Term]
-@@ -212387,93 +207487,91 @@
+@@ -212387,93 +207492,91 @@
  
  [Term]
  id: GO:0033627
@@ -20453,7 +20492,7 @@
  
  [Term]
  id: GO:0033635
-@@ -212909,6 +208007,7 @@
+@@ -212909,6 +208012,7 @@
  is_a: GO:0004386 ! helicase activity
  is_a: GO:0008094 ! ATP-dependent activity, acting on DNA
  is_a: GO:0008186 ! ATP-dependent activity, acting on RNA
@@ -20461,7 +20500,7 @@
  is_a: GO:0140098 ! catalytic activity, acting on RNA
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21612" xsd:anyURI
  
-@@ -212921,7 +208020,6 @@
+@@ -212921,7 +208025,6 @@
  synonym: "5' to 3' DNA/RNA helicase activity" EXACT []
  synonym: "ATP-dependent 5' to 3' DNA/RNA helicase activity" EXACT []
  synonym: "ATP-dependent 5'-3' DNA/RNA helicase activity" EXACT []
@@ -20469,7 +20508,7 @@
  is_a: GO:0033677 ! DNA/RNA helicase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21612" xsd:anyURI
  
-@@ -213546,6 +208644,8 @@
+@@ -213546,6 +208649,8 @@
  xref: RHEA:80819
  xref: RHEA:80823
  xref: RHEA:81423
@@ -20478,7 +20517,7 @@
  is_a: GO:0004030 ! aldehyde dehydrogenase [NAD(P)+] activity
  property_value: skos:exactMatch EC:1.2.1.4
  property_value: skos:exactMatch RHEA:11888
-@@ -213582,6 +208682,8 @@
+@@ -213582,6 +208687,8 @@
  property_value: skos:narrowMatch RHEA:80819
  property_value: skos:narrowMatch RHEA:80823
  property_value: skos:narrowMatch RHEA:81423
@@ -20487,7 +20526,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29544" xsd:anyURI
  
  [Term]
-@@ -213626,25 +208728,26 @@
+@@ -213626,25 +208733,26 @@
  xref: MetaCyc:1.2.7.5-RXN
  xref: RHEA:16421
  is_a: GO:0016625 ! oxidoreductase activity, acting on the aldehyde or oxo group of donors, iron-sulfur protein as acceptor
@@ -20520,7 +20559,7 @@
  
  [Term]
  id: GO:0033728
-@@ -213903,7 +209006,6 @@
+@@ -213903,7 +209011,6 @@
  xref: EC:1.8.4.12
  xref: KEGG_REACTION:R07607
  xref: MetaCyc:1.8.4.12-RXN
@@ -20528,7 +20567,7 @@
  xref: RHEA:24164
  is_a: GO:0016671 ! oxidoreductase activity, acting on a sulfur group of donors, disulfide as acceptor
  is_a: GO:0140096 ! catalytic activity, acting on a protein
-@@ -214241,7 +209343,6 @@
+@@ -214241,7 +209348,6 @@
  name: steroid dehydrogenase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  namespace: molecular_function
  def: "Catalysis of an oxidation-reduction (redox) reaction in which a CH-OH group acts as a hydrogen or electron donor and reduces NAD+ or NADP, and in which one substrate is a sterol derivative." [GOC:mah]
@@ -20536,7 +20575,7 @@
  is_a: GO:0016229 ! steroid dehydrogenase activity
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:broadMatch EC:1.1.1.-
-@@ -214526,7 +209627,6 @@
+@@ -214526,7 +209632,6 @@
  xref: EC:1.14.14.25
  xref: KEGG_REACTION:R07207
  xref: MetaCyc:1.14.13.98-RXN
@@ -20544,7 +20583,7 @@
  xref: RHEA:22716
  is_a: GO:0016712 ! oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen
  property_value: skos:exactMatch EC:1.14.14.25
-@@ -214636,7 +209736,6 @@
+@@ -214636,7 +209741,6 @@
  xref: EC:1.16.1.6
  xref: KEGG_REACTION:R02999
  xref: MetaCyc:1.6.99.12-RXN
@@ -20552,7 +20591,7 @@
  xref: RHEA:16113
  is_a: GO:0016723 ! oxidoreductase activity, acting on metal ions, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.16.1.6
-@@ -214830,7 +209929,6 @@
+@@ -214830,7 +209934,6 @@
  synonym: "type III iodothyronine deiodinase activity" NARROW [EC:1.21.99.3]
  xref: EC:1.21.99.3
  xref: MetaCyc:1.97.1.11-RXN
@@ -20560,7 +20599,7 @@
  xref: RHEA:18897
  is_a: GO:0046992 ! oxidoreductase activity, acting on X-H and Y-H to form an X-Y bond
  property_value: skos:exactMatch EC:1.21.99.3
-@@ -215181,7 +210279,6 @@
+@@ -215181,7 +210284,6 @@
  synonym: "octanoyl-acyl-carrier-protein:protein N-octanoyltransferase activity" EXACT [EC:2.3.1.181]
  xref: EC:2.3.1.181
  xref: MetaCyc:RXN0-947
@@ -20568,7 +20607,7 @@
  xref: RHEA:17665
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  is_a: GO:0140096 ! catalytic activity, acting on a protein
-@@ -215258,7 +210355,6 @@
+@@ -215258,7 +210360,6 @@
  synonym: "uridine diphosphoglucose-collagen glucosyltransferase activity" RELATED [EC:2.4.1.66]
  xref: EC:2.4.1.66
  xref: MetaCyc:PROCOLLAGEN-GLUCOSYLTRANSFERASE-RXN
@@ -20576,7 +20615,7 @@
  xref: RHEA:12576
  is_a: GO:0046527 ! glucosyltransferase activity
  is_a: GO:0140096 ! catalytic activity, acting on a protein
-@@ -215349,8 +210445,6 @@
+@@ -215349,8 +210450,6 @@
  synonym: "UDP-D-GlcNAc:O-L-fucosylpeptide 3-beta-N-acetyl-D-glucosaminyltransferase activity" RELATED [EC:2.4.1.222]
  xref: EC:2.4.1.222
  xref: MetaCyc:2.4.1.222-RXN
@@ -20585,7 +20624,7 @@
  xref: RHEA:70511
  xref: RHEA:70531
  is_a: GO:0008375 ! acetylglucosaminyltransferase activity
-@@ -216746,12 +211840,6 @@
+@@ -216746,12 +211845,6 @@
  synonym: "exo-1,3-alpha-glucanase activity" RELATED [EC:3.2.1.84]
  xref: EC:3.2.1.84
  xref: MetaCyc:3.2.1.84-RXN
@@ -20598,7 +20637,7 @@
  is_a: GO:0090599 ! alpha-glucosidase activity
  property_value: skos:exactMatch EC:3.2.1.84
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -216858,7 +211946,6 @@
+@@ -216858,7 +211951,6 @@
  synonym: "N,N'-diacetylchitobiosyl beta-N-acetylglucosaminidase activity" RELATED [EC:3.2.1.96]
  xref: EC:3.2.1.96
  xref: MetaCyc:3.2.1.96-RXN
@@ -20606,7 +20645,7 @@
  is_a: GO:0004553 ! hydrolase activity, hydrolyzing O-glycosyl compounds
  property_value: skos:exactMatch EC:3.2.1.96
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -217402,7 +212489,6 @@
+@@ -217402,7 +212494,6 @@
  synonym: "microsomal epoxide hydrolase activity" NARROW [EC:3.3.2.9]
  xref: EC:3.3.2.9
  xref: MetaCyc:3.3.2.9-RXN
@@ -20614,7 +20653,7 @@
  xref: RHEA:23900
  is_a: GO:0004301 ! epoxide hydrolase activity
  property_value: skos:exactMatch EC:3.3.2.9
-@@ -217857,8 +212943,6 @@
+@@ -217857,8 +212948,6 @@
  synonym: "D-3-hydroxyacyl-CoA dehydratase activity" BROAD [EC:4.2.1.107]
  xref: EC:4.2.1.107
  xref: MetaCyc:4.2.1.107-RXN
@@ -20623,7 +20662,7 @@
  xref: RHEA:18933
  is_a: GO:0016836 ! hydro-lyase activity
  property_value: skos:exactMatch EC:4.2.1.107
-@@ -218264,9 +213348,13 @@
+@@ -218264,9 +213353,13 @@
  xref: EC:4.8.1.2
  xref: MetaCyc:4.99.1.5-RXN
  xref: RHEA:11316
@@ -20637,7 +20676,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24927" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
-@@ -218562,7 +213650,6 @@
+@@ -218562,7 +213655,6 @@
  def: "The chemical reactions and pathways involving a purine nucleoside bisphosphate, a compound consisting of a purine base linked to a deoxyribose or ribose sugar esterified with one phosphate group attached to each of two different hydroxyl groups on the sugar." [GOC:mah, GOC:pde]
  synonym: "purine nucleoside bisphosphate metabolism" EXACT []
  is_a: GO:0033865 ! nucleoside bisphosphate metabolic process
@@ -20645,7 +20684,7 @@
  
  [Term]
  id: GO:0034033
-@@ -218575,7 +213662,6 @@
+@@ -218575,7 +213667,6 @@
  synonym: "purine nucleoside bisphosphate synthesis" EXACT []
  is_a: GO:0033866 ! nucleoside bisphosphate biosynthetic process
  is_a: GO:0034032 ! purine nucleoside bisphosphate metabolic process
@@ -20653,7 +20692,7 @@
  
  [Term]
  id: GO:0034034
-@@ -218587,7 +213673,6 @@
+@@ -218587,7 +213678,6 @@
  synonym: "purine nucleoside bisphosphate degradation" EXACT []
  is_a: GO:0033869 ! nucleoside bisphosphate catabolic process
  is_a: GO:0034032 ! purine nucleoside bisphosphate metabolic process
@@ -20661,7 +20700,7 @@
  
  [Term]
  id: GO:0034035
-@@ -218634,8 +213719,6 @@
+@@ -218634,8 +213724,6 @@
  synonym: "spermidine dehydrogenase" BROAD [EC:2.5.1.46]
  xref: EC:2.5.1.46
  xref: MetaCyc:2.5.1.46-RXN
@@ -20670,7 +20709,7 @@
  xref: RHEA:33299
  is_a: GO:0016765 ! transferase activity, transferring alkyl or aryl (other than methyl) groups
  property_value: skos:exactMatch EC:2.5.1.46
-@@ -218669,9 +213752,6 @@
+@@ -218669,9 +213757,6 @@
  synonym: "ATP-dependent sterol transmembrane transporter activity" RELATED []
  synonym: "ATPase-coupled sterol transmembrane transporter activity" RELATED []
  synonym: "sterol-transporting ATPase activity" RELATED []
@@ -20680,7 +20719,7 @@
  is_a: GO:0034040 ! ATPase-coupled lipid transmembrane transporter activity
  is_a: GO:0140359 ! ABC-type transporter activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14793" xsd:anyURI
-@@ -218705,15 +213785,17 @@
+@@ -218705,15 +213790,17 @@
  
  [Term]
  id: GO:0034045
@@ -20702,7 +20741,7 @@
  
  [Term]
  id: GO:0034046
-@@ -218902,8 +213984,6 @@
+@@ -218902,8 +213989,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: nucleoside triphosphate + RNA(n) = diphosphate + RNA(n+1); the synthesis of RNA from ribonucleotide triphosphates in the presence of a nucleic acid template, via extension of the 3'-end." [GOC:mah, GOC:pf, RHEA:21248]
  synonym: "RNA polymerase activity" BROAD []
@@ -20711,7 +20750,7 @@
  xref: RHEA:21248
  is_a: GO:0097747 ! RNA polymerase activity
  property_value: skos:exactMatch RHEA:21248
-@@ -219107,7 +214187,6 @@
+@@ -219107,7 +214192,6 @@
  is_a: GO:0034077 ! butanediol metabolic process
  is_a: GO:0042845 ! glycol biosynthetic process
  is_a: GO:1902653 ! secondary alcohol biosynthetic process
@@ -20719,7 +20758,7 @@
  relationship: has_part GO:0003984 ! acetolactate synthase activity
  relationship: has_part GO:0047605 ! acetolactate decarboxylase activity
  relationship: has_part GO:0052587 ! diacetyl reductase ((R)-acetoin forming) (NAD+) activity
-@@ -220507,8 +215586,6 @@
+@@ -220507,8 +215591,6 @@
  synonym: "M5GN2-PP-Dol flippase activity" NARROW []
  synonym: "Man(5)GlcNAc(2)-PP-dolichol translocator" NARROW []
  synonym: "Man5GlcNac2-PP-Dol ER flippase activity" NARROW []
@@ -20728,7 +20767,7 @@
  is_a: GO:0140328 ! floppase activity
  relationship: part_of GO:0034203 ! glycolipid translocation
  property_value: skos:broadMatch RHEA:66132
-@@ -220606,8 +215683,6 @@
+@@ -220606,8 +215688,6 @@
  def: "Catalysis of the acetylation of an amino acid residue of a peptide or protein, according to the reaction: acetyl-CoA + peptide = CoA + N-acetylpeptide." [GOC:mah]
  subset: gocheck_do_not_annotate
  synonym: "peptide N-acetyltransferase activity" EXACT []
@@ -20737,7 +20776,7 @@
  is_a: GO:0008080 ! N-acetyltransferase activity
  is_a: GO:0140186 ! protein N-acyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29507" xsd:anyURI
-@@ -220727,11 +215802,12 @@
+@@ -220727,11 +215807,12 @@
  name: obsolete regulation of cell wall chitin metabolic process
  namespace: biological_process
  def: "OBSOLETE. Any process that modulates the frequency, rate or extent of the chemical reactions and pathways involving chitin in a cell wall." [GOC:mah]
@@ -20752,7 +20791,7 @@
  
  [Term]
  id: GO:0034223
-@@ -221216,7 +216292,6 @@
+@@ -221216,7 +216297,6 @@
  synonym: "isopentenyl adenine synthesis" EXACT []
  synonym: "isopentenyladenine biosynthetic process" EXACT []
  is_a: GO:0009691 ! cytokinin biosynthetic process
@@ -20760,7 +20799,7 @@
  
  [Term]
  id: GO:0034266
-@@ -221228,7 +216303,6 @@
+@@ -221228,7 +216308,6 @@
  synonym: "isopentenyl adenine degradation" EXACT []
  synonym: "isopentenyladenine catabolic process" EXACT []
  is_a: GO:0009823 ! cytokinin catabolic process
@@ -20768,7 +20807,7 @@
  
  [Term]
  id: GO:0034267
-@@ -222133,36 +217207,35 @@
+@@ -222133,36 +217212,35 @@
  
  [Term]
  id: GO:0034353
@@ -20817,7 +20856,7 @@
  
  [Term]
  id: GO:0034355
-@@ -222516,7 +217589,6 @@
+@@ -222516,7 +217594,6 @@
  synonym: "gamma-aminobutyric acid-alpha-ketoglutaric acid aminotransferase activity" RELATED [EC:2.6.1.19]
  xref: EC:2.6.1.19
  xref: MetaCyc:GABATRANSAM-RXN
@@ -20825,7 +20864,7 @@
  xref: RHEA:23352
  is_a: GO:0008483 ! transaminase activity
  property_value: skos:exactMatch EC:2.6.1.19
-@@ -222946,7 +218018,6 @@
+@@ -222946,7 +218023,6 @@
  synonym: "uric acid biosynthetic process" EXACT []
  is_a: GO:0044283 ! small molecule biosynthetic process
  is_a: GO:0046415 ! urate metabolic process
@@ -20833,7 +20872,7 @@
  
  [Term]
  id: GO:0034419
-@@ -223227,6 +218298,7 @@
+@@ -223227,6 +218303,7 @@
  synonym: "substrate adhesion dependent cell spreading" EXACT []
  is_a: GO:0031589 ! cell-substrate adhesion
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24412" xsd:anyURI
@@ -20841,7 +20880,7 @@
  
  [Term]
  id: GO:0034447
-@@ -223243,8 +218315,6 @@
+@@ -223243,8 +218320,6 @@
  namespace: molecular_function
  def: "Isoenergetic transfer of ubiquitin from one protein to an existing ubiquitin chain via the reaction X-ubiquitin + Y-ubiquitin = Y-ubiquitin-ubiquitin + X, where both the X-ubiquitin and Y-ubiquitin-ubiquitin linkages are thioester bonds between the C-terminal glycine of ubiquitin and a sulfhydryl side group of a cysteine residue." [GOC:mah, GOC:mcc, PMID:10089879, PMID:17190603]
  synonym: "E4" EXACT []
@@ -20850,7 +20889,7 @@
  is_a: GO:0061630 ! ubiquitin protein ligase activity
  
  [Term]
-@@ -223317,7 +218387,6 @@
+@@ -223317,7 +218392,6 @@
  synonym: "ATP-dependent 3' to 5' RNA helicase activity" EXACT []
  synonym: "ATP-dependent 3'-5' RNA helicase activity" EXACT []
  xref: EC:5.6.2.6
@@ -20858,7 +20897,7 @@
  is_a: GO:0003724 ! RNA helicase activity
  property_value: skos:exactMatch EC:5.6.2.6
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21612" xsd:anyURI
-@@ -223355,8 +218424,9 @@
+@@ -223355,8 +218429,9 @@
  namespace: biological_process
  def: "The aggregation, arrangement and bonding together of proteins and RNA molecules to form a 90S preribosome. The 90S preribosome represents the complex that forms on the primary rRNA transcript before it splits into the small subunit and large subunit portions." [GOC:krc, GOC:mah, GOC:tb]
  is_a: GO:0022618 ! protein-RNA complex assembly
@@ -20869,7 +20908,7 @@
  
  [Term]
  id: GO:0034464
-@@ -223511,7 +218581,6 @@
+@@ -223511,7 +218586,6 @@
  synonym: "phospholipase C, acting on phosphatidylcholine" EXACT []
  xref: EC:3.1.4.3
  xref: MetaCyc:PHOSPHOLIPASE-C-RXN
@@ -20877,7 +20916,7 @@
  xref: RHEA:10604
  xref: RHEA:45304
  xref: RHEA:78939
-@@ -223543,7 +218612,6 @@
+@@ -223543,7 +218617,6 @@
  synonym: "chondroitin 2-O-sulfotransferase activity" EXACT []
  synonym: "chondroitin 2-O-sulphotransferase activity" EXACT []
  xref: MetaCyc:RXN-11560
@@ -20885,7 +20924,7 @@
  is_a: GO:0034481 ! chondroitin sulfotransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28380" xsd:anyURI
  
-@@ -223574,7 +218642,6 @@
+@@ -223574,7 +218647,6 @@
  def: "1,2-diacyl-sn-glycero-3-phospho-(1D-myo-inositol-3,4,5-trisphosphate) + H2O = 1,2-diacyl-sn-glycero-3-phospho-(1D-myo-inositol-3,4-bisphosphate) + phosphate." [EC:3.1.3.86, GOC:pf]
  xref: EC:3.1.3.86
  xref: MetaCyc:RXN-10036
@@ -20893,7 +20932,7 @@
  xref: RHEA:25528
  xref: RHEA:43548
  xref: RHEA:43556
-@@ -223677,18 +218744,22 @@
+@@ -223677,18 +218749,22 @@
  def: "The controlled breakdown of the membranes of multivesicular bodies." [GOC:rb]
  synonym: "MVB membrane disassembly" EXACT []
  is_a: GO:0030397 ! membrane disassembly
@@ -20921,7 +20960,7 @@
  
  [Term]
  id: GO:0034498
-@@ -224529,7 +219600,6 @@
+@@ -224529,7 +219605,6 @@
  namespace: molecular_function
  def: "Enables the transfer of L-hydroxyproline from one side of a membrane to the other." [GOC:mah, PMID:14502423]
  synonym: "4-hydroxyproline transmembrane transporter activity" BROAD []
@@ -20929,7 +20968,7 @@
  is_a: GO:0015179 ! L-amino acid transmembrane transporter activity
  is_a: GO:0072349 ! modified amino acid transmembrane transporter activity
  relationship: part_of GO:0034589 ! hydroxyproline transport
-@@ -224592,10 +219662,6 @@
+@@ -224592,10 +219667,6 @@
  synonym: "PI(4)P-phosphatase activity" EXACT [GOC:rl]
  synonym: "PI4P-phosphatase activity" EXACT [GOC:rl]
  synonym: "PtdIns4P-phosphatase activity" EXACT [GOC:rl]
@@ -20940,7 +20979,7 @@
  is_a: GO:0052866 ! phosphatidylinositol phosphate phosphatase activity
  
  [Term]
-@@ -224606,7 +219672,6 @@
+@@ -224606,7 +219677,6 @@
  synonym: "1-phosphatidyl-1D-myo-inositol-4,5-bisphosphate 4-phosphohydrolase activity" EXACT []
  synonym: "phosphatidyl-myo-inositol-4,5-bisphosphate 4-phosphohydrolase activity" EXACT []
  xref: EC:3.1.3.78
@@ -20948,7 +20987,7 @@
  xref: RHEA:25674
  is_a: GO:0034596 ! phosphatidylinositol phosphate 4-phosphatase activity
  is_a: GO:0106019 ! phosphatidylinositol-4,5-bisphosphate phosphatase activity
-@@ -224783,8 +219848,6 @@
+@@ -224783,8 +219853,6 @@
  synonym: "BH4 binding" EXACT []
  synonym: "H4biopterin binding" EXACT []
  synonym: "sapropterin binding" EXACT []
@@ -20957,7 +20996,7 @@
  is_a: GO:0005488 ! binding
  
  [Term]
-@@ -224840,35 +219903,40 @@
+@@ -224840,35 +219908,40 @@
  synonym: "de novo NAD biosynthetic process" RELATED []
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29050" xsd:anyURI
  is_obsolete: true
@@ -21011,7 +21050,7 @@
  
  [Term]
  id: GO:0034630
-@@ -224881,15 +219949,16 @@
+@@ -224881,15 +219954,16 @@
  
  [Term]
  id: GO:0034631
@@ -21033,7 +21072,7 @@
  
  [Term]
  id: GO:0034632
-@@ -224898,9 +219967,6 @@
+@@ -224898,9 +219972,6 @@
  def: "Enables the transfer of retinol from one side of a membrane to the other. Retinol is vitamin A1, 2,6,6-trimethyl-1-(9'-hydroxy-3',7'-dimethylnona-1',3',5',7'-tetraenyl)cyclohex-1-ene, one of the three components that makes up vitamin A." [GOC:BHF, GOC:mah, GOC:vk]
  synonym: "retinol transporter activity" RELATED []
  synonym: "vitamin A1 transporter activity" EXACT []
@@ -21043,7 +21082,7 @@
  is_a: GO:0015665 ! alcohol transmembrane transporter activity
  is_a: GO:0090482 ! vitamin transmembrane transporter activity
  is_a: GO:0170055 ! lipid transmembrane transporter activity
-@@ -225921,7 +220987,6 @@
+@@ -225921,7 +220992,6 @@
  synonym: "cholesteryl ester synthetase activity" RELATED [EC:2.3.1.26]
  xref: KEGG_REACTION:R01461
  xref: MetaCyc:STEROL-O-ACYLTRANSFERASE-RXN
@@ -21051,7 +21090,7 @@
  xref: RHEA:17729
  xref: RHEA:41436
  xref: RHEA:42792
-@@ -228295,14 +223360,6 @@
+@@ -228295,14 +223365,6 @@
  synonym: "protein lysine deacetylase" BROAD []
  synonym: "protein lysine deacylase" BROAD []
  xref: EC:2.3.1.286
@@ -21066,7 +21105,7 @@
  xref: RHEA:43636
  is_a: GO:0141218 ! NAD-dependent protein lysine deacylase activity
  property_value: skos:exactMatch EC:2.3.1.286
-@@ -228362,9 +223419,6 @@
+@@ -228362,9 +223424,6 @@
  namespace: molecular_function
  def: "Directly binding to and delivering iron ions to a target protein." [GOC:BHF, GOC:vk]
  synonym: "iron carrier activity" EXACT []
@@ -21076,7 +21115,7 @@
  is_a: GO:0016530 ! metallochaperone activity
  relationship: has_part GO:0005506 ! iron ion binding
  
-@@ -228517,9 +223571,10 @@
+@@ -228517,9 +223576,10 @@
  
  [Term]
  id: GO:0035005
@@ -21088,7 +21127,7 @@
  synonym: "ATP:1-phosphatidyl-1D-myo-inositol-4-phosphate 3-phosphotransferase activity" RELATED [EC:2.7.1.154]
  synonym: "C2-domain-containing phosphoinositide 3-kinase activity" NARROW [EC:2.7.1.154]
  synonym: "phosphatidylinositol 3-kinase activity, class I" NARROW []
-@@ -228530,16 +223585,13 @@
+@@ -228530,16 +223590,13 @@
  xref: EC:2.7.1.154
  xref: KEGG_REACTION:R05795
  xref: MetaCyc:2.7.1.154-RXN
@@ -21106,7 +21145,7 @@
  
  [Term]
  id: GO:0035006
-@@ -228633,7 +223685,7 @@
+@@ -228633,7 +223690,7 @@
  name: phosphatidylinositol 3-kinase regulator activity
  namespace: molecular_function
  def: "Modulates the activity of a phosphatidylinositol 3-kinase (PI3K). Regulatory subunits can link a PI3K catalytic subunit to upstream signaling events and help position the catalytic subunits close to their lipid substrates." [GOC:bf, PMID:9255069]
@@ -21115,7 +21154,7 @@
  synonym: "phosphoinositide 3-kinase regulator activity" EXACT []
  synonym: "PI3K regulator activity" EXACT []
  is_a: GO:0019207 ! kinase regulator activity
-@@ -228809,7 +223861,7 @@
+@@ -228809,7 +223866,7 @@
  name: histone deacetylase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of histone deacetylase." [GOC:bf]
@@ -21124,7 +21163,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: has_part GO:0042826 ! histone deacetylase binding
  relationship: regulates GO:0004407 ! histone deacetylase activity
-@@ -228819,7 +223871,7 @@
+@@ -228819,7 +223876,7 @@
  name: histone acetyltransferase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of histone acetyltransferase." [GOC:bf]
@@ -21133,7 +21172,7 @@
  synonym: "histone acetylase regulator activity" EXACT []
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: has_part GO:0035035 ! histone acetyltransferase binding
-@@ -228847,9 +223899,10 @@
+@@ -228847,9 +223904,10 @@
  id: GO:0035037
  name: sperm entry
  namespace: biological_process
@@ -21146,7 +21185,7 @@
  
  [Term]
  id: GO:0035038
-@@ -230532,7 +225585,7 @@
+@@ -230532,7 +225590,7 @@
  id: GO:0035225
  name: determination of genital disc primordium
  namespace: biological_process
@@ -21155,7 +21194,7 @@
  is_a: GO:0007445 ! determination of imaginal disc primordium
  relationship: part_of GO:0035215 ! genital disc development
  
-@@ -230708,7 +225761,6 @@
+@@ -230708,7 +225766,6 @@
  synonym: "type I PRMT activity" RELATED []
  synonym: "type I protein arginine methyltransferase activity" RELATED [EC:2.1.1.319]
  xref: EC:2.1.1.319
@@ -21163,7 +21202,7 @@
  xref: RHEA:48096
  is_a: GO:0016274 ! protein-arginine N-methyltransferase activity
  property_value: skos:exactMatch EC:2.1.1.319
-@@ -230727,7 +225779,6 @@
+@@ -230727,7 +225784,6 @@
  synonym: "type II PRMT activity" RELATED []
  synonym: "type II protein arginine methyltransferase activity" RELATED []
  xref: EC:2.1.1.320
@@ -21171,7 +21210,7 @@
  xref: RESID:AA0067
  xref: RESID:AA0069
  xref: RHEA:48108
-@@ -230818,7 +225869,6 @@
+@@ -230818,7 +225874,6 @@
  name: UDP-glucosyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the transfer of a glucosyl group from UDP-glucose to an acceptor molecule." [PMID:19858195]
@@ -21179,7 +21218,7 @@
  is_a: GO:0008194 ! UDP-glycosyltransferase activity
  is_a: GO:0046527 ! glucosyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25777" xsd:anyURI
-@@ -230828,8 +225878,6 @@
+@@ -230828,8 +225883,6 @@
  name: UDP-xylosyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the transfer of a xylosyl group from UDP-xylose to an acceptor molecule." [PMID:30127001]
@@ -21188,7 +21227,7 @@
  is_a: GO:0008194 ! UDP-glycosyltransferase activity
  is_a: GO:0042285 ! xylosyltransferase activity
  
-@@ -230871,12 +225919,15 @@
+@@ -230871,12 +225924,15 @@
  
  [Term]
  id: GO:0035259
@@ -21207,7 +21246,7 @@
  
  [Term]
  id: GO:0035260
-@@ -231081,7 +226132,7 @@
+@@ -231081,7 +226137,7 @@
  id: GO:0035281
  name: pre-miRNA export from nucleus
  namespace: biological_process
@@ -21216,7 +21255,7 @@
  synonym: "pre-microRNA export from cell nucleus" EXACT []
  synonym: "pre-microRNA export from nucleus" RELATED []
  synonym: "pre-microRNA export out of nucleus" EXACT []
-@@ -231250,8 +226301,6 @@
+@@ -231250,8 +226306,6 @@
  xref: EC:2.7.1.158
  xref: KEGG_REACTION:R05202
  xref: MetaCyc:RXN-7163
@@ -21225,7 +21264,7 @@
  xref: RHEA:20313
  is_a: GO:0120517 ! inositol pentakisphosphate kinase activity
  property_value: skos:exactMatch EC:2.7.1.158
-@@ -231461,25 +226510,25 @@
+@@ -231461,25 +226515,25 @@
  
  [Term]
  id: GO:0035318
@@ -21261,7 +21300,7 @@
  
  [Term]
  id: GO:0035320
-@@ -231489,7 +226538,7 @@
+@@ -231489,7 +226543,7 @@
  synonym: "prehair localization" RELATED []
  synonym: "wing hair site selection" EXACT []
  is_a: GO:0022606 ! establishment of proximal/distal cell polarity
@@ -21270,7 +21309,7 @@
  
  [Term]
  id: GO:0035321
-@@ -231810,7 +226859,7 @@
+@@ -231810,7 +226864,7 @@
  comment: Note that this term is not intended for use in annotating lateral movement within membranes.
  synonym: "acetyl-CoA membrane transport" EXACT []
  is_a: GO:0015876 ! acetyl-CoA transport
@@ -21279,7 +21318,7 @@
  created_by: bf
  creation_date: 2010-03-04T03:42:23Z
  
-@@ -231822,7 +226871,7 @@
+@@ -231822,7 +226876,7 @@
  comment: Note that this term is not intended for use in annotating lateral movement within membranes.
  synonym: "coenzyme A membrane transport" EXACT []
  is_a: GO:0015880 ! coenzyme A transport
@@ -21288,7 +21327,7 @@
  created_by: bf
  creation_date: 2010-03-04T03:44:33Z
  
-@@ -231858,7 +226907,6 @@
+@@ -231858,7 +226912,6 @@
  comment: Note that this term is not intended for use in annotating lateral movement within membranes.
  synonym: "NAD membrane transport" EXACT []
  is_a: GO:0043132 ! NAD transport
@@ -21296,7 +21335,7 @@
  is_a: GO:1901679 ! nucleotide transmembrane transport
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21577" xsd:anyURI
  created_by: bf
-@@ -232062,7 +227110,6 @@
+@@ -232062,7 +227115,6 @@
  namespace: molecular_function
  def: "Binding to a selenocysteine insertion sequence (SECIS), a regulatory sequence within mRNA which directs incorporation of a selenocysteine at a stop codon (UGA) during translation." [GOC:imk, PMID:10760958]
  synonym: "SECIS binding" EXACT []
@@ -21304,7 +21343,7 @@
  is_a: GO:0003729 ! mRNA binding
  created_by: bf
  creation_date: 2010-03-11T10:42:28Z
-@@ -232178,10 +227225,6 @@
+@@ -232178,10 +227230,6 @@
  name: carbon dioxide transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of carbon dioxide (CO2) from one side of a membrane to the other." [GOC:yaf]
@@ -21315,7 +21354,7 @@
  is_a: GO:0022857 ! transmembrane transporter activity
  relationship: part_of GO:0035378 ! carbon dioxide transmembrane transport
  created_by: bf
-@@ -232189,15 +227232,19 @@
+@@ -232189,15 +227237,19 @@
  
  [Term]
  id: GO:0035380
@@ -21337,7 +21376,7 @@
  created_by: bf
  creation_date: 2010-03-18T11:23:05Z
  
-@@ -233145,13 +228192,16 @@
+@@ -233145,13 +228197,16 @@
  
  [Term]
  id: GO:0035459
@@ -21358,7 +21397,7 @@
  created_by: bf
  creation_date: 2010-04-16T01:14:06Z
  
-@@ -233570,12 +228620,14 @@
+@@ -233570,12 +228625,14 @@
  
  [Term]
  id: GO:0035498
@@ -21377,7 +21416,7 @@
  created_by: bf
  creation_date: 2010-04-29T01:19:52Z
  
-@@ -233590,7 +228642,6 @@
+@@ -233590,7 +228647,6 @@
  synonym: "carnosine synthesis" EXACT []
  xref: MetaCyc:PWY66-420
  is_a: GO:0008652 ! amino acid biosynthetic process
@@ -21385,7 +21424,7 @@
  is_a: GO:0046394 ! carboxylic acid biosynthetic process
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31510" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32271" xsd:anyURI
-@@ -233766,7 +228817,6 @@
+@@ -233766,7 +228822,6 @@
  namespace: molecular_function
  def: "Catalysis of the removal of a methyl group from one or more nucleosides within a RNA molecule involving the oxidation (i.e. electron loss) of one or more atoms." [PMID:12594517, PMID:16482161, PMID:18775698]
  synonym: "2-oxoglutarate-dependent RNA demethylase" EXACT [PMID:17991826]
@@ -21393,7 +21432,7 @@
  is_a: GO:0016706 ! 2-oxoglutarate-dependent dioxygenase activity
  is_a: GO:0032451 ! demethylase activity
  is_a: GO:0140098 ! catalytic activity, acting on RNA
-@@ -233794,8 +228844,6 @@
+@@ -233794,8 +228849,6 @@
  synonym: "oxidative DNA demethylase activity" BROAD []
  xref: EC:1.14.11.33
  xref: MetaCyc:RXN-12353
@@ -21402,7 +21441,7 @@
  xref: RHEA:30299
  xref: RHEA:70435
  xref: RHEA:70439
-@@ -233969,20 +229017,20 @@
+@@ -233969,20 +229022,20 @@
  
  [Term]
  id: GO:0035529
@@ -21427,7 +21466,7 @@
  created_by: bf
  creation_date: 2010-05-05T04:55:10Z
  
-@@ -234058,23 +229106,22 @@
+@@ -234058,23 +229111,22 @@
  
  [Term]
  id: GO:0035539
@@ -21455,7 +21494,7 @@
  created_by: bf
  creation_date: 2010-05-07T10:54:19Z
  
-@@ -234482,7 +229529,6 @@
+@@ -234482,7 +229534,6 @@
  synonym: "histone H4-K20 demethylase activity" EXACT []
  synonym: "histone H4-methyl-lysine-20 demethylase activity" EXACT []
  synonym: "histone H4K20me demethylase activity" EXACT []
@@ -21463,7 +21502,7 @@
  xref: RHEA:67804
  xref: RHEA:85907
  xref: RHEA:85911
-@@ -234787,7 +229833,6 @@
+@@ -234787,7 +229838,6 @@
  synonym: "t6A methylthiotransferase activity" EXACT [PMID:20472640]
  xref: EC:2.8.4.5
  xref: MetaCyc:RXN-14531
@@ -21471,7 +21510,7 @@
  xref: RHEA:37075
  is_a: GO:0035596 ! methylthiotransferase activity
  is_a: GO:0140101 ! catalytic activity, acting on a tRNA
-@@ -235418,31 +230463,44 @@
+@@ -235418,31 +230468,44 @@
  
  [Term]
  id: GO:0035652
@@ -21525,7 +21564,7 @@
  created_by: bf
  creation_date: 2011-01-25T11:02:30Z
  
-@@ -236143,7 +231201,7 @@
+@@ -236143,7 +231206,7 @@
  id: GO:0035719
  name: tRNA import into nucleus
  namespace: biological_process
@@ -21534,7 +21573,7 @@
  synonym: "retrograde tRNA transport into nucleus" EXACT [GOC:vw, PMID:20032305]
  synonym: "tRNA nuclear import" EXACT [GOC:vw]
  is_a: GO:0006404 ! RNA import into nucleus
-@@ -236543,11 +231601,12 @@
+@@ -236543,11 +231606,12 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: a cardiolipin + H2O = a 1,2-diacyl-sn-glycero-3-phospho-(1'-sn-glycerol) + a 1,2-diacyl-sn-glycero-3-phosphate + H(+)." [PMID:17028579, PMID:21397848, RHEA:44884]
  synonym: "cardiolipin hydrolase activity" BROAD []
@@ -21548,7 +21587,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/8492" xsd:anyURI
  created_by: bf
  creation_date: 2011-03-24T10:14:05Z
-@@ -237078,6 +232137,7 @@
+@@ -237078,6 +232142,7 @@
  name: deubiquitinase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a deubiquitinase." [GOC:sart, ISBN:0120793709]
@@ -21556,7 +21595,7 @@
  is_a: GO:0016504 ! peptidase activator activity
  relationship: positively_regulates GO:0101005 ! deubiquitinase activity
  creation_date: 2011-04-18T10:20:15Z
-@@ -237936,7 +232996,6 @@
+@@ -237936,7 +233001,6 @@
  synonym: "dITP pyrophosphatase activity" EXACT [GOC:bf]
  xref: KEGG_REACTION:R03531
  xref: MetaCyc:RXN0-1602
@@ -21564,7 +21603,7 @@
  xref: RHEA:28342
  is_a: GO:0047429 ! nucleoside triphosphate diphosphatase activity
  property_value: skos:broadMatch EC:3.6.1.66
-@@ -238069,7 +233128,7 @@
+@@ -238069,7 +233133,7 @@
  namespace: biological_process
  def: "The process in which a relatively unspecialized cell acquires specialized features of an amacrine cell, an interneuron generated in the inner nuclear layer (INL) of the vertebrate retina. Amacrine cells integrate, modulate, and interpose a temporal domain in the visual message presented to the retinal ganglion cells, with which they synapse in the inner plexiform layer. Amacrine cells lack large axons." [CL:0000561, GOC:bf]
  synonym: "amacrine neuron differentiation" EXACT [CL:0000561]
@@ -21573,7 +21612,7 @@
  relationship: part_of GO:0003407 ! neural retina development
  created_by: bf
  creation_date: 2011-06-06T11:32:50Z
-@@ -239543,11 +234602,13 @@
+@@ -239543,11 +234607,13 @@
  
  [Term]
  id: GO:0035999
@@ -21590,7 +21629,7 @@
  xref: MetaCyc:1CMET2-PWY
  xref: MetaCyc:PWY-2201
  xref: MetaCyc:PWY-3841
-@@ -239558,6 +234619,7 @@
+@@ -239558,6 +234624,7 @@
  property_value: skos:narrowMatch MetaCyc:PWY-3841
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31634" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32289" xsd:anyURI
@@ -21598,7 +21637,7 @@
  created_by: bf
  creation_date: 2011-09-02T01:35:49Z
  
-@@ -239674,7 +234736,6 @@
+@@ -239674,7 +234741,6 @@
  def: "Catalysis of the reaction: L-glutaminyl-[protein] + S-adenosyl-L-methionine = N(5)-methyl-L-glutaminyl-[protein] + S-adenosyl-L-homocysteine + H+." [PMID:11847124, RHEA:57452]
  synonym: "protein glutamine N-methylase activity" EXACT []
  synonym: "protein glutamine N-methyltransferase activity" EXACT []
@@ -21606,7 +21645,7 @@
  xref: RHEA:45020
  xref: RHEA:50904
  xref: RHEA:57452
-@@ -240247,7 +235308,6 @@
+@@ -240247,7 +235313,6 @@
  synonym: "peptidyl-succinyllysine desuccinylase activity" EXACT []
  synonym: "succinyl lysine desuccinylase activity" BROAD [GOC:bf]
  synonym: "succinyllysine desuccinylase activity" BROAD []
@@ -21614,7 +21653,7 @@
  xref: RHEA:47668
  is_a: GO:0141218 ! NAD-dependent protein lysine deacylase activity
  relationship: part_of GO:0036049 ! peptidyl-lysine desuccinylation
-@@ -240336,6 +235396,7 @@
+@@ -240336,6 +235401,7 @@
  synonym: "spermatid acroblast" EXACT [GOC:bf]
  is_a: GO:0110165 ! cellular anatomical structure
  relationship: part_of GO:0005794 ! Golgi apparatus
@@ -21622,7 +21661,7 @@
  created_by: bf
  creation_date: 2011-12-14T02:29:05Z
  
-@@ -240947,7 +236008,6 @@
+@@ -240947,7 +236013,6 @@
  name: very long-chain fatty-acyl-CoA catabolic process
  namespace: biological_process
  def: "The chemical reactions and pathways resulting in the breakdown of very long-chain fatty-acyl-CoAs, any derivative of coenzyme A in which the sulfhydryl group is in a thioester linkage with a very long-chain fatty-acyl group. A very long-chain fatty acid has an aliphatic tail containing more than 22 carbons." [GOC:pm]
@@ -21630,7 +21669,7 @@
  synonym: "very long-chain fatty-acyl-CoA breakdown" EXACT [GOC:bf]
  synonym: "very long-chain fatty-acyl-CoA catabolism" EXACT [GOC:bf]
  synonym: "very long-chain fatty-acyl-CoA degradation" EXACT [GOC:bf]
-@@ -240982,7 +236042,6 @@
+@@ -240982,7 +236047,6 @@
  synonym: "fatty-acyl-CoA degradation" EXACT [GOC:bf]
  is_a: GO:0035337 ! fatty-acyl-CoA metabolic process
  is_a: GO:0044273 ! sulfur compound catabolic process
@@ -21638,7 +21677,7 @@
  is_a: GO:1901292 ! nucleoside phosphate catabolic process
  is_a: GO:1901569 ! fatty acid derivative catabolic process
  created_by: bf
-@@ -241164,7 +236223,6 @@
+@@ -241164,7 +236228,6 @@
  synonym: "PGH2 9,11-endoperoxidase" EXACT [PMID:12664595]
  synonym: "PGH2 9-,11-endoperoxide reductase" EXACT [PMID:12432932]
  xref: KEGG_REACTION:R02264
@@ -21646,7 +21685,7 @@
  xref: RHEA:45312
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  relationship: part_of GO:0006693 ! prostaglandin metabolic process
-@@ -241182,7 +236240,6 @@
+@@ -241182,7 +236245,6 @@
  synonym: "PGD2 11-ketoreductase" EXACT [PMID:14996743]
  synonym: "prostaglandin 11-keto reductase" EXACT [PMID:7248318]
  xref: KEGG_REACTION:R02799
@@ -21654,7 +21693,7 @@
  xref: RHEA:45316
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  relationship: part_of GO:0006693 ! prostaglandin metabolic process
-@@ -241213,7 +236270,6 @@
+@@ -241213,7 +236275,6 @@
  comment: Note that the KEGG_REACTION:R05060 reaction does not stipulate the acceptor group, and is therefore slightly more general than the activity described by GO:0036133.
  synonym: "NAD dependent 11-hydroxythromboxane B2 dehydrogenase activity" EXACT [PMID:1632314]
  xref: KEGG_REACTION:R05060
@@ -21662,7 +21701,7 @@
  xref: RHEA:52312
  is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch RHEA:52312
-@@ -241227,7 +236283,6 @@
+@@ -241227,7 +236288,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: prostaglandin H2 = 12-hydroxyheptadecatrienoic acid (HHT) + malonaldehyde (MDA)." [GOC:mw, PMID:11297515]
  synonym: "prostaglandin H2 degradation activity" RELATED [GOC:mw]
@@ -21670,7 +21709,7 @@
  xref: RHEA:48644
  is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch RHEA:48644
-@@ -241290,8 +236345,6 @@
+@@ -241290,8 +236350,6 @@
  synonym: "protein-L-histidine (3S)-3-hydroxylase" EXACT []
  xref: EC:1.14.11.79
  xref: MetaCyc:RXN-22839
@@ -21679,7 +21718,7 @@
  xref: RHEA:54024
  xref: RHEA:54256
  xref: RHEA:54264
-@@ -241434,8 +236487,11 @@
+@@ -241434,8 +236492,11 @@
  namespace: biological_process
  def: "Remodeling the acyl chains of phosphatidylethanolamine, through sequential deacylation and re-acylation reactions, to generate phosphatidylethanolamine containing different types of fatty acid acyl chains." [GOC:mw, PMID:18287005, PMID:18458083]
  synonym: "phosphatidylethanolamine acyl-chain remodelling" EXACT []
@@ -21692,7 +21731,7 @@
  created_by: bf
  creation_date: 2012-03-14T02:09:00Z
  
-@@ -241702,8 +236758,6 @@
+@@ -241702,8 +236763,6 @@
  name: ribonucleoside-diphosphate reductase activity, glutaredoxin disulfide as acceptor
  namespace: molecular_function
  def: "Catalysis of the reaction: 2'-deoxyribonucleoside diphosphate + glutaredoxin disulfide + H2O = ribonucleoside diphosphate + glutaredoxin." [GOC:bf, GOC:pde, PMID:19176520, PMID:31266802, PMID:7476363]
@@ -21701,7 +21740,7 @@
  is_a: GO:0061731 ! ribonucleoside-diphosphate reductase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28399" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
-@@ -241817,7 +236871,6 @@
+@@ -241817,7 +236876,6 @@
  name: 13-lipoxin reductase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: 15-oxo-(5S,6R)-dihydroxy-(7E,9E,11Z,13E)-eicosatetraenoate + NADH + H+ = 15-oxo-(5S,6R)-dihydroxy-(7E,9E,11Z)-eicosatrienoate + NAD+." [PMID:10837478, RHEA:41592]
@@ -21709,7 +21748,7 @@
  xref: RHEA:41592
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch RHEA:41592
-@@ -242337,7 +237390,6 @@
+@@ -242337,7 +237395,6 @@
  xref: EC:3.6.1.66
  xref: KEGG_REACTION:R00720
  xref: MetaCyc:RXN0-6382
@@ -21717,7 +21756,7 @@
  xref: RHEA:29399
  is_a: GO:0047429 ! nucleoside triphosphate diphosphatase activity
  property_value: skos:exactMatch EC:3.6.1.66
-@@ -242373,7 +237425,6 @@
+@@ -242373,7 +237430,6 @@
  synonym: "XTPase activity" EXACT []
  xref: KEGG_REACTION:R02720
  xref: MetaCyc:RXN0-1603
@@ -21725,7 +21764,7 @@
  xref: RHEA:28610
  is_a: GO:0047429 ! nucleoside triphosphate diphosphatase activity
  property_value: skos:broadMatch EC:3.6.1.66
-@@ -242493,12 +237544,15 @@
+@@ -242493,12 +237549,15 @@
  
  [Term]
  id: GO:0036237
@@ -21744,7 +21783,7 @@
  created_by: bf
  creation_date: 2012-05-18T04:32:25Z
  
-@@ -242737,24 +237791,29 @@
+@@ -242737,24 +237796,29 @@
  
  [Term]
  id: GO:0036257
@@ -21781,7 +21820,7 @@
  created_by: bf
  creation_date: 2012-06-15T01:12:24Z
  
-@@ -242784,7 +237843,7 @@
+@@ -242784,7 +237848,7 @@
  id: GO:0036261
  name: 7-methylguanosine cap hypermethylation
  namespace: biological_process
@@ -21790,7 +21829,7 @@
  synonym: "2,2,7-trimethylguanosine cap formation" EXACT [PMID:11983179]
  synonym: "conversion of m(7)G to m(3)G" EXACT [PMID:11983179]
  synonym: "hypermethylation of snoRNA cap" NARROW [GOC:bf, GOC:krc, GOC:mah]
-@@ -242796,6 +237855,7 @@
+@@ -242796,6 +237860,7 @@
  is_a: GO:0001510 ! RNA methylation
  is_a: GO:0036260 ! RNA capping
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26208" xsd:anyURI
@@ -21798,7 +21837,7 @@
  created_by: bf
  creation_date: 2012-06-15T02:21:39Z
  
-@@ -244049,18 +239109,6 @@
+@@ -244049,18 +239114,6 @@
  xref: EC:3.4.19.13
  xref: KEGG_REACTION:R00494
  xref: MetaCyc:RXN-12618
@@ -21817,7 +21856,7 @@
  xref: RHEA:28807
  is_a: GO:0008242 ! omega peptidase activity
  is_a: GO:0070003 ! threonine-type peptidase activity
-@@ -244161,11 +239209,11 @@
+@@ -244161,11 +239214,11 @@
  
  [Term]
  id: GO:0036381
@@ -21831,7 +21870,7 @@
  xref: EC:4.3.3.6
  xref: KEGG_REACTION:R10089
  xref: MetaCyc:RXN-11322
-@@ -244337,6 +239385,8 @@
+@@ -244337,6 +239390,8 @@
  xref: RHEA:69416
  is_a: GO:0004601 ! peroxidase activity
  relationship: part_of GO:0018969 ! thiocyanate metabolic process
@@ -21840,7 +21879,7 @@
  created_by: bf
  creation_date: 2013-06-20T16:03:57Z
  
-@@ -244753,7 +239803,6 @@
+@@ -244753,7 +239808,6 @@
  synonym: "phosphoserine phosphatase activity" RELATED []
  xref: KEGG_REACTION:R00582
  xref: MetaCyc:RXN0-5114
@@ -21848,7 +21887,7 @@
  xref: RHEA:21208
  is_a: GO:0016791 ! phosphatase activity
  property_value: skos:broadMatch EC:3.1.3.3
-@@ -244859,32 +239908,27 @@
+@@ -244859,32 +239913,27 @@
  
  [Term]
  id: GO:0036432
@@ -21893,7 +21932,7 @@
  created_by: bf
  creation_date: 2013-09-16T14:21:12Z
  
-@@ -244906,7 +239950,6 @@
+@@ -244906,7 +239955,6 @@
  name: K48-linked polyubiquitin modification-dependent protein binding
  namespace: molecular_function
  def: "Binding to a protein upon poly-ubiquitination formed by linkages between lysine residues at position 48 in the target protein." [GOC:al, PMID:20739285]
@@ -21901,7 +21940,7 @@
  is_a: GO:0031593 ! polyubiquitin modification-dependent protein binding
  created_by: bf
  creation_date: 2013-09-18T14:51:06Z
-@@ -245132,8 +240175,6 @@
+@@ -245132,8 +240180,6 @@
  namespace: molecular_function
  def: "Catalysis of the transfer of a iron-sulfur cluster from one compound (donor) to another (acceptor)." [GOC:bhm]
  synonym: "Fe-S transferase activity" EXACT [GOC:bf]
@@ -21910,7 +21949,7 @@
  is_a: GO:0016782 ! transferase activity, transferring sulphur-containing groups
  created_by: bf
  creation_date: 2013-11-14T11:17:37Z
-@@ -245300,6 +240341,7 @@
+@@ -245300,6 +240346,7 @@
  name: tyrosine 3-monooxygenase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of tyrosine 3-monooxygenase (tyrosine hydroxylase)." [GOC:bf, GOC:PARL, PMID:19703902]
@@ -21918,7 +21957,7 @@
  synonym: "TH activator activity" EXACT [PMID:19703902]
  synonym: "tyrosine hydroxylase activator activity" EXACT [PMID:19703902]
  is_a: GO:0008047 ! enzyme activator activity
-@@ -245510,9 +240552,9 @@
+@@ -245510,9 +240557,9 @@
  name: nitric-oxide synthase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of nitric oxide synthase." [GOC:BHF, GOC:rl, PMID:17242280]
@@ -21929,7 +21968,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  is_a: GO:0030235 ! nitric-oxide synthase regulator activity
  relationship: negatively_regulates GO:0004517 ! nitric-oxide synthase activity
-@@ -245744,17 +240786,20 @@
+@@ -245744,17 +240791,20 @@
  
  [Term]
  id: GO:0036503
@@ -21956,7 +21995,7 @@
  created_by: bf
  creation_date: 2015-05-14T11:43:06Z
  
-@@ -246460,16 +241505,6 @@
+@@ -246460,16 +241510,6 @@
  synonym: "receptor activity" BROAD []
  synonym: "receptor activity involved in receptor-mediated endocytosis" NARROW [GOC:bf]
  synonym: "transport receptor activity" BROAD [GOC:signaling]
@@ -21973,7 +22012,7 @@
  is_a: GO:0003674 ! molecular_function
  relationship: has_part GO:0060090 ! molecular adaptor activity
  relationship: part_of GO:0016192 ! vesicle-mediated transport
-@@ -246714,6 +241749,7 @@
+@@ -246714,6 +241754,7 @@
  synonym: "IL-5-mediated signaling pathway" EXACT [GOC:bf]
  synonym: "interleukin-5-mediated signalling pathway" EXACT [GOC:mah]
  is_a: GO:0019221 ! cytokine-mediated signaling pathway
@@ -21981,7 +22020,7 @@
  created_by: bf
  creation_date: 2011-11-03T04:18:21Z
  
-@@ -247424,7 +242460,7 @@
+@@ -247424,7 +242465,7 @@
  name: activin receptor antagonist activity
  namespace: molecular_function
  def: "Interacting with an activin receptor complex to reduce the action of another ligand, the agonist. A receptor antagonist does not initiate signaling upon binding to a receptor, but instead blocks an agonist from binding to the receptor." [GOC:signaling, PMID:15062104]
@@ -21990,7 +22029,7 @@
  is_a: GO:0048019 ! receptor antagonist activity
  relationship: part_of GO:0032926 ! negative regulation of activin receptor signaling pathway
  created_by: bf
-@@ -248084,6 +243120,7 @@
+@@ -248084,6 +243125,7 @@
  synonym: "granulocyte colony-stimulating factor receptor signaling pathway" EXACT [GOC:nhn]
  synonym: "granulocyte colony-stimulating factor signalling pathway" RELATED [GOC:bf]
  is_a: GO:0019221 ! cytokine-mediated signaling pathway
@@ -21998,7 +22037,7 @@
  created_by: bf
  creation_date: 2012-05-14T01:30:28Z
  
-@@ -248441,7 +243478,6 @@
+@@ -248441,7 +243483,6 @@
  synonym: "farnesoid X nuclear receptor activity" RELATED []
  synonym: "farnesoid X receptor activity" RELATED [PMID:10334992]
  synonym: "lithocholic acid receptor activity" BROAD []
@@ -22006,7 +22045,7 @@
  is_a: GO:0004879 ! nuclear receptor activity
  relationship: has_part GO:0032052 ! bile acid binding
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26958" xsd:anyURI
-@@ -252334,6 +247370,7 @@
+@@ -252334,6 +247375,7 @@
  name: ATPase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces an ATP hydrolysis activity." [GOC:jl]
@@ -22014,7 +22053,7 @@
  synonym: "adenosinetriphosphatase inhibitor" EXACT []
  is_a: GO:0140678 ! molecular function inhibitor activity
  relationship: negatively_regulates GO:0140657 ! ATP-dependent activity
-@@ -252518,9 +247555,6 @@
+@@ -252518,9 +247560,6 @@
  def: "Catalysis of the reaction: S-adenosyl-L-methionine + histone = S-adenosyl-L-homocysteine + methyl-histone. Histone methylation generally occurs on either an arginine or a lysine residue." [GOC:curators]
  synonym: "histone methylase activity" EXACT [GOC:mah]
  synonym: "histone N-methyltransferase activity" EXACT []
@@ -22024,7 +22063,7 @@
  xref: RHEA:10024
  xref: RHEA:60312
  xref: RHEA:67112
-@@ -252646,13 +247680,14 @@
+@@ -252646,13 +247685,14 @@
  
  [Term]
  id: GO:0042067
@@ -22044,7 +22083,7 @@
  
  [Term]
  id: GO:0042068
-@@ -253176,6 +248211,7 @@
+@@ -253176,6 +248216,7 @@
  xref: MetaCyc:PWY490-3
  is_a: GO:0042126 ! nitrate metabolic process
  is_a: GO:0071941 ! nitrogen cycle metabolic process
@@ -22052,7 +22091,7 @@
  relationship: has_part GO:0015112 ! nitrate transmembrane transporter activity
  relationship: has_part GO:0098809 ! nitrite reductase activity
  property_value: skos:narrowMatch MetaCyc:PWY-381
-@@ -253184,6 +248220,7 @@
+@@ -253184,6 +248225,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27216" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30537" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31634" xsd:anyURI
@@ -22060,7 +22099,7 @@
  
  [Term]
  id: GO:0042129
-@@ -253252,13 +248289,12 @@
+@@ -253252,13 +248294,12 @@
  synonym: "fructose diphosphatase activity" RELATED [EC:3.1.3.11]
  synonym: "fructose diphosphate phosphatase activity" RELATED [EC:3.1.3.11]
  synonym: "fructose-1,6-bisphosphatase activity" RELATED [EC:3.1.3.11]
@@ -22075,7 +22114,7 @@
  xref: RHEA:11064
  is_a: GO:0050308 ! sugar-phosphatase activity
  property_value: skos:exactMatch EC:3.1.3.11
-@@ -254334,11 +249370,13 @@
+@@ -254334,11 +249375,13 @@
  
  [Term]
  id: GO:0042247
@@ -22093,7 +22132,7 @@
  
  [Term]
  id: GO:0042248
-@@ -254349,10 +249387,13 @@
+@@ -254349,10 +249392,13 @@
  
  [Term]
  id: GO:0042249
@@ -22110,7 +22149,7 @@
  
  [Term]
  id: GO:0042250
-@@ -254370,10 +249411,13 @@
+@@ -254370,10 +249416,13 @@
  
  [Term]
  id: GO:0042252
@@ -22127,7 +22166,7 @@
  
  [Term]
  id: GO:0042254
-@@ -254381,6 +249425,7 @@
+@@ -254381,6 +249430,7 @@
  namespace: biological_process
  alt_id: GO:0007046
  def: "A cellular process that results in the biosynthesis of constituent macromolecules, assembly, and arrangement of constituent parts of ribosome subunits; includes transport to the sites of protein synthesis." [GOC:ma, PMID:26404467, Wikipedia:Ribosome_biogenesis]
@@ -22135,7 +22174,7 @@
  subset: goslim_candida
  subset: goslim_chembl
  subset: goslim_drosophila
-@@ -254391,26 +249436,31 @@
+@@ -254391,26 +249441,31 @@
  subset: goslim_prokaryote_ribbon
  synonym: "ribosome biogenesis and assembly" EXACT []
  is_a: GO:0022613 ! ribonucleoprotein complex biogenesis
@@ -22172,7 +22211,7 @@
  
  [Term]
  id: GO:0042258
-@@ -254560,20 +249610,24 @@
+@@ -254560,20 +249615,24 @@
  name: ribosomal large subunit biogenesis
  namespace: biological_process
  def: "A cellular process that results in the biosynthesis of constituent macromolecules, assembly, and arrangement of constituent parts of a large ribosomal subunit; includes transport to the sites of protein synthesis." [GOC:jl]
@@ -22197,7 +22236,7 @@
  
  [Term]
  id: GO:0042275
-@@ -254616,7 +249670,6 @@
+@@ -254616,7 +249675,6 @@
  synonym: "purine metabolism" BROAD []
  synonym: "purine nucleoside metabolism" EXACT []
  is_a: GO:0009116 ! nucleoside metabolic process
@@ -22205,7 +22244,7 @@
  
  [Term]
  id: GO:0042279
-@@ -254686,7 +249739,6 @@
+@@ -254686,7 +249744,6 @@
  def: "Catalysis of the reaction: an N-acylsphinganine + 2 Fe(II)-[cytochrome b5] + O2 + 2 H+ = an N-acylsphing-4-enine + 2 Fe(III)-[cytochrome b5] + 2 H2O." [PMID:12417141, RHEA:46544]
  synonym: "delta-4 sphingolipid desaturase activity" EXACT []
  xref: EC:1.14.19.17
@@ -22213,7 +22252,7 @@
  xref: RHEA:46544
  is_a: GO:0016717 ! oxidoreductase activity, acting on paired donors, with oxidation of a pair of donors resulting in the reduction of molecular oxygen to two molecules of water
  property_value: skos:exactMatch EC:1.14.19.17
-@@ -254734,12 +249786,10 @@
+@@ -254734,12 +249791,10 @@
  namespace: molecular_function
  def: "Binding to a major histocompatibility complex class I molecule; a set of molecules displayed on cell surfaces that are responsible for lymphocyte recognition and antigen presentation." [GOC:jl]
  comment: Note that this term does not include binding to the antigen peptide bound to the MHC protein. Consider also annotating to the molecular function term 'peptide antigen binding ; GO:0042605' or one of its children.
@@ -22227,7 +22266,7 @@
  
  [Term]
  id: GO:0042289
-@@ -254798,8 +249848,6 @@
+@@ -254798,8 +249853,6 @@
  namespace: molecular_function
  def: "Catalysis of the transfer of ISG15 from one protein to another via the reaction X-ISG15 + Y = Y-ISG15 + X, where both X-ISG15 and Y-ISG15 are covalent linkages." [GOC:mah, PMID:12826404]
  synonym: "ISG15 conjugating enzyme activity" NARROW []
@@ -22236,7 +22275,7 @@
  is_a: GO:0019787 ! ubiquitin-like protein transferase activity
  
  [Term]
-@@ -255877,9 +250925,6 @@
+@@ -255877,9 +250930,6 @@
  synonym: "SPP phosphatase activity" EXACT []
  synonym: "SPPase activity" EXACT []
  xref: MetaCyc:RXN3DJ-25
@@ -22246,7 +22285,7 @@
  xref: RHEA:27518
  is_a: GO:0042577 ! lipid phosphatase activity
  property_value: skos:exactMatch RHEA:27518
-@@ -256615,7 +251660,6 @@
+@@ -256615,7 +251665,6 @@
  synonym: "purine nucleoside synthesis" EXACT []
  is_a: GO:0009163 ! nucleoside biosynthetic process
  is_a: GO:0042278 ! purine nucleoside metabolic process
@@ -22254,7 +22293,7 @@
  
  [Term]
  id: GO:0042452
-@@ -257092,8 +252136,6 @@
+@@ -257092,8 +252141,6 @@
  namespace: molecular_function
  def: "Catalysis of the hydrolysis of nonterminal peptide bonds in a polypeptide chain, occurring within a membrane." [GOC:jl, ISBN:0198506732]
  comment: Note that although GO generally avoids the use of localization information in terms, in this case an exception was made. This is because the fact that the cleavage occurs within the membrane is integral to its function, as it is the only thing that distinguishes this group from other aspartic endopeptidases.
@@ -22263,7 +22302,7 @@
  is_a: GO:0004190 ! aspartic-type endopeptidase activity
  
  [Term]
-@@ -257105,7 +252147,7 @@
+@@ -257105,7 +252152,7 @@
  subset: gocheck_obsoletion_candidate
  synonym: "serine phosphorylation of STAT3 protein" NARROW []
  is_a: GO:0018105 ! peptidyl-serine phosphorylation
@@ -22272,7 +22311,7 @@
  
  [Term]
  id: GO:0042509
-@@ -257253,7 +252295,7 @@
+@@ -257253,7 +252300,7 @@
  synonym: "negative regulation of tyrosine phosphorylation of Stat6 protein" NARROW []
  synonym: "negative regulation of tyrosine phosphorylation of Stat7 protein" NARROW []
  is_a: GO:0042509 ! regulation of tyrosine phosphorylation of STAT protein
@@ -22281,7 +22320,7 @@
  is_a: GO:0050732 ! negative regulation of peptidyl-tyrosine phosphorylation
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: negatively_regulates GO:0007260 ! tyrosine phosphorylation of STAT protein
-@@ -257440,6 +252482,7 @@
+@@ -257440,6 +252487,7 @@
  name: eukaryotic elongation factor-2 kinase regulator activity
  namespace: molecular_function
  def: "Modulates the activity of the enzyme eukaryotic elongation factor-2 kinase." [GOC:jl, PMID:11904175]
@@ -22289,7 +22328,7 @@
  synonym: "eEF-2 kinase regulator" EXACT []
  is_a: GO:0019887 ! protein kinase regulator activity
  relationship: regulates GO:0004686 ! elongation factor-2 kinase activity
-@@ -257449,6 +252492,7 @@
+@@ -257449,6 +252497,7 @@
  name: eukaryotic elongation factor-2 kinase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of the enzyme eukaryotic elongation factor-2 kinase." [GOC:jl, PMID:11904175]
@@ -22297,7 +22336,7 @@
  synonym: "eEF-2 kinase activator" EXACT []
  is_a: GO:0042556 ! eukaryotic elongation factor-2 kinase regulator activity
  is_a: GO:0043539 ! protein serine/threonine kinase activator activity
-@@ -258105,24 +253149,6 @@
+@@ -258105,24 +253154,6 @@
  synonym: "P-P-bond-hydrolysis-driven transmembrane transporter activity" BROAD []
  synonym: "P-P-bond-hydrolysis-driven transporter" BROAD []
  xref: EC:7.2.2.-
@@ -22322,7 +22361,7 @@
  is_a: GO:0015399 ! primary active transmembrane transporter activity
  is_a: GO:0140657 ! ATP-dependent activity
  intersection_of: GO:0015399 ! primary active transmembrane transporter activity
-@@ -259024,11 +254050,10 @@
+@@ -259024,11 +254055,10 @@
  def: "mitochondrial protein-containing complex localised in the mitochondrial inner membrane space that chaperones proteins to the TIM22 complex for insertion into the mitochondrial inner membrane." [GOC:vw]
  synonym: "mitochondrial intermembrane space protein transporter complex" RELATED []
  synonym: "small TIM complex" EXACT []
@@ -22335,7 +22374,7 @@
  
  [Term]
  id: GO:0042720
-@@ -259075,7 +254100,6 @@
+@@ -259075,7 +254105,6 @@
  synonym: "vitamin B1 and derivative metabolic process" EXACT []
  synonym: "vitamin B1 and derivative metabolism" EXACT []
  xref: Reactome:R-HSA-196819 "Vitamin B1 (thiamin) metabolism"
@@ -22343,7 +22382,7 @@
  is_a: GO:0072527 ! pyrimidine-containing compound metabolic process
  
  [Term]
-@@ -259096,7 +254120,6 @@
+@@ -259096,7 +254125,6 @@
  synonym: "vitamin B1 and derivative biosynthetic process" EXACT []
  is_a: GO:0042364 ! water-soluble vitamin biosynthetic process
  is_a: GO:0042723 ! thiamine-containing compound metabolic process
@@ -22351,7 +22390,7 @@
  is_a: GO:0072528 ! pyrimidine-containing compound biosynthetic process
  
  [Term]
-@@ -259116,7 +254139,6 @@
+@@ -259116,7 +254144,6 @@
  synonym: "vitamin B1 and derivative catabolism" EXACT []
  is_a: GO:0042365 ! water-soluble vitamin catabolic process
  is_a: GO:0042723 ! thiamine-containing compound metabolic process
@@ -22359,7 +22398,7 @@
  is_a: GO:0072529 ! pyrimidine-containing compound catabolic process
  
  [Term]
-@@ -259389,6 +254411,7 @@
+@@ -259389,6 +254416,7 @@
  name: regulation of circadian rhythm
  namespace: biological_process
  def: "Any process that modulates the frequency, rate or extent of a circadian rhythm. A circadian rhythm is a biological process in an organism that recurs with a regularity of approximately 24 hours." [GOC:dph, GOC:jl, GOC:tb]
@@ -22367,7 +22406,7 @@
  is_a: GO:0050789 ! regulation of biological process
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0007623 ! circadian rhythm
-@@ -259905,6 +254928,7 @@
+@@ -259905,6 +254933,7 @@
  intersection_of: occurs_in GO:0009536 ! plastid
  relationship: occurs_in GO:0009536 ! plastid
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14854" xsd:anyURI
@@ -22375,7 +22414,7 @@
  
  [Term]
  id: GO:0042794
-@@ -259978,8 +255002,6 @@
+@@ -259978,8 +255007,6 @@
  synonym: "histone methylase activity (H4-K20 specific)" EXACT []
  synonym: "histone methyltransferase activity (H4-K20 specific)" EXACT []
  synonym: "histone-H4K20 methyltransferase activity" EXACT []
@@ -22384,7 +22423,7 @@
  is_a: GO:0016279 ! protein-lysine N-methyltransferase activity
  is_a: GO:0140939 ! histone H4 methyltransferase activity
  
-@@ -259995,15 +255017,6 @@
+@@ -259995,15 +255022,6 @@
  synonym: "histone methylase activity (H3-K4 specific)" EXACT [GOC:mah]
  synonym: "histone methyltransferase activity (H3-K4 specific)" EXACT []
  synonym: "histone-H3K4 methyltransferase activity" EXACT []
@@ -22400,7 +22439,7 @@
  is_a: GO:0016279 ! protein-lysine N-methyltransferase activity
  is_a: GO:0140938 ! histone H3 methyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24866" xsd:anyURI
-@@ -260084,14 +255097,17 @@
+@@ -260084,14 +255102,17 @@
  
  [Term]
  id: GO:0042809
@@ -22421,7 +22460,7 @@
  
  [Term]
  id: GO:0042810
-@@ -260158,7 +255174,7 @@
+@@ -260158,7 +255179,7 @@
  name: bipolar cell growth
  namespace: biological_process
  def: "The process in which a cell irreversibly increases in size along one axis through simultaneous polarized growth from opposite ends of a cell, resulting in morphogenesis of the cell." [GOC:vw]
@@ -22430,7 +22469,7 @@
  synonym: "bipolar cell elongation" NARROW []
  synonym: "bipolar growth" BROAD []
  synonym: "polar cell elongation" RELATED []
-@@ -260415,6 +255431,7 @@
+@@ -260415,6 +255436,7 @@
  synonym: "D-glucuronate biosynthesis" EXACT []
  synonym: "D-glucuronate formation" EXACT []
  synonym: "D-glucuronate synthesis" EXACT []
@@ -22438,7 +22477,7 @@
  is_a: GO:0046399 ! glucuronate biosynthetic process
  
  [Term]
-@@ -260530,11 +255547,15 @@
+@@ -260530,11 +255552,15 @@
  id: GO:0042850
  name: L-sorbose catabolic process
  namespace: biological_process
@@ -22455,7 +22494,7 @@
  
  [Term]
  id: GO:0042851
-@@ -260543,7 +255564,6 @@
+@@ -260543,7 +255569,6 @@
  def: "OBSOLETE. The chemical reactions and pathways involving L-alanine, the L-enantiomer of 2-aminopropanoic acid, i.e. (2S)-2-aminopropanoic acid." [GOC:jl, GOC:jsg, GOC:mah]
  comment: This term was obsoleted because it is an unnecessary grouping term.
  synonym: "L-alanine metabolism" EXACT []
@@ -22463,7 +22502,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31172" xsd:anyURI
  is_obsolete: true
  consider: GO:0042852
-@@ -260561,6 +255581,7 @@
+@@ -260561,6 +255586,7 @@
  xref: MetaCyc:ALANINE-SYN2-PWY
  xref: MetaCyc:ALANINE-VALINESYN-PWY
  xref: MetaCyc:PWY0-1021
@@ -22471,7 +22510,7 @@
  is_a: GO:0006523 ! alanine biosynthetic process
  is_a: GO:0009079 ! pyruvate family amino acid biosynthetic process
  property_value: skos:narrowMatch MetaCyc:ALANINE-SYN2-PWY
-@@ -261068,12 +256089,11 @@
+@@ -261068,12 +256094,11 @@
  id: GO:0042903
  name: tubulin deacetylase activity
  namespace: molecular_function
@@ -22487,7 +22526,7 @@
  
  [Term]
  id: GO:0042904
-@@ -261148,17 +256168,6 @@
+@@ -261148,17 +256173,6 @@
  synonym: "multidrug transporter activity" RELATED []
  synonym: "multidrug, alkane resistant pump activity" RELATED []
  synonym: "xenobiotic transporter activity" RELATED []
@@ -22505,7 +22544,7 @@
  is_a: GO:0022857 ! transmembrane transporter activity
  relationship: part_of GO:0042908 ! xenobiotic transport
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/19460" xsd:anyURI
-@@ -261319,8 +256328,6 @@
+@@ -261319,8 +256333,6 @@
  def: "Enables the directed movement of the siderochrome enterochelin, a cyclic trimer of 2, 3 dihydroxybenzoylserine from one side of a membrane to the other." [GOC:jl]
  synonym: "enterobactin transporter activity" RELATED []
  synonym: "enterochelin transporter activity" EXACT []
@@ -22514,7 +22553,7 @@
  is_a: GO:0015343 ! siderophore-iron transmembrane transporter activity
  relationship: part_of GO:0042930 ! enterobactin transport
  
-@@ -261737,13 +256744,16 @@
+@@ -261737,13 +256749,16 @@
  
  [Term]
  id: GO:0042974
@@ -22534,7 +22573,7 @@
  
  [Term]
  id: GO:0042975
-@@ -261773,15 +256783,15 @@
+@@ -261773,15 +256788,15 @@
  synonym: "tyrosine phosphorylation of JAK2 protein" NARROW []
  is_a: GO:0018108 ! peptidyl-tyrosine phosphorylation
  is_a: GO:0032147 ! activation of protein kinase activity
@@ -22552,7 +22591,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  is_a: GO:0042979 ! ornithine decarboxylase regulator activity
  relationship: positively_regulates GO:0004586 ! ornithine decarboxylase activity
-@@ -261791,6 +256801,7 @@
+@@ -261791,6 +256806,7 @@
  name: ornithine decarboxylase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of the enzyme ornithine decarboxylase." [GOC:jl]
@@ -22560,7 +22599,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: regulates GO:0004586 ! ornithine decarboxylase activity
  
-@@ -262331,6 +257342,7 @@
+@@ -262331,6 +257347,7 @@
  name: cysteine-type endopeptidase inhibitor activity involved in apoptotic process
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of a cysteine-type endopeptidase involved in the apoptotic process." [GOC:jl, GOC:mtg_apoptosis, PMID:14744432, Wikipedia:Caspase]
@@ -22568,7 +22607,7 @@
  synonym: "caspase inhibitor activity" BROAD []
  is_a: GO:0043028 ! cysteine-type endopeptidase regulator activity involved in apoptotic process
  
-@@ -262339,6 +257351,7 @@
+@@ -262339,6 +257356,7 @@
  name: cysteine-type endopeptidase regulator activity involved in apoptotic process
  namespace: molecular_function
  def: "Binds to and modulates the activity of a cysteine-type endopeptidase involved in the apoptotic process." [GOC:jl, GOC:mtg_apoptosis, PMID:14744432, Wikipedia:Caspase]
@@ -22576,7 +22615,7 @@
  synonym: "caspase regulator activity" BROAD []
  is_a: GO:0030234 ! enzyme regulator activity
  
-@@ -262433,22 +257446,26 @@
+@@ -262433,22 +257451,26 @@
  
  [Term]
  id: GO:0043038
@@ -22609,7 +22648,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/15375" xsd:anyURI
  
  [Term]
-@@ -262460,26 +257477,33 @@
+@@ -262460,26 +257482,33 @@
  synonym: "tRNA aminoacylation for nonribosomal peptide biosynthesis" EXACT []
  synonym: "tRNA aminoacylation for nonribosomal peptide formation" EXACT []
  synonym: "tRNA aminoacylation for nonribosomal peptide synthesis" EXACT []
@@ -22652,7 +22691,7 @@
  
  [Term]
  id: GO:0043043
-@@ -262643,7 +257667,7 @@
+@@ -262643,7 +257672,7 @@
  id: GO:0043060
  name: meiotic metaphase I homologous chromosome alignment
  namespace: biological_process
@@ -22661,7 +22700,7 @@
  synonym: "meiotic metaphase I chromosome alignment" EXACT []
  is_a: GO:0051311 ! meiotic metaphase chromosome alignment
  relationship: part_of GO:0045143 ! homologous chromosome segregation
-@@ -262985,12 +258009,14 @@
+@@ -262985,12 +258014,14 @@
  
  [Term]
  id: GO:0043096
@@ -22680,7 +22719,7 @@
  
  [Term]
  id: GO:0043097
-@@ -263004,12 +258030,13 @@
+@@ -263004,12 +258035,13 @@
  
  [Term]
  id: GO:0043098
@@ -22699,7 +22738,7 @@
  
  [Term]
  id: GO:0043099
-@@ -263030,14 +258057,16 @@
+@@ -263030,14 +258062,16 @@
  
  [Term]
  id: GO:0043101
@@ -22721,7 +22760,7 @@
  
  [Term]
  id: GO:0043102
-@@ -263049,13 +258078,15 @@
+@@ -263049,13 +258083,15 @@
  
  [Term]
  id: GO:0043103
@@ -22741,7 +22780,7 @@
  
  [Term]
  id: GO:0043104
-@@ -263342,8 +258373,6 @@
+@@ -263342,8 +258378,6 @@
  name: ubiquitin binding
  namespace: molecular_function
  def: "Binding to ubiquitin, a protein that when covalently bound to other cellular proteins marks them for proteolytic degradation." [GOC:ecd]
@@ -22750,7 +22789,7 @@
  is_a: GO:0032182 ! ubiquitin-like protein binding
  
  [Term]
-@@ -263393,10 +258422,14 @@
+@@ -263393,10 +258427,14 @@
  id: GO:0043135
  name: 5-phosphoribosyl 1-pyrophosphate pyrophosphatase activity
  namespace: molecular_function
@@ -22766,7 +22805,7 @@
  
  [Term]
  id: GO:0043136
-@@ -263406,7 +258439,6 @@
+@@ -263406,7 +258444,6 @@
  synonym: "glycerol-1-phosphatase activity" BROAD [EC:3.1.3.21]
  synonym: "glycerol-3-phosphatase activity" BROAD []
  xref: MetaCyc:RXN-14965
@@ -22774,7 +22813,7 @@
  xref: RHEA:66372
  is_a: GO:0016791 ! phosphatase activity
  property_value: skos:broadMatch EC:3.1.3.21
-@@ -263430,23 +258462,16 @@
+@@ -263430,23 +258467,16 @@
  name: 3'-5' DNA helicase activity
  namespace: molecular_function
  alt_id: GO:0043140
@@ -22800,7 +22839,7 @@
  
  [Term]
  id: GO:0043139
-@@ -263460,8 +258485,6 @@
+@@ -263460,8 +258490,6 @@
  synonym: "ATP-dependent 5'-3' DNA helicase activity" EXACT []
  synonym: "DNA helicase IV activity" NARROW []
  xref: EC:5.6.2.3
@@ -22809,7 +22848,7 @@
  is_a: GO:0003678 ! DNA helicase activity
  property_value: skos:exactMatch EC:5.6.2.3
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23533" xsd:anyURI
-@@ -263656,7 +258679,8 @@
+@@ -263656,7 +258684,8 @@
  synonym: "ubiquitin-dependent protein degradation via the multivesicular body pathway" EXACT []
  is_a: GO:0006511 ! ubiquitin-dependent protein catabolic process
  relationship: has_part GO:0007039 ! protein catabolic process in the vacuole
@@ -22819,7 +22858,7 @@
  
  [Term]
  id: GO:0043163
-@@ -265583,7 +260607,6 @@
+@@ -265583,7 +260612,6 @@
  synonym: "CDP-diacylglycerol-phosphatidylglycerol phosphatidyltransferase activity" EXACT []
  xref: EC:2.7.8.41
  xref: MetaCyc:RXN-8141
@@ -22827,7 +22866,7 @@
  xref: RHEA:32931
  is_a: GO:0030572 ! phosphatidyltransferase activity
  property_value: skos:exactMatch EC:2.7.8.41
-@@ -266169,14 +261192,17 @@
+@@ -266169,14 +261197,17 @@
  name: corticotropin-releasing hormone receptor activity
  namespace: molecular_function
  alt_id: GO:0031636
@@ -22848,7 +22887,7 @@
  
  [Term]
  id: GO:0043405
-@@ -266392,7 +261418,6 @@
+@@ -266392,7 +261423,6 @@
  synonym: "homocysteine degradation" EXACT []
  is_a: GO:0000098 ! sulfur amino acid catabolic process
  is_a: GO:0009063 ! amino acid catabolic process
@@ -22856,7 +22895,7 @@
  is_a: GO:0170044 ! non-proteinogenic amino acid catabolic process
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31361" xsd:anyURI
  
-@@ -266902,17 +261927,19 @@
+@@ -266902,17 +261932,19 @@
  
  [Term]
  id: GO:0043463
@@ -22883,7 +22922,7 @@
  
  [Term]
  id: GO:0043464
-@@ -267262,8 +262289,6 @@
+@@ -267262,8 +262294,6 @@
  synonym: "protein membrane adaptor" EXACT []
  synonym: "protein membrane adaptor activity" EXACT []
  synonym: "protein membrane anchor" RELATED []
@@ -22892,7 +22931,7 @@
  is_a: GO:0030674 ! protein-macromolecule adaptor activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/19090" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24964" xsd:anyURI
-@@ -267772,6 +262797,7 @@
+@@ -267772,6 +262802,7 @@
  name: protein serine/threonine kinase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a protein serine/threonine kinase." [GOC:curators]
@@ -22900,7 +22939,7 @@
  synonym: "protein ser/thr kinase activator activity" EXACT []
  is_a: GO:0030295 ! protein kinase activator activity
  relationship: positively_regulates GO:0004674 ! protein serine/threonine kinase activity
-@@ -269815,8 +264841,6 @@
+@@ -269815,8 +264846,6 @@
  is_obsolete: true
  consider: GO:0008725
  consider: GO:0043916
@@ -22909,7 +22948,7 @@
  
  [Term]
  id: GO:0043737
-@@ -270171,6 +265195,7 @@
+@@ -270171,6 +265200,7 @@
  name: UTP:glucose-1-phosphate uridylyltransferase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of UTP:glucose-1-phosphate uridylyltransferase." [GOC:jl]
@@ -22917,7 +22956,7 @@
  synonym: "glucose-1-phosphate uridylyltransferase regulator activity" EXACT []
  synonym: "UDP-glucose diphosphorylase regulator activity" EXACT []
  synonym: "UDP-glucose pyrophosphorylase regulator activity" EXACT []
-@@ -270553,10 +265578,12 @@
+@@ -270553,10 +265583,12 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: A + D-glyceraldehyde + H2O = (R)-glycerate + AH2 + H+." [PMID:10095793, RHEA:36047]
  xref: EC:1.2.99.8
@@ -22930,7 +22969,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -270664,7 +265691,7 @@
+@@ -270664,7 +265696,7 @@
  
  [Term]
  id: GO:0043802
@@ -22939,7 +22978,7 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: 2 L-glutamine + 2 ATP + 2 H2O + hydrogenobyrinate = 2 L-glutamate + 2 ADP + 4 H+ + hydrogenobyrinate a,c-diamide + 2 phosphate." [EC:6.3.5.9, RHEA:12544]
  synonym: "CobB" RELATED []
-@@ -270818,10 +265845,6 @@
+@@ -270818,10 +265850,6 @@
  def: "Catalysis of the reaction: a 1,2-diacyl-sn-glycero-3-phospho-(1D-myo-inositol-3,5-bisphosphate) + H2O = a 1,2-diacyl-sn-glycero-3-phospho-(1D-myo-inositol-3-phosphate) + phosphate." [PMID:10806194, PMID:16607019, RHEA:32955]
  synonym: "phosphatidylinositol 3,5-bisphosphate 5-phosphatase activity" EXACT []
  xref: MetaCyc:RXN-10938
@@ -22950,7 +22989,7 @@
  xref: RHEA:32955
  is_a: GO:0034595 ! phosphatidylinositol phosphate 5-phosphatase activity
  is_a: GO:0106018 ! phosphatidylinositol-3,5-bisphosphate phosphatase activity
-@@ -271263,6 +266286,13 @@
+@@ -271263,6 +266291,13 @@
  xref: EC:2.4.99.15
  xref: MetaCyc:KDOTRANS-RXN
  xref: MetaCyc:KDOTRANS2-RXN
@@ -22964,7 +23003,7 @@
  is_a: GO:0016757 ! glycosyltransferase activity
  property_value: skos:narrowMatch EC:2.4.99.12
  property_value: skos:narrowMatch EC:2.4.99.13
-@@ -271270,6 +266300,14 @@
+@@ -271270,6 +266305,14 @@
  property_value: skos:narrowMatch EC:2.4.99.15
  property_value: skos:narrowMatch MetaCyc:KDOTRANS-RXN
  property_value: skos:narrowMatch MetaCyc:KDOTRANS2-RXN
@@ -22979,7 +23018,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28514" xsd:anyURI
  
  [Term]
-@@ -271280,7 +266318,6 @@
+@@ -271280,7 +266323,6 @@
  synonym: "ADP-dependent glucokinase activity" RELATED [EC:2.7.1.147]
  synonym: "ADP:D-glucose 6-phosphotransferase activity" RELATED [EC:2.7.1.147]
  xref: EC:2.7.1.147
@@ -22987,7 +23026,7 @@
  xref: RHEA:11460
  is_a: GO:0016301 ! kinase activity
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
-@@ -271573,14 +266610,20 @@
+@@ -271573,14 +266615,20 @@
  
  [Term]
  id: GO:0043867
@@ -23010,7 +23049,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30124" xsd:anyURI
  
  [Term]
-@@ -271652,7 +266695,6 @@
+@@ -271652,7 +266700,6 @@
  synonym: "E-1 enolase-phosphatase" BROAD []
  xref: EC:3.1.3.77
  xref: MetaCyc:3.1.3.77-RXN
@@ -23018,7 +23057,7 @@
  xref: RHEA:21700
  is_a: GO:0016791 ! phosphatase activity
  property_value: skos:exactMatch EC:3.1.3.77
-@@ -271926,8 +266968,6 @@
+@@ -271926,8 +266973,6 @@
  synonym: "N-acetylgalactosamine-6-sulfate sulfatase activity" EXACT []
  xref: EC:3.1.6.4
  xref: MetaCyc:3.1.6.4-RXN
@@ -23027,7 +23066,7 @@
  is_a: GO:0008484 ! sulfuric ester hydrolase activity
  property_value: skos:exactMatch EC:3.1.6.4
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -272059,12 +267099,15 @@
+@@ -272059,12 +267104,15 @@
  
  [Term]
  id: GO:0043898
@@ -23046,7 +23085,7 @@
  
  [Term]
  id: GO:0043899
-@@ -272260,8 +267303,9 @@
+@@ -272260,8 +267308,9 @@
  id: GO:0043915
  name: L-seryl-tRNA(Sec) kinase activity
  namespace: molecular_function
@@ -23057,7 +23096,7 @@
  xref: EC:2.7.1.164
  xref: MetaCyc:RXN-10038
  xref: RHEA:25037
-@@ -272271,6 +267315,8 @@
+@@ -272271,6 +267320,8 @@
  property_value: skos:exactMatch EC:2.7.1.164
  property_value: skos:exactMatch RHEA:25037
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
@@ -23066,7 +23105,7 @@
  
  [Term]
  id: GO:0043916
-@@ -272349,7 +267395,7 @@
+@@ -272349,7 +267400,7 @@
  synonym: "negative regulation by host of viral transcription" EXACT []
  synonym: "negative regulation of viral transcription by host" EXACT []
  is_a: GO:0043921 ! host-mediated perturbation of viral transcription
@@ -23075,7 +23114,7 @@
  
  [Term]
  id: GO:0043923
-@@ -274182,9 +269228,9 @@
+@@ -274182,9 +269233,9 @@
  synonym: "modulation of host small GTPase mediated signal transduction by symbiont" EXACT []
  synonym: "perturbation of host small GTPase mediated signal transduction" EXACT []
  synonym: "regulation by symbiont of host small GTPase mediated signal transduction" EXACT []
@@ -23086,7 +23125,7 @@
  
  [Term]
  id: GO:0044083
-@@ -274407,10 +269453,12 @@
+@@ -274407,10 +269458,12 @@
  id: GO:0044103
  name: L-arabinose 1-dehydrogenase (NADP+) activity
  namespace: molecular_function
@@ -23102,7 +23141,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  created_by: jl
  creation_date: 2009-07-09T04:00:30Z
-@@ -275178,10 +270226,6 @@
+@@ -275178,10 +270231,6 @@
  subset: goslim_prokaryote
  synonym: "chaperone activity" BROAD []
  synonym: "protein binding involved in protein folding" EXACT []
@@ -23113,7 +23152,7 @@
  is_a: GO:0003674 ! molecular_function
  relationship: part_of GO:0006457 ! protein folding
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30552" xsd:anyURI
-@@ -275452,8 +270496,16 @@
+@@ -275452,8 +270501,16 @@
  def: "The chemical reactions and pathways resulting in the formation of adenosine monophosphate (AMP) from derivatives of it (either adenine, ADP or adenosine 3',5'-bisphosphate) without de novo synthesis." [GOC:ecd, GOC:jl, PMID:8917457, PMID:9864350]
  synonym: "adenosine monophosphate salvage" EXACT []
  synonym: "AMP biosynthetic process via salvage pathway" EXACT []
@@ -23130,7 +23169,7 @@
  created_by: jl
  creation_date: 2009-10-22T02:52:11Z
  
-@@ -276038,6 +271090,7 @@
+@@ -276038,6 +271095,7 @@
  subset: goslim_flybase_ribbon
  subset: goslim_metagenomics
  synonym: "small molecule metabolism" EXACT []
@@ -23138,7 +23177,7 @@
  is_a: GO:0008152 ! metabolic process
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31485" xsd:anyURI
  created_by: jl
-@@ -276604,10 +271657,13 @@
+@@ -276604,10 +271662,13 @@
  
  [Term]
  id: GO:0044331
@@ -23155,7 +23194,7 @@
  created_by: jl
  creation_date: 2010-08-20T10:24:54Z
  
-@@ -278118,66 +273174,81 @@
+@@ -278118,66 +273179,81 @@
  
  [Term]
  id: GO:0044472
@@ -23252,7 +23291,7 @@
  created_by: jl
  creation_date: 2012-01-19T02:28:42Z
  
-@@ -278192,6 +273263,7 @@
+@@ -278192,6 +273268,7 @@
  synonym: "venom-mediated suppression of platelet agglutination" RELATED []
  synonym: "venom-mediated suppression of thrombocyte aggregation" EXACT []
  is_a: GO:0044483 ! venom-mediated perturbation of hemostasis
@@ -23260,7 +23299,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18979" xsd:anyURI
  created_by: jl
  creation_date: 2012-01-19T02:36:44Z
-@@ -278380,38 +273452,47 @@
+@@ -278380,38 +273457,47 @@
  
  [Term]
  id: GO:0044492
@@ -23317,7 +23356,7 @@
  created_by: jl
  creation_date: 2012-02-01T01:29:25Z
  
-@@ -278474,7 +273555,7 @@
+@@ -278474,7 +273560,7 @@
  id: GO:0044499
  name: venom-mediated vasoconstriction
  namespace: biological_process
@@ -23326,7 +23365,7 @@
  synonym: "envenomation resulting in positive regulation of blood pressure in another organism" EXACT []
  synonym: "envenomation resulting in positive regulation of blood pressure in other organism" EXACT []
  synonym: "venom-mediated increase in blood pressure in another organism" EXACT []
-@@ -279021,13 +274102,14 @@
+@@ -279021,13 +274107,14 @@
  
  [Term]
  id: GO:0044543
@@ -23345,7 +23384,7 @@
  created_by: jl
  creation_date: 2012-03-22T11:52:56Z
  
-@@ -279039,8 +274121,10 @@
+@@ -279039,8 +274126,10 @@
  synonym: "envenomation resulting in plasminogen activation in another organism" EXACT []
  synonym: "envenomation resulting in plasminogen activation in other organism" EXACT []
  is_a: GO:0044484 ! venom-mediated fibrinolysis
@@ -23356,7 +23395,7 @@
  created_by: jl
  creation_date: 2012-03-22T11:54:49Z
  
-@@ -279118,7 +274202,7 @@
+@@ -279118,7 +274207,7 @@
  id: GO:0044551
  name: venom-mediated vasodilation
  namespace: biological_process
@@ -23365,7 +23404,7 @@
  synonym: "envenomation resulting in modulation of vasodilation in other organism" RELATED []
  synonym: "envenomation resulting in regulation of vasodilation in other organism" RELATED []
  synonym: "envenomation resulting in vasodilation in another organism" EXACT []
-@@ -279221,28 +274305,33 @@
+@@ -279221,28 +274310,33 @@
  
  [Term]
  id: GO:0044559
@@ -23405,7 +23444,7 @@
  created_by: jl
  creation_date: 2012-04-05T03:46:35Z
  
-@@ -279261,13 +274350,16 @@
+@@ -279261,13 +274355,16 @@
  
  [Term]
  id: GO:0044562
@@ -23425,7 +23464,7 @@
  created_by: jl
  creation_date: 2012-04-05T04:01:49Z
  
-@@ -279281,7 +274373,6 @@
+@@ -279281,7 +274378,6 @@
  synonym: "voltage-dependence of activation shift (to the left)" EXACT []
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29857" xsd:anyURI
  is_obsolete: true
@@ -23433,7 +23472,7 @@
  created_by: jl
  creation_date: 2012-04-05T04:06:29Z
  
-@@ -279294,7 +274385,6 @@
+@@ -279294,7 +274390,6 @@
  synonym: "envenomation resulting in occlusion of the pore of voltage-gated potassium channel in other organism" EXACT []
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29857" xsd:anyURI
  is_obsolete: true
@@ -23441,7 +23480,7 @@
  created_by: jl
  creation_date: 2012-04-05T04:14:24Z
  
-@@ -279657,12 +274747,13 @@
+@@ -279657,12 +274752,13 @@
  
  [Term]
  id: GO:0044597
@@ -23460,7 +23499,7 @@
  created_by: jl
  creation_date: 2012-05-01T03:09:51Z
  
-@@ -279694,7 +274785,6 @@
+@@ -279694,7 +274790,6 @@
  name: protein guanylyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: GTP + protein = diphosphate + guanylyl-protein; mediates the addition of an guanylyl (guanosine 5'-monophosphate; GMP group) to specific residues of target proteins." [GOC:sp, PMID:20651120]
@@ -23468,7 +23507,7 @@
  is_a: GO:0070568 ! guanylyltransferase activity
  relationship: part_of GO:0018260 ! protein guanylylation
  created_by: jl
-@@ -280373,7 +275463,7 @@
+@@ -280373,7 +275468,7 @@
  namespace: biological_process
  alt_id: GO:0019077
  alt_id: GO:0046756
@@ -23477,7 +23516,7 @@
  synonym: "cytolysis by virus of host cell" RELATED []
  synonym: "lytic viral life cycle" RELATED []
  synonym: "lytic viral release" EXACT []
-@@ -280384,6 +275474,7 @@
+@@ -280384,6 +275479,7 @@
  is_a: GO:0001897 ! symbiont-mediated cytolysis of host cell
  is_a: GO:0019076 ! viral release from host cell
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18852" xsd:anyURI
@@ -23485,7 +23524,7 @@
  created_by: jl
  creation_date: 2012-08-01T13:16:39Z
  
-@@ -280750,6 +275841,7 @@
+@@ -280750,6 +275846,7 @@
  name: exoribonuclease activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of an exoribonuclease." [GOC:rb, PMID:22570495]
@@ -23493,7 +23532,7 @@
  is_a: GO:0170054 ! ribonuclease activator activity
  relationship: positively_regulates GO:0004532 ! RNA exonuclease activity
  created_by: jl
-@@ -280866,8 +275958,6 @@
+@@ -280866,8 +275963,6 @@
  name: 8-oxo-dGDP phosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction 8-oxo-dGDP + H2O = 8-oxo-dGMP + phosphate." [GOC:pde, PMID:22556419, RHEA:32063]
@@ -23502,7 +23541,7 @@
  xref: RHEA:32063
  is_a: GO:0017110 ! nucleoside diphosphate phosphatase activity
  property_value: skos:broadMatch EC:3.6.1.58
-@@ -280880,7 +275970,6 @@
+@@ -280880,7 +275975,6 @@
  name: 8-oxo-GDP phosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction 8-oxo-GDP + H2O = 8-oxo-GMP + phosphate." [GOC:pde, PMID:22556419, RHEA:62356]
@@ -23510,7 +23549,7 @@
  xref: RHEA:62356
  is_a: GO:0017110 ! nucleoside diphosphate phosphatase activity
  property_value: skos:broadMatch EC:3.6.1.58
-@@ -280893,7 +275982,6 @@
+@@ -280893,7 +275987,6 @@
  name: 8-hydroxy-dADP phosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: 8-hydroxy-dADP + H2O = 8-hydroxy-dAMP + phosphate." [GOC:pde, PMID:22556419]
@@ -23518,7 +23557,7 @@
  is_a: GO:0017110 ! nucleoside diphosphate phosphatase activity
  created_by: jl
  creation_date: 2012-10-18T13:33:32Z
-@@ -281044,49 +276132,58 @@
+@@ -281044,49 +276137,58 @@
  
  [Term]
  id: GO:0044733
@@ -23586,7 +23625,7 @@
  created_by: jl
  creation_date: 2012-11-06T16:05:58Z
  
-@@ -281674,7 +276771,7 @@
+@@ -281674,7 +276776,7 @@
  
  [Term]
  id: GO:0044793
@@ -23595,7 +23634,7 @@
  namespace: biological_process
  def: "A process in which a host organism interferes with, inhibits or disrupts a process being mediated by a virus with which it is infected." [GOC:jl]
  synonym: "negative regulation by host of viral process" EXACT []
-@@ -282496,7 +277593,7 @@
+@@ -282496,7 +277598,7 @@
  name: negative regulation by host of viral glycoprotein metabolic process
  namespace: biological_process
  def: "A process in which a host organism stops, prevents or reduces the frequency, rate or extent of viral glycoprotein metabolic process." [GOC:jl]
@@ -23604,7 +23643,7 @@
  is_a: GO:0044870 ! modulation by host of viral glycoprotein metabolic process
  is_a: GO:0048525 ! negative regulation of viral process
  is_a: GO:1903019 ! negative regulation of glycoprotein metabolic process
-@@ -282790,6 +277887,7 @@
+@@ -282790,6 +277892,7 @@
  synonym: "negative regulation of nitric oxide biosynthesis" EXACT []
  synonym: "negative regulation of nitric oxide formation" EXACT []
  synonym: "negative regulation of nitric oxide synthesis" EXACT []
@@ -23612,7 +23651,7 @@
  is_a: GO:0009890 ! negative regulation of biosynthetic process
  is_a: GO:0045428 ! regulation of nitric oxide biosynthetic process
  intersection_of: GO:0065007 ! biological regulation
-@@ -282990,14 +278088,15 @@
+@@ -282990,14 +278093,15 @@
  name: protein insertion into mitochondrial inner membrane
  namespace: biological_process
  def: "The processes mediating the insertion of proteins into the mitochondrial inner membrane. Mitochondrial inner membrane proteins can get inserted from the cytosol, by crossing the outer membrane and being guided by an inner membrane translocase complex into their final destination in the inner membrane. Some proteins present in the intermembrane space can get inserted into the inner mitochondrial membrane. Finally, some proteins are inserted into the inner membrane from the matrix side of the membrane." [GOC:mcc, GOC:vw, PMID:18672008]
@@ -23631,7 +23670,7 @@
  
  [Term]
  id: GO:0045040
-@@ -283008,9 +278107,14 @@
+@@ -283008,9 +278112,14 @@
  synonym: "protein import into mitochondrial outer membrane" EXACT []
  synonym: "protein transport into mitochondrial outer membrane" EXACT []
  is_a: GO:0007008 ! outer mitochondrial membrane organization
@@ -23647,7 +23686,7 @@
  
  [Term]
  id: GO:0045041
-@@ -283257,7 +278361,7 @@
+@@ -283257,7 +278366,7 @@
  def: "The process in which a relatively unspecialized T cell acquires the specialized features of a T-helper 1 (Th1) cell. A Th1 cell is a CD4-positive, alpha-beta T cell that has the phenotype T-bet-positive and produces interferon-gamma." [CL:0000545, GOC:ebc]
  comment: Note that immunologists typically use the word 'development' to refer to cells of B or T cell lineages undergoing the process that GO describes as 'cell differentiation'.
  synonym: "T-helper 1 cell development" RELATED [GOC:add]
@@ -23656,7 +23695,7 @@
  is_a: GO:0002287 ! alpha-beta T cell activation involved in immune response
  is_a: GO:0002292 ! T cell differentiation involved in immune response
  is_a: GO:0042093 ! T-helper cell differentiation
-@@ -283760,7 +278864,6 @@
+@@ -283760,7 +278869,6 @@
  name: bioactive lipid receptor activity
  namespace: molecular_function
  def: "Combining with a bioactive lipid and transmitting the signal across the membrane by activating an associated G-protein; promotes the exchange of GDP for GTP on the alpha subunit of a heterotrimeric G-protein complex. A bioactive lipid is a lipid for which changes in lipid levels result in functional consequences in a variety of cellular processes." [GOC:bf, GOC:mah, PMID:12215548, PMID:18216770]
@@ -23664,7 +23703,7 @@
  is_a: GO:0004930 ! G protein-coupled receptor activity
  
  [Term]
-@@ -283777,7 +278880,6 @@
+@@ -283777,7 +278885,6 @@
  xref: EC:2.7.1.59
  xref: KEGG_REACTION:R01201
  xref: MetaCyc:N-ACETYLGLUCOSAMINE-KINASE-RXN
@@ -23672,7 +23711,7 @@
  xref: RHEA:17417
  is_a: GO:0019200 ! carbohydrate kinase activity
  property_value: skos:exactMatch EC:2.7.1.59
-@@ -283826,7 +278928,6 @@
+@@ -283826,7 +278933,6 @@
  synonym: "keratan sulphotransferase activity" EXACT []
  xref: EC:2.8.2.21
  xref: MetaCyc:KERATAN-SULFOTRANSFERASE-RXN
@@ -23680,7 +23719,7 @@
  is_a: GO:0050698 ! proteoglycan sulfotransferase activity
  property_value: skos:exactMatch EC:2.8.2.21
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28380" xsd:anyURI
-@@ -284058,12 +279159,15 @@
+@@ -284058,12 +279164,15 @@
  
  [Term]
  id: GO:0045149
@@ -23700,7 +23739,7 @@
  
  [Term]
  id: GO:0045150
-@@ -284073,9 +279177,12 @@
+@@ -284073,9 +279182,12 @@
  synonym: "acetoin breakdown" EXACT []
  synonym: "acetoin catabolism" EXACT []
  synonym: "acetoin degradation" EXACT []
@@ -23714,7 +23753,7 @@
  
  [Term]
  id: GO:0045151
-@@ -284086,9 +279193,11 @@
+@@ -284086,9 +279198,11 @@
  synonym: "acetoin biosynthesis" EXACT []
  synonym: "acetoin formation" EXACT []
  synonym: "acetoin synthesis" EXACT []
@@ -23727,7 +23766,7 @@
  
  [Term]
  id: GO:0045152
-@@ -284156,11 +279265,13 @@
+@@ -284156,11 +279270,13 @@
  
  [Term]
  id: GO:0045161
@@ -23744,7 +23783,7 @@
  
  [Term]
  id: GO:0045162
-@@ -284171,7 +279282,7 @@
+@@ -284171,7 +279287,7 @@
  synonym: "clustering of voltage-dependent sodium channels" EXACT []
  synonym: "Nav channel clustering" EXACT []
  synonym: "voltage-gated sodium channel clustering" EXACT []
@@ -23753,7 +23792,7 @@
  
  [Term]
  id: GO:0045163
-@@ -284182,7 +279293,7 @@
+@@ -284182,7 +279298,7 @@
  synonym: "clustering of voltage-dependent potassium channels" EXACT []
  synonym: "Kv channel clustering" EXACT []
  synonym: "voltage-gated potassium channel clustering" EXACT []
@@ -23762,7 +23801,7 @@
  
  [Term]
  id: GO:0045164
-@@ -284291,7 +279402,6 @@
+@@ -284291,7 +279407,6 @@
  xref: EC:1.8.5.1
  xref: KEGG_REACTION:R01108
  xref: MetaCyc:1.8.5.1-RXN
@@ -23770,7 +23809,7 @@
  xref: RHEA:24424
  is_a: GO:0015038 ! glutathione disulfide oxidoreductase activity
  is_a: GO:0016209 ! antioxidant activity
-@@ -285857,7 +280967,7 @@
+@@ -285857,7 +280972,7 @@
  namespace: biological_process
  def: "The formation and development of the equator that forms the boundary between the photoreceptors in the dorsal sector of the eye and those in the ventral sector, dividing the eye into dorsal and ventral halves." [GOC:bf]
  is_a: GO:0048859 ! formation of anatomical boundary
@@ -23779,7 +23818,7 @@
  
  [Term]
  id: GO:0045319
-@@ -286247,6 +281357,7 @@
+@@ -286247,6 +281362,7 @@
  name: interleukin-1 type I receptor antagonist activity
  namespace: molecular_function
  def: "Blocks the binding of interleukin-1 to interleukin-1 type I receptors." [GOC:ebc]
@@ -23787,7 +23826,7 @@
  synonym: "IL-1ra type I" EXACT []
  is_a: GO:0005152 ! interleukin-1 receptor antagonist activity
  
-@@ -286255,6 +281366,7 @@
+@@ -286255,6 +281371,7 @@
  name: interleukin-1 type II receptor antagonist activity
  namespace: molecular_function
  def: "Blocks the binding of interleukin-1 to interleukin-1 type II receptors." [GOC:ebc]
@@ -23795,7 +23834,7 @@
  synonym: "IL-1ra type II" EXACT []
  is_a: GO:0005152 ! interleukin-1 receptor antagonist activity
  
-@@ -286881,8 +281993,6 @@
+@@ -286881,8 +281998,6 @@
  name: omega-6 fatty acid desaturase activity
  namespace: molecular_function
  def: "Catalysis of the introduction of an omega-6 double bond into the fatty acid hydrocarbon chain." [PMID:7846158]
@@ -23804,7 +23843,7 @@
  is_a: GO:0016705 ! oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen
  
  [Term]
-@@ -287032,8 +282142,9 @@
+@@ -287032,8 +282147,9 @@
  id: GO:0045498
  name: sex comb development
  namespace: biological_process
@@ -23815,7 +23854,7 @@
  
  [Term]
  id: GO:0045499
-@@ -290068,6 +285179,7 @@
+@@ -290068,6 +285184,7 @@
  synonym: "metabolic burst after phagocytosis" EXACT []
  synonym: "oxidative burst after phagocytosis" EXACT []
  is_a: GO:0002679 ! respiratory burst involved in defense response
@@ -23823,7 +23862,7 @@
  
  [Term]
  id: GO:0045729
-@@ -291375,38 +286487,39 @@
+@@ -291375,38 +286492,39 @@
  
  [Term]
  id: GO:0045820
@@ -23876,7 +23915,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29024" xsd:anyURI
  
  [Term]
-@@ -292004,6 +287117,7 @@
+@@ -292004,6 +287122,7 @@
  name: negative regulation of proteolysis
  namespace: biological_process
  def: "Any process that stops, prevents, or reduces the frequency, rate or extent of the hydrolysis of a peptide bond or bonds within a protein." [GOC:curators]
@@ -23884,7 +23923,7 @@
  synonym: "down regulation of proteolysis" EXACT []
  synonym: "down-regulation of proteolysis" EXACT []
  synonym: "downregulation of proteolysis" EXACT []
-@@ -292020,6 +287134,7 @@
+@@ -292020,6 +287139,7 @@
  name: positive regulation of proteolysis
  namespace: biological_process
  def: "Any process that activates or increases the frequency, rate or extent of the hydrolysis of a peptide bond or bonds within a protein." [GOC:curators]
@@ -23892,7 +23931,7 @@
  synonym: "activation of proteolysis" NARROW []
  synonym: "positive regulation of peptidolysis" EXACT []
  synonym: "stimulation of proteolysis" NARROW []
-@@ -293773,97 +288888,88 @@
+@@ -293773,97 +288893,88 @@
  
  [Term]
  id: GO:0045978
@@ -24023,7 +24062,7 @@
  synonym: "activation of purine base metabolic process" NARROW []
  synonym: "positive regulation of purine base metabolic process" EXACT []
  synonym: "positive regulation of purine base metabolism" EXACT []
-@@ -293871,34 +288977,32 @@
+@@ -293871,34 +288982,32 @@
  synonym: "up regulation of purine base metabolic process" EXACT []
  synonym: "up-regulation of purine base metabolic process" EXACT []
  synonym: "upregulation of purine base metabolic process" EXACT []
@@ -24070,7 +24109,7 @@
  synonym: "activation of pyrimidine base metabolic process" NARROW []
  synonym: "positive regulation of pyrimidine base metabolic process" EXACT [GOC:curators]
  synonym: "positive regulation of pyrimidine base metabolism" EXACT []
-@@ -293906,11 +289010,9 @@
+@@ -293906,11 +289015,9 @@
  synonym: "up regulation of pyrimidine base metabolic process" EXACT []
  synonym: "up-regulation of pyrimidine base metabolic process" EXACT []
  synonym: "upregulation of pyrimidine base metabolic process" EXACT []
@@ -24085,7 +24124,7 @@
  
  [Term]
  id: GO:0045986
-@@ -295839,27 +290941,29 @@
+@@ -295839,27 +290946,29 @@
  
  [Term]
  id: GO:0046146
@@ -24124,7 +24163,7 @@
  
  [Term]
  id: GO:0046148
-@@ -296219,16 +291323,18 @@
+@@ -296219,16 +291328,18 @@
  
  [Term]
  id: GO:0046178
@@ -24148,7 +24187,7 @@
  
  [Term]
  id: GO:0046179
-@@ -298459,7 +293565,6 @@
+@@ -298459,7 +293570,6 @@
  synonym: "acetyl-CoA degradation" EXACT []
  is_a: GO:0006084 ! acetyl-CoA metabolic process
  is_a: GO:0044273 ! sulfur compound catabolic process
@@ -24156,7 +24195,7 @@
  is_a: GO:1901292 ! nucleoside phosphate catabolic process
  
  [Term]
-@@ -298746,7 +293851,6 @@
+@@ -298746,7 +293856,6 @@
  synonym: "N-acetylneuraminate biosynthesis" EXACT []
  synonym: "N-acetylneuraminate formation" EXACT []
  synonym: "N-acetylneuraminate synthesis" EXACT []
@@ -24164,7 +24203,7 @@
  is_a: GO:0046349 ! amino sugar biosynthetic process
  is_a: GO:0046394 ! carboxylic acid biosynthetic process
  
-@@ -298885,23 +293989,27 @@
+@@ -298885,23 +293994,27 @@
  name: carboxylic acid biosynthetic process
  namespace: biological_process
  def: "The chemical reactions and pathways resulting in the formation of carboxylic acids, any organic acid containing one or more carboxyl (-COOH) groups." [ISBN:0198506732]
@@ -24192,7 +24231,7 @@
  
  [Term]
  id: GO:0046396
-@@ -298990,7 +294098,6 @@
+@@ -298990,7 +294103,6 @@
  synonym: "polynucleotide 3'-phosphohydrolase activity" RELATED [EC:3.1.3.32]
  xref: EC:3.1.3.32
  xref: MetaCyc:POLYNUCLEOTIDE-3-PHOSPHATASE-RXN
@@ -24200,7 +24239,7 @@
  xref: RHEA:14113
  is_a: GO:0016791 ! phosphatase activity
  property_value: skos:exactMatch EC:3.1.3.32
-@@ -299141,7 +294248,6 @@
+@@ -299141,7 +294253,6 @@
  def: "The chemical reactions and pathways involving urate, the anion of uric acid, 2,6,8-trioxypurine, the end product of purine metabolism in certain mammals and the main excretory product in uricotelic animals." [ISBN:0198506732]
  synonym: "urate metabolism" EXACT []
  is_a: GO:0044281 ! small molecule metabolic process
@@ -24208,7 +24247,7 @@
  
  [Term]
  id: GO:0046416
-@@ -299241,11 +294347,12 @@
+@@ -299241,11 +294352,12 @@
  
  [Term]
  id: GO:0046425
@@ -24222,7 +24261,7 @@
  synonym: "regulation of STAT protein import into nucleus" NARROW []
  synonym: "regulation of STAT protein nuclear translocation" NARROW [GOC:obol]
  synonym: "STAT protein import into nucleus" NARROW []
-@@ -299254,10 +294361,12 @@
+@@ -299254,10 +294366,12 @@
  intersection_of: regulates GO:0007259 ! cell surface receptor signaling pathway via JAK-STAT
  relationship: regulates GO:0007259 ! cell surface receptor signaling pathway via JAK-STAT
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/13686" xsd:anyURI
@@ -24236,7 +24275,7 @@
  namespace: biological_process
  alt_id: GO:2000365
  def: "Any process that stops, prevents, or reduces the frequency, rate or extent of a receptor signaling pathway via JAK-STAT." [GOC:bf]
-@@ -299265,21 +294374,24 @@
+@@ -299265,21 +294379,24 @@
  synonym: "down-regulation of JAK-STAT cascade" EXACT []
  synonym: "downregulation of JAK-STAT cascade" EXACT []
  synonym: "inhibition of JAK-STAT cascade" NARROW []
@@ -24263,7 +24302,7 @@
  synonym: "positive regulation of STAT protein import into nucleus" NARROW []
  synonym: "positive regulation of STAT protein nuclear translocation" NARROW [GOC:obol]
  synonym: "stimulation of JAK-STAT cascade" NARROW []
-@@ -299287,11 +294399,12 @@
+@@ -299287,11 +294404,12 @@
  synonym: "up-regulation of JAK-STAT cascade" EXACT []
  synonym: "upregulation of JAK-STAT cascade" EXACT []
  xref: Reactome:R-HSA-8849474 "PTK6 Activates STAT3"
@@ -24277,7 +24316,7 @@
  
  [Term]
  id: GO:0046428
-@@ -299390,11 +294503,13 @@
+@@ -299390,11 +294508,13 @@
  name: organophosphate catabolic process
  namespace: biological_process
  def: "The chemical reactions and pathways resulting in the breakdown of organophosphates, any phosphate-containing organic compound." [GOC:ai]
@@ -24291,7 +24330,7 @@
  
  [Term]
  id: GO:0046435
-@@ -299522,7 +294637,6 @@
+@@ -299522,7 +294642,6 @@
  def: "The chemical reactions and pathways involving purine alkaloids, compounds derived from purine and composed of an N-containing double ring structure." [GOC:ai]
  synonym: "purine alkaloid metabolism" EXACT []
  is_a: GO:0009820 ! alkaloid metabolic process
@@ -24299,7 +24338,7 @@
  
  [Term]
  id: GO:0046447
-@@ -300081,12 +295195,13 @@
+@@ -300081,12 +295200,13 @@
  
  [Term]
  id: GO:0046496
@@ -24317,7 +24356,7 @@
  
  [Term]
  id: GO:0046497
-@@ -300426,8 +295541,6 @@
+@@ -300426,8 +295546,6 @@
  xref: EC:5.3.1.23
  xref: KEGG_REACTION:R04420
  xref: MetaCyc:5.3.1.23-RXN
@@ -24326,7 +24365,7 @@
  xref: RHEA:19989
  is_a: GO:0016861 ! intramolecular oxidoreductase activity, interconverting aldoses and ketoses
  property_value: skos:exactMatch EC:5.3.1.23
-@@ -300471,8 +295584,6 @@
+@@ -300471,8 +295589,6 @@
  synonym: "uridine diphosphogalactose-xylose galactosyltransferase activity" RELATED [EC:2.4.1.133]
  xref: EC:2.4.1.133
  xref: MetaCyc:2.4.1.133-RXN
@@ -24335,7 +24374,7 @@
  xref: RHEA:15297
  is_a: GO:0035250 ! UDP-galactosyltransferase activity
  is_a: GO:0140103 ! catalytic activity, acting on a glycoprotein
-@@ -300489,7 +295600,6 @@
+@@ -300489,7 +295605,6 @@
  xref: EC:1.1.1.9
  xref: KEGG_REACTION:R01896
  xref: MetaCyc:D-XYLULOSE-REDUCTASE-RXN
@@ -24343,7 +24382,7 @@
  xref: RHEA:20433
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  is_a: GO:0031320 ! hexitol dehydrogenase activity
-@@ -300650,7 +295760,6 @@
+@@ -300650,7 +295765,6 @@
  xref: EC:2.1.1.8
  xref: KEGG_REACTION:R02155
  xref: MetaCyc:HISTAMINE-N-METHYLTRANSFERASE-RXN
@@ -24351,7 +24390,7 @@
  xref: RHEA:19301
  is_a: GO:0008170 ! N-methyltransferase activity
  is_a: GO:0008757 ! S-adenosylmethionine-dependent methyltransferase activity
-@@ -301092,7 +296201,6 @@
+@@ -301092,7 +296206,6 @@
  xref: EC:4.2.1.109
  xref: KEGG_REACTION:R07392
  xref: MetaCyc:R145-RXN
@@ -24359,7 +24398,7 @@
  xref: RHEA:15549
  is_a: GO:0016836 ! hydro-lyase activity
  property_value: skos:exactMatch EC:4.2.1.109
-@@ -301750,8 +296858,6 @@
+@@ -301750,8 +296863,6 @@
  def: "Enables the directed movement of sphingolipids into, out of or within a cell, or between cells. Sphingolipids are a class of lipids containing the long-chain amine diol sphingosine or a closely related base (a sphingoid)." [GOC:ai, ISBN:0198506732]
  subset: gocheck_do_not_annotate
  synonym: "sphingolipid intramembrane transporter activity" BROAD []
@@ -24368,7 +24407,7 @@
  is_a: GO:0140303 ! intramembrane lipid carrier activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31121" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31454" xsd:anyURI
-@@ -303621,6 +298727,7 @@
+@@ -303621,6 +298732,7 @@
  name: histone deacetylase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of histone deacetylase, which catalyzes of the removal of acetyl groups from histones, proteins complexed to DNA in chromatin and chromosomes." [GOC:ai, PMID:10482575]
@@ -24376,7 +24415,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  is_a: GO:0035033 ! histone deacetylase regulator activity
  relationship: negatively_regulates GO:0004407 ! histone deacetylase activity
-@@ -303674,6 +298781,7 @@
+@@ -303674,6 +298786,7 @@
  name: chemokine receptor antagonist activity
  namespace: molecular_function
  def: "Interacts with chemokine receptors to reduce the action of a chemokine." [GOC:ai, ISBN:0781718325]
@@ -24384,7 +24423,7 @@
  is_a: GO:0048019 ! receptor antagonist activity
  relationship: part_of GO:0070100 ! negative regulation of chemokine-mediated signaling pathway
  
-@@ -304207,8 +299315,8 @@
+@@ -304207,8 +299320,8 @@
  name: ribulose-1,5-bisphosphate carboxylase/oxygenase activator activity
  namespace: molecular_function
  alt_id: GO:0018236
@@ -24395,7 +24434,7 @@
  synonym: "ribulose-1,5-bisphosphate carboxylase/oxygenase activase activity" EXACT [GOC:dph, GOC:tb]
  synonym: "ribulose-bisphosphate carboxylase activase activity" EXACT []
  synonym: "rubisco activase activity" EXACT []
-@@ -304647,7 +299755,6 @@
+@@ -304647,7 +299760,6 @@
  synonym: "nucleoside-triphosphate:AMP phosphotransferase activity" RELATED [EC:2.7.4.10]
  xref: EC:2.7.4.10
  xref: MetaCyc:2.7.4.10-RXN
@@ -24403,7 +24442,7 @@
  xref: RHEA:13749
  xref: RHEA:29863
  xref: RHEA:29867
-@@ -304785,7 +299892,7 @@
+@@ -304785,7 +299897,7 @@
  name: pectinesterase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of pectinesterase." [GOC:ai, PMID:10880981]
@@ -24412,7 +24451,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0030599 ! pectinesterase activity
  
-@@ -304878,10 +299985,6 @@
+@@ -304878,10 +299990,6 @@
  synonym: "alpha(1,3)-fucosyltransferase activity" EXACT []
  synonym: "alpha-(1,3)-fucosyltransferase activity" EXACT []
  synonym: "alpha-1,3-fucosyltransferase activity" EXACT []
@@ -24423,7 +24462,7 @@
  is_a: GO:0008417 ! fucosyltransferase activity
  
  [Term]
-@@ -304905,8 +300008,6 @@
+@@ -304905,8 +300013,6 @@
  synonym: "GDP-L-fucose:polypeptide fucosyltransferase activity" RELATED [EC:2.4.1.221]
  xref: EC:2.4.1.221
  xref: MetaCyc:2.4.1.221-RXN
@@ -24432,7 +24471,7 @@
  is_a: GO:0008417 ! fucosyltransferase activity
  is_a: GO:0140096 ! catalytic activity, acting on a protein
  property_value: skos:exactMatch EC:2.4.1.221
-@@ -304916,16 +300017,18 @@
+@@ -304916,16 +300022,18 @@
  id: GO:0046923
  name: ER lumen protein retrieval receptor activity
  namespace: molecular_function
@@ -24458,7 +24497,7 @@
  
  [Term]
  id: GO:0046924
-@@ -305041,7 +300144,6 @@
+@@ -305041,7 +300149,6 @@
  def: "Enables the synthesis of ATP from ADP and phosphate by the transfer of protons from one side of a membrane to the other by a rotational mechanism driven by a gradient according to the reaction: ADP + phosphate + 5 H+(out) => ATP + H2O + 4 H+(in)." [RHEA:57722]
  synonym: "H+-transporting ATP synthase activity" RELATED [EC:7.1.2.2]
  synonym: "hydrogen ion transporting ATP synthase activity, rotational mechanism" EXACT []
@@ -24466,7 +24505,7 @@
  xref: RHEA:57722
  xref: TC:3.A.2.1.1
  is_a: GO:0015252 ! proton channel activity
-@@ -305058,9 +300160,10 @@
+@@ -305058,9 +300165,10 @@
  
  [Term]
  id: GO:0046934
@@ -24478,7 +24517,7 @@
  synonym: "phosphatidylinositol 3-kinase activity, class I" NARROW []
  synonym: "phosphatidylinositol 3-kinase activity, class II" NARROW []
  synonym: "phosphatidylinositol 3-kinase, class I, catalyst activity" NARROW []
-@@ -305069,53 +300172,6 @@
+@@ -305069,53 +300177,6 @@
  xref: EC:2.7.1.153
  xref: KEGG_REACTION:R04545
  xref: MetaCyc:2.7.1.153-RXN
@@ -24532,7 +24571,7 @@
  xref: RHEA:21292
  xref: RHEA:43396
  xref: RHEA:55632
-@@ -305126,17 +300182,18 @@
+@@ -305126,17 +300187,18 @@
  property_value: skos:narrowMatch RHEA:55632
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28336" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
@@ -24553,7 +24592,7 @@
  
  [Term]
  id: GO:0046936
-@@ -305211,7 +300268,6 @@
+@@ -305211,7 +300273,6 @@
  name: carboxylic acid transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of carboxylic acids from one side of a membrane to the other. Carboxylic acids are organic acids containing one or more carboxyl (COOH) groups or anions (COO-)." [GOC:ai]
@@ -24561,7 +24600,7 @@
  is_a: GO:0022857 ! transmembrane transporter activity
  relationship: part_of GO:1905039 ! carboxylic acid transmembrane transport
  
-@@ -305463,7 +300519,6 @@
+@@ -305463,7 +300524,6 @@
  synonym: "3'-phosphoadenosine 5'-phosphosulphate transporter activity" EXACT []
  synonym: "adenosine 3'-phosphate 5'-phosphosulfate transmembrane transporter activity" EXACT []
  synonym: "PAPS transporter activity" EXACT []
@@ -24569,7 +24608,7 @@
  is_a: GO:0000295 ! adenine nucleotide transmembrane transporter activity
  is_a: GO:0005346 ! purine ribonucleotide transmembrane transporter activity
  is_a: GO:1901682 ! sulfur compound transmembrane transporter activity
-@@ -305471,23 +300526,29 @@
+@@ -305471,23 +300531,29 @@
  
  [Term]
  id: GO:0046965
@@ -24605,7 +24644,7 @@
  
  [Term]
  id: GO:0046967
-@@ -305515,7 +300576,6 @@
+@@ -305515,7 +300581,6 @@
  synonym: "NAD-dependent H3-K9 histone deacetylase activity" EXACT []
  synonym: "NAD-dependent histone deacetylase activity (H3-K9 specific)" EXACT []
  synonym: "NAD-dependent histone H3K9 deacetylase activity" EXACT []
@@ -24613,7 +24652,7 @@
  is_a: GO:0017136 ! histone deacetylase activity, NAD-dependent
  is_a: GO:0141050 ! histone H3K deacetylase activity
  property_value: skos:broadMatch EC:2.3.1.286
-@@ -305575,8 +300635,6 @@
+@@ -305575,8 +300640,6 @@
  synonym: "histone methylase activity (H3-K9 specific)" EXACT [GOC:mah]
  synonym: "histone methyltransferase activity (H3-K9 specific)" EXACT []
  synonym: "histone-H3K9 methyltransferase activity" EXACT []
@@ -24622,7 +24661,7 @@
  is_a: GO:0016279 ! protein-lysine N-methyltransferase activity
  is_a: GO:0140938 ! histone H3 methyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22588" xsd:anyURI
-@@ -305611,9 +300669,6 @@
+@@ -305611,9 +300674,6 @@
  synonym: "histone methylase activity (H3-K56 specific)" EXACT []
  synonym: "histone methyltransferase activity (H3-K27 specific)" EXACT []
  synonym: "histone-H3K27 methyltransferase activity" EXACT []
@@ -24632,7 +24671,7 @@
  is_a: GO:0016279 ! protein-lysine N-methyltransferase activity
  is_a: GO:0140938 ! histone H3 methyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24337" xsd:anyURI
-@@ -306493,9 +301548,13 @@
+@@ -306493,9 +301553,13 @@
  synonym: "15-hydroxyeicosatetraenoate dehydrogenase activity" RELATED [EC:1.1.1.232]
  xref: EC:1.1.1.232
  xref: MetaCyc:1.1.1.232-RXN
@@ -24647,7 +24686,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -306595,9 +301654,9 @@
+@@ -306595,9 +301659,9 @@
  def: "Catalysis of the reaction: 5,6,7,8-tetrahydrobiopterin + 2 NADP+ = biopterin + 2 H+ + 2 NADPH." [EC:1.5.1.33, RHEA:19509]
  synonym: "5,6,7,8-tetrahydrobiopterin:NADP+ oxidoreductase activity" RELATED [EC:1.5.1.33]
  synonym: "dihydrobiopterin reduction" RELATED []
@@ -24659,7 +24698,7 @@
  xref: EC:1.5.1.33
  xref: KEGG_REACTION:R01812
  xref: MetaCyc:1.1.1.253-RXN
-@@ -306691,7 +301750,6 @@
+@@ -306691,7 +301755,6 @@
  xref: EC:1.1.1.64
  xref: KEGG_REACTION:R01838
  xref: MetaCyc:1.1.1.64-RXN
@@ -24667,7 +24706,7 @@
  xref: RHEA:14981
  xref: Wikipedia:Testosterone_17beta-dehydrogenase_(NADP+)
  is_a: GO:0072582 ! 17-beta-hydroxysteroid dehydrogenase (NADP+) activity
-@@ -306899,8 +301957,6 @@
+@@ -306899,8 +301962,6 @@
  synonym: "vitamin K1 epoxide reductase activity" NARROW [EC:1.17.4.4]
  xref: EC:1.17.4.4
  xref: MetaCyc:1.1.4.1-RXN
@@ -24676,7 +24715,7 @@
  xref: RHEA:57744
  is_a: GO:0016728 ! oxidoreductase activity, acting on CH or CH2 groups, disulfide as acceptor
  property_value: skos:exactMatch EC:1.17.4.4
-@@ -307042,10 +302098,6 @@
+@@ -307042,10 +302103,6 @@
  synonym: "phospholipid hydroperoxide glutathione peroxidase activity" RELATED []
  xref: EC:1.11.1.12
  xref: MetaCyc:1.11.1.12-RXN
@@ -24687,7 +24726,7 @@
  xref: RHEA:19057
  xref: RHEA:48620
  xref: RHEA:48888
-@@ -307700,7 +302752,6 @@
+@@ -307700,7 +302757,6 @@
  synonym: "alpha-hydroxymuconic epsilon-semialdehyde dehydrogenase activity" RELATED [EC:1.2.1.32]
  xref: EC:1.2.1.32
  xref: MetaCyc:1.2.1.32-RXN
@@ -24695,7 +24734,7 @@
  xref: RHEA:14469
  xref: UM-BBD_reactionID:r1434
  is_a: GO:0004029 ! aldehyde dehydrogenase (NAD+) activity
-@@ -307754,7 +302805,6 @@
+@@ -307754,7 +302810,6 @@
  synonym: "4-trimethylammoniobutanal:NAD+ 1-oxidoreductase activity" RELATED [EC:1.2.1.47]
  xref: EC:1.2.1.47
  xref: MetaCyc:1.2.1.47-RXN
@@ -24703,7 +24742,7 @@
  xref: RHEA:17985
  is_a: GO:0004029 ! aldehyde dehydrogenase (NAD+) activity
  property_value: skos:exactMatch EC:1.2.1.47
-@@ -307888,7 +302938,7 @@
+@@ -307888,7 +302943,7 @@
  xref: EC:1.2.5.2
  xref: MetaCyc:1.2.99.3-RXN
  xref: RHEA:13881
@@ -24712,7 +24751,7 @@
  property_value: skos:exactMatch EC:1.2.5.2
  property_value: skos:exactMatch RHEA:13881
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -308077,7 +303127,6 @@
+@@ -308077,7 +303132,6 @@
  synonym: "P2C reductase activity" RELATED [EC:1.5.1.21]
  xref: EC:1.5.1.21
  xref: MetaCyc:RXN-8166
@@ -24720,7 +24759,7 @@
  xref: RHEA:12524
  is_a: GO:0016646 ! oxidoreductase activity, acting on the CH-NH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.5.1.21
-@@ -308160,7 +303209,6 @@
+@@ -308160,7 +303214,6 @@
  xref: EC:1.5.1.8
  xref: KEGG_REACTION:R00716
  xref: MetaCyc:1.5.1.8-RXN
@@ -24728,7 +24767,7 @@
  xref: RHEA:19373
  is_a: GO:0004753 ! saccharopine dehydrogenase activity
  property_value: skos:exactMatch EC:1.5.1.8
-@@ -308181,7 +303229,6 @@
+@@ -308181,7 +303234,6 @@
  xref: EC:1.5.1.9
  xref: KEGG_REACTION:R02313
  xref: MetaCyc:1.5.1.9-RXN
@@ -24736,7 +24775,7 @@
  xref: RHEA:24520
  is_a: GO:0004753 ! saccharopine dehydrogenase activity
  property_value: skos:exactMatch EC:1.5.1.9
-@@ -308415,12 +303462,6 @@
+@@ -308415,12 +303467,6 @@
  synonym: "acyl-CoA:2-acyl-sn-glycerol 3-phosphate O-acyltransferase activity" RELATED [EC:2.3.1.52]
  xref: EC:2.3.1.52
  xref: MetaCyc:2-ACYL2.3.1.15-RXN
@@ -24749,7 +24788,7 @@
  xref: RHEA:14233
  is_a: GO:0042171 ! lysophosphatidic acid acyltransferase activity
  property_value: skos:exactMatch EC:2.3.1.52
-@@ -308523,7 +303564,6 @@
+@@ -308523,7 +303569,6 @@
  xref: EC:2.1.1.5
  xref: KEGG_REACTION:R02821
  xref: MetaCyc:2.1.1.5-RXN
@@ -24757,7 +24796,7 @@
  xref: RHEA:22336
  is_a: GO:0008172 ! S-methyltransferase activity
  property_value: skos:exactMatch EC:2.1.1.5
-@@ -308836,6 +303876,8 @@
+@@ -308836,6 +303881,8 @@
  xref: RHEA:37755
  xref: RHEA:37759
  xref: RHEA:37763
@@ -24766,7 +24805,7 @@
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  property_value: skos:exactMatch EC:2.3.1.121
  property_value: skos:exactMatch RHEA:16245
-@@ -308844,6 +303886,8 @@
+@@ -308844,6 +303891,8 @@
  property_value: skos:narrowMatch RHEA:37755
  property_value: skos:narrowMatch RHEA:37759
  property_value: skos:narrowMatch RHEA:37763
@@ -24775,7 +24814,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -308946,7 +303990,6 @@
+@@ -308946,7 +303995,6 @@
  synonym: "phosphatidylcholine:retinol-[cellular-retinol-binding-protein] O-acyltransferase activity" RELATED [EC:2.3.1.135]
  xref: EC:2.3.1.135
  xref: MetaCyc:2.3.1.135-RXN
@@ -24783,7 +24822,7 @@
  xref: RHEA:17469
  xref: RHEA:55320
  xref: RHEA:56244
-@@ -309133,7 +304176,6 @@
+@@ -309133,7 +304181,6 @@
  synonym: "lysophosphatidylcholine acyltransferase activity" RELATED [EC:2.3.1.23]
  xref: EC:2.3.1.23
  xref: MetaCyc:2.3.1.23-RXN
@@ -24791,7 +24830,7 @@
  xref: RHEA:12937
  xref: RHEA:33359
  xref: RHEA:35983
-@@ -309164,6 +304206,7 @@
+@@ -309164,6 +304211,7 @@
  xref: RHEA:37859
  xref: RHEA:37863
  xref: RHEA:37867
@@ -24799,7 +24838,7 @@
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  property_value: skos:exactMatch EC:2.3.1.23
  property_value: skos:exactMatch RHEA:12937
-@@ -309196,6 +304239,7 @@
+@@ -309196,6 +304244,7 @@
  property_value: skos:narrowMatch RHEA:37859
  property_value: skos:narrowMatch RHEA:37863
  property_value: skos:narrowMatch RHEA:37867
@@ -24807,7 +24846,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -309317,6 +304361,16 @@
+@@ -309317,6 +304366,16 @@
  xref: RHEA:86879
  xref: RHEA:86891
  xref: RHEA:86895
@@ -24824,7 +24863,7 @@
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  property_value: skos:exactMatch EC:2.3.1.62
  property_value: skos:exactMatch RHEA:10332
-@@ -309328,6 +304382,16 @@
+@@ -309328,6 +304387,16 @@
  property_value: skos:narrowMatch RHEA:86879
  property_value: skos:narrowMatch RHEA:86891
  property_value: skos:narrowMatch RHEA:86895
@@ -24841,7 +24880,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -309444,8 +304508,6 @@
+@@ -309444,8 +304513,6 @@
  xref: EC:2.3.1.75
  xref: MetaCyc:2.3.1.75-RXN
  xref: MetaCyc:RXNQT-4193
@@ -24850,7 +24889,7 @@
  xref: RHEA:38167
  xref: RHEA:38171
  xref: RHEA:38227
-@@ -309512,7 +304574,6 @@
+@@ -309512,7 +304579,6 @@
  xref: EC:2.3.1.80
  xref: KEGG_REACTION:R04950
  xref: MetaCyc:2.3.1.80-RXN
@@ -24858,7 +24897,7 @@
  xref: RHEA:19213
  xref: RHEA:75511
  xref: RHEA:75523
-@@ -309898,8 +304959,6 @@
+@@ -309898,8 +304964,6 @@
  synonym: "uridine diphosphogalactose-galactosylxylose galactosyltransferase activity" RELATED [EC:2.4.1.134]
  xref: EC:2.4.1.134
  xref: MetaCyc:2.4.1.134-RXN
@@ -24867,7 +24906,7 @@
  xref: RHEA:11780
  is_a: GO:0035250 ! UDP-galactosyltransferase activity
  is_a: GO:0140103 ! catalytic activity, acting on a glycoprotein
-@@ -309957,7 +305016,6 @@
+@@ -309957,7 +305021,6 @@
  synonym: "uridine diphosphoacetylglucosamine-mucin beta(1->3)-acetylglucosaminyltransferase (elongating)" RELATED [EC:2.4.1.146]
  xref: EC:2.4.1.146
  xref: MetaCyc:2.4.1.146-RXN
@@ -24875,7 +24914,7 @@
  is_a: GO:0008375 ! acetylglucosaminyltransferase activity
  is_a: GO:0140103 ! catalytic activity, acting on a glycoprotein
  property_value: skos:exactMatch EC:2.4.1.146
-@@ -309976,7 +305034,6 @@
+@@ -309976,7 +305039,6 @@
  synonym: "uridine diphosphoacetylglucosamine-mucin beta(1->3)-acetylglucosaminyltransferase activity" RELATED [EC:2.4.1.147]
  xref: EC:2.4.1.147
  xref: MetaCyc:2.4.1.147-RXN
@@ -24883,7 +24922,7 @@
  xref: RHEA:46880
  xref: RHEA:46884
  is_a: GO:0008375 ! acetylglucosaminyltransferase activity
-@@ -310223,10 +305280,6 @@
+@@ -310223,10 +305285,6 @@
  synonym: "uridine diphosphoacetylgalactosamine-chondroitin acetylgalactosaminyltransferase II activity" RELATED [EC:2.4.1.175]
  xref: EC:2.4.1.175
  xref: MetaCyc:RXN-16325
@@ -24894,7 +24933,7 @@
  is_a: GO:0008376 ! acetylgalactosaminyltransferase activity
  property_value: skos:exactMatch EC:2.4.1.175
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -310311,8 +305364,13 @@
+@@ -310311,8 +305369,13 @@
  synonym: "uridine diphosphoglucose-flavanone 7-O-glucosyltransferase activity" RELATED [EC:2.4.1.185]
  xref: EC:2.4.1.185
  xref: MetaCyc:2.4.1.185-RXN
@@ -24908,7 +24947,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -310548,7 +305606,6 @@
+@@ -310548,7 +305611,6 @@
  synonym: "uridine diphosphoacetylglucosamine-lactosylceramide beta-acetylglucosaminyltransferase activity" RELATED [EC:2.4.1.206]
  xref: EC:2.4.1.206
  xref: MetaCyc:2.4.1.206-RXN
@@ -24916,7 +24955,7 @@
  xref: RHEA:13905
  is_a: GO:0008375 ! acetylglucosaminyltransferase activity
  property_value: skos:exactMatch EC:2.4.1.206
-@@ -310847,7 +305904,6 @@
+@@ -310847,7 +305909,6 @@
  synonym: "uridine diphosphoacetylgalactosamine-galactosylgalactosylglucosylceramide acetylgalactosaminyltransferase activity" RELATED [EC:2.4.1.79]
  xref: EC:2.4.1.79
  xref: MetaCyc:2.4.1.79-RXN
@@ -24924,7 +24963,7 @@
  xref: RHEA:22252
  is_a: GO:0008376 ! acetylgalactosaminyltransferase activity
  property_value: skos:exactMatch EC:2.4.1.79
-@@ -310982,7 +306038,6 @@
+@@ -310982,7 +306043,6 @@
  xref: EC:2.4.2.12
  xref: KEGG_REACTION:R01271
  xref: MetaCyc:2.4.2.12-RXN
@@ -24932,7 +24971,7 @@
  xref: RHEA:16149
  is_a: GO:0016763 ! pentosyltransferase activity
  property_value: skos:exactMatch EC:2.4.2.12
-@@ -311077,7 +306132,6 @@
+@@ -311077,7 +306137,6 @@
  synonym: "NAD-diphthamide ADP-ribosyltransferase activity" EXACT []
  xref: EC:2.4.2.36
  xref: MetaCyc:RXN-11372
@@ -24940,7 +24979,7 @@
  xref: RHEA:11820
  is_a: GO:0016763 ! pentosyltransferase activity
  property_value: skos:exactMatch EC:2.4.2.36
-@@ -311102,7 +306156,6 @@
+@@ -311102,7 +306161,6 @@
  synonym: "monosialoganglioside sialyltransferase" EXACT [EC:2.4.3.2]
  xref: EC:2.4.3.2
  xref: MetaCyc:RXN-18256
@@ -24948,7 +24987,7 @@
  xref: RHEA:52380
  is_a: GO:0008373 ! sialyltransferase activity
  property_value: skos:exactMatch EC:2.4.3.2
-@@ -311137,7 +306190,6 @@
+@@ -311137,7 +306195,6 @@
  xref: EC:2.4.3.7
  xref: KEGG_REACTION:R04635
  xref: MetaCyc:2.4.99.7-RXN
@@ -24956,7 +24995,7 @@
  xref: RHEA:41968
  xref: RHEA:48316
  xref: RHEA:53896
-@@ -311463,7 +306515,6 @@
+@@ -311463,7 +306520,6 @@
  xref: EC:2.6.1.40
  xref: KEGG_REACTION:R02050
  xref: MetaCyc:2.6.1.40-RXN
@@ -24964,7 +25003,7 @@
  xref: RHEA:18393
  is_a: GO:0008483 ! transaminase activity
  property_value: skos:exactMatch EC:2.6.1.40
-@@ -311616,7 +306667,6 @@
+@@ -311616,7 +306672,6 @@
  synonym: "phenylalanine(histidine):pyruvate aminotransferase activity" BROAD [EC:2.6.1.58]
  xref: KEGG_REACTION:R00692
  xref: MetaCyc:2.6.1.58-RXN
@@ -24972,7 +25011,7 @@
  xref: RHEA:13053
  is_a: GO:0047635 ! L-alanine:oxo-acid transaminase activity
  property_value: skos:broadMatch EC:2.6.1.58
-@@ -311808,7 +306858,6 @@
+@@ -311808,7 +306863,6 @@
  synonym: "STK2" RELATED [EC:2.7.11.4]
  xref: EC:2.7.11.4
  xref: MetaCyc:2.7.11.4-RXN
@@ -24980,7 +25019,7 @@
  xref: RHEA:17301
  is_a: GO:0004674 ! protein serine/threonine kinase activity
  property_value: skos:exactMatch EC:2.7.11.4
-@@ -311848,8 +306897,6 @@
+@@ -311848,8 +306902,6 @@
  xref: EC:2.7.1.134
  xref: KEGG_REACTION:R03479
  xref: MetaCyc:2.7.1.134-RXN
@@ -24989,7 +25028,7 @@
  xref: RHEA:12452
  is_a: GO:0051765 ! inositol tetrakisphosphate kinase activity
  property_value: skos:exactMatch EC:2.7.1.134
-@@ -311870,7 +306917,6 @@
+@@ -311870,7 +306922,6 @@
  synonym: "inositol-tetrakisphosphate 5-kinase activity" BROAD []
  xref: KEGG_REACTION:R03478
  xref: MetaCyc:2.7.1.140-RXN
@@ -24997,7 +25036,7 @@
  xref: RHEA:12717
  is_a: GO:0051765 ! inositol tetrakisphosphate kinase activity
  property_value: skos:broadMatch EC:2.7.1.140
-@@ -312134,7 +307180,6 @@
+@@ -312134,7 +307185,6 @@
  xref: EC:2.7.7.30
  xref: KEGG_REACTION:R01951
  xref: MetaCyc:2.7.7.30-RXN
@@ -25005,7 +25044,7 @@
  xref: RHEA:13549
  is_a: GO:0070568 ! guanylyltransferase activity
  property_value: skos:exactMatch EC:2.7.7.30
-@@ -312304,7 +307349,6 @@
+@@ -312304,7 +307354,6 @@
  xref: EC:2.7.7.40
  xref: KEGG_REACTION:R02921
  xref: MetaCyc:2.7.7.40-RXN
@@ -25013,7 +25052,7 @@
  xref: RHEA:12456
  is_a: GO:0070567 ! cytidylyltransferase activity
  property_value: skos:exactMatch EC:2.7.7.40
-@@ -312727,16 +307771,6 @@
+@@ -312727,16 +307776,6 @@
  synonym: "monoglyceridyllipase activity" RELATED [EC:3.1.1.23]
  xref: EC:3.1.1.23
  xref: MetaCyc:RXN-19280
@@ -25030,7 +25069,7 @@
  xref: RHEA:15245
  xref: RHEA:26132
  xref: RHEA:32875
-@@ -312863,8 +307897,6 @@
+@@ -312863,8 +307902,6 @@
  synonym: "retinyl-palmitate palmitohydrolase activity" BROAD [KEGG_REACTION:R02368]
  xref: KEGG_REACTION:R02368
  xref: MetaCyc:3.1.1.64-RXN
@@ -25039,7 +25078,7 @@
  xref: RHEA:13933
  is_a: GO:0050253 ! retinyl-palmitate esterase activity
  property_value: skos:exactMatch RHEA:13933
-@@ -313011,7 +308043,6 @@
+@@ -313011,7 +308048,6 @@
  synonym: "branched-chain oxo-acid dehydrogenase phosphatase activity" EXACT []
  xref: EC:3.1.3.52
  xref: MetaCyc:3.1.3.52-RXN
@@ -25047,7 +25086,7 @@
  xref: RHEA:77247
  is_a: GO:0004721 ! phosphoprotein phosphatase activity
  property_value: skos:exactMatch EC:3.1.3.52
-@@ -313089,7 +308120,6 @@
+@@ -313089,7 +308125,6 @@
  synonym: "sn-glycero-3-phosphorylcholine diesterase activity" RELATED [EC:3.1.4.2]
  xref: EC:3.1.4.2
  xref: MetaCyc:3.1.4.2-RXN
@@ -25055,7 +25094,7 @@
  xref: RHEA:16061
  is_a: GO:0008081 ! phosphoric diester hydrolase activity
  property_value: skos:exactMatch EC:3.1.4.2
-@@ -313106,7 +308136,6 @@
+@@ -313106,7 +308141,6 @@
  xref: EC:3.1.4.38
  xref: KEGG_REACTION:R02591
  xref: MetaCyc:3.1.4.38-RXN
@@ -25063,7 +25102,7 @@
  xref: RHEA:19545
  is_a: GO:0008081 ! phosphoric diester hydrolase activity
  property_value: skos:exactMatch EC:3.1.4.38
-@@ -313196,7 +308225,6 @@
+@@ -313196,7 +308230,6 @@
  xref: EC:3.1.4.44
  xref: KEGG_REACTION:R01193
  xref: MetaCyc:3.1.4.44-RXN
@@ -25071,7 +25110,7 @@
  xref: RHEA:16501
  is_a: GO:0008081 ! phosphoric diester hydrolase activity
  property_value: skos:exactMatch EC:3.1.4.44
-@@ -313671,17 +308699,19 @@
+@@ -313671,17 +308704,19 @@
  id: GO:0047424
  name: methylenediurea deaminase activity
  namespace: molecular_function
@@ -25097,7 +25136,7 @@
  
  [Term]
  id: GO:0047425
-@@ -313756,7 +308786,6 @@
+@@ -313756,7 +308791,6 @@
  synonym: "nucleoside-triphosphate pyrophosphatase activity" EXACT [EC:3.6.1.9]
  xref: EC:3.6.1.9
  xref: MetaCyc:NUCLEOTIDE-PYROPHOSPHATASE-RXN
@@ -25105,7 +25144,7 @@
  xref: RHEA:23996
  xref: RHEA:27762
  xref: RHEA:44644
-@@ -314040,7 +309069,6 @@
+@@ -314040,7 +309074,6 @@
  synonym: "sialic acid 9-phosphate synthetase activity" RELATED [EC:2.5.1.57]
  xref: EC:2.5.1.57
  xref: MetaCyc:RXN-9988
@@ -25113,7 +25152,7 @@
  xref: RHEA:13421
  xref: RHEA:80835
  is_a: GO:0016765 ! transferase activity, transferring alkyl or aryl (other than methyl) groups
-@@ -314206,7 +309234,6 @@
+@@ -314206,7 +309239,6 @@
  xref: EC:4.2.1.93
  xref: KEGG_REACTION:R00129
  xref: MetaCyc:4.2.1.93-RXN
@@ -25121,7 +25160,7 @@
  xref: RHEA:19017
  xref: RHEA:32231
  is_a: GO:0016836 ! hydro-lyase activity
-@@ -314409,8 +309436,6 @@
+@@ -314409,8 +309441,6 @@
  synonym: "polyglucuronate epimerase activity" RELATED [EC:5.1.3.17]
  xref: EC:5.1.3.17
  xref: MetaCyc:5.1.3.17-RXN
@@ -25130,7 +25169,7 @@
  xref: RHEA:20197
  is_a: GO:0016857 ! racemase and epimerase activity, acting on carbohydrates and derivatives
  property_value: skos:exactMatch EC:5.1.3.17
-@@ -314564,7 +309589,9 @@
+@@ -314564,7 +309594,9 @@
  xref: EC:6.2.1.54
  xref: RHEA:55132
  is_a: GO:0016878 ! acid-thiol ligase activity
@@ -25140,7 +25179,7 @@
  
  [Term]
  id: GO:0047474
-@@ -314949,8 +309976,6 @@
+@@ -314949,8 +309981,6 @@
  comment: This term was made obsolete because it represents information outside the scope of GO.
  synonym: "calcium-dependent cytosolic phospholipase A2 activity" NARROW []
  synonym: "calcium-dependent secreted phospholipase A2 activity" NARROW []
@@ -25149,7 +25188,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28324" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28520" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31061" xsd:anyURI
-@@ -314964,7 +309989,6 @@
+@@ -314964,7 +309994,6 @@
  def: "OBSOLETE. Catalysis of the reaction: phosphatidylcholine + H2O = 1-acylglycerophosphocholine + a carboxylate. This reaction does not require Ca2+." [PMID:34831185]
  comment: This term was made obsolete because it represents information outside the scope of GO.
  synonym: "calcium-independent cytosolic phospholipase A2 activity" NARROW []
@@ -25157,7 +25196,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28324" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28520" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31061" xsd:anyURI
-@@ -315335,7 +310359,6 @@
+@@ -315335,7 +310364,6 @@
  xref: EC:3.1.1.63
  xref: KEGG_REACTION:R03049
  xref: MetaCyc:11-CIS-RETINYL-PALMITATE-HYDROLASE-RXN
@@ -25165,7 +25204,7 @@
  xref: RHEA:19697
  is_a: GO:0052689 ! carboxylic ester hydrolase activity
  relationship: part_of GO:0042572 ! retinol metabolic process
-@@ -315374,7 +310397,6 @@
+@@ -315374,7 +310402,6 @@
  xref: KEGG_REACTION:R04556
  xref: KEGG_REACTION:R04557
  xref: MetaCyc:15-OXOPROSTAGLANDIN-13-REDUCTASE-RXN
@@ -25173,7 +25212,7 @@
  xref: RHEA:11912
  xref: RHEA:11916
  is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
-@@ -315591,8 +310613,6 @@
+@@ -315591,8 +310618,6 @@
  xref: EC:2.6.1.39
  xref: KEGG_REACTION:R01939
  xref: MetaCyc:2-AMINOADIPATE-AMINOTRANSFERASE-RXN
@@ -25182,7 +25221,7 @@
  xref: RHEA:12601
  is_a: GO:0008483 ! transaminase activity
  property_value: skos:exactMatch EC:2.6.1.39
-@@ -315759,7 +310779,6 @@
+@@ -315759,7 +310784,6 @@
  synonym: "L-alpha-hydroxyglutarate:NAD+ 2-oxidoreductase" NARROW [EC:1.1.99.2]
  xref: EC:1.1.99.2
  xref: MetaCyc:2-HYDROXYGLUTARATE-DEHYDROGENASE-RXN
@@ -25190,7 +25229,7 @@
  xref: RHEA:21252
  xref: RHEA:30087
  xref: RHEA:57172
-@@ -315953,9 +310972,6 @@
+@@ -315953,9 +310977,6 @@
  synonym: "guanosine cyclic 3',5'-phosphate phosphodiesterase activity" EXACT []
  xref: EC:3.1.4.35
  xref: MetaCyc:35-CYCLIC-GMP-PHOSPHODIESTERASE-RXN
@@ -25200,7 +25239,7 @@
  xref: RHEA:16957
  is_a: GO:0004114 ! 3',5'-cyclic-nucleotide phosphodiesterase activity
  property_value: skos:exactMatch EC:3.1.4.35
-@@ -316049,7 +311065,6 @@
+@@ -316049,7 +311070,6 @@
  xref: EC:1.1.1.102
  xref: KEGG_REACTION:R02978
  xref: MetaCyc:3-DEHYDROSPHINGANINE-REDUCTASE-RXN
@@ -25208,7 +25247,7 @@
  xref: RHEA:22640
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.1.1.102
-@@ -316323,19 +311338,18 @@
+@@ -316323,19 +311343,18 @@
  
  [Term]
  id: GO:0047576
@@ -25236,7 +25275,7 @@
  
  [Term]
  id: GO:0047577
-@@ -316363,7 +311377,6 @@
+@@ -316363,7 +311382,6 @@
  synonym: "4-hydroxyglutamate transaminase activity" EXACT []
  xref: EC:2.6.1.23
  xref: MetaCyc:4-HYDROXYGLUTAMATE-AMINOTRANSFERASE-RXN
@@ -25244,7 +25283,7 @@
  xref: RHEA:31235
  is_a: GO:0008483 ! transaminase activity
  property_value: skos:exactMatch EC:2.6.1.23
-@@ -316706,8 +311719,6 @@
+@@ -316706,8 +311724,6 @@
  synonym: "sterol delta7-reductase activity" RELATED [EC:1.3.1.21]
  xref: EC:1.3.1.21
  xref: MetaCyc:RXN66-323
@@ -25253,7 +25292,7 @@
  xref: RHEA:23984
  is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.3.1.21
-@@ -317021,9 +312032,6 @@
+@@ -317021,9 +312037,6 @@
  synonym: "thioesterase II" RELATED [EC:3.1.2.20]
  xref: EC:3.1.2.20
  xref: MetaCyc:ACYL-COA-HYDROLASE-RXN
@@ -25263,7 +25302,7 @@
  xref: RHEA:16781
  is_a: GO:0016289 ! acyl-CoA hydrolase activity
  property_value: skos:exactMatch EC:3.1.2.20
-@@ -317052,7 +312060,7 @@
+@@ -317052,7 +312065,7 @@
  id: GO:0047619
  name: acylcarnitine hydrolase activity
  namespace: molecular_function
@@ -25272,7 +25311,7 @@
  synonym: "carnitine ester hydrolase activity" RELATED [EC:3.1.1.28]
  synonym: "HACH" RELATED [EC:3.1.1.28]
  synonym: "high activity acylcarnitine hydrolase activity" RELATED [EC:3.1.1.28]
-@@ -317068,6 +312076,7 @@
+@@ -317068,6 +312081,7 @@
  property_value: skos:exactMatch EC:3.1.1.28
  property_value: skos:exactMatch RHEA:17101
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
@@ -25280,7 +25319,7 @@
  
  [Term]
  id: GO:0047620
-@@ -317083,7 +312092,6 @@
+@@ -317083,7 +312097,6 @@
  synonym: "sn-2-monoacylglycerol kinase activity" RELATED [EC:2.7.1.94]
  xref: EC:2.7.1.94
  xref: MetaCyc:ACYLGLYCEROL-KINASE-RXN
@@ -25288,7 +25327,7 @@
  xref: RHEA:19293
  xref: RHEA:33747
  xref: RHEA:39847
-@@ -317265,24 +312273,26 @@
+@@ -317265,24 +312278,26 @@
  
  [Term]
  id: GO:0047631
@@ -25321,7 +25360,7 @@
  
  [Term]
  id: GO:0047632
-@@ -317807,7 +312817,6 @@
+@@ -317807,7 +312822,6 @@
  synonym: "alpha-amino-acid-ester aminoacylhydrolase activity" RELATED [EC:3.1.1.43]
  xref: EC:3.1.1.43
  xref: MetaCyc:ALPHA-AMINO-ACID-ESTERASE-RXN
@@ -25329,7 +25368,7 @@
  xref: RHEA:17241
  is_a: GO:0052689 ! carboxylic ester hydrolase activity
  property_value: skos:exactMatch EC:3.1.1.43
-@@ -318238,11 +313247,13 @@
+@@ -318238,11 +313252,13 @@
  xref: RHEA:17761
  xref: RHEA:58776
  xref: RHEA:59944
@@ -25343,7 +25382,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -318547,8 +313558,6 @@
+@@ -318547,8 +313563,6 @@
  synonym: "STK15" RELATED [EC:2.7.11.15]
  xref: EC:2.7.11.15
  xref: MetaCyc:2.7.11.15-RXN
@@ -25352,7 +25391,7 @@
  xref: RHEA:19429
  is_a: GO:0004672 ! protein kinase activity
  property_value: skos:exactMatch EC:2.7.11.15
-@@ -318740,10 +313749,6 @@
+@@ -318740,10 +313754,6 @@
  synonym: "biotin-amide amidohydrolase activity" RELATED [EC:3.5.1.12]
  xref: EC:3.5.1.12
  xref: MetaCyc:BIOTINIDASE-RXN
@@ -25363,7 +25402,7 @@
  xref: RHEA:13081
  is_a: GO:0016811 ! hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amides
  property_value: skos:exactMatch EC:3.5.1.12
-@@ -319123,7 +314128,6 @@
+@@ -319123,7 +314133,6 @@
  xref: EC:6.3.2.11
  xref: MetaCyc:CARNOSINE-SYNTHASE-RXN
  xref: MetaCyc:RXN-11222
@@ -25371,7 +25410,7 @@
  xref: RHEA:19297
  xref: RHEA:59568
  xref: RHEA:59584
-@@ -319603,7 +314607,6 @@
+@@ -319603,7 +314612,6 @@
  synonym: "chondroitin 4-sulphotransferase activity" EXACT []
  xref: EC:2.8.2.5
  xref: MetaCyc:CHONDROITIN-4-SULFOTRANSFERASE-RXN
@@ -25379,7 +25418,7 @@
  xref: RHEA:16101
  is_a: GO:0034481 ! chondroitin sulfotransferase activity
  property_value: skos:exactMatch EC:2.8.2.5
-@@ -319622,7 +314625,6 @@
+@@ -319622,7 +314630,6 @@
  synonym: "urunosyl C-5 epimerase activity" RELATED [EC:5.1.3.19]
  xref: EC:5.1.3.19
  xref: MetaCyc:CHONDROITIN-GLUCURONATE-5-EPIMERASE-RXN
@@ -25387,7 +25426,7 @@
  xref: RHEA:21084
  is_a: GO:0016857 ! racemase and epimerase activity, acting on carbohydrates and derivatives
  property_value: skos:exactMatch EC:5.1.3.19
-@@ -319676,8 +314678,10 @@
+@@ -319676,8 +314683,10 @@
  def: "OBSOLETE. Catalysis of the reaction: ATP + an acid + CoA = AMP + diphosphate + an acyl-CoA." [GOC:curators]
  comment: This term was obsoleted because it represents a specific substrate of medium-chain fatty acid-CoA ligase activity ; GO:0031956.
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25800" xsd:anyURI
@@ -25399,7 +25438,7 @@
  
  [Term]
  id: GO:0047761
-@@ -319799,17 +314803,44 @@
+@@ -319799,17 +314808,44 @@
  
  [Term]
  id: GO:0047770
@@ -25447,7 +25486,7 @@
  
  [Term]
  id: GO:0047771
-@@ -320379,7 +315410,6 @@
+@@ -320379,7 +315415,6 @@
  xref: EC:1.13.11.19
  xref: KEGG_REACTION:R02467
  xref: MetaCyc:CYSTEAMINE-DIOXYGENASE-RXN
@@ -25455,7 +25494,7 @@
  xref: RHEA:14409
  is_a: GO:0016702 ! oxidoreductase activity, acting on single donors with incorporation of molecular oxygen, incorporation of two atoms of oxygen
  property_value: skos:exactMatch EC:1.13.11.19
-@@ -320397,7 +315427,6 @@
+@@ -320397,7 +315432,6 @@
  synonym: "L-cysteine:2-oxoglutarate aminotransferase activity" EXACT []
  xref: EC:2.6.1.3
  xref: MetaCyc:CYSTEINE-AMINOTRANSFERASE-RXN
@@ -25463,7 +25502,7 @@
  xref: RHEA:17441
  is_a: GO:0140385 ! amino acid transaminase activity
  property_value: skos:exactMatch EC:2.6.1.3
-@@ -320631,9 +315660,19 @@
+@@ -320631,9 +315665,19 @@
  xref: EC:2.3.1.36
  xref: MetaCyc:D-AMINO-ACID-N-ACETYLTRANSFERASE-RXN
  xref: RHEA:20704
@@ -25483,7 +25522,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31474" xsd:anyURI
  
-@@ -320790,7 +315829,6 @@
+@@ -320790,7 +315834,6 @@
  def: "Catalysis of the reaction: H+ + hypotaurine + NADPH + O2 = H2O + NADP+ + taurine." [RHEA:69819]
  synonym: "hypotaurine dehydrogenase activity" EXACT []
  xref: MetaCyc:HYPOTAURINE-DEHYDROGENASE-RXN
@@ -25491,7 +25530,7 @@
  xref: RHEA:69819
  is_a: GO:0016709 ! oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, NAD(P)H as one donor, and incorporation of one atom of oxygen
  property_value: skos:broadMatch EC:1.14.13.8
-@@ -321115,7 +316153,6 @@
+@@ -321115,7 +316158,6 @@
  synonym: "deoxycytidine-triphosphatase activity" RELATED [EC:3.6.1.12]
  xref: EC:3.6.1.12
  xref: MetaCyc:DCTP-PYROPHOSPHATASE-RXN
@@ -25499,7 +25538,7 @@
  xref: RHEA:22636
  is_a: GO:0047429 ! nucleoside triphosphate diphosphatase activity
  property_value: skos:exactMatch EC:3.6.1.12
-@@ -321155,7 +316192,6 @@
+@@ -321155,7 +316197,6 @@
  xref: EC:4.1.1.34
  xref: KEGG_REACTION:R01905
  xref: MetaCyc:DEHYDRO-L-GULONATE-DECARBOXYLASE-RXN
@@ -25507,7 +25546,7 @@
  xref: RHEA:11084
  is_a: GO:0016831 ! carboxy-lyase activity
  property_value: skos:exactMatch EC:4.1.1.34
-@@ -321554,7 +316590,6 @@
+@@ -321554,7 +316595,6 @@
  xref: EC:1.5.8.4
  xref: KEGG_REACTION:R01565
  xref: MetaCyc:DIMETHYLGLYCINE-DEHYDROGENASE-RXN
@@ -25515,7 +25554,7 @@
  xref: RHEA:52856
  is_a: GO:0046997 ! oxidoreductase activity, acting on the CH-NH group of donors, flavin as acceptor
  property_value: skos:exactMatch EC:1.5.8.4
-@@ -321710,7 +316745,6 @@
+@@ -321710,7 +316750,6 @@
  synonym: "dolichyl-diphosphate phosphohydrolase activity" RELATED [EC:3.6.1.43]
  xref: EC:3.6.1.43
  xref: MetaCyc:DOLICHYLDIPHOSPHATASE-RXN
@@ -25523,7 +25562,7 @@
  xref: RHEA:14385
  is_a: GO:0120556 ! polyprenyl diphosphate phosphatase activity
  property_value: skos:exactMatch EC:3.6.1.43
-@@ -322757,7 +317791,6 @@
+@@ -322757,7 +317796,6 @@
  xref: EC:2.7.1.106
  xref: KEGG_REACTION:R01660
  xref: MetaCyc:GLUCOSE-16-BISPHOSPHATE-SYNTHASE-RXN
@@ -25531,7 +25570,7 @@
  xref: RHEA:16769
  is_a: GO:0016301 ! kinase activity
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
-@@ -322865,7 +317898,6 @@
+@@ -322865,7 +317903,6 @@
  xref: EC:1.1.1.19
  xref: KEGG_REACTION:R01481
  xref: MetaCyc:GLUCURONATE-REDUCTASE-RXN
@@ -25539,7 +25578,7 @@
  xref: RHEA:14909
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.1.1.19
-@@ -322969,7 +318001,6 @@
+@@ -322969,7 +318006,6 @@
  xref: EC:2.6.1.15
  xref: KEGG_REACTION:R00576
  xref: MetaCyc:GLUTAMINE--PYRUVATE-AMINOTRANSFERASE-RXN
@@ -25547,7 +25586,7 @@
  xref: RHEA:10400
  is_a: GO:0047635 ! L-alanine:oxo-acid transaminase activity
  property_value: skos:exactMatch EC:2.6.1.15
-@@ -323088,7 +318119,6 @@
+@@ -323088,7 +318124,6 @@
  synonym: "sn-glycerol-3-phosphate:NAD(P)+ 2-oxidoreductase activity" RELATED [EC:1.1.1.94]
  xref: EC:1.1.1.94
  xref: MetaCyc:GLYC3PDEHYDROGBIOSYN-RXN
@@ -25555,7 +25594,7 @@
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.1.1.94
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21790" xsd:anyURI
-@@ -323244,7 +318274,6 @@
+@@ -323244,7 +318279,6 @@
  synonym: "glycine-N-acylase activity" RELATED [EC:2.3.1.13]
  xref: EC:2.3.1.13
  xref: MetaCyc:GLYCINE-N-ACYLTRANSFERASE-RXN
@@ -25563,7 +25602,7 @@
  xref: RHEA:19869
  xref: RHEA:49772
  xref: RHEA:49780
-@@ -323261,6 +318290,10 @@
+@@ -323261,6 +318295,10 @@
  xref: RHEA:64252
  xref: RHEA:64256
  xref: RHEA:64260
@@ -25574,7 +25613,7 @@
  is_a: GO:0140379 ! amino acid acyltransferase activity
  property_value: skos:exactMatch EC:2.3.1.13
  property_value: skos:exactMatch RHEA:19869
-@@ -323279,6 +318312,10 @@
+@@ -323279,6 +318317,10 @@
  property_value: skos:narrowMatch RHEA:64252
  property_value: skos:narrowMatch RHEA:64256
  property_value: skos:narrowMatch RHEA:64260
@@ -25585,7 +25624,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31474" xsd:anyURI
  
-@@ -323293,9 +318330,6 @@
+@@ -323293,9 +318335,6 @@
  xref: EC:2.3.1.71
  xref: KEGG_REACTION:R02452
  xref: MetaCyc:GLYCINE-N-BENZOYLTRANSFERASE-RXN
@@ -25595,7 +25634,7 @@
  xref: RHEA:18493
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  property_value: skos:exactMatch EC:2.3.1.71
-@@ -323415,7 +318449,6 @@
+@@ -323415,7 +318454,6 @@
  xref: EC:1.2.3.5
  xref: KEGG_REACTION:R00466
  xref: MetaCyc:GLYOXYLATE-OXIDASE-RXN
@@ -25603,7 +25642,7 @@
  xref: RHEA:14837
  is_a: GO:0016623 ! oxidoreductase activity, acting on the aldehyde or oxo group of donors, oxygen as acceptor
  property_value: skos:exactMatch EC:1.2.3.5
-@@ -323557,7 +318590,6 @@
+@@ -323557,7 +318595,6 @@
  synonym: "hepoxylin hydrolase activity" RELATED [EC:3.3.2.7]
  xref: EC:3.3.2.7
  xref: MetaCyc:HEPOXILIN-EPOXIDE-HYDROLASE-RXN
@@ -25611,7 +25650,7 @@
  xref: RHEA:16665
  is_a: GO:0004301 ! epoxide hydrolase activity
  property_value: skos:exactMatch EC:3.3.2.7
-@@ -323643,7 +318675,6 @@
+@@ -323643,7 +318680,6 @@
  synonym: "L-homocysteine hydrogen-sulfide-lyase (deaminating; 2-oxobutanoate-forming)" RELATED [EC:4.4.1.2]
  xref: EC:4.4.1.2
  xref: MetaCyc:HOMOCYSTEINE-DESULFHYDRASE-RXN
@@ -25619,7 +25658,7 @@
  xref: RHEA:14501
  is_a: GO:0016846 ! carbon-sulfur lyase activity
  property_value: skos:exactMatch EC:4.4.1.2
-@@ -323712,8 +318743,6 @@
+@@ -323712,8 +318748,6 @@
  synonym: "transhydrogenase, hydroxy acid-oxo acid" RELATED [EC:1.1.99.24]
  xref: EC:1.1.99.24
  xref: MetaCyc:HYDROXYACID-OXOACID-TRANSHYDROGENASE-RXN
@@ -25628,7 +25667,7 @@
  is_a: GO:0016614 ! oxidoreductase activity, acting on CH-OH group of donors
  property_value: skos:exactMatch EC:1.1.99.24
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -323779,7 +318808,6 @@
+@@ -323779,7 +318813,6 @@
  xref: EC:2.7.1.81
  xref: KEGG_REACTION:R03378
  xref: MetaCyc:HYDROXYLYSINE-KINASE-RXN
@@ -25636,7 +25675,7 @@
  xref: RHEA:19049
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
  is_a: GO:0019202 ! amino acid kinase activity
-@@ -324116,8 +319144,6 @@
+@@ -324116,8 +319149,6 @@
  synonym: "receptor agonist activity" RELATED [GOC:molecular_function_refactoring]
  synonym: "signaling molecule" BROAD []
  synonym: "signaling receptor ligand activity" EXACT []
@@ -25645,7 +25684,7 @@
  is_a: GO:0030546 ! signaling receptor activator activity
  relationship: has_part GO:0005102 ! signaling receptor binding
  relationship: part_of GO:0007165 ! signal transduction
-@@ -324132,6 +319158,7 @@
+@@ -324132,6 +319163,7 @@
  name: receptor antagonist activity
  namespace: molecular_function
  def: "The activity of a gene product that interacts with a receptor to decrease the ability of the receptor agonist to bind and activate the receptor." [GOC:ceb, ISBN:0198506732]
@@ -25653,7 +25692,7 @@
  synonym: "receptor ligand activity" BROAD [GOC:mtg_signaling]
  is_a: GO:0030547 ! signaling receptor inhibitor activity
  relationship: has_part GO:0005102 ! signaling receptor binding
-@@ -324395,7 +319422,6 @@
+@@ -324395,7 +319427,6 @@
  xref: EC:4.1.1.35
  xref: KEGG_REACTION:R01384
  xref: MetaCyc:UDP-GLUCURONATE-DECARBOXYLASE-RXN
@@ -25661,7 +25700,7 @@
  xref: RHEA:23916
  is_a: GO:0016831 ! carboxy-lyase activity
  property_value: skos:exactMatch EC:4.1.1.35
-@@ -325002,26 +320028,34 @@
+@@ -325002,26 +320033,34 @@
  
  [Term]
  id: GO:0048104
@@ -25706,7 +25745,7 @@
  
  [Term]
  id: GO:0048107
-@@ -325990,7 +321024,6 @@
+@@ -325990,7 +321029,6 @@
  xref: EC:1.14.11.18
  xref: KEGG_REACTION:R05722
  xref: MetaCyc:1.14.11.18-RXN
@@ -25714,7 +25753,7 @@
  xref: RHEA:16065
  is_a: GO:0016706 ! 2-oxoglutarate-dependent dioxygenase activity
  property_value: skos:exactMatch EC:1.14.11.18
-@@ -326125,7 +321158,6 @@
+@@ -326125,7 +321163,6 @@
  def: "Any process that modulates the frequency, rate or extent of receptor mediated endocytosis, the uptake of external materials by cells, utilizing receptors to ensure specificity of transport." [GOC:curators, GOC:tb]
  synonym: "regulation of receptor mediated endocytosis" EXACT [GOC:tb]
  is_a: GO:0030100 ! regulation of endocytosis
@@ -25722,7 +25761,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0006898 ! receptor-mediated endocytosis
  relationship: regulates GO:0006898 ! receptor-mediated endocytosis
-@@ -326234,7 +321266,7 @@
+@@ -326234,7 +321271,7 @@
  name: methionine adenosyltransferase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of methionine adenosyltransferase." [GOC:jid, PMID:10644686]
@@ -25731,7 +25770,7 @@
  synonym: "MAT regulator activity" EXACT []
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: regulates GO:0004478 ! methionine adenosyltransferase activity
-@@ -328345,7 +323377,7 @@
+@@ -328345,7 +323382,7 @@
  xref: RHEA:29811
  xref: TC:3.A.1.19.1
  is_a: GO:0015234 ! thiamine transmembrane transporter activity
@@ -25740,7 +25779,7 @@
  property_value: skos:exactMatch EC:7.6.2.15
  property_value: skos:exactMatch RHEA:29811
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26941" xsd:anyURI
-@@ -330005,12 +325037,13 @@
+@@ -330005,12 +325042,13 @@
  name: regulation of collateral sprouting
  namespace: biological_process
  def: "Any process that modulates the frequency, rate or extent of collateral sprouting." [GOC:dgh, GOC:dph, GOC:jid, GOC:lm]
@@ -25755,7 +25794,7 @@
  
  [Term]
  id: GO:0048671
-@@ -330195,12 +325228,13 @@
+@@ -330195,12 +325233,13 @@
  name: regulation of sprouting of injured axon
  namespace: biological_process
  def: "Any process that modulates the frequency, rate or extent of sprouting of an injured axon." [GOC:dgh, GOC:dph, GOC:jid, GOC:lm]
@@ -25770,7 +25809,7 @@
  
  [Term]
  id: GO:0048687
-@@ -330684,6 +325718,7 @@
+@@ -330684,6 +325723,7 @@
  name: system development
  namespace: biological_process
  def: "The process whose specific outcome is the progression of an organismal system over time, from its formation to the mature structure. A system is a regularly interacting or interdependent group of organs or tissues that work together to carry out a given biological process." [GOC:dph, GOC:jid]
@@ -25778,7 +25817,7 @@
  subset: goslim_mouse
  is_a: GO:0048856 ! anatomical structure development
  relationship: part_of GO:0007275 ! multicellular organism development
-@@ -330959,7 +325994,6 @@
+@@ -330959,7 +325999,6 @@
  name: calcium-induced calcium release activity
  namespace: molecular_function
  def: "Enables transmembrane transfer of calcium ions from an intracellular store to the cytosol on induction by increased calcium concentration." [GOC:jid, GOC:nln, PMID:2990997, PMID:8381210, PMID:8653752]
@@ -25786,7 +25825,7 @@
  is_a: GO:0015278 ! intracellularly gated calcium channel activity
  
  [Term]
-@@ -331504,11 +326538,12 @@
+@@ -331504,11 +326543,12 @@
  id: GO:0048816
  name: ocellus morphogenesis
  namespace: biological_process
@@ -25800,7 +25839,7 @@
  
  [Term]
  id: GO:0048817
-@@ -333013,15 +328048,17 @@
+@@ -333013,15 +328053,17 @@
  id: GO:0050022
  name: L-arabinose 1-dehydrogenase (NAD+) activity
  namespace: molecular_function
@@ -25819,7 +25858,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
  [Term]
-@@ -333174,7 +328211,6 @@
+@@ -333174,7 +328216,6 @@
  xref: EC:1.5.3.7
  xref: KEGG_REACTION:R02204
  xref: MetaCyc:L-PIPECOLATE-OXIDASE-RXN
@@ -25827,7 +25866,7 @@
  xref: RHEA:11992
  is_a: GO:0016647 ! oxidoreductase activity, acting on the CH-NH group of donors, oxygen as acceptor
  property_value: skos:exactMatch EC:1.5.3.7
-@@ -333287,8 +328323,6 @@
+@@ -333287,8 +328328,6 @@
  xref: EC:1.1.1.10
  xref: KEGG_REACTION:R01904
  xref: MetaCyc:L-XYLULOSE-REDUCTASE-RXN
@@ -25836,7 +25875,7 @@
  xref: RHEA:17025
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.1.1.10
-@@ -333522,7 +328556,6 @@
+@@ -333522,7 +328561,6 @@
  synonym: "LTB4 omega-hydroxylase activity" RELATED [EC:1.14.14.94]
  xref: EC:1.14.14.94
  xref: MetaCyc:LEUKOTRIENE-B4-20-MONOOXYGENASE-RXN
@@ -25844,7 +25883,7 @@
  xref: RHEA:22176
  is_a: GO:0016712 ! oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen
  relationship: part_of GO:0036101 ! leukotriene B4 catabolic process
-@@ -333702,6 +328735,7 @@
+@@ -333702,6 +328740,7 @@
  xref: RHEA:40095
  xref: RHEA:44020
  xref: RHEA:44172
@@ -25852,7 +25891,7 @@
  xref: UM-BBD_reactionID:r1404
  is_a: GO:0102673 ! fatty aldehyde dehydrogenase (NAD+) activity
  property_value: skos:exactMatch EC:1.2.1.48
-@@ -333713,6 +328747,7 @@
+@@ -333713,6 +328752,7 @@
  property_value: skos:narrowMatch RHEA:40095
  property_value: skos:narrowMatch RHEA:44020
  property_value: skos:narrowMatch RHEA:44172
@@ -25860,7 +25899,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28142" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  
-@@ -334029,7 +329064,6 @@
+@@ -334029,7 +329069,6 @@
  synonym: "malonyl-CoA carboxy-lyase activity" RELATED [EC:4.1.1.9]
  xref: EC:4.1.1.9
  xref: MetaCyc:MALONYL-COA-DECARBOXYLASE-RXN
@@ -25868,7 +25907,7 @@
  xref: RHEA:18781
  is_a: GO:0016831 ! carboxy-lyase activity
  property_value: skos:exactMatch EC:4.1.1.9
-@@ -334438,7 +329472,6 @@
+@@ -334438,7 +329477,6 @@
  xref: EC:1.1.1.45
  xref: KEGG_REACTION:R02640
  xref: MetaCyc:L-GULONATE-3-DEHYDROGENASE-RXN
@@ -25876,7 +25915,7 @@
  xref: RHEA:12889
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.1.1.45
-@@ -334578,7 +329611,6 @@
+@@ -334578,7 +329616,6 @@
  xref: EC:1.13.99.1
  xref: KEGG_REACTION:R01184
  xref: MetaCyc:MYO-INOSITOL-OXYGENASE-RXN
@@ -25884,7 +25923,7 @@
  xref: RHEA:23696
  is_a: GO:0004497 ! monooxygenase activity
  is_a: GO:0016701 ! oxidoreductase activity, acting on single donors with incorporation of molecular oxygen
-@@ -334617,7 +329649,6 @@
+@@ -334617,7 +329654,6 @@
  synonym: "protein phosphatase 2A" RELATED [EC:3.1.3.53]
  xref: EC:3.1.3.53
  xref: MetaCyc:MYOSIN-LIGHT-CHAIN-PHOSPHATASE-RXN
@@ -25892,7 +25931,7 @@
  is_a: GO:0004721 ! phosphoprotein phosphatase activity
  property_value: skos:exactMatch EC:3.1.3.53
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -334684,7 +329715,6 @@
+@@ -334684,7 +329720,6 @@
  xref: EC:3.5.1.33
  xref: KEGG_REACTION:R01200
  xref: MetaCyc:N-ACETYLGLUCOSAMINE-DEACETYLASE-RXN
@@ -25900,7 +25939,7 @@
  xref: RHEA:20593
  is_a: GO:0016811 ! hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amides
  is_a: GO:0019213 ! deacetylase activity
-@@ -334721,7 +329751,6 @@
+@@ -334721,7 +329756,6 @@
  synonym: "N-acyl-D-glucosamine 2-epimerase activity" RELATED [EC:5.1.3.8]
  xref: EC:5.1.3.8
  xref: MetaCyc:N-ACYLGLUCOSAMINE-2-EPIMERASE-RXN
@@ -25908,7 +25947,7 @@
  xref: RHEA:19033
  is_a: GO:0016857 ! racemase and epimerase activity, acting on carbohydrates and derivatives
  property_value: skos:exactMatch EC:5.1.3.8
-@@ -334774,7 +329803,6 @@
+@@ -334774,7 +329808,6 @@
  synonym: "N-acylneuraminic acid 9-phosphate phosphatase activity" RELATED [EC:3.1.3.29]
  xref: EC:3.1.3.29
  xref: MetaCyc:N-ACYLNEURAMINATE-9-PHOSPHATASE-RXN
@@ -25916,7 +25955,7 @@
  xref: RHEA:13057
  xref: RHEA:80839
  xref: RHEA:83303
-@@ -335162,14 +330190,6 @@
+@@ -335162,14 +330195,6 @@
  synonym: "nucleotide kinase activity" RELATED []
  xref: EC:2.7.4.4
  xref: MetaCyc:NUCLEOSIDE-PHOSPHATE-KINASE-RXN
@@ -25931,7 +25970,7 @@
  xref: RHEA:24036
  is_a: GO:0016776 ! phosphotransferase activity, phosphate group as acceptor
  is_a: GO:0019205 ! nucleobase-containing compound kinase activity
-@@ -335189,8 +330209,6 @@
+@@ -335189,8 +330214,6 @@
  synonym: "nucleotide:nucleoside 5'-phosphotransferase activity" RELATED [EC:2.7.1.77]
  xref: EC:2.7.1.77
  xref: MetaCyc:NUCLEOSIDE-PHOSPHOTRANSFERASE-RXN
@@ -25940,7 +25979,7 @@
  xref: RHEA:19961
  xref: RHEA:69572
  xref: RHEA:69580
-@@ -336074,18 +331092,18 @@
+@@ -336074,18 +331097,18 @@
  id: GO:0050197
  name: phytanate-CoA ligase activity
  namespace: molecular_function
@@ -25962,7 +26001,7 @@
  
  [Term]
  id: GO:0050198
-@@ -336149,7 +331167,6 @@
+@@ -336149,7 +331172,6 @@
  xref: EC:2.7.1.52
  xref: KEGG_REACTION:R03161
  xref: MetaCyc:FUCOKINASE-RXN
@@ -25970,7 +26009,7 @@
  xref: RHEA:13241
  is_a: GO:0016301 ! kinase activity
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
-@@ -336333,8 +331350,6 @@
+@@ -336333,8 +331355,6 @@
  synonym: "uridine diphosphogalactose-collagen galactosyltransferase activity" RELATED [EC:2.4.1.50]
  xref: EC:2.4.1.50
  xref: MetaCyc:PROCOLLAGEN-GALACTOSYLTRANSFERASE-RXN
@@ -25979,7 +26018,7 @@
  xref: RHEA:12637
  is_a: GO:0035250 ! UDP-galactosyltransferase activity
  is_a: GO:0140096 ! catalytic activity, acting on a protein
-@@ -336501,8 +331516,6 @@
+@@ -336501,8 +331521,6 @@
  xref: EC:5.3.99.3
  xref: KEGG_REACTION:R02265
  xref: MetaCyc:PROSTAGLANDIN-E-SYNTHASE-RXN
@@ -25988,7 +26027,7 @@
  xref: RHEA:12893
  is_a: GO:0016860 ! intramolecular oxidoreductase activity
  property_value: skos:exactMatch EC:5.3.99.3
-@@ -336532,7 +331545,6 @@
+@@ -336532,7 +331550,6 @@
  synonym: "reductase, 15-hydroxy-9-oxoprostaglandin" RELATED [EC:1.1.1.189]
  xref: EC:1.1.1.189
  xref: MetaCyc:PROSTAGLANDIN-E2-9-REDUCTASE-RXN
@@ -25996,7 +26035,7 @@
  xref: RHEA:24508
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.1.1.189
-@@ -336996,7 +332008,6 @@
+@@ -336996,7 +332013,6 @@
  synonym: "all-trans-retinol 11-cis-trans-isomerase activity" EXACT []
  synonym: "all-trans-retinol isomerase activity" EXACT []
  xref: KEGG_REACTION:R02369
@@ -26004,7 +26043,7 @@
  xref: RHEA:19141
  is_a: GO:0016859 ! cis-trans isomerase activity
  property_value: skos:exactMatch RHEA:19141
-@@ -337012,8 +332023,6 @@
+@@ -337012,8 +332028,6 @@
  synonym: "retinol fatty-acyltransferase activity" RELATED [EC:2.3.1.76]
  xref: EC:2.3.1.76
  xref: MetaCyc:RETINOL-O-FATTY-ACYLTRANSFERASE-RXN
@@ -26013,7 +26052,7 @@
  xref: RHEA:11488
  xref: RHEA:38175
  xref: RHEA:55284
-@@ -337035,10 +332044,6 @@
+@@ -337035,10 +332049,6 @@
  synonym: "retinyl palmitate hydrolyase activity" RELATED []
  synonym: "retinyl-palmitate palmitohydrolase activity" RELATED []
  xref: MetaCyc:RETINYL-PALMITATE-ESTERASE-RXN
@@ -26024,7 +26063,7 @@
  xref: RHEA:21508
  is_a: GO:0052689 ! carboxylic ester hydrolase activity
  relationship: part_of GO:0042572 ! retinol metabolic process
-@@ -337059,7 +332064,6 @@
+@@ -337059,7 +332069,6 @@
  synonym: "rhodopsin kinase (phosphorylating) activity" EXACT [EC:2.7.11.14]
  xref: EC:2.7.11.14
  xref: MetaCyc:2.7.11.14-RXN
@@ -26032,7 +26071,7 @@
  xref: RHEA:23356
  is_a: GO:0004703 ! G protein-coupled receptor kinase activity
  property_value: skos:exactMatch EC:2.7.11.14
-@@ -337202,8 +332206,6 @@
+@@ -337202,8 +332211,6 @@
  xref: EC:2.7.1.22
  xref: KEGG_REACTION:R02324
  xref: MetaCyc:RIBOSYLNICOTINAMIDE-KINASE-RXN
@@ -26041,7 +26080,7 @@
  xref: RHEA:14017
  is_a: GO:0016301 ! kinase activity
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
-@@ -337264,7 +332266,6 @@
+@@ -337264,7 +332271,6 @@
  synonym: "UTP:RNA uridylyltransferase activity" EXACT []
  xref: EC:2.7.7.52
  xref: MetaCyc:RNA-URIDYLYLTRANSFERASE-RXN
@@ -26049,7 +26088,7 @@
  xref: RHEA:14785
  is_a: GO:0070569 ! uridylyltransferase activity
  is_a: GO:0140098 ! catalytic activity, acting on RNA
-@@ -337467,7 +332468,6 @@
+@@ -337467,7 +332473,6 @@
  xref: EC:2.7.1.14
  xref: KEGG_REACTION:R01844
  xref: MetaCyc:SEDOHEPTULOKINASE-RXN
@@ -26057,7 +26096,7 @@
  xref: RHEA:23844
  is_a: GO:0016301 ! kinase activity
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
-@@ -337698,14 +332698,12 @@
+@@ -337698,14 +332703,12 @@
  name: sphingosine N-acyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: acyl-CoA + sphingosine = CoA + N-acylsphingosine." [EC:2.3.1.24, MetaCyc:SPHINGOSINE-N-ACYLTRANSFERASE-RXN, PMID:12069845]
@@ -26073,7 +26112,7 @@
  xref: RHEA:23768
  xref: RHEA:36687
  xref: RHEA:36691
-@@ -337714,7 +332712,7 @@
+@@ -337714,7 +332717,7 @@
  xref: RHEA:37123
  xref: RHEA:45284
  xref: RHEA:64044
@@ -26082,7 +26121,7 @@
  property_value: skos:exactMatch EC:2.3.1.24
  property_value: skos:exactMatch RHEA:23768
  property_value: skos:narrowMatch RHEA:36687
-@@ -337725,6 +332723,8 @@
+@@ -337725,6 +332728,8 @@
  property_value: skos:narrowMatch RHEA:45284
  property_value: skos:narrowMatch RHEA:64044
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
@@ -26091,7 +26130,7 @@
  
  [Term]
  id: GO:0050292
-@@ -337772,9 +332772,6 @@
+@@ -337772,9 +332777,6 @@
  synonym: "steroid sulphotransferase activity" EXACT []
  xref: EC:2.8.2.15
  xref: MetaCyc:STEROID-SULFOTRANSFERASE-RXN
@@ -26101,7 +26140,7 @@
  xref: RHEA:52372
  xref: RHEA:68460
  is_a: GO:0008146 ! sulfotransferase activity
-@@ -338102,7 +333099,6 @@
+@@ -338102,7 +333104,6 @@
  synonym: "sulphur dioxygenase activity" EXACT []
  xref: EC:1.13.11.18
  xref: MetaCyc:RXN-13161
@@ -26109,7 +26148,7 @@
  xref: RHEA:12981
  is_a: GO:0016702 ! oxidoreductase activity, acting on single donors with incorporation of molecular oxygen, incorporation of two atoms of oxygen
  property_value: skos:exactMatch EC:1.13.11.18
-@@ -338404,7 +333400,6 @@
+@@ -338404,7 +333405,6 @@
  synonym: "thiamine diphosphate kinase activity" RELATED [EC:2.7.4.15]
  xref: EC:2.7.4.15
  xref: MetaCyc:THIAMIN-DIPHOSPHATE-KINASE-RXN
@@ -26117,7 +26156,7 @@
  xref: RHEA:11240
  is_a: GO:0016301 ! kinase activity
  is_a: GO:0016776 ! phosphotransferase activity, phosphate group as acceptor
-@@ -338449,7 +333444,6 @@
+@@ -338449,7 +333449,6 @@
  xref: EC:3.6.1.28
  xref: KEGG_REACTION:R00618
  xref: MetaCyc:THIAMIN-TRIPHOSPHATASE-RXN
@@ -26125,7 +26164,7 @@
  xref: RHEA:11744
  is_a: GO:0016462 ! pyrophosphatase activity
  property_value: skos:exactMatch EC:3.6.1.28
-@@ -338510,7 +333504,6 @@
+@@ -338510,7 +333509,6 @@
  synonym: "thiosulphate-thiol sulphurtransferase activity" EXACT []
  xref: EC:2.8.1.3
  xref: MetaCyc:THIOSULFATE--THIOL-SULFURTRANSFERASE-RXN
@@ -26133,7 +26172,7 @@
  xref: RHEA:14505
  is_a: GO:0016783 ! sulfurtransferase activity
  property_value: skos:exactMatch EC:2.8.1.3
-@@ -338794,7 +333787,6 @@
+@@ -338794,7 +333792,6 @@
  xref: EC:1.14.11.8
  xref: KEGG_REACTION:R03451
  xref: MetaCyc:TRIMETHYLLYSINE-DIOXYGENASE-RXN
@@ -26141,7 +26180,7 @@
  xref: RHEA:14181
  is_a: GO:0016706 ! 2-oxoglutarate-dependent dioxygenase activity
  property_value: skos:exactMatch EC:1.14.11.8
-@@ -338813,7 +333805,6 @@
+@@ -338813,7 +333810,6 @@
  xref: EC:2.7.1.28
  xref: KEGG_REACTION:R01059
  xref: MetaCyc:TRIOKINASE-RXN
@@ -26149,7 +26188,7 @@
  xref: RHEA:13941
  is_a: GO:0016301 ! kinase activity
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
-@@ -340579,7 +335570,6 @@
+@@ -340579,7 +335575,6 @@
  xref: EC:4.2.3.2
  xref: KEGG_REACTION:R00748
  xref: MetaCyc:ETHANOLAMINE-PHOSPHATE-PHOSPHO-LYASE-RXN
@@ -26157,7 +26196,7 @@
  xref: RHEA:17889
  is_a: GO:0016838 ! carbon-oxygen lyase activity, acting on phosphates
  property_value: skos:exactMatch EC:4.2.3.2
-@@ -340827,15 +335817,6 @@
+@@ -340827,15 +335822,6 @@
  synonym: "omega6 lipoxygenase activity" RELATED [EC:1.13.11.33]
  xref: EC:1.13.11.33
  xref: MetaCyc:ARACHIDONATE-15-LIPOXYGENASE-RXN
@@ -26173,7 +26212,7 @@
  xref: RHEA:16869
  is_a: GO:0016702 ! oxidoreductase activity, acting on single donors with incorporation of molecular oxygen, incorporation of two atoms of oxygen
  property_value: skos:exactMatch EC:1.13.11.33
-@@ -340917,7 +335898,6 @@
+@@ -340917,7 +335903,6 @@
  synonym: "O-alkylglycerol monooxygenase activity" RELATED [EC:1.14.16.5]
  xref: EC:1.14.16.5
  xref: MetaCyc:GLYCERYL-ETHER-MONOOXYGENASE-RXN
@@ -26181,7 +26220,7 @@
  xref: RHEA:36255
  is_a: GO:0016714 ! oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, reduced pteridine as one donor, and incorporation of one atom of oxygen
  property_value: skos:exactMatch EC:1.14.16.5
-@@ -341199,7 +336179,6 @@
+@@ -341199,7 +336184,6 @@
  synonym: "spHAS" RELATED [EC:2.4.1.212]
  xref: EC:2.4.1.212
  xref: MetaCyc:2.4.1.212-RXN
@@ -26189,7 +26228,7 @@
  xref: RHEA:12528
  is_a: GO:0008194 ! UDP-glycosyltransferase activity
  is_a: GO:0016758 ! hexosyltransferase activity
-@@ -341317,9 +336296,6 @@
+@@ -341317,9 +336301,6 @@
  synonym: "UDP-N-acetyl-D-glucosamine:beta-D-glucuronosyl-(1->4)-N-acetyl-alpha-D-glucosaminyl-proteoglycan 4-alpha-N-acetylglucosaminyltransferase activity" RELATED [EC:2.4.1.224]
  xref: EC:2.4.1.224
  xref: MetaCyc:2.4.1.224-RXN
@@ -26199,7 +26238,7 @@
  xref: RHEA:16213
  is_a: GO:0008375 ! acetylglucosaminyltransferase activity
  property_value: skos:exactMatch EC:2.4.1.224
-@@ -341338,12 +336314,6 @@
+@@ -341338,12 +336319,6 @@
  synonym: "UDP-alpha-D-glucuronate:N-acetyl-alpha-D-glucosaminyl-(1->4)-beta-D-glucuronosyl-proteoglycan 4-beta-glucuronosyltransferase activity" RELATED [EC:2.4.1.225]
  xref: EC:2.4.1.225
  xref: MetaCyc:2.4.1.225-RXN
@@ -26212,7 +26251,7 @@
  xref: RHEA:20908
  is_a: GO:0015020 ! glucuronosyltransferase activity
  property_value: skos:exactMatch EC:2.4.1.225
-@@ -341361,8 +336331,6 @@
+@@ -341361,8 +336336,6 @@
  synonym: "N-acetylgalactosaminyl-proteoglycan 3-b-glucuronosyltransferase activity" EXACT []
  xref: EC:2.4.1.226
  xref: MetaCyc:RXN-16324
@@ -26221,7 +26260,7 @@
  is_a: GO:0015020 ! glucuronosyltransferase activity
  property_value: skos:exactMatch EC:2.4.1.226
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -341373,7 +336341,7 @@
+@@ -341373,7 +336346,7 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: Mur2Ac(oyl-L-Ala-gamma-D-Glu-L-Lys-D-Ala-D-Ala)-di-trans,octa-cis-undecaprenyl diphosphate + UDP-N-acetyl-alpha-D-glucosamine = beta-D-GlcNAc-(1->4)-Mur2Ac(oyl-L-Ala-gamm-D-Glu-L-Lys-D-Ala-D-Ala)-di-trans,octa-cis-undecaprenyl diphosphate + H+ + UDP." [RHEA:23192]
  synonym: "MurG transferase activity" RELATED [EC:2.4.1.227]
@@ -26230,7 +26269,7 @@
  synonym: "UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase activity" RELATED [EC:2.4.1.227]
  synonym: "undecaprenyl-PP-MurNAc-pentapeptide-UDPGlcNAc GlcNAc transferase activity" RELATED [EC:2.4.1.227]
  synonym: "undecaprenyldiphospho-muramoylpentapeptide b-N-acetylglucosaminyltransferase activity" EXACT []
-@@ -341398,7 +336366,6 @@
+@@ -341398,7 +336371,6 @@
  synonym: "UDP-galactose:lactosylceramide 4II-alpha-D-galactosyltransferase activity" RELATED [EC:2.4.1.228]
  xref: EC:2.4.1.228
  xref: MetaCyc:2.4.1.228-RXN
@@ -26238,7 +26277,7 @@
  xref: RHEA:11924
  is_a: GO:0035250 ! UDP-galactosyltransferase activity
  property_value: skos:exactMatch EC:2.4.1.228
-@@ -341874,11 +336841,14 @@
+@@ -341874,11 +336846,14 @@
  
  [Term]
  id: GO:0050541
@@ -26256,7 +26295,7 @@
  
  [Term]
  id: GO:0050542
-@@ -342403,7 +337373,6 @@
+@@ -342403,7 +337378,6 @@
  xref: EC:1.1.1.263
  xref: KEGG_REACTION:R05682
  xref: MetaCyc:1.1.1.263-RXN
@@ -26264,7 +26303,7 @@
  xref: RHEA:20665
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.1.1.263
-@@ -342485,7 +337454,6 @@
+@@ -342485,7 +337459,6 @@
  synonym: "GDP-L-fucose:NADP+ 4-oxidoreductase (3,5-epimerizing)" RELATED [EC:1.1.1.271]
  xref: EC:1.1.1.271
  xref: MetaCyc:1.1.1.271-RXN
@@ -26272,7 +26311,7 @@
  xref: RHEA:18885
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  relationship: part_of GO:0042350 ! GDP-L-fucose biosynthetic process
-@@ -342624,7 +337592,6 @@
+@@ -342624,7 +337597,6 @@
  synonym: "4-hydroxyphenylpyruvate:oxygen oxidoreductase (decarboxylating)" BROAD [EC:1.13.11.46]
  xref: EC:1.13.11.46
  xref: MetaCyc:1.13.11.46-RXN
@@ -26280,7 +26319,7 @@
  xref: RHEA:21376
  is_a: GO:0016702 ! oxidoreductase activity, acting on single donors with incorporation of molecular oxygen, incorporation of two atoms of oxygen
  property_value: skos:exactMatch EC:1.13.11.46
-@@ -343044,7 +338011,6 @@
+@@ -343044,7 +338016,6 @@
  xref: EC:1.20.4.2
  xref: KEGG_REACTION:R05748
  xref: MetaCyc:1.20.4.2-RXN
@@ -26288,7 +26327,7 @@
  xref: RHEA:15969
  xref: UM-BBD_reactionID:r0837
  is_a: GO:0030614 ! oxidoreductase activity, acting on phosphorus or arsenic in donors, disulfide as acceptor
-@@ -343093,9 +338059,6 @@
+@@ -343093,9 +338064,6 @@
  synonym: "sterol C14-reductase activity" RELATED [EC:1.3.1.70]
  xref: EC:1.3.1.70
  xref: MetaCyc:RXN66-14
@@ -26298,7 +26337,7 @@
  xref: RHEA:18561
  is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.3.1.70
-@@ -343113,9 +338076,6 @@
+@@ -343113,9 +338081,6 @@
  synonym: "sterol:NADP+ delta24-oxidoreductase activity" RELATED [EC:1.3.1.72]
  xref: EC:1.3.1.72
  xref: MetaCyc:RXN66-321
@@ -26308,7 +26347,7 @@
  xref: RHEA:13685
  is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.3.1.72
-@@ -343414,10 +338374,6 @@
+@@ -343414,10 +338379,6 @@
  synonym: "sterol carrier protein X-related thiolase activity" RELATED []
  xref: KEGG_REACTION:R05330
  xref: MetaCyc:2.3.1.154-RXN
@@ -26319,7 +26358,7 @@
  xref: RHEA:10408
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  property_value: skos:broadMatch EC:2.3.1.176
-@@ -343428,7 +338384,7 @@
+@@ -343428,7 +338389,7 @@
  id: GO:0050633
  name: acetyl-CoA C-myristoyltransferase activity
  namespace: molecular_function
@@ -26328,7 +26367,7 @@
  synonym: "3-oxopalmitoyl-CoA hydrolase activity" RELATED [EC:2.3.1.155]
  synonym: "3-oxopalmitoyl-CoA-CoA acetyltransferase activity" RELATED [EC:2.3.1.155]
  synonym: "myristoyl-CoA C-acetyltransferase activity" RELATED [EC:2.3.1.155]
-@@ -343436,10 +338392,12 @@
+@@ -343436,10 +338397,12 @@
  xref: EC:2.3.1.155
  xref: MetaCyc:2.3.1.155-RXN
  xref: RHEA:18161
@@ -26341,7 +26380,7 @@
  
  [Term]
  id: GO:0050634
-@@ -343707,7 +338665,7 @@
+@@ -343707,7 +338670,7 @@
  id: GO:0050651
  name: dermatan sulfate proteoglycan biosynthetic process
  namespace: biological_process
@@ -26350,7 +26389,7 @@
  synonym: "chondroitin sulfate B proteoglycan biosynthesis" EXACT []
  synonym: "chondroitin sulfate B proteoglycan biosynthetic process" EXACT []
  synonym: "dermatan sulfate proteoglycan anabolism" EXACT []
-@@ -343830,8 +338788,6 @@
+@@ -343830,8 +338793,6 @@
  xref: KEGG_REACTION:R10869
  xref: MetaCyc:RXN-7953
  xref: MetaCyc:RXN-7954
@@ -26359,7 +26398,7 @@
  xref: RHEA:54300
  xref: RHEA:54304
  is_a: GO:0008146 ! sulfotransferase activity
-@@ -343912,14 +338868,18 @@
+@@ -343912,14 +338873,18 @@
  
  [Term]
  id: GO:0050667
@@ -26382,7 +26421,7 @@
  
  [Term]
  id: GO:0050668
-@@ -344096,13 +339056,16 @@
+@@ -344096,13 +339061,16 @@
  
  [Term]
  id: GO:0050681
@@ -26402,7 +26441,7 @@
  
  [Term]
  id: GO:0050682
-@@ -344621,7 +339584,6 @@
+@@ -344621,7 +339589,6 @@
  def: "Binding to a low-density lipoprotein receptor." [GOC:ai]
  synonym: "LDL receptor binding" EXACT []
  synonym: "low-density lipoprotein receptor binding" EXACT [GOC:dph]
@@ -26410,7 +26449,7 @@
  is_a: GO:0070325 ! lipoprotein particle receptor binding
  
  [Term]
-@@ -345549,7 +340511,6 @@
+@@ -345549,7 +340516,6 @@
  namespace: molecular_function
  def: "Enables the transfer of pyruvate, 2-oxopropanoate, from one side of a membrane to the other." [GOC:ai]
  synonym: "monocarboxylate (lactate, pyruvate, mevalonate) uptake/efflux porter activity" RELATED []
@@ -26418,7 +26457,7 @@
  is_a: GO:0008028 ! monocarboxylic acid transmembrane transporter activity
  relationship: part_of GO:1901475 ! pyruvate transmembrane transport
  
-@@ -347029,6 +341990,8 @@
+@@ -347029,6 +341995,8 @@
  synonym: "perception of environment using reflected sound waves" EXACT []
  xref: Wikipedia:Echolocation
  is_a: GO:0050877 ! nervous system process
@@ -26427,7 +26466,7 @@
  
  [Term]
  id: GO:0050960
-@@ -347886,7 +342849,6 @@
+@@ -347886,7 +342854,6 @@
  name: RNA transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of RNA, ribonucleic acid, from one side of a membrane to the other." [GOC:ai]
@@ -26435,7 +26474,7 @@
  is_a: GO:0051032 ! nucleic acid transmembrane transporter activity
  relationship: part_of GO:0050658 ! RNA transport
  
-@@ -348009,6 +342971,7 @@
+@@ -348009,6 +342976,7 @@
  name: regulation of membrane protein ectodomain proteolysis
  namespace: biological_process
  def: "Any process that modulates the frequency, rate or extent of the proteolytic cleavage of transmembrane proteins and release of their ectodomain (extracellular domain)." [GOC:ai]
@@ -26443,7 +26482,7 @@
  is_a: GO:0030162 ! regulation of proteolysis
  is_a: GO:0042176 ! regulation of protein catabolic process
  intersection_of: GO:0065007 ! biological regulation
-@@ -348021,6 +342984,7 @@
+@@ -348021,6 +342989,7 @@
  name: positive regulation of membrane protein ectodomain proteolysis
  namespace: biological_process
  def: "Any process that activates or increases the frequency, rate or extent of membrane protein ectodomain peptidolysis." [GOC:ai]
@@ -26451,7 +26490,7 @@
  synonym: "activation of membrane protein ectodomain proteolysis" NARROW []
  synonym: "stimulation of membrane protein ectodomain proteolysis" NARROW []
  synonym: "up regulation of membrane protein ectodomain proteolysis" EXACT []
-@@ -348039,6 +343003,7 @@
+@@ -348039,6 +343008,7 @@
  name: negative regulation of membrane protein ectodomain proteolysis
  namespace: biological_process
  def: "Any process that stops, prevents, or reduces the frequency, rate or extent of membrane protein ectodomain proteolysis." [GOC:ai]
@@ -26459,7 +26498,7 @@
  synonym: "down regulation of membrane protein ectodomain proteolysis" EXACT []
  synonym: "down-regulation of membrane protein ectodomain proteolysis" EXACT []
  synonym: "downregulation of membrane protein ectodomain proteolysis" EXACT []
-@@ -348330,25 +343295,31 @@
+@@ -348330,25 +343300,31 @@
  
  [Term]
  id: GO:0051066
@@ -26497,7 +26536,7 @@
  
  [Term]
  id: GO:0051068
-@@ -348521,8 +343492,6 @@
+@@ -348521,8 +343497,6 @@
  namespace: molecular_function
  def: "OBSOLETE. Binding to an unfolded protein." [GOC:ai]
  comment: The reason for obsoletion is that this binding term should be replaced by an activity term such as protein folding chaperone (GO:0044183) or unfolded protein holdase activity (GO:0140309).
@@ -26506,7 +26545,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21436" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30962" xsd:anyURI
  is_obsolete: true
-@@ -348989,9 +343958,6 @@
+@@ -348989,9 +343963,6 @@
  namespace: molecular_function
  def: "Enables the transfer of a sugar from one side of a membrane to the other. A sugar is any member of a class of sweet, water-soluble, crystallizable carbohydrates, which are the monosaccharides and smaller oligosaccharides." [GOC:ai, GOC:mtg_transport, ISBN:0815340729]
  synonym: "sugar/polyol channel activity" NARROW []
@@ -26516,7 +26555,7 @@
  is_a: GO:0015144 ! carbohydrate transmembrane transporter activity
  
  [Term]
-@@ -349305,7 +344271,6 @@
+@@ -349305,7 +344276,6 @@
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: metal ion(in) + H+(out) = metal ion(out) + H+(in)." [GOC:mlg]
  synonym: "metal ion:hydrogen antiporter activity" EXACT []
  synonym: "metal ion:proton antiporter activity" EXACT []
@@ -26524,7 +26563,7 @@
  is_a: GO:0015078 ! proton transmembrane transporter activity
  is_a: GO:0140828 ! metal cation:monoatomic cation antiporter activity
  
-@@ -350096,9 +345061,10 @@
+@@ -350096,9 +345066,10 @@
  
  [Term]
  id: GO:0051204
@@ -26537,7 +26576,7 @@
  synonym: "integral mitochondrial membrane protein localization" EXACT []
  synonym: "integral mitochondrial membrane protein positioning" EXACT []
  synonym: "localization of protein in mitochondrial membrane" EXACT []
-@@ -350106,12 +345072,15 @@
+@@ -350106,12 +345077,15 @@
  synonym: "protein insertion into mitochondrion membrane" EXACT []
  synonym: "protein-mitochondrial membrane insertion" EXACT []
  synonym: "protein-mitochondrion membrane insertion" EXACT []
@@ -26558,7 +26597,7 @@
  
  [Term]
  id: GO:0051205
-@@ -350206,10 +345175,6 @@
+@@ -350206,10 +345180,6 @@
  namespace: molecular_function
  def: "Catalysis of the incorporation of both atoms of molecular oxygen (O2) into the substrate." [PMID:1444267]
  subset: goslim_pir
@@ -26569,7 +26608,7 @@
  is_a: GO:0016491 ! oxidoreductase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30165" xsd:anyURI
  
-@@ -352208,7 +347173,6 @@
+@@ -352208,7 +347178,6 @@
  synonym: "ethanolamine phosphate transferase activity" BROAD []
  synonym: "EtN-P transferase activity" EXACT []
  synonym: "phosphoethanolamine transferase activity" BROAD []
@@ -26577,7 +26616,7 @@
  is_a: GO:0016780 ! phosphotransferase activity, for other substituted phosphate groups
  
  [Term]
-@@ -354139,7 +349103,6 @@
+@@ -354139,7 +349108,6 @@
  synonym: "iron sulfur cluster binding" EXACT []
  synonym: "iron sulphur cluster binding" EXACT []
  synonym: "iron-sulphur cluster binding" EXACT []
@@ -26585,7 +26624,7 @@
  is_a: GO:0051540 ! metal cluster binding
  
  [Term]
-@@ -354890,12 +349853,16 @@
+@@ -354890,12 +349858,16 @@
  
  [Term]
  id: GO:0051601
@@ -26605,7 +26644,7 @@
  
  [Term]
  id: GO:0051602
-@@ -354959,6 +349926,7 @@
+@@ -354959,6 +349931,7 @@
  synonym: "defence response to virus" EXACT []
  synonym: "defense response to viruses" EXACT []
  xref: Reactome:R-HSA-8983711 "OAS antiviral response"
@@ -26613,7 +26652,7 @@
  is_a: GO:0006952 ! defense response
  is_a: GO:0009615 ! response to virus
  
-@@ -356176,7 +351144,6 @@
+@@ -356176,7 +351149,6 @@
  synonym: "downregulation of killing of cells of another organism" EXACT []
  synonym: "inhibition of killing of cells of another organism" NARROW []
  synonym: "negative regulation of killing of cells of other organism" EXACT []
@@ -26621,7 +26660,7 @@
  is_a: GO:0031342 ! negative regulation of cell killing
  is_a: GO:0051709 ! regulation of killing of cells of another organism
  intersection_of: GO:0065007 ! biological regulation
-@@ -356280,8 +351247,6 @@
+@@ -356280,8 +351252,6 @@
  synonym: "inositol 1,3,4,5-tetrakisphosphate 3-phosphomonoesterase activity" RELATED [EC:2.7.1.-]
  synonym: "inositol 1,3,4,5-tetrakisphosphate-5-phosphomonoesterase activity" RELATED [EC:2.7.1.-]
  xref: MetaCyc:3.1.3.62-RXN
@@ -26630,7 +26669,7 @@
  xref: RHEA:77155
  is_a: GO:0052743 ! inositol tetrakisphosphate phosphatase activity
  property_value: skos:exactMatch MetaCyc:3.1.3.62-RXN
-@@ -356297,7 +351262,6 @@
+@@ -356297,7 +351267,6 @@
  synonym: "HpaII' methylase" NARROW [EC:2.1.1.37]
  synonym: "M.BsuRIa" NARROW [EC:2.1.1.37]
  synonym: "M.BsuRIb" NARROW [EC:2.1.1.37]
@@ -26638,7 +26677,7 @@
  is_a: GO:0003886 ! DNA (cytosine-5-)-methyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28396" xsd:anyURI
  
-@@ -356306,9 +351270,6 @@
+@@ -356306,9 +351275,6 @@
  name: DNA (cytosine-5-)-methyltransferase activity, acting on CpN substrates
  namespace: molecular_function
  def: "Catalysis of the reaction: S-adenosyl-L-methionine + DNA containing CpN = S-adenosyl-L-homocysteine + DNA containing 5-MeCpN." [PMID:15689527]
@@ -26648,7 +26687,7 @@
  is_a: GO:0003886 ! DNA (cytosine-5-)-methyltransferase activity
  property_value: skos:broadMatch EC:2.1.1.37
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28396" xsd:anyURI
-@@ -356354,8 +351315,6 @@
+@@ -356354,8 +351320,6 @@
  synonym: "protein methyl-esterase activity" RELATED [EC:2.7.1.-]
  xref: EC:3.1.1.89
  xref: MetaCyc:RXN-12322
@@ -26657,7 +26696,7 @@
  xref: RHEA:48548
  is_a: GO:0052689 ! carboxylic ester hydrolase activity
  is_a: GO:0140096 ! catalytic activity, acting on a protein
-@@ -356381,7 +351340,6 @@
+@@ -356381,7 +351345,6 @@
  synonym: "oxidized nicotinamide adenine dinucleotide transmembrane transporter activity" EXACT []
  synonym: "reduced NAD transporter activity" EXACT []
  synonym: "reduced nicotinamide adenine dinucleotide transmembrane transporter activity" EXACT []
@@ -26665,7 +26704,7 @@
  is_a: GO:0000295 ! adenine nucleotide transmembrane transporter activity
  relationship: part_of GO:0035352 ! NAD transmembrane transport
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21577" xsd:anyURI
-@@ -356493,7 +351451,7 @@
+@@ -356493,7 +351456,7 @@
  synonym: "GTP-dependent polyribonucleotide kinase activity" EXACT []
  synonym: "GTP-dependent RNA 5'-hydroxyl-kinase activity" EXACT []
  synonym: "GTP-dependent RNA kinase activity" EXACT []
@@ -26674,7 +26713,7 @@
  
  [Term]
  id: GO:0051731
-@@ -356534,7 +351492,6 @@
+@@ -356534,7 +351497,6 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25049" xsd:anyURI
  is_obsolete: true
  consider: GO:0046404
@@ -26682,7 +26721,7 @@
  
  [Term]
  id: GO:0051734
-@@ -356552,12 +351509,15 @@
+@@ -356552,12 +351514,15 @@
  
  [Term]
  id: GO:0051735
@@ -26701,7 +26740,7 @@
  
  [Term]
  id: GO:0051736
-@@ -356575,13 +351535,16 @@
+@@ -356575,13 +351540,16 @@
  
  [Term]
  id: GO:0051737
@@ -26721,7 +26760,7 @@
  
  [Term]
  id: GO:0051738
-@@ -357160,7 +352123,6 @@
+@@ -357160,7 +352128,6 @@
  xref: EC:1.3.99.23
  xref: KEGG_REACTION:R07163
  xref: MetaCyc:1.3.99.23-RXN
@@ -26729,7 +26768,7 @@
  xref: RHEA:19193
  is_a: GO:0016627 ! oxidoreductase activity, acting on the CH-CH group of donors
  relationship: part_of GO:0042572 ! retinol metabolic process
-@@ -357173,7 +352135,6 @@
+@@ -357173,7 +352140,6 @@
  name: misfolded protein binding
  namespace: molecular_function
  def: "Binding to a misfolded protein." [GOC:ai]
@@ -26737,7 +26776,7 @@
  is_a: GO:0005515 ! protein binding
  
  [Term]
-@@ -357351,8 +352312,6 @@
+@@ -357351,8 +352317,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: 1-phosphatidyl-1D-myo-inositol 3,4-bisphosphate + H2O = 1-phosphatidyl-1D-myo-inositol 4-phosphate + phosphate." [GOC:bf, PMID:9811831]
  synonym: "PTEN activity" BROAD []
@@ -26746,7 +26785,7 @@
  is_a: GO:0106017 ! phosphatidylinositol-3,4-bisphosphate phosphatase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24252" xsd:anyURI
  
-@@ -358313,7 +353272,6 @@
+@@ -358313,7 +353277,6 @@
  xref: KEGG_REACTION:R06983
  xref: KEGG_REACTION:R07140
  xref: MetaCyc:RXN-2962
@@ -26754,7 +26793,7 @@
  xref: UM-BBD_reactionID:r1146
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.1.1.284
-@@ -358521,24 +353479,18 @@
+@@ -358521,24 +353484,18 @@
  id: GO:0051920
  name: peroxiredoxin activity
  namespace: molecular_function
@@ -26781,7 +26820,7 @@
  
  [Term]
  id: GO:0051921
-@@ -359502,8 +354454,6 @@
+@@ -359502,8 +354459,6 @@
  synonym: "D-2-hydroxyglutarate dehydrogenase activity" EXACT []
  xref: EC:1.1.99.39
  xref: MetaCyc:RXN-14932
@@ -26790,7 +26829,7 @@
  xref: RHEA:38295
  xref: RHEA:51192
  xref: RHEA:51612
-@@ -359519,7 +354469,7 @@
+@@ -359519,7 +354474,7 @@
  
  [Term]
  id: GO:0051991
@@ -26799,7 +26838,7 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: di-trans-octa-cis-undecaprenyl diphospho-N-acetyl-alpha-D-muramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + UDP-N-acetyl-alpha-D-glucosamine = di-trans-octa-cis-undecaprenyl diphospho-[N-acetyl-alpha-D-glucosaminyl-(1->4)]-N-acetyl-alpha-D-muramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + H+ + UDP." [RHEA:31227]
  xref: MetaCyc:NACGLCTRANS-RXN
-@@ -359597,8 +354547,6 @@
+@@ -359597,8 +354552,6 @@
  synonym: "squalene synthetase activity" RELATED [EC:2.5.1.21]
  xref: EC:2.5.1.21
  xref: MetaCyc:RXN66-281
@@ -26808,7 +26847,7 @@
  xref: RHEA:32295
  xref: RHEA:32299
  is_a: GO:0004659 ! prenyltransferase activity
-@@ -361439,6 +356387,7 @@
+@@ -361439,6 +356392,7 @@
  synonym: "perturbation of host systemic acquired resistance" EXACT []
  is_a: GO:0052031 ! symbiont-mediated perturbation of host defense response
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25569" xsd:anyURI
@@ -26816,7 +26855,7 @@
  
  [Term]
  id: GO:0052161
-@@ -363087,8 +358036,6 @@
+@@ -363087,8 +358041,6 @@
  synonym: "tRNA prenyltransferase activity" BROAD [EC:2.5.1.75]
  xref: EC:2.5.1.75
  xref: MetaCyc:RXN0-6274
@@ -26825,7 +26864,7 @@
  xref: RHEA:26482
  is_a: GO:0016765 ! transferase activity, transferring alkyl or aryl (other than methyl) groups
  is_a: GO:0140101 ! catalytic activity, acting on a tRNA
-@@ -364568,6 +359515,7 @@
+@@ -364568,6 +359520,7 @@
  synonym: "modulation by organism of immune response of other organism involved in symbiotic interaction" BROAD []
  synonym: "modulation by symbiont of host immune response" EXACT []
  synonym: "perturbation of host immune response" EXACT []
@@ -26833,7 +26872,7 @@
  xref: Reactome:R-HSA-9920588 "Dengue virus activates/modulates innate and adaptive immune responses"
  is_a: GO:0052031 ! symbiont-mediated perturbation of host defense response
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25569" xsd:anyURI
-@@ -365037,7 +359985,6 @@
+@@ -365037,7 +359990,6 @@
  synonym: "histamine:oxygen oxidoreductase (deaminating) activity" EXACT systematic_synonym [EC:1.4.3.22]
  xref: KEGG_REACTION:R02150
  xref: MetaCyc:RXN-9600
@@ -26841,7 +26880,7 @@
  xref: RHEA:25625
  is_a: GO:0052597 ! diamine oxidase activity
  property_value: skos:exactMatch RHEA:25625
-@@ -365484,12 +360431,6 @@
+@@ -365484,12 +360436,6 @@
  def: "Catalysis of the reaction: 1-phosphatidyl-1D-myo-inositol 3,5-bisphosphate + H2O = 1-phosphatidyl-1D-myo-inositol 5-phosphate + phosphate + 2 H+." [PMID:19901554, RHEA:39019]
  xref: EC:3.1.3.95
  xref: MetaCyc:RXN-10958
@@ -26854,7 +26893,7 @@
  xref: RHEA:39019
  xref: RHEA:45632
  xref: RHEA:45636
-@@ -365689,7 +360630,6 @@
+@@ -365689,7 +360635,6 @@
  synonym: "lysophosphatidate phosphatase activity" EXACT []
  xref: EC:3.1.3.106
  xref: MetaCyc:RXNQT-4375
@@ -26862,7 +26901,7 @@
  xref: RHEA:33155
  xref: RHEA:39835
  xref: RHEA:53592
-@@ -365807,15 +360747,6 @@
+@@ -365807,15 +360752,6 @@
  xref: EC:1.1.1.300
  xref: KEGG_REACTION:R08379
  xref: MetaCyc:RXN-10841
@@ -26878,7 +26917,7 @@
  xref: RHEA:25033
  is_a: GO:0008106 ! alcohol dehydrogenase (NADP+) activity
  relationship: part_of GO:0042572 ! retinol metabolic process
-@@ -365959,8 +360890,6 @@
+@@ -365959,8 +360895,6 @@
  synonym: "type II inositol polyphosphate 5-phosphatase activity" RELATED []
  xref: KEGG_REACTION:R03394
  xref: MetaCyc:3.1.3.56-RXN
@@ -26887,7 +26926,7 @@
  xref: RHEA:19797
  is_a: GO:0004445 ! inositol-polyphosphate 5-phosphatase activity
  property_value: skos:exactMatch RHEA:19797
-@@ -365979,8 +360908,6 @@
+@@ -365979,8 +360913,6 @@
  synonym: "type II inositol polyphosphate 5-phosphatase activity" RELATED []
  xref: KEGG_REACTION:R03430
  xref: MetaCyc:RXN-8730
@@ -26896,7 +26935,7 @@
  xref: RHEA:11392
  is_a: GO:0004445 ! inositol-polyphosphate 5-phosphatase activity
  is_a: GO:0052743 ! inositol tetrakisphosphate phosphatase activity
-@@ -366185,12 +361112,29 @@
+@@ -366185,12 +361117,29 @@
  id: GO:0052673
  name: prenol kinase activity
  namespace: molecular_function
@@ -26927,7 +26966,7 @@
  created_by: ai
  creation_date: 2011-04-11T04:02:23Z
  
-@@ -366424,9 +361368,6 @@
+@@ -366424,9 +361373,6 @@
  synonym: "hydrolase activity acting on ester bonds" RELATED [EC:3.1.1.-]
  xref: EC:3.1.1.-
  xref: KEGG_REACTION:R00630
@@ -26937,7 +26976,7 @@
  xref: UM-BBD_reactionID:r1025
  is_a: GO:0016788 ! hydrolase activity, acting on ester bonds
  property_value: skos:exactMatch EC:3.1.1.-
-@@ -367012,8 +361953,6 @@
+@@ -367012,8 +361958,6 @@
  synonym: "IP3 6-kinase activity" BROAD []
  xref: KEGG_REACTION:R03429
  xref: MetaCyc:2.7.1.133-RXN
@@ -26946,7 +26985,7 @@
  xref: RHEA:20940
  is_a: GO:0051766 ! inositol trisphosphate kinase activity
  property_value: skos:broadMatch EC:2.7.1.159
-@@ -367036,8 +361975,6 @@
+@@ -367036,8 +361980,6 @@
  synonym: "IP3 5-kinase activity" BROAD []
  xref: KEGG_REACTION:R03428
  xref: MetaCyc:2.7.1.139-RXN
@@ -26955,7 +26994,7 @@
  xref: RHEA:13253
  is_a: GO:0051766 ! inositol trisphosphate kinase activity
  property_value: skos:broadMatch EC:2.7.1.159
-@@ -367136,7 +362073,6 @@
+@@ -367136,7 +362078,6 @@
  synonym: "phosphoethanolamine phosphohydrolase activity" RELATED [EC:3.1.3.75]
  xref: KEGG_REACTION:R06871
  xref: MetaCyc:RXN-5647
@@ -26963,7 +27002,7 @@
  xref: RHEA:10492
  is_a: GO:0016791 ! phosphatase activity
  property_value: skos:broadMatch EC:3.1.3.75
-@@ -367155,7 +362091,6 @@
+@@ -367155,7 +362096,6 @@
  synonym: "phosphoethanolamine phosphohydrolase activity" RELATED [EC:3.1.3.75]
  xref: KEGG_REACTION:R06870
  xref: MetaCyc:RXN-7948
@@ -26971,7 +27010,7 @@
  xref: RHEA:16089
  is_a: GO:0016791 ! phosphatase activity
  property_value: skos:broadMatch EC:3.1.3.75
-@@ -367314,7 +362249,6 @@
+@@ -367314,7 +362254,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: ATP + a phosphatidylinositol = ADP + a phosphatidylinositol phosphate." [GOC:ai]
  synonym: "1-phosphatidylinositol kinase activity" EXACT []
@@ -26979,7 +27018,7 @@
  is_a: GO:0001727 ! lipid kinase activity
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
  created_by: ai
-@@ -367430,11 +362364,16 @@
+@@ -367430,11 +362369,16 @@
  
  [Term]
  id: GO:0052751
@@ -27000,7 +27039,7 @@
  created_by: ai
  creation_date: 2011-09-21T04:11:30Z
  
-@@ -367662,14 +362601,17 @@
+@@ -367662,14 +362606,17 @@
  
  [Term]
  id: GO:0052769
@@ -27021,7 +27060,7 @@
  created_by: ai
  creation_date: 2011-09-30T12:55:24Z
  
-@@ -367912,11 +362854,14 @@
+@@ -367912,11 +362859,14 @@
  
  [Term]
  id: GO:0052791
@@ -27039,7 +27078,7 @@
  created_by: ai
  creation_date: 2011-10-04T04:53:49Z
  
-@@ -368128,34 +363073,35 @@
+@@ -368128,34 +363078,35 @@
  
  [Term]
  id: GO:0052810
@@ -27081,7 +27120,7 @@
  created_by: ai
  creation_date: 2011-10-21T03:47:58Z
  
-@@ -368204,6 +363150,9 @@
+@@ -368204,6 +363155,9 @@
  xref: RHEA:69759
  xref: RHEA:69763
  xref: RHEA:69767
@@ -27091,7 +27130,7 @@
  is_a: GO:0102673 ! fatty aldehyde dehydrogenase (NAD+) activity
  property_value: skos:exactMatch RHEA:69763
  property_value: skos:narrowMatch RHEA:44100
-@@ -368216,6 +363165,9 @@
+@@ -368216,6 +363170,9 @@
  property_value: skos:narrowMatch RHEA:67276
  property_value: skos:narrowMatch RHEA:69759
  property_value: skos:narrowMatch RHEA:69767
@@ -27101,7 +27140,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28090" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28142" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
-@@ -368393,26 +363345,32 @@
+@@ -368393,26 +363350,32 @@
  
  [Term]
  id: GO:0052821
@@ -27140,7 +27179,7 @@
  created_by: ai
  creation_date: 2011-10-28T02:28:19Z
  
-@@ -368439,7 +363397,6 @@
+@@ -368439,7 +363402,6 @@
  name: inositol-1,3,4,5,6-pentakisphosphate 1-phosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: inositol-1,3,4,5,6-pentakisphosphate + H2O = inositol-3,4,5,6-tetrakisphosphate + phosphate." [GOC:ai]
@@ -27148,7 +27187,7 @@
  is_a: GO:0052827 ! inositol pentakisphosphate phosphatase activity
  creation_date: 2011-11-29T09:49:22Z
  
-@@ -368470,7 +363427,6 @@
+@@ -368470,7 +363432,6 @@
  name: inositol-3,4-bisphosphate 4-phosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: 1D-myo-inositol 3,4-bisphosphate + H2O = 1D-myo-inositol 3-phosphate + phosphate." [GOC:mah]
@@ -27156,7 +27195,7 @@
  xref: RHEA:43388
  is_a: GO:0016312 ! inositol bisphosphate phosphatase activity
  property_value: skos:exactMatch RHEA:43388
-@@ -368483,7 +363439,6 @@
+@@ -368483,7 +363444,6 @@
  name: inositol-1,3,4-trisphosphate 1-phosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: D-myo-inositol 1,3,4-trisphosphate + H2O = myo-inositol 3,4-bisphosphate + phosphate." [GOC:ai]
@@ -27164,7 +27203,7 @@
  is_a: GO:0046030 ! inositol trisphosphate phosphatase activity
  created_by: ai
  creation_date: 2011-11-29T09:58:00Z
-@@ -368493,7 +363448,6 @@
+@@ -368493,7 +363453,6 @@
  name: inositol-1,3,4,6-tetrakisphosphate 6-phosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: inositol-1,3,4,6-tetrakisphosphate + H2O = inositol-1,3,4-trisphosphate + phosphate." [GOC:ai]
@@ -27172,7 +27211,7 @@
  is_a: GO:0052743 ! inositol tetrakisphosphate phosphatase activity
  created_by: ai
  creation_date: 2011-11-29T10:56:59Z
-@@ -368503,7 +363457,6 @@
+@@ -368503,7 +363462,6 @@
  name: inositol-1,3,4,6-tetrakisphosphate 1-phosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: inositol-1,3,4,6-tetrakisphosphate + H2O = inositol-3,4,6-trisphosphate + phosphate." [GOC:ai]
@@ -27180,7 +27219,7 @@
  is_a: GO:0052743 ! inositol tetrakisphosphate phosphatase activity
  created_by: ai
  creation_date: 2011-11-29T10:58:27Z
-@@ -368514,7 +363467,6 @@
+@@ -368514,7 +363472,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: 1D-myo-inositol 3-phosphate + H2O = myo-inositol + phosphate." [RHEA:30739]
  xref: MetaCyc:MYO-INOSITOL-1OR-4-MONOPHOSPHATASE-RXN
@@ -27188,7 +27227,7 @@
  xref: RHEA:30739
  is_a: GO:0052834 ! inositol monophosphate phosphatase activity
  property_value: skos:exactMatch RHEA:30739
-@@ -368532,7 +363484,6 @@
+@@ -368532,7 +363489,6 @@
  synonym: "myo-inositol-1(or 4)-monophosphatase activity" BROAD []
  synonym: "myo-inositol-1(or 4)-phosphate phosphohydrolase activity" BROAD []
  xref: MetaCyc:RXN-10952
@@ -27196,7 +27235,7 @@
  xref: RHEA:30735
  is_a: GO:0052834 ! inositol monophosphate phosphatase activity
  property_value: skos:exactMatch RHEA:30735
-@@ -368584,7 +363535,6 @@
+@@ -368584,7 +363540,6 @@
  synonym: "Ins(3,4,6)P3 1-kinase activity" RELATED []
  synonym: "IP3 1-kinase activity" BROAD []
  xref: MetaCyc:RXN-10984
@@ -27204,7 +27243,7 @@
  xref: RHEA:70287
  is_a: GO:0051766 ! inositol trisphosphate kinase activity
  property_value: skos:exactMatch RHEA:70287
-@@ -368598,8 +363548,6 @@
+@@ -368598,8 +363553,6 @@
  name: inositol 5-diphosphate pentakisphosphate 5-kinase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: ATP + 5-diphospho-1D-myo-inositol pentakisphosphate = ADP + 5-triphospho-1D-myo-inositol pentakisphosphate." [PMID:11502751, PMID:18355727]
@@ -27213,7 +27252,7 @@
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
  is_a: GO:0180030 ! inositol phosphate kinase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28385" xsd:anyURI
-@@ -368637,8 +363585,6 @@
+@@ -368637,8 +363590,6 @@
  def: "Catalysis of the reaction: ATP + diphospho-1D-myo-inositol tetrakisphosphate = ADP + bis(diphospho)-1D-myo-inositol trisphosphate." [PMID:10827188, PMID:11502751, PMID:18355727]
  synonym: "inositol diphosphate tetrakisphosphate kinase activity" EXACT []
  synonym: "PP-IP4 kinase activity" EXACT []
@@ -27222,7 +27261,7 @@
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
  is_a: GO:0180030 ! inositol phosphate kinase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28385" xsd:anyURI
-@@ -368651,7 +363597,6 @@
+@@ -368651,7 +363602,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: diphospho-1D-myo-inositol tetrakisphosphate + H2O = 1D-myo-inositol pentakisphosphate + phosphate." [PMID:10827188, PMID:11502751]
  xref: MetaCyc:RXN-10963
@@ -27230,7 +27269,7 @@
  is_a: GO:0008486 ! diphosphoinositol-polyphosphate diphosphatase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23401" xsd:anyURI
  created_by: ai
-@@ -368662,8 +363607,6 @@
+@@ -368662,8 +363612,6 @@
  name: inositol bisdiphosphate tetrakisphosphate diphosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: bisdiphospho-1D-myo-inositol tetrakisphosphate + H2O = diphospho-1D-myo-inositol pentakisphosphate + phosphate." [PMID:10827188, PMID:11502751]
@@ -27239,7 +27278,7 @@
  is_a: GO:0008486 ! diphosphoinositol-polyphosphate diphosphatase activity
  created_by: ai
  creation_date: 2011-11-29T04:14:22Z
-@@ -368673,8 +363616,6 @@
+@@ -368673,8 +363621,6 @@
  name: inositol diphosphate pentakisphosphate diphosphatase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: diphospho-1D-myo-inositol pentakisphosphate + H2O = 1D-myo-inositol hexakisphosphate + phosphate." [PMID:10827188, PMID:11502751]
@@ -27248,7 +27287,7 @@
  is_a: GO:0008486 ! diphosphoinositol-polyphosphate diphosphatase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23401" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28135" xsd:anyURI
-@@ -368796,8 +363737,6 @@
+@@ -368796,8 +363742,6 @@
  xref: EC:1.16.1.9
  xref: KEGG_REACTION:R09541
  xref: MetaCyc:RXN0-6555
@@ -27257,7 +27296,7 @@
  xref: RHEA:28795
  is_a: GO:0000293 ! ferric-chelate reductase activity
  property_value: skos:exactMatch EC:1.16.1.9
-@@ -368834,7 +363773,6 @@
+@@ -368834,7 +363778,6 @@
  synonym: "NADHX epimerase activity" NARROW []
  synonym: "NADPHX epimerase activity" NARROW []
  xref: EC:5.1.99.6
@@ -27265,7 +27304,7 @@
  xref: RHEA:32215
  xref: RHEA:32227
  is_a: GO:0016854 ! racemase and epimerase activity
-@@ -369008,29 +363946,31 @@
+@@ -369008,29 +363951,31 @@
  id: GO:0052868
  name: protein-lysine lysyltransferase activity
  namespace: molecular_function
@@ -27306,7 +27345,7 @@
  created_by: ai
  creation_date: 2012-01-30T03:05:27Z
  
-@@ -369083,7 +364023,6 @@
+@@ -369083,7 +364028,6 @@
  synonym: "NADPH dehydrogenase (FMN) activity" EXACT []
  xref: EC:1.5.1.38
  xref: KEGG_REACTION:R05706
@@ -27314,7 +27353,7 @@
  xref: RHEA:21624
  is_a: GO:0008752 ! FMN reductase [NAD(P)H] activity
  property_value: skos:exactMatch EC:1.5.1.38
-@@ -369266,7 +364205,6 @@
+@@ -369266,7 +364210,6 @@
  synonym: "all-trans-retinyl-palmitate hydrolase activity" BROAD [EC:3.1.1.64]
  synonym: "retinoid isomerohydrolase activity" BROAD [EC:3.1.1.64]
  synonym: "retinol isomerase activity" BROAD [EC:3.1.1.64]
@@ -27322,7 +27361,7 @@
  xref: RHEA:31775
  is_a: GO:0050253 ! retinyl-palmitate esterase activity
  property_value: skos:broadMatch EC:3.1.1.64
-@@ -369549,7 +364487,6 @@
+@@ -369549,7 +364492,6 @@
  xref: EC:1.5.3.16
  xref: KEGG_REACTION:R09076
  xref: MetaCyc:RXN-9015
@@ -27330,7 +27369,7 @@
  xref: RHEA:25804
  xref: RHEA:25816
  is_a: GO:0046592 ! polyamine oxidase activity
-@@ -369584,8 +364521,6 @@
+@@ -369584,8 +364526,6 @@
  xref: MetaCyc:RXN-10460
  xref: MetaCyc:RXN-12091
  xref: MetaCyc:RXN-9940
@@ -27339,7 +27378,7 @@
  xref: RHEA:25800
  xref: RHEA:25812
  xref: RHEA:25868
-@@ -369631,8 +364566,6 @@
+@@ -369631,8 +364571,6 @@
  synonym: "tRNA(m(1)G(9)/m(1)A(9))Mtase activity" RELATED [EC:2.1.1.221]
  xref: EC:2.1.1.221
  xref: MetaCyc:RXN-12459
@@ -27348,7 +27387,7 @@
  xref: RHEA:43156
  is_a: GO:0016423 ! tRNA (guanine) methyltransferase activity
  property_value: skos:exactMatch EC:2.1.1.221
-@@ -369653,7 +364586,6 @@
+@@ -369653,7 +364591,6 @@
  synonym: "tRNA-(N(1)G37) methyltransferase activity" RELATED [EC:2.1.1.228]
  xref: EC:2.1.1.228
  xref: MetaCyc:RXN-12458
@@ -27356,7 +27395,7 @@
  xref: RHEA:36899
  is_a: GO:0016423 ! tRNA (guanine) methyltransferase activity
  property_value: skos:exactMatch EC:2.1.1.228
-@@ -370647,18 +365579,9 @@
+@@ -370647,18 +365584,9 @@
  namespace: molecular_function
  alt_id: GO:0015579
  def: "Enables the transfer of the D-enantiomer of the hexose monosaccharide glucose from one side of a membrane to the other." [GOC:jid, GOC:jsg, GOC:mah]
@@ -27377,7 +27416,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27326" xsd:anyURI
  
  [Term]
-@@ -370932,7 +365855,7 @@
+@@ -370932,7 +365860,7 @@
  subset: goslim_yeast
  synonym: "ATP hydrolysis coupled transmembrane transport" NARROW []
  synonym: "membrane transport" EXACT []
@@ -27386,7 +27425,7 @@
  xref: Reactome:R-HSA-425407 "SLC-mediated transmembrane transport"
  xref: Reactome:R-HSA-5223345 "Miscellaneous transport and binding events"
  is_a: GO:0006810 ! transport
-@@ -371076,6 +365999,7 @@
+@@ -371076,6 +366004,7 @@
  name: lipase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of a lipase, an enzyme that catalyzes of the hydrolysis of a lipid." [GOC:BHF, GOC:rl]
@@ -27394,7 +27433,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0016298 ! lipase activity
  
-@@ -371084,6 +366008,7 @@
+@@ -371084,6 +366013,7 @@
  name: ligase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a ligase." [GOC:BHF, GOC:rl]
@@ -27402,7 +27441,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: regulates GO:0016874 ! ligase activity
  
-@@ -371092,6 +366017,7 @@
+@@ -371092,6 +366022,7 @@
  name: ligase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of a ligase." [GOC:BHF, GOC:rl]
@@ -27410,7 +27449,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  is_a: GO:0055103 ! ligase regulator activity
  relationship: negatively_regulates GO:0016874 ! ligase activity
-@@ -371101,6 +366027,7 @@
+@@ -371101,6 +366032,7 @@
  name: ubiquitin-protein transferase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of a ubiquitin-protein transferase." [GOC:BHF, GOC:rl]
@@ -27418,7 +27457,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  is_a: GO:0055106 ! ubiquitin-protein transferase regulator activity
  relationship: negatively_regulates GO:0004842 ! ubiquitin-protein transferase activity
-@@ -371110,6 +366037,7 @@
+@@ -371110,6 +366042,7 @@
  name: ubiquitin-protein transferase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a ubiquitin-protein transferase, an enzyme that catalyzes the covalent attachment of ubiquitin to lysine in a substrate protein." [GOC:BHF, GOC:rl]
@@ -27426,7 +27465,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: regulates GO:0004842 ! ubiquitin-protein transferase activity
  
-@@ -371320,7 +366248,6 @@
+@@ -371320,7 +366253,6 @@
  xref: MetaCyc:PWY-3341
  xref: MetaCyc:PWY-4281
  xref: MetaCyc:PWY-4981
@@ -27434,7 +27473,7 @@
  is_a: GO:0009084 ! glutamate family amino acid biosynthetic process
  property_value: skos:narrowMatch MetaCyc:ORN-AMINOPENTANOATE-CAT-PWY
  property_value: skos:narrowMatch MetaCyc:PROSYN-PWY
-@@ -372009,20 +366936,23 @@
+@@ -372009,20 +366941,23 @@
  
  [Term]
  id: GO:0060071
@@ -27463,7 +27502,7 @@
  
  [Term]
  id: GO:0060072
-@@ -372222,7 +367152,6 @@
+@@ -372222,7 +367157,6 @@
  subset: goslim_prokaryote
  subset: goslim_prokaryote_ribbon
  synonym: "binding, bridging" EXACT []
@@ -27471,7 +27510,7 @@
  is_a: GO:0003674 ! molecular_function
  relationship: has_part GO:0005488 ! binding
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31509" xsd:anyURI
-@@ -373127,14 +368056,14 @@
+@@ -373127,14 +368061,14 @@
  
  [Term]
  id: GO:0060178
@@ -27492,7 +27531,7 @@
  
  [Term]
  id: GO:0060179
-@@ -373613,6 +368542,7 @@
+@@ -373613,6 +368547,7 @@
  name: phosphatidylcholine-sterol O-acyltransferase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of phosphatidylcholine-sterol O-acyltransferase." [GOC:BHF, GOC:dph, GOC:tb, PMID:4335615]
@@ -27500,7 +27539,7 @@
  synonym: "LCAT activator activity" NARROW [GOC:tb]
  is_a: GO:0008047 ! enzyme activator activity
  relationship: positively_regulates GO:0004607 ! phosphatidylcholine-sterol O-acyltransferase activity
-@@ -373622,7 +368552,7 @@
+@@ -373622,7 +368557,7 @@
  name: lipase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a lipase, an enzyme that catalyzes of the hydrolysis of a lipid." [GOC:BHF, GOC:dph, GOC:tb]
@@ -27509,7 +27548,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  relationship: positively_regulates GO:0016298 ! lipase activity
  
-@@ -373631,6 +368561,7 @@
+@@ -373631,6 +368566,7 @@
  name: lipoprotein lipase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a lipoprotein lipase, an enzyme that catalyzes of the hydrolysis of a lipid within a lipoprotein." [GOC:BHF, GOC:dph, GOC:tb, PMID:10727238]
@@ -27517,7 +27556,7 @@
  is_a: GO:0060229 ! lipase activator activity
  relationship: positively_regulates GO:0004465 ! lipoprotein lipase activity
  
-@@ -373730,6 +368661,7 @@
+@@ -373730,6 +368666,7 @@
  name: lysozyme inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of lysozyme." [GOC:dph]
@@ -27525,7 +27564,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0003796 ! lysozyme activity
  
-@@ -374049,6 +368981,7 @@
+@@ -374049,6 +368986,7 @@
  synonym: "cilium organization" RELATED [GOC:dph]
  synonym: "microtubule-based flagellum assembly" EXACT []
  xref: Reactome:R-HSA-5617833 "Cilium Assembly"
@@ -27533,7 +27572,7 @@
  is_a: GO:0044782 ! cilium organization
  is_a: GO:0070925 ! organelle assembly
  is_a: GO:0120031 ! plasma membrane bounded cell projection assembly
-@@ -374453,6 +369386,7 @@
+@@ -374453,6 +369391,7 @@
  name: GTP cyclohydrolase I regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of GTP cyclohydrolase I. GTP cyclohydrolase I activity catalyzes the reaction: GTP + 2 H2O = formate + 2-amino-4-hydroxy-6-(erythro-1,2,3-trihydroxypropyl)-dihydropteridine triphosphate." [GOC:dph, GOC:tb]
@@ -27541,7 +27580,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: has_part GO:0044549 ! GTP cyclohydrolase binding
  relationship: regulates GO:0003934 ! GTP cyclohydrolase I activity
-@@ -375642,6 +370576,7 @@
+@@ -375642,6 +370581,7 @@
  name: peptidyl-dipeptidase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of a peptidyl-dipeptidase. Peptidyl-dipeptidase activity catalyzes the release of C-terminal dipeptides from a polypeptide chain." [GOC:dph, GOC:tb]
@@ -27549,7 +27588,7 @@
  xref: Wikipedia:ACE_inhibitor
  is_a: GO:0030414 ! peptidase inhibitor activity
  relationship: negatively_regulates GO:0008241 ! peptidyl-dipeptidase activity
-@@ -377364,6 +372299,7 @@
+@@ -377364,6 +372304,7 @@
  name: nucleoside-triphosphatase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of an NTPase." [GOC:dph, GOC:tb]
@@ -27557,7 +27596,7 @@
  synonym: "NTPase regulator activity" EXACT [GOC:dph, GOC:tb]
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: regulates GO:0017111 ! ribonucleoside triphosphate phosphatase activity
-@@ -377375,6 +372311,7 @@
+@@ -377375,6 +372316,7 @@
  name: ATPase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of an ATP hydrolysis activity." [GOC:dph, GOC:tb]
@@ -27565,7 +27604,7 @@
  synonym: "ATP hydrolysis regulator activity" EXACT []
  is_a: GO:0060589 ! nucleoside-triphosphatase regulator activity
  relationship: regulates GO:0016887 ! ATP hydrolysis activity
-@@ -378649,6 +373586,7 @@
+@@ -378649,6 +373591,7 @@
  name: endoribonuclease inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of endoribonuclease." [GOC:dph, GOC:tb]
@@ -27573,7 +27612,7 @@
  is_a: GO:0008428 ! ribonuclease inhibitor activity
  relationship: negatively_regulates GO:0004521 ! RNA endonuclease activity
  created_by: dph
-@@ -378711,6 +373649,7 @@
+@@ -378711,6 +373654,7 @@
  name: deoxyribonuclease inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of deoxyribonuclease." [GOC:dph, GOC:tb]
@@ -27581,7 +27620,7 @@
  synonym: "DNase inhibitor activity" RELATED [GOC:dph, GOC:tb]
  is_a: GO:0140721 ! nuclease inhibitor activity
  relationship: negatively_regulates GO:0004536 ! DNA nuclease activity
-@@ -381677,6 +376616,7 @@
+@@ -381677,6 +376621,7 @@
  name: phospholipase D inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of phospholipase D." [GOC:dph, GOC:tb]
@@ -27589,7 +27628,7 @@
  is_a: GO:0004859 ! phospholipase inhibitor activity
  relationship: negatively_regulates GO:0004630 ! D-type glycerophospholipase activity
  created_by: dph
-@@ -382326,7 +377266,7 @@
+@@ -382326,7 +377271,7 @@
  id: GO:0061015
  name: snRNA import into nucleus
  namespace: biological_process
@@ -27598,7 +27637,7 @@
  is_a: GO:0006404 ! RNA import into nucleus
  is_a: GO:0051030 ! snRNA transport
  created_by: dph
-@@ -383630,6 +378570,7 @@
+@@ -383630,6 +378575,7 @@
  name: endopeptidase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of an endopeptidase." [GOC:dph, GOC:tb]
@@ -27606,7 +27645,7 @@
  is_a: GO:0016504 ! peptidase activator activity
  is_a: GO:0061135 ! endopeptidase regulator activity
  relationship: positively_regulates GO:0004175 ! endopeptidase activity
-@@ -383641,6 +378582,7 @@
+@@ -383641,6 +378587,7 @@
  name: peptidase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a peptidase, any enzyme that catalyzes the hydrolysis peptide bonds." [GOC:dph, GOC:tb]
@@ -27614,7 +27653,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: has_part GO:0002020 ! protease binding
  relationship: regulates GO:0008233 ! peptidase activity
-@@ -383652,6 +378594,7 @@
+@@ -383652,6 +378599,7 @@
  name: endopeptidase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a peptidase, any enzyme that hydrolyzes nonterminal peptide bonds in polypeptides." [GOC:dph, GOC:tb]
@@ -27622,7 +27661,7 @@
  is_a: GO:0061134 ! peptidase regulator activity
  relationship: regulates GO:0004175 ! endopeptidase activity
  created_by: dph
-@@ -383918,22 +378861,25 @@
+@@ -383918,22 +378866,25 @@
  
  [Term]
  id: GO:0061160
@@ -27657,7 +27696,7 @@
  created_by: dph
  creation_date: 2010-06-23T09:26:45Z
  
-@@ -384867,11 +379813,13 @@
+@@ -384867,11 +379818,13 @@
  
  [Term]
  id: GO:0061246
@@ -27675,7 +27714,7 @@
  created_by: dph
  creation_date: 2010-08-23T09:46:01Z
  
-@@ -385528,10 +380476,13 @@
+@@ -385528,10 +380481,13 @@
  
  [Term]
  id: GO:0061305
@@ -27692,7 +27731,7 @@
  created_by: dph
  creation_date: 2010-09-16T09:25:18Z
  
-@@ -386203,23 +381154,25 @@
+@@ -386203,23 +381159,25 @@
  
  [Term]
  id: GO:0061361
@@ -27728,7 +27767,7 @@
  created_by: dph
  creation_date: 2010-10-13T09:03:42Z
  
-@@ -386482,9 +381435,10 @@
+@@ -386482,9 +381440,10 @@
  id: GO:0061387
  name: regulation of extent of cell growth
  namespace: biological_process
@@ -27740,7 +27779,7 @@
  created_by: dph
  creation_date: 2011-07-14T10:15:42Z
  
-@@ -386492,8 +381446,9 @@
+@@ -386492,8 +381451,9 @@
  id: GO:0061388
  name: regulation of rate of cell growth
  namespace: biological_process
@@ -27751,7 +27790,7 @@
  created_by: dph
  creation_date: 2011-07-14T10:18:06Z
  
-@@ -386501,9 +381456,10 @@
+@@ -386501,9 +381461,10 @@
  id: GO:0061389
  name: regulation of direction of cell growth
  namespace: biological_process
@@ -27763,7 +27802,7 @@
  created_by: dph
  creation_date: 2011-07-14T10:19:46Z
  
-@@ -386822,7 +381778,6 @@
+@@ -386822,7 +381783,6 @@
  namespace: biological_process
  def: "OBSOLETE. A transcription regulation process in which the presence of a nonfermentable carbon source leads to a decrease of the frequency, rate, or extent of transcription, from an RNA polymerase II promoter, of specific genes involved in the metabolism of other carbon sources." [GOC:dph, PMID:19686338]
  comment: The reason for obsoletion is that this represents a GO-CAM model.
@@ -27771,7 +27810,7 @@
  is_obsolete: true
  created_by: dph
  creation_date: 2012-01-23T11:33:08Z
-@@ -386987,10 +381942,13 @@
+@@ -386987,10 +381947,13 @@
  
  [Term]
  id: GO:0061429
@@ -27788,7 +27827,7 @@
  created_by: dph
  creation_date: 2012-02-07T09:54:49Z
  
-@@ -387198,7 +382156,7 @@
+@@ -387198,7 +382161,7 @@
  name: olfactory bulb tufted cell development
  namespace: biological_process
  def: "The process whose specific outcome is the progression of an olfactory bulb tufted cell over time, from initial commitment of the cell to a specific fate, to the fully functional differentiated cell." [GOC:dph]
@@ -27797,7 +27836,7 @@
  relationship: part_of GO:0021772 ! olfactory bulb development
  created_by: dph
  creation_date: 2012-05-15T12:30:21Z
-@@ -387452,7 +382410,8 @@
+@@ -387452,7 +382415,8 @@
  id: GO:0061474
  name: phagolysosome membrane
  namespace: cellular_component
@@ -27807,7 +27846,7 @@
  is_a: GO:0005765 ! lysosomal membrane
  is_a: GO:0030670 ! phagocytic vesicle membrane
  relationship: part_of GO:0032010 ! phagolysosome
-@@ -387461,13 +382420,13 @@
+@@ -387461,13 +382425,13 @@
  
  [Term]
  id: GO:0061475
@@ -27827,7 +27866,7 @@
  created_by: dph
  creation_date: 2012-11-06T12:29:42Z
  
-@@ -387659,7 +382618,6 @@
+@@ -387659,7 +382623,6 @@
  synonym: "cyclic 2',3' GAMP synthase activity" EXACT []
  synonym: "cyclic-GMP-AMP synthase activity" BROAD []
  xref: EC:2.7.7.86
@@ -27835,7 +27874,7 @@
  xref: RHEA:42064
  is_a: GO:0140699 ! cyclic GMP-AMP synthase activity
  property_value: skos:exactMatch EC:2.7.7.86
-@@ -387793,9 +382751,6 @@
+@@ -387793,9 +382756,6 @@
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: glucose 6-phosphate(out) + phosphate(in) = glucose 6-phosphate(in) + phosphate(out)." [GOC:dph, PMID:18337460]
  synonym: "glucose 6-phosphate:inorganic phosphate antiporter activity" EXACT []
  xref: MetaCyc:TRANS-RXN-33
@@ -27845,7 +27884,7 @@
  xref: RHEA:71535
  is_a: GO:0015152 ! glucose-6-phosphate transmembrane transporter activity
  is_a: GO:0015526 ! hexose-phosphate:phosphate antiporter activity
-@@ -388111,7 +383066,6 @@
+@@ -388111,7 +383071,6 @@
  synonym: "OMHMB-methyltransferase" RELATED []
  synonym: "S-adenosyl-L-methionine:2-octaprenyl-3-methyl-5-hydroxy-6-methoxy-1,4-benzoquinone-O-methyltransferase" RELATED []
  xref: EC:2.1.1.64
@@ -27853,7 +27892,7 @@
  xref: RHEA:17049
  xref: RHEA:28679
  xref: RHEA:44380
-@@ -388181,8 +383135,6 @@
+@@ -388181,8 +383140,6 @@
  name: glycogen synthase activity, transferring glucose-1-phosphate
  namespace: molecular_function
  def: "Catalysis of the reaction: UDP-glucose + (1,4)-alpha-D-glucosyl(n) = UMP + (1,4)-alpha-D-glucosyl(n)-glucose-1-phosphate." [GOC:dph, PMID:21356517]
@@ -27862,7 +27901,7 @@
  is_a: GO:0016772 ! transferase activity, transferring phosphorus-containing groups
  created_by: dph
  creation_date: 2013-07-02T09:59:18Z
-@@ -388482,6 +383434,7 @@
+@@ -388482,6 +383439,7 @@
  alt_id: GO:0016534
  alt_id: GO:0016535
  def: "Binds to and increases the activity of a cyclin-dependent protein serine/threonine kinase." [GOC:dph, PMID:2569363, PMID:3322810]
@@ -27870,7 +27909,7 @@
  synonym: "cyclin-dependent protein kinase 5 activator activity" NARROW []
  is_a: GO:0016538 ! cyclin-dependent protein serine/threonine kinase regulator activity
  is_a: GO:0043539 ! protein serine/threonine kinase activator activity
-@@ -388516,21 +383469,6 @@
+@@ -388516,21 +383474,6 @@
  def: "Hydrolysis of a ubiquitin unit from a ubiquitinated protein linked via the Lys63 residue of ubiquitin." [GOC:dph, GOC:pg, PMID:18313383]
  synonym: "K63-specific deubiquitinase activity" EXACT []
  synonym: "Lys63-specific deubiquitinase activity" EXACT []
@@ -27892,7 +27931,7 @@
  is_a: GO:0101005 ! deubiquitinase activity
  created_by: dph
  creation_date: 2013-11-15T19:13:12Z
-@@ -388771,7 +383709,6 @@
+@@ -388771,7 +383714,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction adenylyl-molybdopterin + molybdate = molybdenum cofactor + AMP." [EC:2.10.1.1, GOC:dph]
  xref: EC:2.10.1.1
@@ -27900,7 +27939,7 @@
  xref: RHEA:35047
  xref: RHEA:78687
  xref: RHEA:79031
-@@ -388869,7 +383806,6 @@
+@@ -388869,7 +383811,6 @@
  namespace: molecular_function
  def: "Combining with a nuclear import signal (NIS) on a cargo to be transported, to mediate transport of the cargo through the nuclear pore, from the cytoplasm to the nuclear lumen. The cargo can be either a RNA or a protein." [GOC:dph, GOC:pg, GOC:vw, PMID:28713609, Wikipedia:Nuclear_transport]
  synonym: "importin activity" RELATED []
@@ -27908,7 +27947,7 @@
  is_a: GO:0140142 ! nucleocytoplasmic carrier activity
  intersection_of: GO:0140142 ! nucleocytoplasmic carrier activity
  intersection_of: part_of GO:0051170 ! import into nucleus
-@@ -388884,8 +383820,6 @@
+@@ -388884,8 +383825,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: beta-D-fructose-1-phosphate = D-glyceraldehyde + dihydroxyacetone phosphate." [GOC:dph, GOC:glycolysis, ISBN:0201090910, RHEA:30851]
  xref: MetaCyc:RXN-8631
@@ -27917,7 +27956,7 @@
  xref: RHEA:30851
  is_a: GO:0016832 ! aldehyde-lyase activity
  property_value: skos:exactMatch RHEA:30851
-@@ -388915,20 +383849,17 @@
+@@ -388915,20 +383854,17 @@
  
  [Term]
  id: GO:0061611
@@ -27945,7 +27984,7 @@
  created_by: dph
  creation_date: 2014-04-03T13:38:50Z
  
-@@ -388975,32 +383906,28 @@
+@@ -388975,32 +383911,28 @@
  
  [Term]
  id: GO:0061615
@@ -27990,7 +28029,7 @@
  created_by: dph
  creation_date: 2014-04-08T10:20:37Z
  
-@@ -389029,64 +383956,66 @@
+@@ -389029,64 +383961,66 @@
  
  [Term]
  id: GO:0061619
@@ -28085,7 +28124,7 @@
  created_by: dph
  creation_date: 2014-04-28T08:13:38Z
  
-@@ -389096,7 +384025,6 @@
+@@ -389096,7 +384030,6 @@
  namespace: biological_process
  def: "OBSOLETE. The chemical reactions and pathways resulting in the breakdown of fructose that results in the formation of dihydroxyacetone phosphate and glyceraldehyde-3-phosphate." [GOC:dph, ISBN:0201090910]
  comment: This term was obsoleted because it represents a specific pathway variant, which is out of scope for GO.
@@ -28093,7 +28132,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28966" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31932" xsd:anyURI
  is_obsolete: true
-@@ -389106,12 +384034,14 @@
+@@ -389106,12 +384039,14 @@
  
  [Term]
  id: GO:0061625
@@ -28112,7 +28151,7 @@
  created_by: dph
  creation_date: 2014-04-29T13:04:10Z
  
-@@ -389136,7 +384066,6 @@
+@@ -389136,7 +384071,6 @@
  synonym: "methylmethionine:homocysteine methyltransferase activity" RELATED [EC:2.1.1.10]
  synonym: "S-methylmethionine homocysteine transmethylase activity" RELATED [EC:2.1.1.10]
  xref: MetaCyc:MMUM-RXN
@@ -28120,7 +28159,7 @@
  xref: RHEA:26337
  is_a: GO:0008172 ! S-methyltransferase activity
  property_value: skos:broadMatch EC:2.1.1.10
-@@ -389195,108 +384124,6 @@
+@@ -389195,108 +384129,6 @@
  xref: EC:2.3.2.31
  xref: EC:2.3.2.33
  xref: EC:2.3.2.36
@@ -28229,7 +28268,7 @@
  is_a: GO:0004842 ! ubiquitin-protein transferase activity
  is_a: GO:0061659 ! ubiquitin-like protein ligase activity
  property_value: skos:narrowMatch EC:2.3.2.26
-@@ -389331,6 +384158,7 @@
+@@ -389331,6 +384163,7 @@
  name: RNA lariat debranching enzyme activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of an RNA lariat debranching enzyme." [GOC:dph, PMID:24919400]
@@ -28237,7 +28276,7 @@
  is_a: GO:0170054 ! ribonuclease activator activity
  relationship: positively_regulates GO:0008419 ! RNA lariat debranching enzyme activity
  created_by: dph
-@@ -389338,14 +384166,14 @@
+@@ -389338,14 +384171,14 @@
  
  [Term]
  id: GO:0061633
@@ -28258,7 +28297,7 @@
  created_by: dph
  creation_date: 2014-06-19T09:12:37Z
  
-@@ -389532,7 +384360,6 @@
+@@ -389532,7 +384365,6 @@
  namespace: molecular_function
  def: "Isoenergetic transfer of ISG15 from one protein to another via the reaction X-ISG15 + Y = Y-ISG15 + X, where both the X-ISG15 and Y-ISG15 linkages are thioester bonds between the C-terminal amino acid of ISG15 and a sulfhydryl side group of a cysteine residue." [GOC:dph]
  synonym: "E2" BROAD [GOC:dph]
@@ -28266,7 +28305,7 @@
  is_a: GO:0042296 ! ISG15 transferase activity
  is_a: GO:0061650 ! ubiquitin-like protein conjugating enzyme activity
  created_by: dph
-@@ -389636,13 +384463,6 @@
+@@ -389636,13 +384468,6 @@
  namespace: molecular_function
  def: "Catalysis of the transfer of a ISG15 to a substrate protein via the reaction X-ISG15 + S = X + S-ISG15, where X is either an E2 or E3 enzyme, the X-ISG15 linkage is a thioester bond, and the S-ISG15 linkage is an isopeptide bond between the C-terminal amino acid of ISG15 and the epsilon-amino group of lysine residues in the substrate." [GOC:dph]
  synonym: "E3" BROAD [GOC:dph]
@@ -28280,7 +28319,7 @@
  is_a: GO:0042296 ! ISG15 transferase activity
  is_a: GO:0061659 ! ubiquitin-like protein ligase activity
  created_by: dph
-@@ -389678,8 +384498,6 @@
+@@ -389678,8 +384503,6 @@
  namespace: molecular_function
  def: "Catalysis of the transfer of SUMO to a substrate protein via the reaction X-SUMO + S = X + S-SUMO, where X is either an E2 or E3 enzyme, the X-SUMO linkage is a thioester bond, and the S-SUMO linkage is an isopeptide bond between the C-terminal amino acid of SUMO and the epsilon-amino group of lysine residues in the substrate." [GOC:dph]
  synonym: "E3" BROAD [GOC:dph]
@@ -28289,7 +28328,7 @@
  is_a: GO:0019789 ! SUMO transferase activity
  is_a: GO:0061659 ! ubiquitin-like protein ligase activity
  created_by: dph
-@@ -389711,8 +384529,9 @@
+@@ -389711,8 +384534,9 @@
  id: GO:0061668
  name: mitochondrial ribosome assembly
  namespace: biological_process
@@ -28300,7 +28339,7 @@
  created_by: dph
  creation_date: 2014-11-07T15:32:20Z
  
-@@ -389795,7 +384614,6 @@
+@@ -389795,7 +384619,6 @@
  name: importin-alpha family protein binding
  namespace: molecular_function
  def: "Binding to a member of the importin-alpha family." [PMID:15350979, PMID:17170104, PMID:23734157]
@@ -28308,7 +28347,7 @@
  is_a: GO:0005515 ! protein binding
  created_by: dph
  creation_date: 2015-01-10T18:25:22Z
-@@ -389988,7 +384806,6 @@
+@@ -389988,7 +384811,6 @@
  synonym: "lipoyl-X-hydrolase" EXACT [PMID:14086741]
  xref: EC:3.5.1.138
  xref: MetaCyc:RXN-13031
@@ -28316,7 +28355,7 @@
  xref: RHEA:76519
  is_a: GO:0016811 ! hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amides
  property_value: skos:exactMatch EC:3.5.1.138
-@@ -390069,7 +384886,6 @@
+@@ -390069,7 +384891,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: N(6)-glutaryl-L-lysyl-[protein] + NAD+ + H2O = 2''-O-glutaryl-ADP-D-ribose + nicotinamide + L-lysyl-[protein]." [PMID:24703693, RHEA:47664]
  comment: This reaction is the removal of a glutaryl group from a glutarylated lysine residue of a protein or peptide.
@@ -28324,7 +28363,7 @@
  xref: RHEA:47664
  is_a: GO:0141218 ! NAD-dependent protein lysine deacylase activity
  property_value: skos:exactMatch RHEA:47664
-@@ -390143,11 +384959,13 @@
+@@ -390143,11 +384964,13 @@
  
  [Term]
  id: GO:0061704
@@ -28342,7 +28381,7 @@
  created_by: dph
  creation_date: 2015-06-11T13:26:28Z
  
-@@ -390165,11 +384983,13 @@
+@@ -390165,11 +384988,13 @@
  
  [Term]
  id: GO:0061706
@@ -28360,7 +28399,7 @@
  created_by: dph
  creation_date: 2015-06-11T13:40:32Z
  
-@@ -390190,7 +385010,6 @@
+@@ -390190,7 +385015,6 @@
  def: "Catalysis of 5-taurinomethyluridine in tRNA + a [protein]-S-sulfanylcysteine + ATP + a reduced electron acceptor = a 5-taurinomethyl-2-thiouridine in tRNA + a [protein]-L-cysteine + AMP + an oxidized electron acceptor + diphosphate + H+." [PMID:15509579, RHEA:47040]
  xref: EC:2.8.1.14
  xref: MetaCyc:RXN-16821
@@ -28368,7 +28407,7 @@
  xref: RHEA:47040
  is_a: GO:0016783 ! sulfurtransferase activity
  is_a: GO:0140101 ! catalytic activity, acting on a tRNA
-@@ -390226,7 +385045,6 @@
+@@ -390226,7 +385050,6 @@
  def: "Catalysis of the reaction: L-threonine + hydrogencarbonate + ATP = L-threonylcarbamoyladenylate + diphosphate + H2O." [RHEA:36407]
  xref: EC:2.7.7.87
  xref: MetaCyc:RXN-14569
@@ -28376,7 +28415,7 @@
  xref: RHEA:36407
  is_a: GO:0016779 ! nucleotidyltransferase activity
  property_value: skos:exactMatch EC:2.7.7.87
-@@ -390244,8 +385062,6 @@
+@@ -390244,8 +385067,6 @@
  synonym: "t6A synthase activity" EXACT []
  xref: EC:2.3.1.234
  xref: MetaCyc:RXN-14570
@@ -28385,7 +28424,7 @@
  xref: RHEA:37059
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  is_a: GO:0140101 ! catalytic activity, acting on a tRNA
-@@ -390283,7 +385099,6 @@
+@@ -390283,7 +385104,6 @@
  namespace: molecular_function
  def: "Combining selectively with extracellular folic acid and delivering it into the cell via endocytosis." [GOC:BHF, GOC:hal]
  synonym: "folate receptor activity" EXACT []
@@ -28393,7 +28432,7 @@
  is_a: GO:0038024 ! cargo receptor activity
  relationship: has_part GO:0005542 ! folic acid binding
  relationship: part_of GO:0015884 ! folic acid transport
-@@ -390307,7 +385122,7 @@
+@@ -390307,7 +385127,7 @@
  id: GO:0061716
  name: miRNA export from nucleus
  namespace: biological_process
@@ -28402,7 +28441,7 @@
  is_a: GO:0006405 ! RNA export from nucleus
  is_a: GO:1990428 ! miRNA transport
  created_by: dph
-@@ -390315,12 +385130,14 @@
+@@ -390315,12 +385135,14 @@
  
  [Term]
  id: GO:0061718
@@ -28421,7 +28460,7 @@
  created_by: dph
  creation_date: 2015-06-30T13:17:26Z
  
-@@ -390511,15 +385328,6 @@
+@@ -390511,15 +385333,6 @@
  synonym: "protein acetyltransferase activity" EXACT []
  synonym: "protein-lysine-N-acetylase activity" EXACT []
  xref: EC:2.3.1.48
@@ -28437,7 +28476,7 @@
  xref: RHEA:45948
  xref: RHEA:74151
  is_a: GO:0034212 ! protein N-acetyltransferase activity
-@@ -390717,13 +385525,14 @@
+@@ -390717,13 +385530,14 @@
  
  [Term]
  id: GO:0061753
@@ -28456,7 +28495,7 @@
  created_by: dph
  creation_date: 2015-11-20T11:14:22Z
  
-@@ -390854,10 +385663,11 @@
+@@ -390854,10 +385668,11 @@
  id: GO:0061764
  name: late endosome to lysosome transport via multivesicular body sorting pathway
  namespace: biological_process
@@ -28469,7 +28508,7 @@
  created_by: dph
  creation_date: 2016-04-19T09:29:57Z
  
-@@ -390919,8 +385729,6 @@
+@@ -390919,8 +385734,6 @@
  synonym: "ribosylnicotinic acid kinase activity" EXACT []
  xref: EC:2.7.1.173
  xref: MetaCyc:RXN-8443
@@ -28478,7 +28517,7 @@
  xref: RHEA:25568
  is_a: GO:0016301 ! kinase activity
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
-@@ -390988,14 +385796,16 @@
+@@ -390988,14 +385801,16 @@
  id: GO:0061775
  name: cohesin loader activity
  namespace: molecular_function
@@ -28498,7 +28537,7 @@
  created_by: dph
  creation_date: 2016-07-13T12:54:43Z
  
-@@ -391218,13 +386028,13 @@
+@@ -391218,13 +386033,13 @@
  
  [Term]
  id: GO:0061796
@@ -28518,7 +28557,7 @@
  created_by: dph
  creation_date: 2016-10-05T12:06:11Z
  
-@@ -391389,18 +386199,15 @@
+@@ -391389,18 +386204,15 @@
  synonym: "nicotinamide adenine dinucleotide nucleosidase" NARROW []
  xref: EC:3.2.2.6
  xref: MetaCyc:NADNUCLEOSID-RXN
@@ -28539,7 +28578,7 @@
  created_by: dph
  creation_date: 2016-11-11T13:14:13Z
  
-@@ -391430,13 +386237,16 @@
+@@ -391430,13 +386242,16 @@
  
  [Term]
  id: GO:0061812
@@ -28561,7 +28600,7 @@
  created_by: dph
  creation_date: 2016-11-11T13:32:43Z
  
-@@ -391459,7 +386269,6 @@
+@@ -391459,7 +386274,6 @@
  synonym: "linear ubiquitin specific deubiquitinase activity" EXACT []
  synonym: "Met1 linkage specific DUB" EXACT []
  synonym: "ubiquitinyl hydrolase activity, acting on linear ubiquitin" EXACT []
@@ -28569,7 +28608,7 @@
  is_a: GO:0004843 ! cysteine-type deubiquitinase activity
  created_by: dph
  creation_date: 2016-11-28T13:58:44Z
-@@ -391860,11 +386669,13 @@
+@@ -391860,11 +386674,13 @@
  id: GO:0061857
  name: endoplasmic reticulum stress-induced pre-emptive quality control
  namespace: biological_process
@@ -28585,7 +28624,7 @@
  created_by: dph
  creation_date: 2017-03-28T13:05:03Z
  
-@@ -391874,9 +386685,10 @@
+@@ -391874,9 +386690,10 @@
  namespace: molecular_function
  def: "Facilitating the opening of the ring structure of the PCNA complex, or any of the related sliding clamp complexes, and their removal from the DNA duplex, driven by ATP hydrolysis." [GOC:vw, PMID:23499004]
  synonym: "DNA clamp unloading activity" EXACT []
@@ -28597,7 +28636,7 @@
  created_by: dph
  creation_date: 2017-04-03T11:49:46Z
  
-@@ -392540,7 +387352,6 @@
+@@ -392540,7 +387357,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: glutathione = 5-oxoproline + L-cysteinylglycine." [PMID:23070364, PMID:27913623]
  xref: EC:4.3.2.7
@@ -28605,7 +28644,7 @@
  xref: RHEA:47724
  is_a: GO:0016842 ! amidine-lyase activity
  property_value: skos:exactMatch EC:4.3.2.7
-@@ -392608,8 +387419,9 @@
+@@ -392608,8 +387424,9 @@
  name: regulation of adenine biosynthetic process
  namespace: biological_process
  def: "Any process that modulates the frequency, rate or extent of an adenine biosynthetic process." [PMID:19933844]
@@ -28616,7 +28655,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0046084 ! adenine biosynthetic process
  relationship: regulates GO:0046084 ! adenine biosynthetic process
-@@ -392734,6 +387546,7 @@
+@@ -392734,6 +387551,7 @@
  comment: If the release of the acrosome content when the sperm reaches to the zona pellucida, consider using acrosome reaction.
  synonym: "spontaneous acrosome loss" EXACT []
  is_a: GO:0022414 ! reproductive process
@@ -28624,7 +28663,7 @@
  created_by: dph
  creation_date: 2017-10-25T17:46:55Z
  
-@@ -392789,12 +387602,6 @@
+@@ -392789,12 +387607,6 @@
  name: mRNA (adenine-N1-)-methyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: S-adenosyl-L-methionine + adenine in mRNA = S-adenosyl-L-homocysteine + N(1)-methyladenine in mRNA." [PMID:29072297]
@@ -28637,7 +28676,7 @@
  is_a: GO:0008174 ! mRNA methyltransferase activity
  created_by: dph
  creation_date: 2017-11-08T13:26:35Z
-@@ -393076,6 +387883,7 @@
+@@ -393076,6 +387888,7 @@
  name: meiosis I cell cycle process
  namespace: biological_process
  def: "A process that contributes to the first meiotic division. The first meiotic division is the reductive division resulting in the separation of homologous chromosome pairs." [PMID:29385397]
@@ -28645,7 +28684,7 @@
  synonym: "first meiotic cell division" EXACT [PMID:29385397]
  is_a: GO:1903046 ! meiotic cell cycle process
  created_by: dph
-@@ -393085,7 +387893,8 @@
+@@ -393085,7 +387898,8 @@
  id: GO:0061983
  name: meiosis II cell cycle process
  namespace: biological_process
@@ -28655,7 +28694,7 @@
  synonym: "second meiotic division" EXACT [PMID:29385397]
  is_a: GO:1903046 ! meiotic cell cycle process
  created_by: dph
-@@ -393121,11 +387930,13 @@
+@@ -393121,11 +387935,13 @@
  
  [Term]
  id: GO:0061987
@@ -28673,7 +28712,7 @@
  created_by: dph
  creation_date: 2018-02-15T17:48:00Z
  
-@@ -393195,10 +388006,9 @@
+@@ -393195,10 +388011,9 @@
  namespace: molecular_function
  alt_id: GO:0061994
  def: "An activity that displaces proteins or protein complexes from DNA, sometimes in a 'wire stripping' fashion, driven by ATP hydrolysis." [PMID:18593879]
@@ -28685,7 +28724,7 @@
  created_by: dph
  creation_date: 2018-02-16T15:46:47Z
  
-@@ -393218,7 +388028,7 @@
+@@ -393218,7 +388033,7 @@
  id: GO:0062000
  name: positive regulation of cardiac endothelial to mesenchymal transition
  namespace: biological_process
@@ -28694,7 +28733,7 @@
  is_a: GO:0045597 ! positive regulation of cell differentiation
  is_a: GO:0051240 ! positive regulation of multicellular organismal process
  is_a: GO:0061999 ! regulation of cardiac endothelial to mesenchymal transition
-@@ -393336,6 +388146,7 @@
+@@ -393336,6 +388151,7 @@
  def: "Any process that stops, prevents or reduces the frequency, rate or extent of a small molecule metabolic process." [GOC:vw]
  subset: gocheck_do_not_annotate
  synonym: "negative regulation of small molecule metabolism" EXACT []
@@ -28702,7 +28741,7 @@
  is_a: GO:0009892 ! negative regulation of metabolic process
  is_a: GO:0062012 ! regulation of small molecule metabolic process
  intersection_of: GO:0065007 ! biological regulation
-@@ -393385,7 +388196,7 @@
+@@ -393385,7 +388201,7 @@
  id: GO:0062025
  name: regulation of SCF-dependent proteasomal ubiquitin-dependent protein catabolic process
  namespace: biological_process
@@ -28711,7 +28750,7 @@
  is_a: GO:0032434 ! regulation of proteasomal ubiquitin-dependent protein catabolic process
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0031146 ! SCF-dependent proteasomal ubiquitin-dependent protein catabolic process
-@@ -393935,7 +388746,7 @@
+@@ -393935,7 +388751,7 @@
  id: GO:0062077
  name: phenylacetyl-CoA 1,2-epoxidase complex
  namespace: cellular_component
@@ -28720,7 +28759,7 @@
  synonym: "paaABCE complex" NARROW []
  is_a: GO:1990204 ! oxidoreductase complex
  created_by: dph
-@@ -393958,7 +388769,8 @@
+@@ -393958,7 +388774,8 @@
  namespace: cellular_component
  def: "A protein complex essential for autophagy during nutrient deprivation, a catabolic process that sequesters undesired cellular material into autophagosomes for delivery to lysosomes for degradation. Contributes to nutrition homeostasis and damage control in eukaryotic cells. Functions at a late step of autophagosome formation for efficient completion of sequestration, probably through facilitating recruitment of ATG8-phosphatidylethanolamine (PE) to the preautophagosomal structure (PAS) and/or its protection from deconjugation by ATG4. Composed of ATG2 and ATG18 in Saccharomyces cerevisiae." [GOC:bhm, PMID:23230146]
  is_a: GO:0098796 ! membrane protein complex
@@ -28730,7 +28769,7 @@
  created_by: dph
  creation_date: 2018-10-12T13:47:25Z
  
-@@ -394212,7 +389024,6 @@
+@@ -394212,7 +389029,6 @@
  synonym: "peptide-L-aspartate,2-oxoglutarate:oxygen oxidoreductase (3-hydroxylating) activity" RELATED [EC:1.14.11.16]
  xref: EC:1.14.11.16
  xref: MetaCyc:PEPTIDE-ASPARTATE-BETA-DIOXYGENASE-RXN
@@ -28738,7 +28777,7 @@
  xref: RHEA:11508
  xref: RHEA:54276
  xref: RHEA:54280
-@@ -394779,9 +389590,6 @@
+@@ -394779,9 +389595,6 @@
  synonym: "MAPDA" EXACT [PMID:29884623]
  synonym: "N6-mAMP deaminase activity" EXACT []
  synonym: "N6-methyl-AMP/dAMP aminohydrolase" EXACT [PMID:21755941]
@@ -28748,7 +28787,7 @@
  xref: RHEA:16001
  is_a: GO:0019239 ! deaminase activity
  property_value: skos:exactMatch RHEA:16001
-@@ -394849,7 +389657,7 @@
+@@ -394849,7 +389662,7 @@
  id: GO:0062160
  name: spongiome
  namespace: cellular_component
@@ -28757,7 +28796,7 @@
  is_a: GO:0110165 ! cellular anatomical structure
  relationship: part_of GO:0062159 ! contractile vacuole complex
  created_by: dph
-@@ -395070,7 +389878,7 @@
+@@ -395070,7 +389883,7 @@
  id: GO:0062176
  name: R-loop processing
  namespace: biological_process
@@ -28766,7 +28805,7 @@
  synonym: "R-loop disassembly" EXACT []
  is_a: GO:0006338 ! chromatin remodeling
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18012" xsd:anyURI
-@@ -395112,7 +389920,7 @@
+@@ -395112,7 +389925,7 @@
  id: GO:0062181
  name: 1-alpha,25-dihydroxyvitamin D3 23-hydroxylase activity
  namespace: molecular_function
@@ -28775,7 +28814,7 @@
  xref: RHEA:49192
  is_a: GO:0062179 ! vitamin D 23-hydroxylase activity
  property_value: skos:exactMatch RHEA:49192
-@@ -395986,10 +390794,12 @@
+@@ -395986,10 +390799,12 @@
  name: intracellular organelle lumen
  namespace: cellular_component
  def: "An organelle lumen that is part of an intracellular organelle." [GOC:mah]
@@ -28788,7 +28827,7 @@
  
  [Term]
  id: GO:0070014
-@@ -396217,7 +391027,6 @@
+@@ -396217,7 +391032,6 @@
  name: rRNA (pseudouridine) methyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the transfer of a methyl group from S-adenosyl-L-methionine to a pseudouridine residue in an rRNA molecule." [GOC:imk, GOC:mah]
@@ -28796,7 +28835,7 @@
  is_a: GO:0008649 ! rRNA methyltransferase activity
  
  [Term]
-@@ -396225,7 +391034,12 @@
+@@ -396225,7 +391039,12 @@
  name: rRNA (pseudouridine-N3-)-methyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: S-adenosyl-L-methionine + rRNA = S-adenosyl-L-homocysteine + rRNA containing N3-methylpseudouridine." [GOC:imk, GOC:mah]
@@ -28809,7 +28848,7 @@
  
  [Term]
  id: GO:0070039
-@@ -396233,8 +391047,6 @@
+@@ -396233,8 +391052,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: S-adenosyl-L-methionine + rRNA = S-adenosyl-L-homocysteine + rRNA containing 2'-O-methylguanosine." [GOC:imk, GOC:mah]
  synonym: "rRNA (guanosine-2'-O-)-methyltransferase activity" EXACT []
@@ -28818,7 +28857,7 @@
  is_a: GO:0016435 ! rRNA (guanine) methyltransferase activity
  is_a: GO:0062105 ! RNA 2'-O-methyltransferase activity
  relationship: part_of GO:0000451 ! rRNA 2'-O-methylation
-@@ -396278,7 +391090,6 @@
+@@ -396278,7 +391095,6 @@
  name: rRNA (guanine-N7-)-methyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: S-adenosyl-L-methionine + rRNA = S-adenosyl-L-homocysteine + rRNA containing N7-methylguanine." [GOC:imk, GOC:mah]
@@ -28826,7 +28865,7 @@
  is_a: GO:0008170 ! N-methyltransferase activity
  is_a: GO:0016435 ! rRNA (guanine) methyltransferase activity
  relationship: part_of GO:0070476 ! rRNA (guanine-N7)-methylation
-@@ -396548,7 +391359,7 @@
+@@ -396548,7 +391364,7 @@
  synonym: "clustering of voltage gated calcium channels" EXACT []
  synonym: "clustering of voltage-dependent calcium channels" EXACT []
  synonym: "voltage-gated calcium channel clustering" EXACT []
@@ -28835,7 +28874,7 @@
  
  [Term]
  id: GO:0070074
-@@ -396664,14 +391475,16 @@
+@@ -396664,14 +391480,16 @@
  
  [Term]
  id: GO:0070086
@@ -28858,7 +28897,7 @@
  
  [Term]
  id: GO:0070087
-@@ -396771,13 +391584,15 @@
+@@ -396771,13 +391589,15 @@
  
  [Term]
  id: GO:0070096
@@ -28878,7 +28917,7 @@
  
  [Term]
  id: GO:0070097
-@@ -397115,52 +391930,56 @@
+@@ -397115,52 +391935,56 @@
  def: "The synthesis of aminoacyl tRNA by the formation of an ester bond between the 3'-hydroxyl group of the most 3' adenosine of the tRNA, to be used in ribosome-mediated polypeptide synthesis in a mitochondrion." [GOC:mah]
  is_a: GO:0000959 ! mitochondrial RNA metabolic process
  is_a: GO:0006418 ! tRNA aminoacylation for protein translation
@@ -28948,7 +28987,7 @@
  
  [Term]
  id: GO:0070132
-@@ -397234,9 +392053,6 @@
+@@ -397234,9 +392058,6 @@
  name: SUMO-specific endopeptidase activity
  namespace: molecular_function
  def: "Catalysis of the hydrolysis of peptide bonds between an alpha-carboxyl group and an alpha-amino group within the small conjugating protein SUMO." [GOC:mah]
@@ -28958,7 +28997,7 @@
  is_a: GO:0070137 ! ubiquitin-like protein-specific endopeptidase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/17398" xsd:anyURI
  
-@@ -397261,173 +392077,173 @@
+@@ -397261,173 +392082,173 @@
  
  [Term]
  id: GO:0070143
@@ -29234,7 +29273,7 @@
  
  [Term]
  id: GO:0070160
-@@ -397672,33 +392488,33 @@
+@@ -397672,33 +392493,33 @@
  
  [Term]
  id: GO:0070183
@@ -29286,7 +29325,7 @@
  
  [Term]
  id: GO:0070186
-@@ -397740,7 +392556,7 @@
+@@ -397740,7 +392561,7 @@
  is_obsolete: true
  consider: GO:0006569
  consider: GO:0006727
@@ -29295,7 +29334,7 @@
  
  [Term]
  id: GO:0070190
-@@ -397978,23 +392794,30 @@
+@@ -397978,23 +392799,30 @@
  
  [Term]
  id: GO:0070212
@@ -29332,7 +29371,7 @@
  
  [Term]
  id: GO:0070214
-@@ -398085,7 +392908,6 @@
+@@ -398085,7 +392913,6 @@
  comment: The reason for obsoletion is that this term represents a GO-CAM.
  synonym: "sulfide oxidation, using sulfide-quinone reductase" EXACT [GOC:mah]
  synonym: "sulphide oxidation, using sulfide:quinone oxidoreductase" EXACT [GOC:mah]
@@ -29340,7 +29379,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31842" xsd:anyURI
  is_obsolete: true
  replaced_by: GO:0019418
-@@ -398122,7 +392944,6 @@
+@@ -398122,7 +392949,6 @@
  synonym: "sulphide:quinone oxidoreductase activity" EXACT [GOC:mah]
  xref: EC:1.8.5.4
  xref: MetaCyc:R17-RXN
@@ -29348,7 +29387,7 @@
  xref: RHEA:30239
  is_a: GO:0016672 ! oxidoreductase activity, acting on a sulfur group of donors, quinone or similar compound as acceptor
  property_value: skos:exactMatch RHEA:30239
-@@ -398550,7 +393371,6 @@
+@@ -398550,7 +393376,6 @@
  def: "Catalysis of the reaction: ATP + pristanate + CoA = AMP + diphosphate + pristanoyl-CoA." [GOC:pde, PMID:10198260]
  synonym: "pristanate:CoA ligase (AMP-forming)" EXACT [GOC:mah]
  synonym: "pristanoyl-CoA ligase activity" EXACT [GOC:mah]
@@ -29356,7 +29395,7 @@
  xref: RHEA:47264
  is_a: GO:0016405 ! CoA-ligase activity
  property_value: skos:exactMatch RHEA:47264
-@@ -398921,7 +393741,6 @@
+@@ -398921,7 +393746,6 @@
  synonym: "NAPE-specific phospholipase D activity" EXACT []
  xref: EC:3.1.4.54
  xref: MetaCyc:RXN-12116
@@ -29364,7 +29403,7 @@
  xref: RHEA:33159
  xref: RHEA:45528
  xref: RHEA:45532
-@@ -399284,7 +394103,8 @@
+@@ -399284,7 +394108,8 @@
  name: inward rectifier potassium channel inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents, or reduces the activity of an inwardly rectifying potassium channel." [GOC:mah]
@@ -29374,7 +29413,7 @@
  relationship: negatively_regulates GO:0005242 ! inward rectifier potassium channel activity
  
  [Term]
-@@ -401439,7 +396259,6 @@
+@@ -401439,7 +396264,6 @@
  name: 11-beta-hydroxysteroid dehydrogenase (NAD+) activity
  namespace: molecular_function
  def: "Catalysis of the reaction: an 11-beta-hydroxysteroid + NAD+ = an 11-oxosteroid + NADH + H+." [PMID:15761036, RHEA:53116]
@@ -29382,7 +29421,7 @@
  xref: RHEA:42204
  xref: RHEA:50208
  xref: RHEA:53116
-@@ -401465,8 +396284,6 @@
+@@ -401465,8 +396289,6 @@
  synonym: "corticosteroid 11-beta-dehydrogenase activity" RELATED [EC:1.1.1.146]
  xref: EC:1.1.1.146
  xref: MetaCyc:11-BETA-HYDROXYSTEROID-DEHYDROGENASE-RXN
@@ -29391,7 +29430,7 @@
  xref: RHEA:11388
  xref: RHEA:42200
  xref: RHEA:84079
-@@ -401720,7 +396537,6 @@
+@@ -401720,7 +396542,6 @@
  namespace: molecular_function
  def: "Catalysis of the endonucleolytic cleavage of the mRNA in a double-stranded RNA molecule formed by the base pairing of an mRNA with an siRNA, yielding 5'-phosphomonoesters." [GOC:mah, PMID:15105377]
  synonym: "argonaute endoribonuclease activity" RELATED [GOC:mah]
@@ -29399,7 +29438,7 @@
  is_a: GO:0016891 ! RNA endonuclease activity producing 5'-phosphomonoesters, hydrolytic mechanism
  
  [Term]
-@@ -401886,7 +396702,6 @@
+@@ -401886,7 +396707,6 @@
  name: adenylyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the transfer of an adenylyl group to an acceptor." [GOC:mah]
@@ -29407,7 +29446,7 @@
  is_a: GO:0016779 ! nucleotidyltransferase activity
  created_by: mah
  creation_date: 2009-04-15T11:04:22Z
-@@ -401972,9 +396787,6 @@
+@@ -401972,9 +396792,6 @@
  def: "Catalysis of the hydrolysis of a dipeptide by a mechanism in which water acts as a nucleophile, one or two metal ions hold the water molecule in place, and charged amino acid side chains are ligands for the metal ions." [GOC:mah, https://www.ebi.ac.uk/merops/about/glossary.shtml#CATTYPE]
  synonym: "metallo-exo-dipeptidase activity" EXACT [GOC:rb]
  synonym: "metalloexodipeptidase activity" EXACT [GOC:mah]
@@ -29417,7 +29456,7 @@
  is_a: GO:0008235 ! metalloexopeptidase activity
  is_a: GO:0016805 ! dipeptidase activity
  created_by: mah
-@@ -402056,14 +396868,10 @@
+@@ -402056,14 +396873,10 @@
  comment: This reaction removes the methyl group from position 5 of cytosine in DNA via oxidation of the 5-methylcytosine, followed by removal of the oxidised base by the base excision repair system. Do not confuse with oxidative DNA demethylase activity ; GO:0035516, which directly reverses the alkylation on nucleotides in the DNA.
  synonym: "methylcytosine dioxygenase activity" BROAD []
  xref: EC:1.14.11.80
@@ -29433,7 +29472,7 @@
  is_a: GO:0016706 ! 2-oxoglutarate-dependent dioxygenase activity
  is_a: GO:0140097 ! catalytic activity, acting on DNA
  property_value: skos:exactMatch EC:1.14.11.80
-@@ -402137,12 +396945,21 @@
+@@ -402137,12 +396950,21 @@
  
  [Term]
  id: GO:0070585
@@ -29458,7 +29497,7 @@
  created_by: mah
  creation_date: 2009-04-24T02:31:18Z
  
-@@ -402585,7 +397402,6 @@
+@@ -402585,7 +397407,6 @@
  synonym: "regulation of thiamine diphosphate synthesis" EXACT [GOC:mah]
  is_a: GO:0009889 ! regulation of biosynthetic process
  is_a: GO:0030656 ! regulation of vitamin metabolic process
@@ -29466,7 +29505,7 @@
  is_a: GO:0051174 ! regulation of phosphorus metabolic process
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0009229 ! thiamine diphosphate biosynthetic process
-@@ -402679,7 +397495,6 @@
+@@ -402679,7 +397500,6 @@
  synonym: "regulation of thiamine formation" EXACT [GOC:mah]
  synonym: "regulation of thiamine synthesis" EXACT [GOC:mah]
  is_a: GO:0030656 ! regulation of vitamin metabolic process
@@ -29474,7 +29513,7 @@
  is_a: GO:1902930 ! regulation of alcohol biosynthetic process
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0009228 ! thiamine biosynthetic process
-@@ -402731,8 +397546,6 @@
+@@ -402731,8 +397551,6 @@
  synonym: "succino AMP-lyase activity" BROAD [EC:4.3.2.2, GOC:mah]
  xref: KEGG_REACTION:R04559
  xref: MetaCyc:AICARSYN-RXN
@@ -29483,7 +29522,7 @@
  xref: RHEA:23920
  is_a: GO:0016842 ! amidine-lyase activity
  property_value: skos:broadMatch EC:4.3.2.2
-@@ -403290,7 +398103,6 @@
+@@ -403290,7 +398108,6 @@
  synonym: "hypoxanthine/NAD+ oxidoreductase activity" RELATED [EC:1.17.1.4]
  synonym: "hypoxanthine:NAD+ oxidoreductase activity" RELATED [EC:1.17.1.4]
  synonym: "NAD-hypoxanthine dehydrogenase activity" RELATED [EC:1.17.1.4]
@@ -29491,7 +29530,7 @@
  is_a: GO:0016726 ! oxidoreductase activity, acting on CH or CH2 groups, NAD or NADP as acceptor
  created_by: mah
  creation_date: 2009-05-29T01:02:13Z
-@@ -403306,7 +398118,6 @@
+@@ -403306,7 +398123,6 @@
  synonym: "schardinger enzyme" RELATED [EC:1.17.3.2]
  synonym: "Schardinger enzyme activity" RELATED [EC:1.17.3.2]
  synonym: "xanthine oxidoreductase activity" BROAD [EC:1.17.3.2]
@@ -29499,7 +29538,7 @@
  xref: RHEA:68012
  is_a: GO:0016727 ! oxidoreductase activity, acting on CH or CH2 groups, oxygen as acceptor
  property_value: skos:broadMatch EC:1.17.3.2
-@@ -403317,13 +398128,15 @@
+@@ -403317,13 +398133,15 @@
  
  [Term]
  id: GO:0070676
@@ -29520,7 +29559,7 @@
  created_by: mah
  creation_date: 2009-05-29T02:02:30Z
  
-@@ -403376,11 +398189,14 @@
+@@ -403376,11 +398194,14 @@
  
  [Term]
  id: GO:0070681
@@ -29539,7 +29578,7 @@
  created_by: mah
  creation_date: 2009-06-02T03:15:57Z
  
-@@ -403524,7 +398340,6 @@
+@@ -403524,7 +398345,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: 5-hydroxymethyl-dUMP + H2O = 2-deoxy-D-ribose 5-phosphate + 5-hydroxymethyluracil." [PMID:17234634, RHEA:77099]
  synonym: "deoxynucleoside 5'-monophosphate N-glycosidase activity" BROAD []
@@ -29547,7 +29586,7 @@
  xref: RHEA:77099
  is_a: GO:0016799 ! hydrolase activity, hydrolyzing N-glycosyl compounds
  property_value: skos:exactMatch RHEA:77099
-@@ -403964,7 +398779,6 @@
+@@ -403964,7 +398784,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: ATP + glycine + L-glutamyl-[protein] = ADP + glycyl-L-glutamyl-[protein] + H+ + phosphate." [RHEA:67180]
  synonym: "protein glycylase activity" EXACT [GOC:mah]
@@ -29555,7 +29594,7 @@
  xref: RHEA:67180
  is_a: GO:0016881 ! acid-amino acid ligase activity
  is_a: GO:0140096 ! catalytic activity, acting on a protein
-@@ -404026,8 +398840,6 @@
+@@ -404026,8 +398845,6 @@
  synonym: "tubulin glutamylase activity" EXACT [GOC:mah]
  synonym: "tubulin-glutamate ligase activity" EXACT [GOC:mah]
  xref: EC:6.3.2.61
@@ -29564,7 +29603,7 @@
  is_a: GO:0070739 ! protein-glutamic acid ligase activity
  property_value: skos:exactMatch EC:6.3.2.61
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23409" xsd:anyURI
-@@ -404927,7 +399739,6 @@
+@@ -404927,7 +399744,6 @@
  synonym: "peptidyl-lysine, 2-oxoglutarate: oxygen oxidoreductase activity" RELATED [EC:1.14.11.4, GOC:mah]
  synonym: "peptidyllysine, 2-oxoglutarate:oxygen 5-oxidoreductase activity" RELATED [EC:1.14.11.4, GOC:mah]
  synonym: "protein lysine hydroxylase activity" EXACT [GOC:mah]
@@ -29572,7 +29611,7 @@
  xref: RHEA:58360
  is_a: GO:0016706 ! 2-oxoglutarate-dependent dioxygenase activity
  is_a: GO:0140096 ! catalytic activity, acting on a protein
-@@ -405060,12 +399871,13 @@
+@@ -405060,12 +399876,13 @@
  
  [Term]
  id: GO:0070825
@@ -29587,7 +29626,7 @@
  created_by: mah
  creation_date: 2009-07-21T05:33:09Z
  
-@@ -405556,15 +400368,15 @@
+@@ -405556,15 +400373,15 @@
  
  [Term]
  id: GO:0070873
@@ -29610,7 +29649,7 @@
  created_by: mah
  creation_date: 2009-08-20T02:44:53Z
  
-@@ -405575,11 +400387,13 @@
+@@ -405575,11 +400392,13 @@
  def: "Any process that stops, prevents, or reduces the frequency, rate or extent of the chemical reactions and pathways involving glycogen." [GOC:mah]
  synonym: "negative regulation of glycogen metabolism" EXACT [GOC:mah]
  is_a: GO:0010605 ! negative regulation of macromolecule metabolic process
@@ -29625,7 +29664,7 @@
  created_by: mah
  creation_date: 2009-08-20T02:50:41Z
  
-@@ -405591,10 +400405,12 @@
+@@ -405591,10 +400410,12 @@
  synonym: "positive regulation of glycogen metabolism" EXACT [GOC:mah]
  is_a: GO:0010604 ! positive regulation of macromolecule metabolic process
  is_a: GO:0010907 ! positive regulation of glucose metabolic process
@@ -29639,7 +29678,7 @@
  created_by: mah
  creation_date: 2009-08-20T02:53:55Z
  
-@@ -406133,7 +400949,7 @@
+@@ -406133,7 +400954,7 @@
  name: inositol phosphoceramide synthase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of inositol phosphoceramide synthase." [GOC:mah]
@@ -29648,7 +29687,7 @@
  synonym: "IPC synthase regulator activity" EXACT []
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: regulates GO:0045140 ! inositol phosphoceramide synthase activity
-@@ -408427,7 +403243,6 @@
+@@ -408427,7 +403248,6 @@
  synonym: "adenosine 3'-phosphate-5'-phosphate transmembrane transport" EXACT [PubChem_Compound:159296]
  is_a: GO:0015868 ! purine ribonucleotide transport
  is_a: GO:0051503 ! adenine nucleotide transport
@@ -29656,7 +29695,7 @@
  is_a: GO:1901679 ! nucleotide transmembrane transport
  created_by: mah
  creation_date: 2009-11-12T10:40:49Z
-@@ -410113,7 +404928,6 @@
+@@ -410113,7 +404933,6 @@
  synonym: "L-methionine formation" EXACT [GOC:mah]
  synonym: "L-methionine synthesis" EXACT [GOC:mah]
  is_a: GO:0000097 ! sulfur amino acid biosynthetic process
@@ -29664,7 +29703,7 @@
  is_a: GO:0009067 ! aspartate family amino acid biosynthetic process
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31068" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31525" xsd:anyURI
-@@ -410161,6 +404975,7 @@
+@@ -410161,6 +404980,7 @@
  xref: MetaCyc:PWY-7527
  xref: MetaCyc:PWY-7528
  xref: MetaCyc:PWY-8132
@@ -29672,7 +29711,7 @@
  is_a: GO:0043102 ! amino acid salvage
  is_a: GO:0071265 ! L-methionine biosynthetic process
  property_value: skos:narrowMatch MetaCyc:ADENOSYLHOMOCYSCAT-PWY
-@@ -410196,16 +405011,20 @@
+@@ -410196,16 +405016,20 @@
  name: L-homocysteine biosynthetic process
  namespace: biological_process
  def: "The chemical reactions and pathways resulting in the formation of L-homocysteine." [GOC:curators]
@@ -29694,7 +29733,7 @@
  created_by: mah
  creation_date: 2009-12-09T05:36:37Z
  
-@@ -413247,9 +408066,12 @@
+@@ -413247,9 +408071,12 @@
  id: GO:0071528
  name: tRNA re-export from nucleus
  namespace: biological_process
@@ -29708,7 +29747,7 @@
  created_by: mah
  creation_date: 2010-01-07T04:17:05Z
  
-@@ -413613,11 +408435,6 @@
+@@ -413613,11 +408440,6 @@
  synonym: "histone H3K27me2 demethylase activity" RELATED []
  synonym: "histone H3K27me3 demethylase activity" RELATED []
  xref: EC:1.14.11.68
@@ -29720,7 +29759,7 @@
  xref: RHEA:60224
  is_a: GO:0016706 ! 2-oxoglutarate-dependent dioxygenase activity
  is_a: GO:0141052 ! histone H3 demethylase activity
-@@ -414335,7 +409152,6 @@
+@@ -414335,7 +409157,6 @@
  synonym: "acyl-CoA synthesis" EXACT [GOC:mah]
  is_a: GO:0006637 ! acyl-CoA metabolic process
  is_a: GO:0044272 ! sulfur compound biosynthetic process
@@ -29728,7 +29767,7 @@
  is_a: GO:1901293 ! nucleoside phosphate biosynthetic process
  created_by: mah
  creation_date: 2010-02-08T04:43:31Z
-@@ -414502,10 +409318,10 @@
+@@ -414502,10 +409323,10 @@
  synonym: "nucleus-associated proteasomal ubiquitin-dependent protein catabolism" EXACT [GOC:mah]
  synonym: "nucleus-associated proteasomal ubiquitin-dependent protein degradation" EXACT [GOC:mah]
  synonym: "ubiquitin-dependent catabolism of misfolded proteins by nucleus-associated proteasome" EXACT []
@@ -29741,7 +29780,7 @@
  created_by: mah
  creation_date: 2010-02-11T03:31:46Z
  
-@@ -415611,7 +410427,6 @@
+@@ -415611,7 +410432,6 @@
  namespace: molecular_function
  def: "Enables the transfer of icosanoids from one side of a membrane to the other." [GOC:sl]
  synonym: "eicosanoid transmembrane transporter activity" EXACT [GOC:sl]
@@ -29749,7 +29788,7 @@
  is_a: GO:0170055 ! lipid transmembrane transporter activity
  relationship: part_of GO:0071715 ! icosanoid transport
  created_by: mah
-@@ -418029,7 +412844,6 @@
+@@ -418029,7 +412849,6 @@
  synonym: "vitamin B1 transmembrane transport" EXACT [GOC:mah]
  is_a: GO:0015888 ! thiamine transport
  is_a: GO:0035461 ! vitamin transmembrane transport
@@ -29757,7 +29796,7 @@
  is_a: GO:0072531 ! pyrimidine-containing compound transmembrane transport
  created_by: mah
  creation_date: 2010-09-29T02:59:39Z
-@@ -418201,7 +413015,6 @@
+@@ -418201,7 +413020,6 @@
  def: "Binding to the oxidized form, FAD, of flavin-adenine dinucleotide, the coenzyme or the prosthetic group of various flavoprotein oxidoreductase enzymes." [GOC:mah]
  synonym: "oxidized flavin adenine dinucleotide binding" EXACT [GOC:mah]
  synonym: "oxidized flavine-adenine dinucleotide binding" EXACT [GOC:mah]
@@ -29765,7 +29804,7 @@
  is_a: GO:0050660 ! flavin adenine dinucleotide binding
  created_by: mah
  creation_date: 2010-10-07T12:30:28Z
-@@ -418447,13 +413260,14 @@
+@@ -418447,13 +413265,14 @@
  
  [Term]
  id: GO:0071971
@@ -29785,7 +29824,7 @@
  created_by: mah
  creation_date: 2010-10-18T03:44:18Z
  
-@@ -418579,10 +413393,13 @@
+@@ -418579,10 +413398,13 @@
  
  [Term]
  id: GO:0071985
@@ -29802,7 +29841,7 @@
  created_by: mah
  creation_date: 2010-10-22T12:04:16Z
  
-@@ -419232,14 +414049,14 @@
+@@ -419232,14 +414054,14 @@
  
  [Term]
  id: GO:0072046
@@ -29823,7 +29862,7 @@
  created_by: mah
  creation_date: 2010-01-25T03:24:04Z
  
-@@ -422543,7 +417360,6 @@
+@@ -422543,7 +417365,6 @@
  name: NAADP-sensitive calcium-release channel activity
  namespace: molecular_function
  def: "Enables the transmembrane transfer of a calcium ion by a channel that opens when nicotinic acid adenine dinucleotide phosphate (NAADP) has been bound by the channel complex or one of its constituent parts." [PMID:19387438, PMID:19557428]
@@ -29831,7 +29870,7 @@
  is_a: GO:0015278 ! intracellularly gated calcium channel activity
  created_by: mah
  creation_date: 2010-11-10T01:03:35Z
-@@ -423934,6 +418750,7 @@
+@@ -423934,6 +418755,7 @@
  def: "Catalysis of the transfer of Pup from one protein to another via the reaction X-Pup + Y = Y-Pup + X, where both X-Pup and Y-Pup are covalent linkages." [GOC:sp]
  synonym: "Pup conjugating enzyme activity" NARROW [GOC:mah]
  is_a: GO:0019787 ! ubiquitin-like protein transferase activity
@@ -29839,7 +29878,7 @@
  created_by: mah
  creation_date: 2010-12-15T11:58:13Z
  
-@@ -424144,41 +418961,54 @@
+@@ -424144,41 +418966,54 @@
  
  [Term]
  id: GO:0072521
@@ -29905,7 +29944,7 @@
  created_by: mah
  creation_date: 2011-01-04T03:17:20Z
  
-@@ -424264,14 +419094,17 @@
+@@ -424264,14 +419099,17 @@
  
  [Term]
  id: GO:0072530
@@ -29928,7 +29967,7 @@
  created_by: mah
  creation_date: 2011-01-05T01:45:14Z
  
-@@ -424405,6 +419238,7 @@
+@@ -424405,6 +419243,7 @@
  alt_id: GO:0071862
  alt_id: GO:0072543
  def: "Binds to and increases the activity of a protein phosphatase." [GOC:mah]
@@ -29936,7 +29975,7 @@
  synonym: "protein phosphatase 2 activator activity" NARROW [GOC:dph, GOC:rl]
  synonym: "protein phosphatase type 1 activator activity" NARROW []
  synonym: "protein phosphatase type 2A activator activity" NARROW []
-@@ -424849,7 +419683,6 @@
+@@ -424849,7 +419688,6 @@
  synonym: "caveolae-mediated endocytosis" EXACT [GOC:mah]
  synonym: "caveolin-dependent endocytosis" EXACT [GOC:BHF]
  is_a: GO:0006897 ! endocytosis
@@ -29944,7 +29983,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32256" xsd:anyURI
  created_by: mah
  creation_date: 2011-02-08T04:08:33Z
-@@ -424873,6 +419706,7 @@
+@@ -424873,6 +419711,7 @@
  name: DNA topoisomerase type II (double strand cut, ATP-hydrolyzing) regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of ATP-hydrolyzing DNA topoisomerase. DNA topoisomerase (ATP-hydrolyzing) regulator activity catalyzes a DNA topological transformation by transiently cleaving a pair of complementary DNA strands to form a gate through which a second double-stranded DNA segment is passed, after which the severed strands in the first DNA segment are rejoined; product release is coupled to ATP binding and hydrolysis; changes the linking number in multiples of 2." [GOC:mah]
@@ -29952,7 +29991,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: regulates GO:0003918 ! DNA topoisomerase type II (double strand cut, ATP-hydrolyzing) activity
  created_by: mah
-@@ -424883,6 +419717,7 @@
+@@ -424883,6 +419722,7 @@
  name: DNA topoisomerase type II (double strand cut, ATP-hydrolyzing) activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of ATP-hydrolyzing DNA topoisomerase. DNA topoisomerase (ATP-hydrolyzing) regulator activity catalyzes a DNA topological transformation by transiently cleaving a pair of complementary DNA strands to form a gate through which a second double-stranded DNA segment is passed, after which the severed strands in the first DNA segment are rejoined; product release is coupled to ATP binding and hydrolysis; changes the linking number in multiples of 2." [GOC:mah]
@@ -29960,7 +29999,7 @@
  is_a: GO:0001671 ! ATPase activator activity
  is_a: GO:0008047 ! enzyme activator activity
  is_a: GO:0072586 ! DNA topoisomerase type II (double strand cut, ATP-hydrolyzing) regulator activity
-@@ -424920,7 +419755,6 @@
+@@ -424920,7 +419760,6 @@
  name: N-acetyl-L-aspartate-L-glutamate ligase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: ATP + N-acetyl-L-aspartate + L-glutamate = ADP + phosphate + N-acetylaspartyl-glutamate." [PMID:20643647, PMID:20657015]
@@ -29968,7 +30007,7 @@
  is_a: GO:0016879 ! ligase activity, forming carbon-nitrogen bonds
  created_by: mah
  creation_date: 2011-02-10T03:20:41Z
-@@ -425202,21 +420036,22 @@
+@@ -425202,21 +420041,22 @@
  synonym: "establishment of protein localisation to mitochondrion" EXACT [GOC:mah]
  synonym: "establishment of protein localization in mitochondrion" EXACT []
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30349" xsd:anyURI
@@ -29999,7 +30038,7 @@
  created_by: mah
  creation_date: 2011-02-14T02:30:43Z
  
-@@ -430421,6 +425256,10 @@
+@@ -430421,6 +425261,10 @@
  xref: RHEA:86491
  xref: RHEA:86587
  xref: RHEA:86595
@@ -30010,7 +30049,7 @@
  is_a: GO:0018812 ! 3-hydroxyacyl-CoA dehydratase activity
  property_value: skos:exactMatch EC:4.2.1.119
  property_value: skos:exactMatch MetaCyc:RXN-7699
-@@ -430478,6 +425317,10 @@
+@@ -430478,6 +425322,10 @@
  property_value: skos:narrowMatch RHEA:86491
  property_value: skos:narrowMatch RHEA:86587
  property_value: skos:narrowMatch RHEA:86595
@@ -30021,7 +30060,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24738" xsd:anyURI
  
  [Term]
-@@ -430667,22 +425510,32 @@
+@@ -430667,22 +425515,32 @@
  
  [Term]
  id: GO:0080041
@@ -30061,7 +30100,7 @@
  
  [Term]
  id: GO:0080043
-@@ -431249,7 +426102,9 @@
+@@ -431249,7 +426107,9 @@
  xref: MetaCyc:RXN-14147
  xref: RHEA:25796
  is_a: GO:0010326 ! L-methionine:oxo-acid transaminase activity
@@ -30071,7 +30110,7 @@
  created_by: dhl
  creation_date: 2009-04-23T03:51:20Z
  
-@@ -431476,6 +426331,7 @@
+@@ -431476,6 +426336,7 @@
  is_a: GO:0051604 ! protein maturation
  relationship: has_part GO:0016485 ! protein processing
  relationship: has_part GO:0018342 ! protein prenylation
@@ -30079,7 +30118,7 @@
  created_by: dhl
  creation_date: 2009-04-28T03:06:13Z
  
-@@ -431650,7 +426506,6 @@
+@@ -431650,7 +426511,6 @@
  namespace: molecular_function
  def: "Catalysis of the hydroxylation of the C-2 position in a fatty acid. The 2-hydroxylation may occur on free fatty acids or within the fatty acyl chain of a sphingolipid." [PMID:36902339]
  synonym: "fatty acid alpha-hydroxylase activity" EXACT []
@@ -30087,7 +30126,7 @@
  is_a: GO:0016716 ! oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, another compound as one donor, and incorporation of one atom of oxygen
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27541" xsd:anyURI
  created_by: dhl
-@@ -433739,7 +428594,7 @@
+@@ -433739,7 +428599,7 @@
  name: protein binding involved in heterotypic cell-cell adhesion
  namespace: molecular_function
  def: "Binding to a protein or protein complex contributing to the adhesion of two different types of cells." [GOC:BHF, GOC:mtg_cardiac_conduct_nov11]
@@ -30096,7 +30135,7 @@
  intersection_of: GO:0005515 ! protein binding
  intersection_of: part_of GO:0034113 ! heterotypic cell-cell adhesion
  relationship: part_of GO:0034113 ! heterotypic cell-cell adhesion
-@@ -435455,16 +430310,20 @@
+@@ -435455,16 +430315,20 @@
  
  [Term]
  id: GO:0090110
@@ -30122,7 +30161,7 @@
  created_by: tb
  creation_date: 2009-12-06T08:28:34Z
  
-@@ -435960,8 +430819,10 @@
+@@ -435960,8 +430824,10 @@
  synonym: "establishment of protein localisation in mitochondrial membrane involved in mitochondrial fission" EXACT [GOC:mah]
  synonym: "establishment of protein localization in mitochondrial membrane involved in mitochondrial fission" EXACT []
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30349" xsd:anyURI
@@ -30134,7 +30173,7 @@
  created_by: tb
  creation_date: 2009-12-08T03:18:51Z
  
-@@ -436225,39 +431086,39 @@
+@@ -436225,39 +431091,39 @@
  
  [Term]
  id: GO:0090176
@@ -30193,7 +30232,7 @@
  created_by: tb
  creation_date: 2009-12-14T11:14:27Z
  
-@@ -437138,14 +431999,15 @@
+@@ -437138,14 +432004,15 @@
  
  [Term]
  id: GO:0090251
@@ -30215,7 +30254,7 @@
  created_by: tb
  creation_date: 2010-01-22T11:31:32Z
  
-@@ -438465,6 +433327,7 @@
+@@ -438465,6 +433332,7 @@
  name: polygalacturonase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of polygalacturonase." [GOC:tb]
@@ -30223,7 +30262,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0004650 ! polygalacturonase activity
  created_by: tb
-@@ -438658,7 +433521,6 @@
+@@ -438658,7 +433526,6 @@
  namespace: biological_process
  def: "OBSOLETE. Any process that modulates the rate, frequency, or extent of the chemical reactions and pathways involving ornithine, an amino acid only rarely found in proteins, but which is important in living organisms as an intermediate in the reactions of the urea cycle and in arginine biosynthesis." [GOC:dph, GOC:jp, GOC:tb]
  comment: The reason for obsoletion is that this term was an unnecessary grouping terms and only 'biosynthetic' or 'catabolic' process should be used.
@@ -30231,7 +30270,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31171" xsd:anyURI
  is_obsolete: true
  created_by: tb
-@@ -438669,6 +433531,7 @@
+@@ -438669,6 +433536,7 @@
  name: ornithine carbamoyltransferase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents, or reduces the activity of ornithine carbamoyltransferase." [GOC:dph, GOC:jp, GOC:tb]
@@ -30239,7 +30278,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0004585 ! ornithine carbamoyltransferase activity
  created_by: tb
-@@ -438839,7 +433702,8 @@
+@@ -438839,7 +433707,8 @@
  def: "A process that is carried out at the cellular level which results in the arrangement of constituent parts of a phagosome within a cell. Phagosome maturation begins with endocytosis and formation of the early phagosome and ends with the formation of the hybrid organelle, the phagolysosome." [GOC:kmv, GOC:tb]
  is_a: GO:0006996 ! organelle organization
  relationship: has_part GO:0001845 ! phagolysosome assembly
@@ -30249,7 +30288,7 @@
  created_by: tb
  creation_date: 2010-10-19T11:10:34Z
  
-@@ -439031,7 +433895,7 @@
+@@ -439031,7 +433900,7 @@
  id: GO:0090399
  name: replicative senescence
  namespace: biological_process
@@ -30258,7 +30297,7 @@
  is_a: GO:0022402 ! cell cycle process
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22788" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29342" xsd:anyURI
-@@ -439115,8 +433979,10 @@
+@@ -439115,8 +433984,10 @@
  name: organophosphate biosynthetic process
  namespace: biological_process
  def: "The chemical reactions and pathways resulting in the biosynthesis of deoxyribose phosphate, the phosphorylated sugar 2-deoxy-erythro-pentose." [GOC:chem_mtg]
@@ -30269,7 +30308,7 @@
  created_by: tb
  creation_date: 2011-02-26T02:22:41Z
  
-@@ -439218,7 +434084,6 @@
+@@ -439218,7 +434089,6 @@
  name: nicotinate transmembrane transporter activity
  namespace: molecular_function
  def: "Enables the transfer of nicotinate from one side of a membrane to the other." [GOC:tb]
@@ -30277,7 +30316,7 @@
  is_a: GO:0008028 ! monocarboxylic acid transmembrane transporter activity
  relationship: part_of GO:2001142 ! nicotinate transport
  created_by: tb
-@@ -439296,7 +434161,6 @@
+@@ -439296,7 +434166,6 @@
  def: "Enables the transfer of thiamine pyrophosphate a substance from one side of a membrane to the other." [GOC:tb]
  synonym: "thiamine diphosphate transporter activity" EXACT [GOC:tb]
  synonym: "thiamine pyrophosphate transporter activity" NARROW []
@@ -30285,7 +30324,7 @@
  is_a: GO:0015234 ! thiamine transmembrane transporter activity
  is_a: GO:0015605 ! organophosphate ester transmembrane transporter activity
  is_a: GO:0015651 ! quaternary ammonium group transmembrane transporter activity
-@@ -439412,7 +434276,6 @@
+@@ -439412,7 +434281,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: ATP + palmitic acid + CoA = AMP + diphosphate + palmitoyl-CoA." [GOC:al, PMID:18071249]
  synonym: "palmitoyl-CoA synthetase activity" EXACT []
@@ -30293,7 +30332,7 @@
  is_a: GO:0004467 ! long-chain fatty acid-CoA ligase activity
  created_by: tb
  creation_date: 2012-07-25T03:31:31Z
-@@ -440664,7 +435527,6 @@
+@@ -440664,7 +435532,6 @@
  def: "Catalysis of the reaction S-adenosyl-L-methionine + L-histidine-[translation elongation factor 2] = S-methyl-5-thioadenosine + 2-[(3S)-3-amino-3-carboxypropyl]-L-histidine-[translation elongation factor 2]." [GOC:pde, PMID:15485916, RHEA:36783]
  xref: EC:2.5.1.108
  xref: MetaCyc:RXN-11371
@@ -30301,7 +30340,7 @@
  xref: RHEA:36783
  is_a: GO:0016765 ! transferase activity, transferring alkyl or aryl (other than methyl) groups
  property_value: skos:exactMatch EC:2.5.1.108
-@@ -440687,8 +435549,12 @@
+@@ -440687,8 +435554,12 @@
  id: GO:0090562
  name: protein-N(PI)-phosphohistidine-N,N'-diacetylchitobiose phosphotransferase system transporter activity
  namespace: molecular_function
@@ -30315,7 +30354,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31586" xsd:anyURI
  created_by: tb
  creation_date: 2014-04-08T14:55:02Z
-@@ -440700,7 +435566,8 @@
+@@ -440700,7 +435571,8 @@
  def: "Catalysis of the PEP-dependent, phosphoryl transfer-driven transport of substances across a membrane. The transport happens by catalysis of the reaction: protein S-phosphocysteine + sugar(out) = protein cysteine + sugar phosphate(in). This differs from primary and secondary active transport in that the solute is modified during transport." [GOC:am]
  is_a: GO:0015144 ! carbohydrate transmembrane transporter activity
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
@@ -30325,7 +30364,7 @@
  created_by: tb
  creation_date: 2014-04-08T14:58:00Z
  
-@@ -441045,8 +435912,6 @@
+@@ -441045,8 +435917,6 @@
  name: alpha-glucosidase activity
  namespace: molecular_function
  def: "Catalysis of the hydrolysis of terminal, non-reducing alpha-linked alpha-D-glucose residue with release of alpha-D-glucose." [GOC:tb]
@@ -30334,7 +30373,7 @@
  is_a: GO:0015926 ! glucosidase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28110" xsd:anyURI
  created_by: tb
-@@ -441413,8 +436278,10 @@
+@@ -441413,8 +436283,10 @@
  name: microglial cell mediated cytotoxicity
  namespace: biological_process
  def: "The directed killing of a target cell by a microglial cell." [GOC:BHF, GOC:nc, PMID:19100238]
@@ -30345,7 +30384,7 @@
  created_by: tb
  creation_date: 2015-04-14T14:04:54Z
  
-@@ -442495,11 +437362,13 @@
+@@ -442495,11 +437367,13 @@
  
  [Term]
  id: GO:0093001
@@ -30363,7 +30402,7 @@
  
  [Term]
  id: GO:0093002
-@@ -442811,6 +437680,7 @@
+@@ -442811,6 +437685,7 @@
  name: ubiquitin-protein transferase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a ubiquitin-protein transferase." [GOC:rb, PMID:18321851]
@@ -30371,7 +30410,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  is_a: GO:0055106 ! ubiquitin-protein transferase regulator activity
  relationship: positively_regulates GO:0004842 ! ubiquitin-protein transferase activity
-@@ -443127,7 +437997,6 @@
+@@ -443127,7 +438002,6 @@
  xref: MetaCyc:GLUTSYN-PWY
  xref: MetaCyc:GLUTSYNIII-PWY
  xref: MetaCyc:PWY-4341
@@ -30379,7 +30418,7 @@
  is_a: GO:0009084 ! glutamate family amino acid biosynthetic process
  is_a: GO:0043650 ! dicarboxylic acid biosynthetic process
  property_value: skos:broadMatch MetaCyc:PWY-5505
-@@ -445373,7 +440242,6 @@
+@@ -445373,7 +440247,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: leukotriene B4 + NADP+ = 12-oxo-leukotriene B4 + NADPH + H+." [GOC:mw, KEGG_REACTION:R03864, PMID:8394361, PMID:9461497]
  synonym: "leukotriene B4 12-hydroxydehydrogenase activity" EXACT []
@@ -30387,7 +30426,7 @@
  xref: RHEA:50608
  is_a: GO:0016614 ! oxidoreductase activity, acting on CH-OH group of donors
  property_value: skos:exactMatch RHEA:50608
-@@ -445388,7 +440256,6 @@
+@@ -445388,7 +440261,6 @@
  def: "Catalysis of the reaction: 20-hydroxy-leukotriene B4 + O2 + reduced [NADPH-hemoprotein reductase] = 20-oxo-leukotriene B4 + H+ + 2 H2O + oxidized [NADPH-hemoprotein reductase]." [GOC:mw, PMID:2836406, PMID:9675028, RHEA:48668]
  synonym: "20-hydroxy-leukotriene B4 omega-oxidase activity" EXACT []
  synonym: "20-hydroxy-leukotriene B4 omega-oxidation" RELATED []
@@ -30395,7 +30434,7 @@
  xref: RHEA:48668
  is_a: GO:0004497 ! monooxygenase activity
  is_a: GO:0016614 ! oxidoreductase activity, acting on CH-OH group of donors
-@@ -445402,8 +440269,6 @@
+@@ -445402,8 +440274,6 @@
  name: 20-aldehyde-leukotriene B4 20-monooxygenase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: 20-oxo-leukotriene B4 + O2 + reduced [NADPH-hemoprotein reductase] = 20-carboxy-leukotriene B4 + 2 H+ + H2O + oxidized [NADPH-hemoprotein reductase]." [GOC:mw, PMID:2549038, PMID:2836406, PMID:9675028, RHEA:48672]
@@ -30404,7 +30443,7 @@
  xref: RHEA:48672
  is_a: GO:0004497 ! monooxygenase activity
  property_value: skos:exactMatch RHEA:48672
-@@ -445428,7 +440293,6 @@
+@@ -445428,7 +440298,6 @@
  name: eoxin C4 synthase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: eoxin A4 + glutathione = eoxin C4." [GOC:mw, PMID:18184802, PMID:18647347]
@@ -30412,7 +30451,7 @@
  is_a: GO:0016846 ! carbon-sulfur lyase activity
  created_by: pr
  creation_date: 2012-03-08T02:59:00Z
-@@ -445438,7 +440302,6 @@
+@@ -445438,7 +440307,6 @@
  name: eoxin D4 synthase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: eoxin C4 = eoxin D4 + 5-L-glutamyl amino acid." [GOC:mw, PMID:18184802, PMID:18647347]
@@ -30420,7 +30459,7 @@
  is_a: GO:0016755 ! aminoacyltransferase activity
  created_by: pr
  creation_date: 2012-03-08T03:01:00Z
-@@ -445448,7 +440311,6 @@
+@@ -445448,7 +440316,6 @@
  name: eoxin E4 synthase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: eoxin D4 + H20 = eoxin E4 + glycine." [GOC:mw, PMID:18184802, PMID:18647347]
@@ -30428,7 +30467,7 @@
  is_a: GO:0008238 ! exopeptidase activity
  created_by: pr
  creation_date: 2012-03-08T03:02:48Z
-@@ -445472,7 +440334,6 @@
+@@ -445472,7 +440339,6 @@
  synonym: "5(S)-HETE dehydrogenase activity" EXACT []
  synonym: "5-HETE dehydrogenase activity" EXACT []
  synonym: "5-hydroxy-eicosatetraenoic acid dehydrogenase activity" EXACT []
@@ -30436,7 +30475,7 @@
  xref: RHEA:48656
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch RHEA:48656
-@@ -445533,7 +440394,6 @@
+@@ -445533,7 +440399,6 @@
  synonym: "terpenyl pyrophosphate synthetase activity" BROAD [EC:2.5.1.91]
  synonym: "trans-prenyltransferase activity" BROAD [EC:2.5.1.91]
  xref: EC:2.5.1.91
@@ -30444,7 +30483,7 @@
  xref: RHEA:27802
  is_a: GO:0120531 ! prenyl diphosphate synthase activity
  property_value: skos:exactMatch EC:2.5.1.91
-@@ -446530,8 +441390,6 @@
+@@ -446530,8 +441395,6 @@
  synonym: "protein O-GlcNAc transferase activity" EXACT []
  synonym: "UDP-N-acetyl-D-glucosamine:protein-O-beta-N-acetyl-D-glucosaminyl transferase" EXACT []
  xref: EC:2.4.1.255
@@ -30453,7 +30492,7 @@
  xref: RHEA:48904
  xref: RHEA:48908
  is_a: GO:0008375 ! acetylglucosaminyltransferase activity
-@@ -446750,7 +441608,6 @@
+@@ -446750,7 +441613,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: dIDP + H2O = dIMP + H+ + phosphate." [GOC:pde, PMID:20385596, RHEA:35211]
  synonym: "deoxyinosine-diphosphatase activity" RELATED []
@@ -30461,7 +30500,7 @@
  xref: RHEA:35211
  is_a: GO:0017110 ! nucleoside diphosphate phosphatase activity
  property_value: skos:exactMatch RHEA:35211
-@@ -447625,8 +442482,7 @@
+@@ -447625,8 +442487,7 @@
  synonym: "gpERAD" EXACT [PMID:25092655]
  synonym: "misfolded or incompletely synthesized glycoprotein catabolic process" BROAD []
  is_a: GO:0006516 ! glycoprotein catabolic process
@@ -30471,7 +30510,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23092" xsd:anyURI
  created_by: pr
  creation_date: 2013-02-05T16:37:13Z
-@@ -449391,19 +444247,21 @@
+@@ -449391,19 +444252,21 @@
  
  [Term]
  id: GO:0097620
@@ -30496,7 +30535,7 @@
  created_by: pr
  creation_date: 2014-07-30T09:53:23Z
  
-@@ -449538,16 +444396,18 @@
+@@ -449538,16 +444401,18 @@
  
  [Term]
  id: GO:0097632
@@ -30522,7 +30561,7 @@
  
  [Term]
  id: GO:0097633
-@@ -449558,7 +444418,7 @@
+@@ -449558,7 +444423,7 @@
  synonym: "intrinsic to phagophore assembly site membrane" NARROW []
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23424" xsd:anyURI
  is_obsolete: true
@@ -30531,7 +30570,7 @@
  
  [Term]
  id: GO:0097634
-@@ -449570,7 +444430,7 @@
+@@ -449570,7 +444435,7 @@
  synonym: "phagophore assembly site integral membrane protein" RELATED []
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23424" xsd:anyURI
  is_obsolete: true
@@ -30540,7 +30579,7 @@
  
  [Term]
  id: GO:0097635
-@@ -450140,7 +445000,7 @@
+@@ -450140,7 +445005,7 @@
  name: iron ion transmembrane transporter inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents, or reduces the activity of an iron ion transmembrane transporter." [GOC:BHF, GOC:kom, PMID:15514116]
@@ -30549,7 +30588,7 @@
  synonym: "iron channel inhibitor activity" EXACT []
  is_a: GO:0141110 ! transporter inhibitor activity
  relationship: negatively_regulates GO:0005381 ! iron ion transmembrane transporter activity
-@@ -450368,7 +445228,6 @@
+@@ -450368,7 +445233,6 @@
  namespace: biological_process
  def: "OBSOLETE. The docking of a cytosolic centriole/basal body to the plasma membrane via the ciliary transition fibers. In some species this may happen via an intermediate step, by first docking to the ciliary vesicle via the ciliary transition fibers. The basal body-ciliary vesicle then relocates to the plasma membrane, followed by the ciliary vesicle fusing with the plasma membrane, effectively attaching the basal body to the plasma membrane." [GOC:cilia, PMID:13978319, PMID:23348840, PMID:23530209, PMID:25686250, PMID:26981235]
  comment: The reason for obsoletion is that this term is redundant with GO:1905349 ciliary transition zone assembly. Per PMID:27646273, transition zone assembly is a complex process that begins with docking of the mother centriole to cytoplasmic vesicles, so the docking step is encompassed by transition zone assembly.
@@ -30557,7 +30596,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31882" xsd:anyURI
  is_obsolete: true
  replaced_by: GO:1905349
-@@ -450390,6 +445249,7 @@
+@@ -450390,6 +445254,7 @@
  name: dolichol-phosphate-mannose synthase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of dolichol-phosphate-mannose synthase." [GOC:vw, PMID:10835346]
@@ -30565,7 +30604,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: regulates GO:0004169 ! dolichyl-phosphate-mannose-protein mannosyltransferase activity
  created_by: pr
-@@ -450630,15 +445490,18 @@
+@@ -450630,15 +445495,18 @@
  
  [Term]
  id: GO:0097734
@@ -30587,7 +30626,7 @@
  created_by: pr
  creation_date: 2016-10-03T14:35:25Z
  
-@@ -450966,7 +445829,7 @@
+@@ -450966,7 +445834,7 @@
  def: "The part of the viral terminase complex that contains the translocase and endonuclease activities and allows the translocation of the phage DNA into the procapsid. The large subunit usually assembles as a heterooligomer with the small subunit." [GOC:bm, GOC:ch, GOC:jh2, PMID:18687036]
  comment: This term should only be used when the large subunit consists of more than one polypeptide.
  synonym: "virus terminase, large subunit" EXACT []
@@ -30596,7 +30635,7 @@
  relationship: part_of GO:0043493 ! viral terminase complex
  created_by: bm
  creation_date: 2012-07-25T10:13:00Z
-@@ -452275,10 +447138,7 @@
+@@ -452275,10 +447143,7 @@
  name: palmitoyl hydrolase activity
  namespace: molecular_function
  def: "Catalysis of a hydrolase reaction that removes a palmitoyl moiety from some substrate." [GOC:dos, GOC:pg]
@@ -30607,7 +30646,7 @@
  created_by: dos
  creation_date: 2014-04-11T17:57:36Z
  
-@@ -452287,7 +447147,6 @@
+@@ -452287,7 +447152,6 @@
  name: selenomethionine gamma-lyase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: L-Selenomethionine + H2O = Methaneselenol + Ammonia + 2-oxobutanoic acid." [PMID:11578145, PMID:16037612, PMID:16444005]
@@ -30615,7 +30654,7 @@
  is_a: GO:0016846 ! carbon-sulfur lyase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  created_by: dos
-@@ -452298,7 +447157,6 @@
+@@ -452298,7 +447162,6 @@
  name: selenomethionine adenosyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: L-selenomethionine + ATP + H2O = L-adenosylselenomethionine + phosphate + diphosphate." [PMID:2339986, RHEA:31211]
@@ -30623,7 +30662,7 @@
  xref: RHEA:31211
  is_a: GO:0016765 ! transferase activity, transferring alkyl or aryl (other than methyl) groups
  property_value: skos:exactMatch RHEA:31211
-@@ -452312,7 +447170,6 @@
+@@ -452312,7 +447175,6 @@
  name: selenol Se-methyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: R + Se-Adenosylselenomethionine = CH3-R + Se-Adenosyl-L-selenohomocysteine." [PMID:1711890]
@@ -30631,7 +30670,7 @@
  is_a: GO:0008168 ! methyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  
-@@ -452321,7 +447178,6 @@
+@@ -452321,7 +447183,6 @@
  name: adenosylselenohomocysteinase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: Se-Adenosyl-L-selenohomocysteine + H2O = Adenosine + Selenohomocysteine." [GOC:dos, PMID:1711890, PMID:7305945]
@@ -30639,7 +30678,7 @@
  is_a: GO:0016802 ! trialkylsulfonium hydrolase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  created_by: dos
-@@ -452332,7 +447188,6 @@
+@@ -452332,7 +447193,6 @@
  name: selenocystathionine beta-synthase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: L-Serine + Selenohomocysteine = L-Selenocystathionine + H2O." [PMID:6456763]
@@ -30647,7 +30686,7 @@
  is_a: GO:0016836 ! hydro-lyase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  created_by: dos
-@@ -452343,7 +447198,6 @@
+@@ -452343,7 +447203,6 @@
  name: selenocystathionine gamma-lyase activity
  namespace: molecular_function
  def: "Catalysis of the reaction:L-selenocystathionine + H2O = L-selenocysteine + 2-oxobutanoate + NH4+." [PMID:6456763, RHEA:31151]
@@ -30655,7 +30694,7 @@
  xref: RHEA:31151
  is_a: GO:0016846 ! carbon-sulfur lyase activity
  property_value: skos:exactMatch RHEA:31151
-@@ -452358,7 +447212,6 @@
+@@ -452358,7 +447217,6 @@
  namespace: molecular_function
  def: "OBSOLETE. Catalysis of the reaction: Se-Methyl-L-selenocysteine + H2O = pyruvic acid + NH3 + Methaneselenol." [PMID:17451884, PMID:20383543]
  comment: This term was obsoleted because there is no evidence that this reaction exists.
@@ -30663,7 +30702,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31530" xsd:anyURI
  is_obsolete: true
  created_by: dos
-@@ -452369,7 +447222,6 @@
+@@ -452369,7 +447227,6 @@
  name: methylselenol demethylase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: methylselenol + H2O = H2Se + CH3OH." [PMID:17451884, PMID:17988700]
@@ -30671,7 +30710,7 @@
  is_a: GO:0032451 ! demethylase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  created_by: dos
-@@ -452402,7 +447254,6 @@
+@@ -452402,7 +447259,6 @@
  name: methaneselenol methyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: S-adenosyl-L-methionine + methaneselenol = S-adenosyl-L-homocysteine + dimethyl selenide." [PMID:14705, PMID:17988700, PMID:4380351]
@@ -30679,7 +30718,7 @@
  is_a: GO:0008168 ! methyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  
-@@ -452411,7 +447262,6 @@
+@@ -452411,7 +447267,6 @@
  name: hydrogen selenide methyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: S-adenosyl-L-methionine + hydrogen selenide = S-adenosyl-L-homocysteine + methaneselenol." [PMID:14705, PMID:17988700]
@@ -30687,7 +30726,7 @@
  is_a: GO:0008168 ! methyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  
-@@ -452420,7 +447270,6 @@
+@@ -452420,7 +447275,6 @@
  name: dimethyl selenide methyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: S-adenosyl-L-methionine + dimethyl selenide = S-adenosyl-L-homocysteine + trimethylselenonium." [PMID:17988700, PMID:3350800]
@@ -30695,7 +30734,7 @@
  is_a: GO:0008168 ! methyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  
-@@ -452429,7 +447278,6 @@
+@@ -452429,7 +447283,6 @@
  name: selenate adenylyltransferase (ATP) activity
  namespace: molecular_function
  def: "Catalysis of the reaction: ATP + H2SeO4 = diphosphate + adenylylselenate." [PMID:2537056]
@@ -30703,7 +30742,7 @@
  is_a: GO:0070566 ! adenylyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  
-@@ -452438,7 +447286,6 @@
+@@ -452438,7 +447291,6 @@
  name: adenylylselenate kinase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: ATP + adenylylselenate = ADP + 3'-phosphoadenylylselenate." [PMID:2537056]
@@ -30711,7 +30750,7 @@
  is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  
-@@ -452447,7 +447294,6 @@
+@@ -452447,7 +447299,6 @@
  name: selenomethionine-tRNA ligase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: ATP + L-selenomethionine + tRNA(Met) = AMP + diphosphate + selenomethionyl-tRNA(Met)." [PMID:16661668, PMID:16661782]
@@ -30719,7 +30758,7 @@
  is_a: GO:0004812 ! aminoacyl-tRNA ligase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  
-@@ -452456,17 +447302,17 @@
+@@ -452456,17 +447307,17 @@
  name: selenocysteine-tRNA ligase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: tRNASec + L-Ser + ATP = Ser-tRNASec + AMP + diphosphate." [PMID:8890909, PMID:9431993, PMID:9637248]
@@ -30743,7 +30782,7 @@
  
  [Term]
  id: GO:0098621
-@@ -452478,7 +447324,6 @@
+@@ -452478,7 +447329,6 @@
  synonym: "phosphoseryl-selenocysteinyl-tRNA selenium transferase activity" EXACT []
  synonym: "SepSecS" EXACT []
  xref: EC:2.9.1.2
@@ -30751,7 +30790,7 @@
  xref: RHEA:25041
  is_a: GO:0016785 ! selenotransferase activity
  is_a: GO:0140101 ! catalytic activity, acting on a tRNA
-@@ -452494,7 +447339,6 @@
+@@ -452494,7 +447344,6 @@
  def: "Catalysis of the reaction: H+ + selenodiglutathione + NADPH = gluthathioselenol + glutathione + NADP+." [PMID:1569062, RHEA:34927]
  synonym: "selenodiglutathione-disulfide reductase (NADP) activity" EXACT []
  synonym: "selenodiglutathione-disulfide reductase activity" BROAD []
@@ -30759,7 +30798,7 @@
  xref: RHEA:34927
  is_a: GO:0015036 ! disulfide oxidoreductase activity
  is_a: GO:0016668 ! oxidoreductase activity, acting on a sulfur group of donors, NAD(P) as acceptor
-@@ -452507,7 +447351,6 @@
+@@ -452507,7 +447356,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: SeO3(2-) + 3 NADPH + 5H+ = H2Se +  3NADP+ + 3H2O." [PMID:1321713]
  synonym: "selenite reductase activity" EXACT []
@@ -30767,7 +30806,7 @@
  is_a: GO:0016651 ! oxidoreductase activity, acting on NAD(P)H
  
  [Term]
-@@ -452516,7 +447359,6 @@
+@@ -452516,7 +447364,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: 3'-phosphoadenylylselenate + NADPH = adenosine 3',5'-bisphosphate + selenite + NADP+ + H+." [PMID:14723223]
  synonym: "PAPSe reductase activity" EXACT [PMID:14723223]
@@ -30775,7 +30814,7 @@
  is_a: GO:0016651 ! oxidoreductase activity, acting on NAD(P)H
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  
-@@ -452525,7 +447367,6 @@
+@@ -452525,7 +447372,6 @@
  name: methylselenol reductase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: NADPH + H+ + CH3SeOH = NADP+ + CH3SeH + H2O." [PMID:11782468]
@@ -30783,7 +30822,7 @@
  is_a: GO:0016651 ! oxidoreductase activity, acting on NAD(P)H
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  
-@@ -452534,7 +447375,6 @@
+@@ -452534,7 +447380,6 @@
  name: methylseleninic acid reductase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: NADPH + H+ + CH3SeO2H = NADP+ + CH3SeOH + H2O." [PMID:11782468]
@@ -30791,7 +30830,7 @@
  is_a: GO:0016651 ! oxidoreductase activity, acting on NAD(P)H
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30815" xsd:anyURI
  
-@@ -452583,28 +447423,27 @@
+@@ -452583,28 +447428,27 @@
  id: GO:0098631
  name: cell adhesion mediator activity
  namespace: molecular_function
@@ -30826,7 +30865,7 @@
  
  [Term]
  id: GO:0098633
-@@ -452618,13 +447457,12 @@
+@@ -452618,13 +447462,12 @@
  id: GO:0098634
  name: cell-matrix adhesion mediator activity
  namespace: molecular_function
@@ -30842,7 +30881,7 @@
  
  [Term]
  id: GO:0098635
-@@ -452655,9 +447493,9 @@
+@@ -452655,9 +447498,9 @@
  namespace: molecular_function
  def: "Any laminin protein binding that occurs as part of cell-matrix adhesion." [GOC:dos]
  is_a: GO:0043236 ! laminin binding
@@ -30853,7 +30892,7 @@
  
  [Term]
  id: GO:0098639
-@@ -452665,9 +447503,9 @@
+@@ -452665,9 +447508,9 @@
  namespace: molecular_function
  def: "Any collagen binding that occurs as part of cell-matrix adhesion." [GOC:dos]
  is_a: GO:0005518 ! collagen binding
@@ -30864,7 +30903,7 @@
  
  [Term]
  id: GO:0098640
-@@ -452675,9 +447513,9 @@
+@@ -452675,9 +447518,9 @@
  namespace: molecular_function
  def: "Any integrin binding that occurs as part of the process of cell-matrix adhesion." [GOC:dos]
  is_a: GO:0005178 ! integrin binding
@@ -30875,7 +30914,7 @@
  
  [Term]
  id: GO:0098641
-@@ -452685,9 +447523,9 @@
+@@ -452685,9 +447528,9 @@
  namespace: molecular_function
  def: "Any cadherin binding that occurs as part of the process of cell-cell adhesion." [GOC:dos]
  is_a: GO:0045296 ! cadherin binding
@@ -30886,7 +30925,7 @@
  
  [Term]
  id: GO:0098642
-@@ -452695,11 +447533,10 @@
+@@ -452695,11 +447538,10 @@
  namespace: cellular_component
  def: "A collagen trimer that forms networks." [PMID:21421911]
  is_a: GO:0005581 ! collagen trimer
@@ -30899,7 +30938,7 @@
  
  [Term]
  id: GO:0098643
-@@ -453125,7 +447962,7 @@
+@@ -453125,7 +447967,7 @@
  id: GO:0098683
  name: cochlear hair cell ribbon synapse
  namespace: cellular_component
@@ -30908,7 +30947,7 @@
  subset: goslim_synapse
  is_a: GO:0097470 ! ribbon synapse
  created_by: dos
-@@ -453703,10 +448540,14 @@
+@@ -453703,10 +448545,14 @@
  
  [Term]
  id: GO:0098734
@@ -30926,7 +30965,7 @@
  
  [Term]
  id: GO:0098735
-@@ -453768,7 +448609,7 @@
+@@ -453768,7 +448614,7 @@
  name: 1-phosphatidylinositol 4-kinase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of 1-phosphatidylinositol 4-kinase." [PMID:21288895]
@@ -30935,7 +30974,7 @@
  is_a: GO:0019209 ! kinase activator activity
  relationship: positively_regulates GO:0004430 ! 1-phosphatidylinositol 4-kinase activity
  
-@@ -453857,9 +448698,9 @@
+@@ -453857,9 +448703,9 @@
  
  [Term]
  id: GO:0098755
@@ -30947,7 +30986,7 @@
  is_a: GO:0010231 ! maintenance of seed dormancy
  intersection_of: GO:0010231 ! maintenance of seed dormancy
  intersection_of: part_of GO:0009737 ! response to abscisic acid
-@@ -454014,7 +448855,7 @@
+@@ -454014,7 +448860,7 @@
  name: molecular function regulator activity
  namespace: molecular_function
  def: "A molecular function regulator regulates the activity of its target via non-covalent binding that does not result in covalent modification to the target. Examples of molecular function regulators include regulatory subunits of multimeric enzymes and channels. Mechanisms of regulation include allosteric changes in the target and competitive inhibition." [GOC:dos, GOC:pt]
@@ -30956,7 +30995,7 @@
  subset: gocheck_do_not_annotate
  subset: goslim_euk_cellular_processes_ribbon
  subset: goslim_flybase_ribbon
-@@ -454092,7 +448933,7 @@
+@@ -454092,7 +448938,7 @@
  
  [Term]
  id: GO:0098780
@@ -30965,7 +31004,7 @@
  namespace: biological_process
  def: "Any process that results in a change in state or activity of a cell (in terms of movement, secretion, enzyme production, gene expression, etc.) in response to the depolarization of one or more mitochondria." [GOC:dos]
  xref: Reactome:R-HSA-9840373 "Cellular response to mitochondrial stress"
-@@ -454684,7 +449525,7 @@
+@@ -454684,7 +449530,7 @@
  id: GO:0098842
  name: postsynaptic early endosome
  namespace: cellular_component
@@ -30974,7 +31013,7 @@
  comment: Commonly used markers for postsynaptic early endosomes include RAB5A and EEA1.
  subset: goslim_synapse
  is_a: GO:0005769 ! early endosome
-@@ -455110,7 +449951,6 @@
+@@ -455110,7 +449956,6 @@
  def: "A receptor-mediated endocytosis process that results in the internalization of a neurotransmitter receptor from the postsynaptic membrane endocytic zone into an endocytic vesicle." [GOC:dos]
  subset: goslim_synapse
  synonym: "postsynaptic neurotransmitter receptor endocytosis" EXACT syngo_official_label []
@@ -30982,7 +31021,7 @@
  is_a: GO:0099072 ! regulation of postsynaptic membrane neurotransmitter receptor levels
  is_a: GO:0099590 ! neurotransmitter receptor internalization
  is_a: GO:0140239 ! postsynaptic endocytosis
-@@ -455534,6 +450374,7 @@
+@@ -455534,6 +450379,7 @@
  subset: goslim_synapse
  is_a: GO:0098920 ! retrograde trans-synaptic signaling by lipid
  is_a: GO:0099542 ! trans-synaptic signaling by endocannabinoid
@@ -30990,7 +31029,7 @@
  
  [Term]
  id: GO:0098922
-@@ -455744,7 +450585,7 @@
+@@ -455744,7 +450590,7 @@
  id: GO:0098943
  name: neurotransmitter receptor transport, postsynaptic endosome to lysosome
  namespace: biological_process
@@ -30999,7 +31038,7 @@
  subset: goslim_synapse
  synonym: "postsynaptic neurotransmitter receptor endosomal trafficking" BROAD []
  is_a: GO:0006886 ! intracellular protein transport
-@@ -455852,7 +450693,7 @@
+@@ -455852,7 +450698,7 @@
  id: GO:0098953
  name: receptor diffusion trapping
  namespace: biological_process
@@ -31008,7 +31047,7 @@
  is_a: GO:0051668 ! localization within membrane
  relationship: occurs_in GO:0005886 ! plasma membrane
  
-@@ -456803,7 +451644,7 @@
+@@ -456803,7 +451649,7 @@
  id: GO:0099049
  name: clathrin coat assembly involved in endocytosis
  namespace: biological_process
@@ -31017,7 +31056,7 @@
  is_a: GO:0048268 ! clathrin coat assembly
  relationship: part_of GO:0072583 ! clathrin-dependent endocytosis
  
-@@ -457300,6 +452141,7 @@
+@@ -457300,6 +452146,7 @@
  name: channel activator activity
  namespace: molecular_function
  def: "Direct interaction with a channel (binding or modification), resulting in its opening. A channel catalyzes energy-independent facilitated diffusion, mediated by passage of a solute through a transmembrane aqueous pore or channel." [GOC:dos]
@@ -31025,7 +31064,7 @@
  synonym: "channel gating activity" EXACT []
  is_a: GO:0016247 ! channel regulator activity
  is_a: GO:0141109 ! transporter activator activity
-@@ -457310,7 +452152,7 @@
+@@ -457310,7 +452157,7 @@
  name: potassium channel activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a potassium channel, resulting in its opening." [GOC:dos]
@@ -31034,7 +31073,7 @@
  is_a: GO:0015459 ! potassium channel regulator activity
  is_a: GO:0099103 ! channel activator activity
  relationship: positively_regulates GO:0005267 ! potassium channel activity
-@@ -457332,6 +452174,7 @@
+@@ -457332,6 +452179,7 @@
  name: ion channel regulator activity
  namespace: molecular_function
  def: "Modulates the activity of a channel via direct interaction with it. A channel catalyzes energy-independent facilitated diffusion, mediated by passage of a solute through a transmembrane aqueous pore or channel." [GOC:dos]
@@ -31042,7 +31081,7 @@
  is_a: GO:0016247 ! channel regulator activity
  relationship: regulates GO:0005216 ! monoatomic ion channel activity
  
-@@ -457778,10 +452621,12 @@
+@@ -457778,10 +452626,12 @@
  namespace: biological_process
  def: "Any process that modulates the frequency, rate or extent of the directed movement of neurotransmitter receptor from the postsynaptic endosome to the postsynaptic membrane in transport vesicles." [GOC:dos, PMID:20098723]
  subset: goslim_synapse
@@ -31056,7 +31095,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0098887 ! neurotransmitter receptor transport, endosome to postsynaptic membrane
  relationship: regulates GO:0098887 ! neurotransmitter receptor transport, endosome to postsynaptic membrane
-@@ -458788,6 +453633,7 @@
+@@ -458788,6 +453638,7 @@
  def: "Cell-cell signaling in either direction across the synaptic cleft, mediated by an endocannabinoid ligand." [GOC:dos]
  subset: goslim_synapse
  is_a: GO:0099541 ! trans-synaptic signaling by lipid
@@ -31064,7 +31103,7 @@
  
  [Term]
  id: GO:0099543
-@@ -458898,6 +453744,7 @@
+@@ -458898,6 +453749,7 @@
  subset: goslim_synapse
  is_a: GO:0099542 ! trans-synaptic signaling by endocannabinoid
  is_a: GO:0099552 ! trans-synaptic signaling by lipid, modulating synaptic transmission
@@ -31072,7 +31111,7 @@
  
  [Term]
  id: GO:0099554
-@@ -459310,6 +454157,7 @@
+@@ -459310,6 +454162,7 @@
  name: neurotransmitter receptor regulator activity
  namespace: molecular_function
  def: "A molecular function that directly (via physical interaction or direct modification) activates, inhibits or otherwise modulates the activity of a neurotransmitter receptor. Modulation of activity includes changes in desensitization rate, ligand affinity, ion selectivity and pore-opening/closing." [GOC:dos, PMID:12740117, PMID:18387948]
@@ -31080,7 +31119,7 @@
  is_a: GO:0030545 ! signaling receptor regulator activity
  relationship: regulates GO:0030594 ! neurotransmitter receptor activity
  
-@@ -459318,10 +454166,6 @@
+@@ -459318,10 +454171,6 @@
  name: ligand-gated calcium channel activity
  namespace: molecular_function
  def: "Enables the transmembrane transfer of a calcium ions by a channel that opens when a specific ligand has been bound by the channel complex or one of its constituent parts." [GOC:dos]
@@ -31091,7 +31130,7 @@
  is_a: GO:0005262 ! calcium channel activity
  is_a: GO:0099094 ! ligand-gated monoatomic cation channel activity
  relationship: part_of GO:0019722 ! calcium-mediated signaling
-@@ -459643,7 +454487,6 @@
+@@ -459643,7 +454492,6 @@
  namespace: molecular_function
  def: "Positive regulation of presynaptic cytosolic calcium ion concentrations via the directed movement of calcium ions across the plasma-membrane into the cytosol via the action of voltage-gated calcium ion channels. This is the first step in synaptic transmission." [GOC:dos]
  subset: goslim_synapse
@@ -31099,7 +31138,7 @@
  is_a: GO:0005245 ! voltage-gated calcium channel activity
  intersection_of: GO:0005245 ! voltage-gated calcium channel activity
  intersection_of: part_of GO:0099533 ! positive regulation of presynaptic cytosolic calcium concentration
-@@ -459669,13 +454512,13 @@
+@@ -459669,13 +454517,13 @@
  
  [Term]
  id: GO:0099638
@@ -31119,7 +31158,7 @@
  
  [Term]
  id: GO:0099639
-@@ -459683,8 +454526,11 @@
+@@ -459683,8 +454531,11 @@
  namespace: biological_process
  def: "The directed movement of neurotransmitter receptor from the endosome to the plasma membrane in transport vesicles." [GOC:dos]
  subset: goslim_synapse
@@ -31132,7 +31171,7 @@
  
  [Term]
  id: GO:0099640
-@@ -460553,8 +455399,6 @@
+@@ -460553,8 +455404,6 @@
  def: "An isopeptidase activity that cleaves ubiquitin from a target protein to which it is conjugated." [GOC:mec, PMID:30783221]
  comment: There are two main classes of deubiquitinating enzymes: cysteine proteases (i.e., thiol dependent) and metalloproteases.
  synonym: "ubiquitinyl hydrolase activity" EXACT []
@@ -31141,7 +31180,7 @@
  is_a: GO:0019783 ! ubiquitin-like protein peptidase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/17398" xsd:anyURI
  created_by: mec
-@@ -460857,10 +455701,6 @@
+@@ -460857,10 +455706,6 @@
  def: "Catalysis of the reaction: H2O + an N-acyl-L-homoserine lactone = H+ + an N-acyl-L-homoserine." [EC:3.1.1.81]
  xref: EC:3.1.1.81
  xref: MetaCyc:3.1.1.81-RXN
@@ -31152,7 +31191,7 @@
  xref: RHEA:22576
  is_a: GO:0046573 ! lactonohydrolase activity
  property_value: skos:exactMatch EC:3.1.1.81
-@@ -460883,7 +455723,7 @@
+@@ -460883,7 +455728,7 @@
  
  [Term]
  id: GO:0102013
@@ -31161,7 +31200,7 @@
  namespace: molecular_function
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: L-glutamate(out) + ATP + H2O = L-glutamate(in) + ADP + phosphate + H+." [RHEA:29035]
  synonym: "L-glutamate-importing ATPase activity" RELATED []
-@@ -460991,7 +455831,10 @@
+@@ -460991,7 +455836,10 @@
  comment: While there is not universal consensus on the lengths of short-, medium-, long- and very-long-chain fatty acids, the GO uses the definitions in ChEBI (see CHEBI:26666, CHEBI:59554, CHEBI:15904 and CHEBI:27283).
  synonym: "cytochrome P450 fatty acid omega-hydroxylase activity" RELATED []
  xref: EC:1.14.14.80
@@ -31172,7 +31211,7 @@
  xref: RHEA:40199
  xref: RHEA:40203
  xref: RHEA:41728
-@@ -461003,6 +455846,9 @@
+@@ -461003,6 +455851,9 @@
  is_a: GO:0120250 ! fatty acid omega-hydroxylase activity
  property_value: skos:exactMatch EC:1.14.14.80
  property_value: skos:exactMatch RHEA:56748
@@ -31182,7 +31221,7 @@
  property_value: skos:narrowMatch RHEA:40199
  property_value: skos:narrowMatch RHEA:40203
  property_value: skos:narrowMatch RHEA:41728
-@@ -461013,6 +455859,7 @@
+@@ -461013,6 +455864,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14194" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/19899" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
@@ -31190,7 +31229,7 @@
  
  [Term]
  id: GO:0102035
-@@ -461064,12 +455911,12 @@
+@@ -461064,12 +455916,12 @@
  synonym: "alkylhydroperoxide reductase activity" EXACT []
  xref: EC:1.11.1.26
  xref: MetaCyc:R4-RXN
@@ -31205,7 +31244,7 @@
  
  [Term]
  id: GO:0102040
-@@ -461466,9 +456313,10 @@
+@@ -461466,9 +456318,10 @@
  
  [Term]
  id: GO:0102076
@@ -31218,7 +31257,7 @@
  xref: EC:1.13.11.71
  xref: MetaCyc:RXN-10741
  xref: RHEA:26389
-@@ -462097,7 +456945,7 @@
+@@ -462097,7 +456950,7 @@
  
  [Term]
  id: GO:0102146
@@ -31227,7 +31266,7 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: tricetin + S-adenosyl-L-methionine = H+ + 3'-O-methyltricetin + S-adenosyl-L-homocysteine." [GOC:pz, RHEA:27493]
  xref: MetaCyc:RXN-11582
-@@ -462790,7 +457638,7 @@
+@@ -462790,7 +457643,7 @@
  id: GO:0102208
  name: 2-polyprenyl-6-hydroxyphenol methylase activity
  namespace: molecular_function
@@ -31236,7 +31275,7 @@
  xref: EC:2.1.1.222
  xref: MetaCyc:RXN-12160
  xref: RHEA:27770
-@@ -462799,7 +457647,7 @@
+@@ -462799,7 +457652,7 @@
  xref: RHEA:44608
  xref: RHEA:44612
  xref: RHEA:50224
@@ -31245,7 +31284,7 @@
  property_value: skos:exactMatch EC:2.1.1.222
  property_value: skos:exactMatch RHEA:31411
  property_value: skos:narrowMatch RHEA:27770
-@@ -463107,9 +457955,8 @@
+@@ -463107,9 +457960,8 @@
  def: "OBSOLETE. Catalysis of the reaction: (2E,6E,10E)-geranylgeraniol + ATP = (2E,6E,10E)-geranylgeranyl phosphate + ADP + H+." [GOC:rynl]
  comment: The reason for obsoletion is that it more specific than the specificity of any known gene product.
  synonym: "ATP:geranylgeraniol phosphotransferase activity" EXACT []
@@ -31256,7 +31295,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28776" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  is_obsolete: true
-@@ -466211,15 +461058,17 @@
+@@ -466211,15 +461063,17 @@
  id: GO:0102545
  name: B-type glycerophospholipase activity
  namespace: molecular_function
@@ -31275,7 +31314,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27557" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30258" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31049" xsd:anyURI
-@@ -468496,7 +463345,6 @@
+@@ -468496,7 +463350,6 @@
  synonym: "sphingolipid long-chain base 4-hydroxylase activity" RELATED []
  xref: EC:1.14.18.5
  xref: MetaCyc:RXN-14250
@@ -31283,7 +31322,7 @@
  xref: RHEA:33599
  xref: RHEA:33679
  xref: RHEA:43116
-@@ -470428,7 +465276,6 @@
+@@ -470428,7 +465281,6 @@
  xref: RHEA:25367
  is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.1.1.295
@@ -31291,7 +31330,7 @@
  property_value: skos:narrowMatch RHEA:25363
  property_value: skos:narrowMatch RHEA:25367
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/19648" xsd:anyURI
-@@ -472530,9 +467377,6 @@
+@@ -472530,9 +467382,6 @@
  namespace: molecular_function
  def: "OBSOLETE. Catalysis of the reaction: S-adenosyl-L-methionine + tRNA = S-adenosyl-L-homocysteine + tRNA containing a 2'-O-nucleotide." [PMID:17242307]
  comment: This term was obsoleted because it is an unnecessray grouping term.
@@ -31301,7 +31340,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31519" xsd:anyURI
  is_obsolete: true
  consider: GO:0106339
-@@ -472560,7 +467404,7 @@
+@@ -472560,7 +467409,7 @@
  id: GO:0106055
  name: mannosyl-oligosaccharide 1,2-alpha-mannosidase complex
  namespace: cellular_component
@@ -31310,7 +31349,7 @@
  comment: An example is MNL1 (P38888) in Saccharomyces cerevisiae. PMID:19124653 (by physical interaction evidence).
  is_a: GO:0140534 ! endoplasmic reticulum protein-containing complex
  is_a: GO:1902494 ! catalytic complex
-@@ -472679,11 +467523,13 @@
+@@ -472679,11 +467528,13 @@
  name: regulation of cobalamin catabolic process
  namespace: biological_process
  def: "Any process that modulates the frequency, rate or extent of cobalamin (vitamin B12) catabolic process." [PMID:29056341]
@@ -31327,7 +31366,7 @@
  created_by: hjd
  creation_date: 2017-10-27T17:33:05Z
  
-@@ -472988,7 +467834,7 @@
+@@ -472988,7 +467839,7 @@
  id: GO:0106098
  name: NAGS/NAGK complex
  namespace: cellular_component
@@ -31336,7 +31375,7 @@
  is_a: GO:0031248 ! protein acetyltransferase complex
  is_a: GO:0061695 ! transferase complex, transferring phosphorus-containing groups
  is_a: GO:0098798 ! mitochondrial protein-containing complex
-@@ -473271,12 +468117,14 @@
+@@ -473271,12 +468122,14 @@
  name: positive regulation of cobalamin catabolic process
  namespace: biological_process
  def: "Any process that activates or increases the frequency, rate or extent of a cobalamin (vitamin B12) catabolic process." [PMID:29056341]
@@ -31354,7 +31393,7 @@
  created_by: hjd
  creation_date: 2018-05-01T18:07:12Z
  
-@@ -473285,12 +468133,14 @@
+@@ -473285,12 +468138,14 @@
  name: negative regulation of cobalamin catabolic process
  namespace: biological_process
  def: "Any process that stops, prevents or reduces the frequency, rate or extent of a cobalamin (vitamin B12) catabolic process." [PMID:29056341]
@@ -31372,7 +31411,7 @@
  created_by: hjd
  creation_date: 2018-05-01T18:12:48Z
  
-@@ -473365,9 +468215,6 @@
+@@ -473365,9 +468220,6 @@
  name: purine phosphoribosyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: RMP + diphosphate = R + 5-phospho-alpha-D-ribose 1-diphosphate." [PMID:5123876]
@@ -31382,7 +31421,7 @@
  is_a: GO:0016763 ! pentosyltransferase activity
  created_by: hjd
  creation_date: 2018-06-14T17:38:53Z
-@@ -473611,8 +468458,6 @@
+@@ -473611,8 +468463,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: protein L-lysine + 2-oxoglutarate + O2 = protein 3-hydroxy-L-lysine + succinate + CO2." [GOC:al, PMID:29915238, RHEA:57152]
  xref: EC:1.14.11.63
@@ -31391,7 +31430,7 @@
  xref: RHEA:57152
  is_a: GO:0016706 ! 2-oxoglutarate-dependent dioxygenase activity
  is_a: GO:0140096 ! catalytic activity, acting on a protein
-@@ -473627,7 +468472,6 @@
+@@ -473627,7 +468477,6 @@
  name: peptidyl-lysine 4-dioxygenase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: protein L-lysine + 2-oxoglutarate + O2 = protein 4-hydroxy-L-lysine + succinate + CO2." [GOC:pde, PMID:24486019, RHEA:57156]
@@ -31399,7 +31438,7 @@
  xref: RHEA:57156
  is_a: GO:0016706 ! 2-oxoglutarate-dependent dioxygenase activity
  is_a: GO:0140096 ! catalytic activity, acting on a protein
-@@ -473644,8 +468488,6 @@
+@@ -473644,8 +468493,6 @@
  def: "Catalyzes the reaction: 2-oxoglutarate + [protein]-L-arginine + O2 = [protein]-(3R)-3-hydroxy-L-arginine + CO2 + succinate." [PMID:29563586]
  synonym: "L-arginine 3-hydroxylase activity" EXACT []
  xref: EC:1.14.11.73
@@ -31408,7 +31447,7 @@
  xref: RHEA:41556
  xref: RHEA:56744
  xref: RHEA:57160
-@@ -473818,11 +468660,13 @@
+@@ -473818,11 +468665,13 @@
  
  [Term]
  id: GO:0106175
@@ -31426,7 +31465,7 @@
  created_by: hjd
  creation_date: 2019-02-11T19:12:53Z
  
-@@ -474178,7 +469022,7 @@
+@@ -474178,7 +469027,7 @@
  id: GO:0106215
  name: negative regulation of vesicle fusion with Golgi apparatus
  namespace: biological_process
@@ -31435,7 +31474,7 @@
  is_a: GO:0031339 ! negative regulation of vesicle fusion
  is_a: GO:0106214 ! regulation of vesicle fusion with Golgi apparatus
  intersection_of: GO:0065007 ! biological regulation
-@@ -474310,7 +469154,6 @@
+@@ -474310,7 +469159,6 @@
  name: peptide glutaryltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: glutaryl-CoA + L-lysyl-[protein] = CoA + H+ + N6-glutaryl-L-lysyl-[protein]." [GOC:sp, PMID:31542297]
@@ -31443,7 +31482,7 @@
  xref: RHEA:18009
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  property_value: skos:exactMatch RHEA:18009
-@@ -474619,8 +469462,6 @@
+@@ -474619,8 +469467,6 @@
  namespace: molecular_function
  def: "A hydroperoxy icosatetraenoate = a hydroxy epoxy icosatrienoate." [PMID:12881489, RHEA:55560]
  xref: EC:5.4.4.7
@@ -31452,7 +31491,7 @@
  xref: RHEA:37931
  xref: RHEA:37939
  xref: RHEA:37951
-@@ -474755,6 +469596,7 @@
+@@ -474755,6 +469601,7 @@
  xref: RHEA:37775
  xref: RHEA:64204
  xref: RHEA:64228
@@ -31460,7 +31499,7 @@
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
  property_value: skos:exactMatch EC:2.3.1.n7
  property_value: skos:exactMatch RHEA:32995
-@@ -474775,6 +469617,7 @@
+@@ -474775,6 +469622,7 @@
  property_value: skos:narrowMatch RHEA:37775
  property_value: skos:narrowMatch RHEA:64204
  property_value: skos:narrowMatch RHEA:64228
@@ -31468,7 +31507,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27226" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  created_by: hjd
-@@ -474907,7 +469750,7 @@
+@@ -474907,7 +469755,7 @@
  id: GO:0106273
  name: cytosol to ERGIC protein transport
  namespace: biological_process
@@ -31477,7 +31516,7 @@
  is_a: GO:0015031 ! protein transport
  created_by: hjd
  creation_date: 2020-07-01T17:28:07Z
-@@ -474931,13 +469774,15 @@
+@@ -474931,13 +469779,15 @@
  synonym: "protein-arginine ADP-ribosyltransferase activity" EXACT []
  xref: EC:2.4.2.31
  xref: MetaCyc:2.4.2.31-RXN
@@ -31494,7 +31533,7 @@
  created_by: hjd
  creation_date: 2020-07-02T01:37:02Z
  
-@@ -475148,7 +469993,6 @@
+@@ -475148,7 +469998,6 @@
  namespace: molecular_function
  def: "OBSOLETE. Catalysis of the reaction: NADH + H+ + O2 = NAD + hydrogen peroxide (H2O2)." [GOC:rynl]
  comment: The reason for obsoletion is that it more specific than the specificity of any known gene product.
@@ -31502,7 +31541,7 @@
  is_obsolete: true
  replaced_by: GO:0016174
  created_by: hjd
-@@ -475160,7 +470004,6 @@
+@@ -475160,7 +470009,6 @@
  namespace: molecular_function
  def: "OBSOLETE. Catalysis of the reaction: NADPH + H+ + O2 = NADP + hydrogen peroxide (H2O2)." [GOC:rynl]
  comment: The reason for obsoletion is that it more specific than the specificity of any known gene product.
@@ -31510,7 +31549,7 @@
  is_obsolete: true
  replaced_by: GO:0016174
  created_by: hjd
-@@ -475302,8 +470145,6 @@
+@@ -475302,8 +470150,6 @@
  name: progesterone 21-hydroxylase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: O2 + progesterone + reduced [NADPH--hemoprotein reductase] = 21-hydroxyprogesterone + H+ + H2O + oxidized [NADPH--hemoprotein reductase]." [PMID:25855791, RHEA:50304]
@@ -31519,7 +31558,7 @@
  xref: RHEA:50304
  is_a: GO:0004509 ! steroid 21-monooxygenase activity
  property_value: skos:exactMatch RHEA:50304
-@@ -475318,13 +470159,6 @@
+@@ -475318,13 +470164,6 @@
  def: "Catalysis of the reactions: ATP + protein serine = ADP + protein serine phosphate." [RHEA:17989]
  comment: Note that this term is to annotate proteins the specifically phosphorylate a serine residue on a protein. An example is human PIKFYVE (UniProt:Q9Y2I7). For dual specificity protein kinases, use 'protein serine/threonine kinase activity' ; GO:0004712.
  synonym: "protein-serine kinase activity" EXACT []
@@ -31533,7 +31572,7 @@
  xref: RHEA:15881
  xref: RHEA:17989
  xref: RHEA:46600
-@@ -475549,7 +470383,7 @@
+@@ -475549,7 +470388,7 @@
  
  [Term]
  id: GO:0106329
@@ -31542,7 +31581,7 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: H2O + L-phenylalanine + O2 = 3-phenylpyruvate + H2O2 + NH4+." [RHEA:61240]
  xref: RHEA:61240
-@@ -475676,7 +470510,6 @@
+@@ -475676,7 +470515,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: guanosine(34) in tRNA + S-adenosyl-L-methionine = 2'-O-methylguanosine(34) in tRNA + H+ + S-adenosyl-L-homocysteine." [PMID:31943105, RHEA:85171]
  synonym: "tRNA (guanosine(34)-2'-O)-methyltransferase activity" EXACT []
@@ -31550,7 +31589,7 @@
  xref: RHEA:85171
  is_a: GO:0016423 ! tRNA (guanine) methyltransferase activity
  property_value: skos:broadMatch EC:2.1.1.205
-@@ -475811,6 +470644,7 @@
+@@ -475811,6 +470649,7 @@
  synonym: "U2 snRNA adenosine m6 methyltransferase activity" EXACT []
  synonym: "U2 snRNA adenosine N6 methyltransferase activity" EXACT []
  is_a: GO:0106346 ! snRNA methyltransferase activity
@@ -31558,7 +31597,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27392" xsd:anyURI
  created_by: hjd
  creation_date: 2020-12-18T15:12:57Z
-@@ -476172,7 +471006,6 @@
+@@ -476172,7 +471011,6 @@
  name: 2-hydroxy-ATP hydrolase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: 2-hydroxy-ATP + H2O = 2-hydroxy-AMP + H+ + diphosphate." [PMID:11139615, RHEA:67392]
@@ -31566,7 +31605,7 @@
  xref: RHEA:67392
  is_a: GO:0047429 ! nucleoside triphosphate diphosphatase activity
  property_value: skos:exactMatch RHEA:67392
-@@ -476186,7 +471019,6 @@
+@@ -476186,7 +471024,6 @@
  name: 2-hydroxy-dATP hydrolase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: 2-hydroxy-dATP + H2O = 2-hydroxy-dAMP + H+ + diphosphate." [PMID:11139615, RHEA:31583]
@@ -31574,7 +31613,7 @@
  xref: RHEA:31583
  is_a: GO:0047429 ! nucleoside triphosphate diphosphatase activity
  property_value: skos:exactMatch RHEA:31583
-@@ -476200,7 +471032,6 @@
+@@ -476200,7 +471037,6 @@
  name: 8-oxo-(d)RTP hydrolase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: 8-oxo-(d)RTP + H20 = 8-oxo-(d)RMP + diphosphate + H+." [PMID:11139615]
@@ -31582,7 +31621,7 @@
  is_a: GO:0047429 ! nucleoside triphosphate diphosphatase activity
  property_value: skos:broadMatch EC:3.6.1.9
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23401" xsd:anyURI
-@@ -476235,6 +471066,8 @@
+@@ -476235,6 +471071,8 @@
  def: "Any process which produces a dAMP from derivatives of it, without de novo synthesis." [PMID:21829339, PMID:6605343]
  is_a: GO:0006170 ! dAMP biosynthetic process
  is_a: GO:0106381 ! purine deoxyribonucleotide salvage
@@ -31591,7 +31630,7 @@
  created_by: hjd
  creation_date: 2021-06-11T16:51:09Z
  
-@@ -476245,6 +471078,8 @@
+@@ -476245,6 +471083,8 @@
  def: "Any process which produces a dGMP from derivatives of it, without de novo synthesis." [PMID:21829339, PMID:6605343]
  is_a: GO:0006181 ! dGMP biosynthetic process
  is_a: GO:0106381 ! purine deoxyribonucleotide salvage
@@ -31600,7 +31639,7 @@
  created_by: hjd
  creation_date: 2021-06-11T19:36:06Z
  
-@@ -476408,8 +471243,8 @@
+@@ -476408,8 +471248,8 @@
  id: GO:0106391
  name: bI4 intron splicing complex
  namespace: cellular_component
@@ -31611,7 +31650,7 @@
  is_a: GO:1902555 ! endoribonuclease complex
  created_by: hjd
  creation_date: 2021-10-08T14:28:33Z
-@@ -476418,8 +471253,8 @@
+@@ -476418,8 +471258,8 @@
  id: GO:0106392
  name: bI3 intron splicing complex
  namespace: cellular_component
@@ -31622,7 +31661,7 @@
  is_a: GO:1902555 ! endoribonuclease complex
  created_by: hjd
  creation_date: 2021-10-08T14:43:33Z
-@@ -476836,6 +471671,9 @@
+@@ -476836,6 +471676,9 @@
  xref: RHEA:29195
  xref: RHEA:29199
  xref: RHEA:30187
@@ -31632,7 +31671,7 @@
  is_a: GO:0004152 ! dihydroorotate dehydrogenase activity
  is_a: GO:0016635 ! oxidoreductase activity, acting on the CH-CH group of donors, quinone or related compound as acceptor
  property_value: skos:exactMatch EC:1.3.5.2
-@@ -476844,6 +471682,9 @@
+@@ -476844,6 +471687,9 @@
  property_value: skos:narrowMatch RHEA:28691
  property_value: skos:narrowMatch RHEA:29195
  property_value: skos:narrowMatch RHEA:29199
@@ -31642,7 +31681,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23786" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  created_by: hjd
-@@ -476920,10 +471761,8 @@
+@@ -476920,10 +471766,8 @@
  synonym: "vitamin A esterase" NARROW []
  xref: EC:3.1.1.1
  xref: MetaCyc:CARBOXYLESTERASE-RXN
@@ -31654,7 +31693,7 @@
  xref: RHEA:31779
  xref: RHEA:38555
  xref: RHEA:47348
-@@ -476941,6 +471780,7 @@
+@@ -476941,6 +471785,7 @@
  is_a: GO:0052689 ! carboxylic ester hydrolase activity
  property_value: skos:exactMatch EC:3.1.1.1
  property_value: skos:exactMatch RHEA:21164
@@ -31662,7 +31701,7 @@
  property_value: skos:narrowMatch RHEA:31779
  property_value: skos:narrowMatch RHEA:38555
  property_value: skos:narrowMatch RHEA:47348
-@@ -478183,7 +473023,6 @@
+@@ -478183,7 +473028,6 @@
  comment: In S. cerevisiae, this complex is formed by RAI1 and RAT1; in H. sapiens it is formed by Twi12, Xrn2 and Tan1.
  synonym: "TXT complex" EXACT [PMID:23084833]
  is_a: GO:0140513 ! nuclear protein-containing complex
@@ -31670,7 +31709,7 @@
  is_a: GO:1905354 ! exoribonuclease complex
  created_by: kmv
  creation_date: 2018-03-16T18:55:17Z
-@@ -478787,7 +473626,7 @@
+@@ -478787,7 +473631,7 @@
  id: GO:0110155
  name: NAD-cap decapping
  namespace: biological_process
@@ -31679,7 +31718,7 @@
  is_a: GO:0110154 ! RNA decapping
  created_by: kmv
  creation_date: 2019-07-08T17:27:56Z
-@@ -479019,10 +473858,11 @@
+@@ -479019,10 +473863,11 @@
  id: GO:0120009
  name: intermembrane lipid transfer
  namespace: biological_process
@@ -31692,7 +31731,7 @@
  created_by: krc
  creation_date: 2017-03-16T20:30:42Z
  
-@@ -479030,10 +473870,11 @@
+@@ -479030,10 +473875,11 @@
  id: GO:0120010
  name: intermembrane phospholipid transfer
  namespace: biological_process
@@ -31705,7 +31744,7 @@
  created_by: krc
  creation_date: 2017-03-16T20:56:03Z
  
-@@ -479041,10 +473882,11 @@
+@@ -479041,10 +473887,11 @@
  id: GO:0120011
  name: intermembrane sterol transfer
  namespace: biological_process
@@ -31718,7 +31757,7 @@
  created_by: krc
  creation_date: 2017-03-16T22:15:40Z
  
-@@ -479052,10 +473894,11 @@
+@@ -479052,10 +473899,11 @@
  id: GO:0120012
  name: intermembrane sphingolipid transfer
  namespace: biological_process
@@ -31731,7 +31770,7 @@
  created_by: krc
  creation_date: 2017-03-16T22:20:45Z
  
-@@ -479063,21 +473906,15 @@
+@@ -479063,21 +473911,15 @@
  id: GO:0120013
  name: lipid transfer activity
  namespace: molecular_function
@@ -31756,7 +31795,7 @@
  created_by: krc
  creation_date: 2017-03-17T03:17:29Z
  
-@@ -479085,13 +473922,14 @@
+@@ -479085,13 +473927,14 @@
  id: GO:0120014
  name: phospholipid transfer activity
  namespace: molecular_function
@@ -31773,7 +31812,7 @@
  created_by: krc
  creation_date: 2017-03-17T03:34:17Z
  
-@@ -479099,16 +473937,14 @@
+@@ -479099,16 +473942,14 @@
  id: GO:0120015
  name: sterol transfer activity
  namespace: molecular_function
@@ -31793,7 +31832,7 @@
  created_by: krc
  creation_date: 2017-03-17T03:46:28Z
  
-@@ -479116,12 +473952,13 @@
+@@ -479116,12 +473957,13 @@
  id: GO:0120016
  name: sphingolipid transfer activity
  namespace: molecular_function
@@ -31808,7 +31847,7 @@
  created_by: krc
  creation_date: 2017-03-17T03:52:30Z
  
-@@ -479130,14 +473967,14 @@
+@@ -479130,14 +473972,14 @@
  name: ceramide transfer activity
  namespace: molecular_function
  alt_id: GO:0035620
@@ -31826,7 +31865,7 @@
  created_by: krc
  creation_date: 2010-12-08T12:32:50Z
  
-@@ -479145,16 +473982,13 @@
+@@ -479145,16 +473987,13 @@
  id: GO:0120019
  name: phosphatidylcholine transfer activity
  namespace: molecular_function
@@ -31846,7 +31885,7 @@
  created_by: krc
  creation_date: 2017-03-17T04:22:47Z
  
-@@ -479163,20 +473997,14 @@
+@@ -479163,20 +474002,14 @@
  name: cholesterol transfer activity
  namespace: molecular_function
  alt_id: GO:0017127
@@ -31870,7 +31909,7 @@
  created_by: krc
  creation_date: 2017-03-17T04:46:12Z
  
-@@ -479184,12 +474012,13 @@
+@@ -479184,12 +474017,13 @@
  id: GO:0120021
  name: oxysterol transfer activity
  namespace: molecular_function
@@ -31886,7 +31925,7 @@
  created_by: krc
  creation_date: 2017-03-17T04:50:30Z
  
-@@ -479500,6 +474329,7 @@
+@@ -479500,6 +474334,7 @@
  xref: MetaCyc:RXN-18779
  xref: RHEA:52808
  is_a: GO:0106346 ! snRNA methyltransferase activity
@@ -31894,7 +31933,7 @@
  property_value: skos:exactMatch EC:2.1.1.346
  property_value: skos:exactMatch RHEA:52808
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/13569" xsd:anyURI
-@@ -479523,7 +474353,6 @@
+@@ -479523,7 +474358,6 @@
  name: ribitol beta-1,4-xylosyltransferase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: UDP-D-xylose + D-ribitol 5-phosphate-R = UDP + beta1,4-xylosyl-D-ribitol 5-phosphate-R." [PMID:27733679]
@@ -31902,7 +31941,7 @@
  is_a: GO:0035252 ! UDP-xylosyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/13641" xsd:anyURI
  created_by: krc
-@@ -481771,6 +476600,7 @@
+@@ -481771,6 +476605,7 @@
  name: recombinase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a recombinase." [GOC:mah, PMID:32414915]
@@ -31910,7 +31949,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/19555" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/19631" xsd:anyURI
-@@ -481781,7 +476611,7 @@
+@@ -481781,7 +476616,7 @@
  id: GO:0120231
  name: DNA recombinase auxiliary factor complex
  namespace: cellular_component
@@ -31919,7 +31958,7 @@
  synonym: "DNA recombinase accessory factor complex" EXACT [PMID:32414915]
  synonym: "DNA recombinase activator complex" EXACT [PMID:32414915]
  is_a: GO:0150005 ! enzyme activator complex
-@@ -481951,7 +476781,6 @@
+@@ -481951,7 +476786,6 @@
  synonym: "2-iminobutanoate/2-iminopropanoate deaminase" BROAD [EC:3.5.99.10]
  xref: KEGG_REACTION:R11098
  xref: MetaCyc:RXN-15123
@@ -31927,7 +31966,7 @@
  xref: RHEA:39975
  is_a: GO:0120241 ! 2-iminobutanoate/2-iminopropanoate deaminase activity
  property_value: skos:exactMatch RHEA:39975
-@@ -482211,9 +477040,10 @@
+@@ -482211,9 +477045,10 @@
  synonym: "ciliary MtQ" EXACT []
  is_a: GO:0110165 ! cellular anatomical structure
  relationship: has_part GO:0005874 ! microtubule
@@ -31939,7 +31978,7 @@
  created_by: krc
  creation_date: 2020-09-29T16:22:22Z
  
-@@ -482940,11 +477770,12 @@
+@@ -482940,11 +477775,12 @@
  name: ciliary basal body segregation
  namespace: biological_process
  def: "The process in which the duplicated basal bodies migrate in pairs to the mitotic poles of the nucleus and results in equal distribution in the daughter cells. Ciliary basal body segregation ensures inheritance of the duplicated mitochondrial DNA to the two daughter cells in the Trypanosoma parasites." [GOC:ach, GOC:krc, PMID:1876188, PMID:26272611, PMID:26862392, PMID:27252853, PMID:4055898]
@@ -31956,7 +31995,7 @@
  created_by: krc
  creation_date: 2021-03-27T04:04:14Z
  
-@@ -483077,21 +477908,27 @@
+@@ -483077,21 +477913,27 @@
  
  [Term]
  id: GO:0120322
@@ -31990,7 +32029,7 @@
  created_by: krc
  creation_date: 2021-07-20T18:58:34Z
  
-@@ -483526,7 +478363,7 @@
+@@ -483526,7 +478368,7 @@
  id: GO:0120513
  name: 2-(3-amino-3-carboxypropyl)histidine synthase complex
  namespace: cellular_component
@@ -31999,7 +32038,7 @@
  synonym: "Dph1-Dph2 complex" EXACT []
  is_a: GO:1990234 ! transferase complex
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27957" xsd:anyURI
-@@ -483823,6 +478660,10 @@
+@@ -483823,6 +478665,10 @@
  xref: RHEA:86167
  xref: RHEA:86487
  xref: RHEA:86591
@@ -32010,7 +32049,7 @@
  is_a: GO:0003997 ! acyl-CoA oxidase activity
  property_value: skos:exactMatch RHEA:78851
  property_value: skos:narrowMatch RHEA:38971
-@@ -483845,6 +478686,10 @@
+@@ -483845,6 +478691,10 @@
  property_value: skos:narrowMatch RHEA:86167
  property_value: skos:narrowMatch RHEA:86487
  property_value: skos:narrowMatch RHEA:86591
@@ -32021,7 +32060,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28733" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
  created_by: sjm
-@@ -484092,7 +478937,6 @@
+@@ -484092,7 +478942,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: a 4-hydroxy-3-methoxy-5-(all-trans-polyprenyl)benzoate + H+ = a 2-methoxy-6-(all-trans-polyprenyl)phenol + CO2." [PMID:38295803, PMID:38425362, RHEA:81179]
  xref: EC:4.1.1.130
@@ -32029,7 +32068,7 @@
  xref: RHEA:44768
  xref: RHEA:81179
  xref: RHEA:81263
-@@ -484207,10 +479051,9 @@
+@@ -484207,10 +479056,9 @@
  id: GO:0120547
  name: heme A synthase activity
  namespace: molecular_function
@@ -32041,7 +32080,7 @@
  xref: RHEA:63388
  is_a: GO:0016725 ! oxidoreductase activity, acting on CH or CH2 groups
  property_value: skos:exactMatch EC:1.17.99.9
-@@ -484559,7 +479402,10 @@
+@@ -484559,7 +479407,10 @@
  def: "Catalysis of the reaction: N6-[(R)-dihydrolipoyl]-L-lysyl-[protein] + glutaryl-CoA = CoA + N6-[(R)-S8-glutaryldihydrolipoyl]-L-lysyl-[protein]." [PMID:29191460, RHEA:86675]
  xref: RHEA:86675
  is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
@@ -32052,7 +32091,7 @@
  created_by: sjm
  creation_date: 2026-01-07T15:48:37Z
  
-@@ -484616,7 +479462,7 @@
+@@ -484616,7 +479467,7 @@
  
  [Term]
  id: GO:0120574
@@ -32061,7 +32100,7 @@
  namespace: biological_process
  def: "Any process leading to the modification of the GPI-anchor after its transfer and attachment to a protein." [PMID:32156170]
  xref: MetaCyc:PWY-8602
-@@ -484651,8 +479497,9 @@
+@@ -484651,8 +479502,9 @@
  name: 1,2-dehydro-N-beta-alanyldopamine biosynthetic process
  namespace: biological_process
  def: "The chemical reactions and pathways resulting in the formation of 1,2-dehydro-N-beta-alanyldopamine via N-beta-alanyldopamine (NBAD). In insects, these sclerotizing precursors are involved in the cross-linking of cuticular proteins hardening (sclerotizing) and pigmenting the cuticle." [PMID:19932179, PMID:32709620]
@@ -32073,7 +32112,7 @@
  is_a: GO:0046148 ! pigment biosynthetic process
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32029" xsd:anyURI
  created_by: sjm
-@@ -484663,14 +479510,28 @@
+@@ -484663,14 +479515,28 @@
  name: 1,2-dehydro-N-acetyldopamine biosynthetic process
  namespace: biological_process
  def: "The chemical reactions and pathways resulting in the formation of 1,2-dehydro-N-acetyldopamine via N-acetyldopamine (NADA). In insects, these sclerotizing precursors are involved in the cross-linking of cuticular proteins hardening (sclerotizing) and pigmenting the cuticle." [PMID:19932179, PMID:32709620]
@@ -32104,7 +32143,7 @@
  id: GO:0140001
  name: morula formation
  namespace: biological_process
-@@ -484906,7 +479767,6 @@
+@@ -484906,7 +479772,6 @@
  namespace: biological_process
  def: "The process in which ADP is transported across a mitochondrial membrane, into or out of the mitochondrion." [PMID:2541251]
  is_a: GO:0015866 ! ADP transport
@@ -32112,7 +32151,7 @@
  is_a: GO:1901679 ! nucleotide transmembrane transport
  created_by: pg
  creation_date: 2017-04-10T15:14:34Z
-@@ -485506,7 +480366,7 @@
+@@ -485506,7 +480371,7 @@
  id: GO:0140073
  name: bioadhesive activity
  namespace: molecular_function
@@ -32121,7 +32160,7 @@
  is_a: GO:0005198 ! structural molecule activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29499" xsd:anyURI
  created_by: pg
-@@ -485885,24 +480745,6 @@
+@@ -485885,24 +480750,6 @@
  subset: goslim_plant_ribbon
  subset: goslim_prokaryote
  subset: goslim_prokaryote_ribbon
@@ -32146,7 +32185,7 @@
  is_a: GO:0003674 ! molecular_function
  relationship: has_part GO:0005488 ! binding
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14221" xsd:anyURI
-@@ -486003,23 +480845,30 @@
+@@ -486003,23 +480850,30 @@
  
  [Term]
  id: GO:0140112
@@ -32183,7 +32222,7 @@
  created_by: pg
  creation_date: 2017-10-23T12:00:11Z
  
-@@ -486288,9 +481137,6 @@
+@@ -486288,9 +481142,6 @@
  def: "Enables the transmembrane transfer of a monoatomic cation by a channel that opens in response to a mechanical stress." [GOC:ha, PMID:22343900]
  synonym: "mechanically-gated cation channel activity" EXACT []
  synonym: "mechanosensitive cation channel activity" BROAD []
@@ -32193,7 +32232,7 @@
  is_a: GO:0005261 ! monoatomic cation channel activity
  is_a: GO:0008381 ! mechanosensitive monoatomic ion channel activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14588" xsd:anyURI
-@@ -486580,7 +481426,7 @@
+@@ -486580,7 +481431,7 @@
  id: GO:0140162
  name: venom-mediated vasodilation by activation of bradykinin receptor signaling pathway
  namespace: biological_process
@@ -32202,7 +32241,7 @@
  synonym: "venom-mediated vasodilation by activation of bradykinin-dependent signaling" EXACT []
  synonym: "venom-mediated vasodilation through activity of bradykinin" EXACT []
  is_a: GO:0044513 ! venom-mediated perturbation of G protein-coupled receptor signaling pathway
-@@ -486617,7 +481463,7 @@
+@@ -486617,7 +481468,7 @@
  id: GO:0140165
  name: venom-mediated vasodilation by activation of nitric oxide-cGMP-mediated signaling
  namespace: biological_process
@@ -32211,7 +32250,7 @@
  synonym: "venom-mediated vasodilation induced by nitric oxide activity" EXACT []
  is_a: GO:0044509 ! venom-mediated perturbation of signal transduction
  is_a: GO:0044551 ! venom-mediated vasodilation
-@@ -486629,7 +481475,7 @@
+@@ -486629,7 +481480,7 @@
  id: GO:0140166
  name: venom-mediated vasodilation via suppression of angiotensin maturation
  namespace: biological_process
@@ -32220,7 +32259,7 @@
  synonym: "venom-mediated vasodilation mediated by inhibition of angiotensin-converting enzyme" EXACT []
  synonym: "venom-mediated vasodilation through perturbation of angiotensin maturation" EXACT []
  is_a: GO:0044509 ! venom-mediated perturbation of signal transduction
-@@ -486709,8 +481555,10 @@
+@@ -486709,8 +481560,10 @@
  def: "Catalysis of the reaction: (R)-lactate + FAD + H+ = FADH2 + pyruvate." [RHEA:82479]
  xref: RHEA:82479
  is_a: GO:0047809 ! D-lactate dehydrogenase activity
@@ -32231,7 +32270,7 @@
  created_by: pg
  creation_date: 2025-04-17T08:20:22Z
  
-@@ -486753,9 +481601,10 @@
+@@ -486753,9 +481606,10 @@
  
  [Term]
  id: GO:0140174
@@ -32243,7 +32282,7 @@
  xref: RHEA:82483
  xref: RHEA:82487
  xref: RHEA:82491
-@@ -486889,7 +481738,7 @@
+@@ -486889,7 +481743,7 @@
  id: GO:0140183
  name: venom-mediated vasoconstriction via activation of endothelin receptor signaling pathway
  namespace: biological_process
@@ -32252,7 +32291,7 @@
  synonym: "venom-mediated vasoconstriction via activation of endothelin signaling pathway" EXACT []
  synonym: "venom-mediated vasoconstriction via activation of endothelin-dependent signaling" EXACT []
  synonym: "venom-mediated vasoconstriction via endothelin receptor agonism" EXACT []
-@@ -487219,8 +482068,6 @@
+@@ -487219,8 +482073,6 @@
  name: folic acid:proton symporter activity
  namespace: molecular_function
  def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: folic acid(out) + H+(out) = folic acid(in) + H+(in). The main folic acid symporter is the Proton-Coupled Folate Transporter (PCFT/SLC46A1), which has similar affinity for transport of reduced folates (5-methyl THF, 5-formyl THF) and folic acid." [PMID:24745983]
@@ -32261,7 +32300,7 @@
  xref: TC:2.A.1.50.1
  is_a: GO:0008517 ! folic acid transmembrane transporter activity
  is_a: GO:0015295 ! solute:proton symporter activity
-@@ -487428,7 +482275,7 @@
+@@ -487428,7 +482280,7 @@
  id: GO:0140227
  name: serotonin-gated cation-selective signaling pathway
  namespace: biological_process
@@ -32270,7 +32309,7 @@
  synonym: "5-HT-gated cation-selective signaling pathway" EXACT []
  synonym: "5-HT-gated cation-selective signalling pathway" EXACT []
  synonym: "5-hydroxytryptamine-gated cation-selective signaling pathway" EXACT []
-@@ -487570,14 +482417,16 @@
+@@ -487570,14 +482422,16 @@
  id: GO:0140238
  name: presynaptic endocytosis
  namespace: biological_process
@@ -32288,7 +32327,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/synapse/issues/230" xsd:anyURI
  created_by: pg
  creation_date: 2018-07-15T07:33:55Z
-@@ -487586,21 +482435,23 @@
+@@ -487586,21 +482440,23 @@
  id: GO:0140239
  name: postsynaptic endocytosis
  namespace: biological_process
@@ -32314,7 +32353,7 @@
  namespace: cellular_component
  def: "A neuron to neuron synapse of a pyramidal neuron in the entorhinal cortex onto a granule cell in the dentate gyrus of the hippocampus." [PMID:22727665, PMID:29199135]
  subset: goslim_synapse
-@@ -488262,26 +483113,33 @@
+@@ -488262,26 +483118,33 @@
  def: "OBSOLETE. The transfer, from NAD, of a single (mono) ADP-ribose molecule to protein amino acids." [PMID:25043379]
  comment: This term was obsoleted because it represents a molecular function.
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23249" xsd:anyURI
@@ -32355,7 +32394,7 @@
  created_by: pg
  creation_date: 2018-11-22T14:34:24Z
  
-@@ -488390,7 +483248,6 @@
+@@ -488390,7 +483253,6 @@
  synonym: "small molecular sensor activity" EXACT []
  synonym: "small molecule sensing activity" EXACT []
  synonym: "small molecule sensor activity" NARROW []
@@ -32363,7 +32402,7 @@
  is_a: GO:0098772 ! molecular function regulator activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28772" xsd:anyURI
  created_by: pg
-@@ -488509,10 +483366,12 @@
+@@ -488509,10 +483371,12 @@
  id: GO:0140309
  name: unfolded protein holdase activity
  namespace: molecular_function
@@ -32377,7 +32416,7 @@
  synonym: "unfolded protein carrier activity" EXACT []
  is_a: GO:0140597 ! protein carrier activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30552" xsd:anyURI
-@@ -488539,7 +483398,6 @@
+@@ -488539,7 +483403,6 @@
  name: protein sequestering activity
  namespace: molecular_function
  def: "Binding to a protein to prevent it from interacting with other partners or to inhibit its localization to the area of the cell or complex where it is active." [PMID:1493333]
@@ -32385,7 +32424,7 @@
  is_a: GO:0140313 ! molecular sequestering activity
  intersection_of: GO:0140313 ! molecular sequestering activity
  intersection_of: has_part GO:0005515 ! protein binding
-@@ -488555,8 +483413,6 @@
+@@ -488555,8 +483418,6 @@
  alt_id: GO:0098748
  def: "Binding directly to the structural scaffolding elements of a vesicle coat (such as clathrin or COPII), and bridging the membrane, cargo receptor, and membrane deformation machinery." [PMID:25795254]
  synonym: "endocytic adaptor activity" NARROW []
@@ -32394,7 +32433,7 @@
  is_a: GO:0030674 ! protein-macromolecule adaptor activity
  relationship: part_of GO:0016192 ! vesicle-mediated transport
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/17553" xsd:anyURI
-@@ -488575,10 +483431,6 @@
+@@ -488575,10 +483436,6 @@
  subset: goslim_plant_ribbon
  subset: goslim_prokaryote
  subset: goslim_prokaryote_ribbon
@@ -32405,7 +32444,7 @@
  is_a: GO:0003674 ! molecular_function
  created_by: pg
  creation_date: 2019-03-28T10:00:25Z
-@@ -488634,9 +483486,6 @@
+@@ -488634,9 +483491,6 @@
  comment: Examples of protein carriers include the soluble TIM chaperone complexes of S. cerevisiae Tim9-Tim10 and Tim8-Tim13, that provide a shuttle system between TOM and the membrane insertases TIM22 and SAM and, thus, ensure that precursors are kept in a translocation-competent conformation.
  synonym: "protein carrier activity" RELATED []
  synonym: "protein transport chaperone" RELATED []
@@ -32415,7 +32454,7 @@
  is_a: GO:0005215 ! transporter activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/17073" xsd:anyURI
  created_by: pg
-@@ -488755,8 +483604,6 @@
+@@ -488755,8 +483609,6 @@
  synonym: "phospholipid-transporting ATPase activity" RELATED [EC:7.6.2.1]
  xref: EC:7.6.2.1
  xref: MetaCyc:3.6.3.1-RXN
@@ -32424,7 +32463,7 @@
  is_a: GO:0140303 ! intramembrane lipid carrier activity
  is_a: GO:0140657 ! ATP-dependent activity
  property_value: skos:broadMatch RHEA:66132
-@@ -488827,13 +483674,14 @@
+@@ -488827,13 +483679,14 @@
  id: GO:0140332
  name: lipopolysaccharide transfer activity
  namespace: molecular_function
@@ -32441,7 +32480,7 @@
  created_by: pg
  creation_date: 2019-05-13T08:17:35Z
  
-@@ -488894,9 +483742,10 @@
+@@ -488894,9 +483747,10 @@
  id: GO:0140337
  name: diacylglyceride transfer activity
  namespace: molecular_function
@@ -32454,7 +32493,7 @@
  created_by: pg
  creation_date: 2019-05-16T11:28:08Z
  
-@@ -488905,11 +483754,12 @@
+@@ -488905,11 +483759,12 @@
  name: sphingomyelin transfer activity
  namespace: molecular_function
  alt_id: GO:0010175
@@ -32469,7 +32508,7 @@
  created_by: pg
  creation_date: 2019-05-16T11:31:58Z
  
-@@ -488917,9 +483767,10 @@
+@@ -488917,9 +483772,10 @@
  id: GO:0140339
  name: phosphatidylglycerol transfer activity
  namespace: molecular_function
@@ -32482,7 +32521,7 @@
  created_by: pg
  creation_date: 2019-05-16T11:34:45Z
  
-@@ -488927,10 +483778,11 @@
+@@ -488927,10 +483783,11 @@
  id: GO:0140340
  name: cerebroside transfer activity
  namespace: molecular_function
@@ -32496,7 +32535,7 @@
  created_by: pg
  creation_date: 2019-05-16T11:37:31Z
  
-@@ -488959,9 +483811,10 @@
+@@ -488959,9 +483816,10 @@
  id: GO:0140343
  name: phosphatidylserine transfer activity
  namespace: molecular_function
@@ -32508,7 +32547,7 @@
  created_by: pg
  creation_date: 2019-05-16T11:46:19Z
  
-@@ -488969,9 +483822,10 @@
+@@ -488969,9 +483827,10 @@
  id: GO:0140344
  name: triglyceride transfer activity
  namespace: molecular_function
@@ -32521,7 +32560,7 @@
  created_by: pg
  creation_date: 2019-05-16T11:53:59Z
  
-@@ -489099,15 +483953,15 @@
+@@ -489099,15 +483958,15 @@
  
  [Term]
  id: GO:0140355
@@ -32543,7 +32582,7 @@
  created_by: pg
  creation_date: 2019-05-27T09:56:50Z
  
-@@ -489129,12 +483983,13 @@
+@@ -489129,12 +483988,13 @@
  
  [Term]
  id: GO:0140357
@@ -32558,7 +32597,7 @@
  created_by: pg
  creation_date: 2019-05-28T07:40:48Z
  
-@@ -489166,12 +484021,6 @@
+@@ -489166,12 +484026,6 @@
  synonym: "ATP binding cassette transporter" EXACT []
  synonym: "ATP-binding cassette (ABC) transporter activity" EXACT []
  synonym: "ATP-binding cassette transporter" EXACT []
@@ -32571,7 +32610,7 @@
  xref: TC:3.A.1
  xref: Wikipedia:ATP-binding_cassette_transporter
  is_a: GO:0042626 ! ATPase-coupled transmembrane transporter activity
-@@ -489246,7 +484095,7 @@
+@@ -489246,7 +484100,7 @@
  id: GO:0140367
  name: antibacterial innate immune response
  namespace: biological_process
@@ -32580,7 +32619,7 @@
  is_a: GO:0042742 ! defense response to bacterium
  is_a: GO:0045087 ! innate immune response
  created_by: pg
-@@ -489882,7 +484731,7 @@
+@@ -489882,7 +484736,7 @@
  id: GO:0140414
  name: phosphopantetheine-dependent carrier activity
  namespace: molecular_function
@@ -32589,7 +32628,7 @@
  synonym: "carrier protein activity" EXACT []
  is_a: GO:0140104 ! molecular carrier activity
  created_by: pg
-@@ -489906,7 +484755,7 @@
+@@ -489906,7 +484760,7 @@
  name: transcription regulator inhibitor activity
  namespace: molecular_function
  def: "A molecular function regulator that inhibits the activity of a transcription regulator via direct binding and/or post-translational modification." [PMID:10652346]
@@ -32598,7 +32637,7 @@
  synonym: "DNA-binding transcription factor inhibitor activity" NARROW []
  is_a: GO:0140678 ! molecular function inhibitor activity
  relationship: negatively_regulates GO:0140110 ! transcription regulator activity
-@@ -490179,11 +485028,12 @@
+@@ -490179,11 +485033,12 @@
  
  [Term]
  id: GO:0140437
@@ -32612,7 +32651,7 @@
  created_by: pg
  creation_date: 2026-06-12T11:38:03Z
  
-@@ -490370,7 +485220,7 @@
+@@ -490370,7 +485225,7 @@
  name: venom-mediated perturbation of cholinergic synaptic transmission
  namespace: biological_process
  def: "A process in which an organism alters or subverts the synaptic transmission mediated by the neurotransmitter acetylcholine in another organism via the action of a venom." [PMID:11091135, PMID:28623170, PMID:34204855]
@@ -32621,7 +32660,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32180" xsd:anyURI
  created_by: pg
  creation_date: 2026-06-12T11:38:36Z
-@@ -490404,9 +485254,11 @@
+@@ -490404,9 +485259,11 @@
  id: GO:0140455
  name: cytoplasm protein quality control
  namespace: biological_process
@@ -32635,7 +32674,7 @@
  created_by: pg
  creation_date: 2020-04-20T15:46:20Z
  
-@@ -490490,9 +485342,8 @@
+@@ -490490,9 +485347,8 @@
  synonym: "chromatin-protein adaptor" EXACT []
  synonym: "protein-chromatin adaptor activity" EXACT []
  is_a: GO:0030674 ! protein-macromolecule adaptor activity
@@ -32646,7 +32685,7 @@
  created_by: pg
  creation_date: 2020-05-08T12:31:39Z
  
-@@ -490511,11 +485362,12 @@
+@@ -490511,11 +485367,12 @@
  
  [Term]
  id: GO:0140465
@@ -32661,7 +32700,7 @@
  created_by: pg
  creation_date: 2026-06-12T11:38:48Z
  
-@@ -490661,6 +485513,34 @@
+@@ -490661,6 +485518,34 @@
  creation_date: 2026-06-30T13:02:54Z
  
  [Term]
@@ -32696,7 +32735,7 @@
  id: GO:0140479
  name: obsolete ergothioneine biosynthesis from histidine via hercynylcysteine sulfoxide synthase
  namespace: biological_process
-@@ -490818,13 +485698,15 @@
+@@ -490818,13 +485703,15 @@
  
  [Term]
  id: GO:0140493
@@ -32716,7 +32755,7 @@
  created_by: pg
  creation_date: 2020-07-10T08:39:22Z
  
-@@ -490951,6 +485833,23 @@
+@@ -490951,6 +485838,23 @@
  creation_date: 2020-08-11T06:16:36Z
  
  [Term]
@@ -32740,7 +32779,7 @@
  id: GO:0140504
  name: microlipophagy
  namespace: biological_process
-@@ -491004,6 +485903,18 @@
+@@ -491004,6 +485908,18 @@
  creation_date: 2020-08-27T13:51:40Z
  
  [Term]
@@ -32759,7 +32798,7 @@
  id: GO:0140509
  name: epithelium-like organization
  namespace: biological_process
-@@ -491060,6 +485971,21 @@
+@@ -491060,6 +485976,21 @@
  creation_date: 2020-09-09T05:12:38Z
  
  [Term]
@@ -32781,7 +32820,7 @@
  id: GO:0140515
  name: mitotic nuclear bridge organization
  namespace: biological_process
-@@ -491093,6 +486019,48 @@
+@@ -491093,6 +486024,48 @@
  creation_date: 2020-09-11T09:12:05Z
  
  [Term]
@@ -32830,7 +32869,7 @@
  id: GO:0140522
  name: fusogenic activity
  namespace: molecular_function
-@@ -491106,16 +486074,30 @@
+@@ -491106,16 +486079,30 @@
  id: GO:0140523
  name: GTPase-dependent fusogenic activity
  namespace: molecular_function
@@ -32863,7 +32902,7 @@
  id: GO:0140525
  name: antipodal site
  namespace: cellular_component
-@@ -491173,15 +486155,18 @@
+@@ -491173,15 +486160,18 @@
  
  [Term]
  id: GO:0140530
@@ -32884,7 +32923,7 @@
  created_by: pg
  creation_date: 2020-10-12T16:46:23Z
  
-@@ -491267,7 +486252,7 @@
+@@ -491267,7 +486257,7 @@
  name: transcription regulator activator activity
  namespace: molecular_function
  def: "A molecular function regulator that increases the activity of a transcription regulator via direct binding and/or post-translational modification." [PMID:9597751]
@@ -32893,7 +32932,7 @@
  is_a: GO:0140677 ! molecular function activator activity
  relationship: part_of GO:0010468 ! regulation of gene expression
  relationship: positively_regulates GO:0140110 ! transcription regulator activity
-@@ -491439,6 +486424,16 @@
+@@ -491439,6 +486429,16 @@
  creation_date: 2020-11-12T13:01:17Z
  
  [Term]
@@ -32910,7 +32949,7 @@
  id: GO:0140552
  name: TEAD-YAP complex
  namespace: cellular_component
-@@ -491460,6 +486455,75 @@
+@@ -491460,6 +486460,75 @@
  creation_date: 2020-11-17T07:05:23Z
  
  [Term]
@@ -32986,7 +33025,7 @@
  id: GO:0140560
  name: xylosyl alpha-1,3-xylosyltransferase activity
  namespace: molecular_function
-@@ -491680,10 +486744,6 @@
+@@ -491680,10 +486749,6 @@
  comment: Note that this enzyme transports Cu(+) or Ag(+), and cannot transport the divalent ions, contrary to EC:7.2.2.9, which mainly transports the divalent copper ion (source: EC:7.2.2.8).
  xref: EC:7.2.2.8
  xref: MetaCyc:RXN-14455
@@ -32997,7 +33036,7 @@
  xref: RHEA:25792
  is_a: GO:0005375 ! copper ion transmembrane transporter activity
  is_a: GO:0015662 ! P-type ion transporter activity
-@@ -491836,6 +486896,7 @@
+@@ -491836,6 +486901,7 @@
  name: xyloglucan-specific endo-beta-1,4-glucanase inhibitor activity
  namespace: molecular_function
  def: "Stops, prevents or reduces the activity of xyloglucan-specific endo-beta-1,4-glucanase." [PMID:28082413]
@@ -33005,7 +33044,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0033946 ! xyloglucan-specific endo-beta-1,4-glucanase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20814" xsd:anyURI
-@@ -491952,6 +487013,7 @@
+@@ -491952,6 +487018,7 @@
  name: cysteine-type endopeptidase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a cysteine-type endopeptidase." [PMID:32558991]
@@ -33013,7 +33052,7 @@
  synonym: "caspase activator activator activity" NARROW []
  is_a: GO:0061133 ! endopeptidase activator activity
  relationship: positively_regulates GO:0004197 ! cysteine-type endopeptidase activity
-@@ -492050,8 +487112,6 @@
+@@ -492050,8 +487117,6 @@
  synonym: "monoiodotyrosine deiodinase activity" RELATED []
  synonym: "tyrosine iodinase activity" RELATED []
  xref: EC:1.21.1.1
@@ -33022,7 +33061,7 @@
  xref: RHEA:32479
  is_a: GO:0046992 ! oxidoreductase activity, acting on X-H and Y-H to form an X-Y bond
  property_value: skos:exactMatch EC:1.21.1.1
-@@ -492101,6 +487161,7 @@
+@@ -492101,6 +487166,7 @@
  name: DNA strand exchange activator activity
  namespace: molecular_function
  def: "Binds to and increases a DNA strand exchange activity." [PMID:33493431]
@@ -33030,7 +33069,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  relationship: positively_regulates GO:0000150 ! DNA strand exchange activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20964" xsd:anyURI
-@@ -492112,6 +487173,7 @@
+@@ -492112,6 +487178,7 @@
  name: DNA strand exchange inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces a DNA strand exchange activity." [PMID:33493431]
@@ -33038,7 +33077,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0000150 ! DNA strand exchange activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20964" xsd:anyURI
-@@ -492215,7 +487277,8 @@
+@@ -492215,7 +487282,8 @@
  name: outward rectifier potassium channel inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents, or reduces the activity of an outwardly rectifying potassium channel." [PMID:28108814]
@@ -33048,7 +33087,7 @@
  relationship: negatively_regulates GO:0015271 ! outward rectifier potassium channel activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21157" xsd:anyURI
  created_by: pg
-@@ -492226,6 +487289,7 @@
+@@ -492226,6 +487294,7 @@
  name: small conductance calcium-activated potassium channel inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents, or reduces the activity of a small conductance calcium-activated potassium channel." [PMID:20562108]
@@ -33056,7 +33095,7 @@
  is_a: GO:0019870 ! potassium channel inhibitor activity
  relationship: negatively_regulates GO:0016286 ! small conductance calcium-activated potassium channel activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21175" xsd:anyURI
-@@ -492234,14 +487298,16 @@
+@@ -492234,14 +487303,16 @@
  
  [Term]
  id: GO:0140630
@@ -33077,7 +33116,7 @@
  created_by: pg
  creation_date: 2021-03-25T18:04:01Z
  
-@@ -492250,6 +487316,7 @@
+@@ -492250,6 +487321,7 @@
  name: aldehyde dehydrogenase (NAD+) inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of aldehyde dehydrogenase (NAD+)." [PMID:33495566]
@@ -33085,7 +33124,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0004029 ! aldehyde dehydrogenase (NAD+) activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21265" xsd:anyURI
-@@ -492407,7 +487474,7 @@
+@@ -492407,7 +487479,7 @@
  namespace: biological_process
  def: "The aggregation, arrangement and bonding together of a set of components to form a neutrophil extracellular trap, a network of extracellular fibers primarily composed of DNA from neutrophils, which bind and neutralizes pathogens." [PMID:28267716]
  synonym: "NET formation" BROAD []
@@ -33094,7 +33133,7 @@
  is_a: GO:0022607 ! cellular component assembly
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21416" xsd:anyURI
  created_by: pg
-@@ -492477,7 +487544,7 @@
+@@ -492477,7 +487549,7 @@
  namespace: biological_process
  def: "The radial migration of a pyramidal neuron along radial glial cells." [PMID:3760547]
  synonym: "radial glia-dependent neuronal migration" EXACT []
@@ -33103,7 +33142,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21476" xsd:anyURI
  created_by: pg
  creation_date: 2021-05-25T12:48:12Z
-@@ -492560,6 +487627,7 @@
+@@ -492560,6 +487632,7 @@
  name: endodeoxyribonuclease activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of an endodeoxyribonuclease." [PMID:33836577]
@@ -33111,7 +33150,7 @@
  is_a: GO:0170053 ! nuclease activator activity
  relationship: positively_regulates GO:0004520 ! DNA endonuclease activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21574" xsd:anyURI
-@@ -492617,6 +487685,7 @@
+@@ -492617,6 +487690,7 @@
  name: cytoskeletal motor regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a motor protein." [PMID:23142046, PMID:33221250]
@@ -33119,7 +33158,7 @@
  synonym: "motor activity regulator activity" BROAD []
  is_a: GO:0098772 ! molecular function regulator activity
  relationship: regulates GO:0003774 ! cytoskeletal motor activity
-@@ -492630,6 +487699,7 @@
+@@ -492630,6 +487704,7 @@
  name: cytoskeletal motor activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a motor protein." [PMID:33221250]
@@ -33127,7 +33166,7 @@
  synonym: "motor activity activator activity" BROAD []
  is_a: GO:0140659 ! cytoskeletal motor regulator activity
  is_a: GO:0140677 ! molecular function activator activity
-@@ -492644,6 +487714,7 @@
+@@ -492644,6 +487719,7 @@
  name: cytoskeletal motor inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents, or reduces the activity of a motor protein." [PMID:23142046]
@@ -33135,7 +33174,7 @@
  synonym: "motor activity inhibitor activity" BROAD []
  is_a: GO:0140659 ! cytoskeletal motor regulator activity
  is_a: GO:0140678 ! molecular function inhibitor activity
-@@ -492716,7 +487787,6 @@
+@@ -492716,7 +487792,6 @@
  alt_id: GO:0097617
  def: "An activity that facilitates the formation of a complementary double-stranded polynucleotide molecule." [PMID:22888405]
  synonym: "renaturation" RELATED []
@@ -33143,7 +33182,7 @@
  is_a: GO:0003676 ! nucleic acid binding
  is_a: GO:0120545 ! nucleic acid conformation isomerase activity
  is_a: GO:0140640 ! catalytic activity, acting on a nucleic acid
-@@ -492770,11 +487840,12 @@
+@@ -492770,11 +487845,12 @@
  id: GO:0140670
  name: cohesin unloader activity
  namespace: molecular_function
@@ -33158,7 +33197,7 @@
  created_by: pg
  creation_date: 2021-06-24T13:36:05Z
  
-@@ -492843,7 +487914,6 @@
+@@ -492843,7 +487919,6 @@
  synonym: "histone unloader activity" NARROW []
  synonym: "histone unloading activity" NARROW []
  synonym: "nucleosome remodeling activity" RELATED []
@@ -33166,7 +33205,7 @@
  is_a: GO:0140658 ! ATP-dependent chromatin remodeler activity
  is_a: GO:0140713 ! histone chaperone activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21733" xsd:anyURI
-@@ -492869,8 +487939,7 @@
+@@ -492869,8 +487944,7 @@
  name: molecular function activator activity
  namespace: molecular_function
  def: "A molecular function regulator that activates or increases the activity of its target via non-covalent binding that does not result in covalent modification to the target." [GOC:curators]
@@ -33176,7 +33215,7 @@
  is_a: GO:0098772 ! molecular function regulator activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21782" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25165" xsd:anyURI
-@@ -492882,7 +487951,7 @@
+@@ -492882,7 +487956,7 @@
  name: molecular function inhibitor activity
  namespace: molecular_function
  def: "A molecular function regulator that inhibits or decreases the activity of its target via non-covalent binding that does not result in covalent modification to the target." [GOC:curators]
@@ -33185,7 +33224,7 @@
  is_a: GO:0098772 ! molecular function regulator activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21782" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25165" xsd:anyURI
-@@ -493319,7 +488388,6 @@
+@@ -493319,7 +488393,6 @@
  def: "Binding to and carrying a histone or a histone complex to unload or deposit it as a nucleosome. The histone can be newly synthesized or result from nucleosome disassembly (either spontaneously, or by a histone chaperone)." [PMID:26459557]
  synonym: "histone carrier activity" EXACT []
  synonym: "nucleosome remodeling activity" RELATED []
@@ -33193,7 +33232,7 @@
  is_a: GO:0140597 ! protein carrier activity
  relationship: has_part GO:0042393 ! histone binding
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22126" xsd:anyURI
-@@ -493402,6 +488470,7 @@
+@@ -493402,6 +488475,7 @@
  name: nuclease inhibitor activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a nuclease." [PMID:28785032, PMID:29554913, PMID:30046034]
@@ -33201,7 +33240,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0004518 ! nuclease activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/16423" xsd:anyURI
-@@ -493572,6 +488641,7 @@
+@@ -493572,6 +488646,7 @@
  name: tRNA ligase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a tRNA ligase." [PMID:30943413]
@@ -33209,7 +33248,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  is_a: GO:0055103 ! ligase regulator activity
  relationship: positively_regulates GO:0004812 ! aminoacyl-tRNA ligase activity
-@@ -493674,12 +488744,11 @@
+@@ -493674,12 +488749,11 @@
  
  [Term]
  id: GO:0140740
@@ -33223,7 +33262,7 @@
  xref: RHEA:69500
  xref: RHEA:75883
  xref: RHEA:75887
-@@ -493784,7 +488853,7 @@
+@@ -493784,7 +488858,7 @@
  
  [Term]
  id: GO:0140748
@@ -33232,7 +33271,7 @@
  namespace: biological_process
  def: "Any process that activates or increases the frequency, rate or extent of ascospore wall (1->3)-beta-D-glucan biosynthetic process." [PMID:19189958]
  is_a: GO:0060624 ! regulation of ascospore wall (1->3)-beta-D-glucan biosynthetic process
-@@ -493795,6 +488864,7 @@
+@@ -493795,6 +488869,7 @@
  intersection_of: positively_regulates GO:0034413 ! ascospore wall (1->3)-beta-D-glucan biosynthetic process
  relationship: positively_regulates GO:0034413 ! ascospore wall (1->3)-beta-D-glucan biosynthetic process
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22630" xsd:anyURI
@@ -33240,7 +33279,7 @@
  created_by: pg
  creation_date: 2022-01-10T07:09:57Z
  
-@@ -493975,17 +489045,19 @@
+@@ -493975,17 +489050,19 @@
  id: GO:0140762
  name: glucose dehydrogenase (FAD, quinone) activity
  namespace: molecular_function
@@ -33264,7 +33303,7 @@
  created_by: pg
  creation_date: 2022-02-04T08:02:40Z
  
-@@ -494056,8 +489128,6 @@
+@@ -494056,8 +489133,6 @@
  def: "An adaptor that brings together an enzyme and its substrate. Adaptors recruit the substrate to its enzyme, thus contributing to substrate selection and specificity." [PMID:16250895, PMID:34358446]
  synonym: "protein substrate chaperone activity" RELATED []
  synonym: "protein-substrate adaptor activity" BROAD []
@@ -33273,7 +33312,7 @@
  is_a: GO:0030674 ! protein-macromolecule adaptor activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22972" xsd:anyURI
  created_by: pg
-@@ -494768,7 +489838,7 @@
+@@ -494768,7 +489843,7 @@
  id: GO:0140818
  name: mRNA 5'-triphosphate monophosphatase activity
  namespace: molecular_function
@@ -33282,7 +33321,7 @@
  synonym: "mRNA 5'-phosphatase activity" EXACT []
  xref: EC:3.6.1.74
  xref: MetaCyc:POLYNUCLEOTIDE-5-PHOSPHATASE-RXN
-@@ -494776,7 +489846,6 @@
+@@ -494776,7 +489851,6 @@
  xref: RHEA:60828
  xref: RHEA:60832
  xref: RHEA:67004
@@ -33290,7 +33329,7 @@
  is_a: GO:0016462 ! pyrophosphatase activity
  is_a: GO:0140098 ! catalytic activity, acting on RNA
  property_value: skos:exactMatch EC:3.6.1.74
-@@ -494862,17 +489931,28 @@
+@@ -494862,17 +489936,28 @@
  name: thioredoxin-dependent peroxiredoxin activity
  namespace: molecular_function
  def: "Catalysis of the reaction: [thioredoxin]-dithiol + a hydroperoxide = [thioredoxin]-disulfide + an alcohol + H2O." [PMID:12707274, PMID:19820102, RHEA:62620]
@@ -33319,7 +33358,7 @@
  created_by: pg
  creation_date: 2022-05-18T14:25:09Z
  
-@@ -495511,7 +490591,7 @@
+@@ -495511,7 +490596,7 @@
  name: miRNA inhibitor activity via base-pairing
  namespace: molecular_function
  def: "Stops, prevents or reduces the activity of miRNA-mediated gene silencing activity by base-pairing with a target miRNA. An example of this activity is mediated by long non-coding RNAs (lncRNAs)." [PMID:34454184]
@@ -33328,7 +33367,7 @@
  synonym: "base-pairing target-directed microRNA suppressor activity" RELATED []
  synonym: "base-pairing target-directed miRNA suppressor activity" RELATED []
  synonym: "miRNA base-pairing repressor activity" NARROW []
-@@ -495530,6 +490610,7 @@
+@@ -495530,6 +490615,7 @@
  name: RNA polymerase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of RNA polymerase." [PMID:15300239, PMID:18313387, PMID:31048766]
@@ -33336,7 +33375,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0097747 ! RNA polymerase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23028" xsd:anyURI
-@@ -495541,6 +490622,7 @@
+@@ -495541,6 +490627,7 @@
  name: repressor of RNA polymerase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of an RNA polymerase inhibitor." [PMID:28475895, PMID:31048766]
@@ -33344,7 +33383,7 @@
  is_a: GO:0140678 ! molecular function inhibitor activity
  relationship: negatively_regulates GO:0097747 ! RNA polymerase activity
  relationship: negatively_regulates GO:0140870 ! RNA polymerase inhibitor activity
-@@ -496043,11 +491125,6 @@
+@@ -496043,11 +491130,6 @@
  name: halogenase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: R-CH + a halogen + oxygen donor = R-C-halogen +H2O." [PMID:28466644, PMID:34368824]
@@ -33356,7 +33395,7 @@
  is_a: GO:0016705 ! oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23587" xsd:anyURI
  created_by: pg
-@@ -496466,34 +491543,6 @@
+@@ -496466,34 +491548,6 @@
  def: "Catalysis of the reaction: S-adenosyl-L-methionine + a histone H3 = S-adenosyl-L-homocysteine + a methylated histone H3. Histone methylation generally occurs on either an arginine or a lysine residue." [PMID:28450737]
  synonym: "histone H3 methylase activity" EXACT []
  synonym: "histone H3 methylation" RELATED []
@@ -33391,7 +33430,7 @@
  is_a: GO:0042054 ! histone methyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22588" xsd:anyURI
  created_by: pg
-@@ -496506,9 +491555,6 @@
+@@ -496506,9 +491560,6 @@
  def: "Catalysis of the reaction: Catalysis of the reaction: S-adenosyl-L-methionine + a histone H4 = S-adenosyl-L-homocysteine + a methylated histone H4. Histone methylation generally occurs on either an arginine or a lysine residue." [PMID:28450737]
  synonym: "histone H4 methylase activity" EXACT []
  synonym: "histone H4 methylation" EXACT []
@@ -33401,7 +33440,7 @@
  is_a: GO:0042054 ! histone methyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22588" xsd:anyURI
  created_by: pg
-@@ -497527,7 +492573,7 @@
+@@ -497527,7 +492578,7 @@
  def: "The directed import of purine nucleotide from the cytosol, across the lysosomal membrane, into the lysosome." [PMID:18375752, PMID:23876310]
  is_a: GO:0007041 ! lysosomal transport
  is_a: GO:0034486 ! vacuolar transmembrane transport
@@ -33410,7 +33449,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25075" xsd:anyURI
  created_by: pg
  creation_date: 2023-03-07T09:03:49Z
-@@ -497536,10 +492582,11 @@
+@@ -497536,10 +492587,11 @@
  id: GO:0141014
  name: cytosolic ribosome hibernation
  namespace: biological_process
@@ -33423,7 +33462,7 @@
  created_by: pg
  creation_date: 2023-03-07T09:56:14Z
  
-@@ -497685,7 +492732,7 @@
+@@ -497685,7 +492737,7 @@
  id: GO:0141032
  name: symbiont-mediated perturbation of host actin cytoskeleton via actin filament reorganization
  namespace: biological_process
@@ -33432,7 +33471,7 @@
  synonym: "perturbation by symbiont of host actin cytoskeleton via actin filament rearrangement" EXACT []
  synonym: "perturbation by symbiont of host actin cytoskeleton via actin filament reorganization" EXACT []
  is_a: GO:0141027 ! symbiont-mediated perturbation of host actin cytoskeleton
-@@ -497742,6 +492789,7 @@
+@@ -497742,6 +492794,7 @@
  name: phosphatidylinositol 3-kinase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a phosphatidylinositol 3-kinase (PI3K)." [PMID:31686003]
@@ -33440,7 +33479,7 @@
  is_a: GO:0035014 ! phosphatidylinositol 3-kinase regulator activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25382" xsd:anyURI
  created_by: pg
-@@ -497752,6 +492800,7 @@
+@@ -497752,6 +492805,7 @@
  name: phosphatidylinositol 3-kinase inhibitor activity
  namespace: molecular_function
  def: "Binds to and decreases the activity of a phosphatidylinositol 3-kinase (PI3K)." [PMID:31686003]
@@ -33448,7 +33487,7 @@
  is_a: GO:0035014 ! phosphatidylinositol 3-kinase regulator activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25382" xsd:anyURI
  created_by: pg
-@@ -497764,7 +492813,6 @@
+@@ -497764,7 +492818,6 @@
  def: "Catalysis of the reaction: a very-long-chain (3R)-3-hydroxyacyl-CoA + NADP+ = a very-long-chain 3-oxoacyl-CoA + H+ + NADPH. This reaction is the second (reduction) step of the four-step fatty acid elongation cycle in the endoplasmic reticulum that extends fatty acids of C-16 or longer with an additional 2-C unit." [PMID:16564093, PMID:19763486, RHEA:48680]
  xref: EC:1.1.1.330
  xref: MetaCyc:RXN-7698
@@ -33456,7 +33495,7 @@
  xref: RHEA:39267
  xref: RHEA:48680
  xref: RHEA:85831
-@@ -498096,6 +493144,7 @@
+@@ -498096,6 +493149,7 @@
  name: receptor ligand inhibitor activity
  namespace: molecular_function
  def: "Binds to and decreases the activity of the ligand of a signaling receptor." [PMID:12478285, PMID:1721860]
@@ -33464,7 +33503,7 @@
  synonym: "signaling receptor ligand inhibitor activity" EXACT []
  is_a: GO:0140678 ! molecular function inhibitor activity
  relationship: negatively_regulates GO:0048018 ! receptor ligand activity
-@@ -498305,6 +493354,7 @@
+@@ -498305,6 +493359,7 @@
  namespace: biological_process
  def: "An intracellular signal transduction pathway that starts with a ligand binding to a pattern recognition receptor (PRR), assembly of the inflammasome complex, leading to the activation of CASP1 and inducing an inflammatory response. In some cases, inflammasome-mediated signal transduction can lead to programmed cell death, such as pyroptosis." [PMID:35883561]
  synonym: "inflammasome-mediated signal transduction" EXACT []
@@ -33472,7 +33511,7 @@
  is_a: GO:0002753 ! cytoplasmic pattern recognition receptor signaling pathway
  relationship: part_of GO:0006954 ! inflammatory response
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25772" xsd:anyURI
-@@ -498377,7 +493427,6 @@
+@@ -498377,7 +493432,6 @@
  namespace: molecular_function
  def: "Binding to and responding, e.g. by conformational change, to changes in the cellular level of glucose." [PMID:17470517]
  synonym: "glucose sensing activity" EXACT []
@@ -33480,7 +33519,7 @@
  is_a: GO:0140299 ! molecular sensor activity
  relationship: has_part GO:0005536 ! D-glucose binding
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25267" xsd:anyURI
-@@ -498537,7 +493586,6 @@
+@@ -498537,7 +493591,6 @@
  synonym: "tRNA(Ser) (uridine(44)-2'-O-)-methyltransferase activity" EXACT []
  xref: EC:2.1.1.211
  xref: MetaCyc:RXN-12368
@@ -33488,7 +33527,7 @@
  xref: RHEA:43100
  is_a: GO:0016300 ! tRNA (uridine) methyltransferase activity
  property_value: skos:exactMatch EC:2.1.1.211
-@@ -498595,6 +493643,7 @@
+@@ -498595,6 +493648,7 @@
  name: tRNA methyltransferase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a methyltransferase." [GOC:curators]
@@ -33496,7 +33535,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  is_a: GO:0141107 ! methyltransferase regulator activity
  relationship: positively_regulates GO:0008168 ! methyltransferase activity
-@@ -498607,6 +493656,7 @@
+@@ -498607,6 +493661,7 @@
  name: methyltransferase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a methyltransferase." [PMID:15899842, PMID:34669960]
@@ -33504,7 +33543,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: regulates GO:0008168 ! methyltransferase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26266" xsd:anyURI
-@@ -498618,6 +493668,7 @@
+@@ -498618,6 +493673,7 @@
  name: transporter regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a transporter." [GOC:curators]
@@ -33512,7 +33551,7 @@
  is_a: GO:0098772 ! molecular function regulator activity
  relationship: regulates GO:0005215 ! transporter activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26268" xsd:anyURI
-@@ -498629,6 +493680,7 @@
+@@ -498629,6 +493685,7 @@
  name: transporter activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a transporter." [GOC:curators]
@@ -33520,7 +33559,7 @@
  is_a: GO:0140677 ! molecular function activator activity
  is_a: GO:0141108 ! transporter regulator activity
  relationship: positively_regulates GO:0005215 ! transporter activity
-@@ -498641,6 +493693,7 @@
+@@ -498641,6 +493698,7 @@
  name: transporter inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents, or reduces the activity of a transporter." [GOC:curators]
@@ -33528,7 +33567,7 @@
  is_a: GO:0140678 ! molecular function inhibitor activity
  is_a: GO:0141108 ! transporter regulator activity
  relationship: negatively_regulates GO:0005215 ! transporter activity
-@@ -498676,15 +493729,15 @@
+@@ -498676,15 +493734,15 @@
  
  [Term]
  id: GO:0141113
@@ -33551,7 +33590,7 @@
  created_by: pg
  creation_date: 2023-11-10T10:33:34Z
  
-@@ -498741,7 +493794,6 @@
+@@ -498741,7 +493799,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: Fe(II)-heme b-[protein] + nitric oxide + O2 = Fe(III)-heme b-[protein] + nitrate." [PMID:20511233]
  comment: Note that this activity is similar to nitric oxide dioxygenase activity ; GO:0008941, but GO:000894 uses NADPH as the electron donor.
@@ -33559,7 +33598,7 @@
  xref: RHEA:78091
  is_a: GO:0016675 ! oxidoreductase activity, acting on a heme group of donors
  property_value: skos:exactMatch RHEA:78091
-@@ -498953,7 +494005,6 @@
+@@ -498953,7 +494010,6 @@
  comment: This activity is present in eukaryotes and is part of the biosynthetic pathway of diphthamide. Note that this is different from the archaeal enzyme, diphthine synthase activity ; GO:0004164 (EC:2.1.1.98), which performs only 3 methylations, producing diphthine.
  xref: EC:2.1.1.314
  xref: MetaCyc:RXN-15775
@@ -33567,7 +33606,7 @@
  xref: RHEA:42652
  is_a: GO:0008276 ! protein methyltransferase activity
  is_a: GO:0008757 ! S-adenosylmethionine-dependent methyltransferase activity
-@@ -499341,9 +494392,11 @@
+@@ -499341,9 +494397,11 @@
  id: GO:0141164
  name: mitochondrial protein quality control
  namespace: biological_process
@@ -33581,7 +33620,7 @@
  created_by: pg
  creation_date: 2024-02-14T07:11:38Z
  
-@@ -499637,7 +494690,6 @@
+@@ -499637,7 +494695,6 @@
  namespace: molecular_function
  def: "Catalysis of the reaction: 2 ATP + H+ = diphosphate + P(1),P(4)-bis(5'-adenosyl)tetraphosphate." [PMID:16884494, PMID:19710017, PMID:27398309, RHEA:34935]
  synonym: "adenine triphosphate adenylyltransferase activity" RELATED []
@@ -33589,7 +33628,7 @@
  xref: RHEA:34935
  is_a: GO:0070566 ! adenylyltransferase activity
  property_value: skos:exactMatch RHEA:34935
-@@ -499963,6 +495015,35 @@
+@@ -499963,6 +495020,35 @@
  creation_date: 2024-10-28T07:48:43Z
  
  [Term]
@@ -33625,7 +33664,7 @@
  id: GO:0150001
  name: primary dendrite
  namespace: cellular_component
-@@ -500016,7 +495097,6 @@
+@@ -500016,7 +495102,6 @@
  is_a: GO:0046907 ! intracellular transport
  is_a: GO:0048488 ! synaptic vesicle endocytosis
  is_a: GO:0072583 ! clathrin-dependent endocytosis
@@ -33633,7 +33672,7 @@
  relationship: part_of GO:0036466 ! synaptic vesicle recycling via endosome
  created_by: bc
  creation_date: 2017-12-01T10:11:35Z
-@@ -502506,7 +497586,6 @@
+@@ -502506,7 +497591,6 @@
  name: iodide channel activity
  namespace: molecular_function
  def: "Enables the energy-independent facilitated diffusion of iodide through a transmembrane aqueous pore or channel." [PMID:34910516]
@@ -33641,7 +33680,7 @@
  is_a: GO:0005253 ! monoatomic anion channel activity
  is_a: GO:0015111 ! iodide transmembrane transporter activity
  property_value: skos:broadMatch RHEA:66324
-@@ -502655,7 +497734,7 @@
+@@ -502655,7 +497739,7 @@
  name: reverse gyrase activity
  namespace: molecular_function
  def: "Catalysis of a DNA topological transformation by transiently cleaving one DNA strand at a time to allow passage of another strand; changes the linking number by +1 per catalytic cycle, is driven by ATP hydrolysis." [PMID:25013168]
@@ -33650,7 +33689,7 @@
  is_a: GO:0003916 ! DNA topoisomerase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26019" xsd:anyURI
  created_by: rynl
-@@ -502688,7 +497767,6 @@
+@@ -502688,7 +497772,6 @@
  synonym: "tRNA (guanine(10)-N(2))-methyltransferase activity" EXACT []
  synonym: "tRNA (guanosine(10)-N(2))-methyltransferase activity" EXACT []
  xref: EC:2.1.1.214
@@ -33658,7 +33697,7 @@
  xref: RHEA:43128
  is_a: GO:0008170 ! N-methyltransferase activity
  is_a: GO:0016423 ! tRNA (guanine) methyltransferase activity
-@@ -502726,7 +497804,6 @@
+@@ -502726,7 +497809,6 @@
  synonym: "tRNA (guanosine(26)-N(2))-dimethyltransferase activity" EXACT []
  synonym: "tRNA (m(2)2G26)dimethyltransferase" EXACT []
  xref: EC:2.1.1.216
@@ -33666,7 +33705,7 @@
  xref: RHEA:43140
  is_a: GO:0008170 ! N-methyltransferase activity
  is_a: GO:0016423 ! tRNA (guanine) methyltransferase activity
-@@ -502763,7 +497840,6 @@
+@@ -502763,7 +497845,6 @@
  synonym: "tRNA m(1)A(9)-methyltransferase" EXACT []
  synonym: "tRNA(m(1)G(9)/m(1)A(9))-methyltransferase" EXACT []
  xref: EC:2.1.1.218
@@ -33674,7 +33713,7 @@
  xref: RHEA:43148
  is_a: GO:0016426 ! tRNA (adenine) methyltransferase activity
  property_value: skos:exactMatch EC:2.1.1.218
-@@ -502782,8 +497858,6 @@
+@@ -502782,8 +497863,6 @@
  synonym: "tRNA (m(1)A(58)) methyltransferase" EXACT []
  synonym: "tRNA m(1)A(58) methyltransferase" EXACT []
  xref: EC:2.1.1.220
@@ -33683,7 +33722,7 @@
  xref: RHEA:43152
  is_a: GO:0016426 ! tRNA (adenine) methyltransferase activity
  property_value: skos:exactMatch EC:2.1.1.220
-@@ -502798,6 +497872,7 @@
+@@ -502798,6 +497877,7 @@
  name: animal gross anatomical part developmental process
  namespace: biological_process
  def: "A developmental process whose specific outcome is the progression of a gross anatomical part of an animal over time from an initial condition to a later condition." [GOC:pg]
@@ -33691,7 +33730,7 @@
  synonym: "animal development" RELATED []
  is_a: GO:0048856 ! anatomical structure development
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22994" xsd:anyURI
-@@ -502809,6 +497884,7 @@
+@@ -502809,6 +497889,7 @@
  name: plant gross anatomical part developmental process
  namespace: biological_process
  def: "A developmental process whose specific outcome is the progression of a gross anatomical part of a plant over time from an initial condition to a later condition." [GOC:pg]
@@ -33699,7 +33738,7 @@
  synonym: "plant development" RELATED []
  is_a: GO:0048856 ! anatomical structure development
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22994" xsd:anyURI
-@@ -502819,7 +497895,7 @@
+@@ -502819,7 +497900,7 @@
  id: GO:0160110
  name: axonemal microtubule doublet inner sheath
  namespace: cellular_component
@@ -33708,7 +33747,7 @@
  is_a: GO:0110165 ! cellular anatomical structure
  relationship: part_of GO:0097545 ! axonemal doublet microtubule
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26148" xsd:anyURI
-@@ -502876,7 +497952,7 @@
+@@ -502876,7 +497957,7 @@
  id: GO:0160115
  name: axonemal microtubule doublet ribbon
  namespace: cellular_component
@@ -33717,7 +33756,7 @@
  is_a: GO:0110165 ! cellular anatomical structure
  relationship: part_of GO:0097545 ! axonemal doublet microtubule
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26148" xsd:anyURI
-@@ -502982,6 +498058,7 @@
+@@ -502982,6 +498063,7 @@
  name: guanyl nucleotide exchange factor activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a guanyl nucleotide exchange factor." [PMID:37463208]
@@ -33725,7 +33764,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  created_by: rynl
  creation_date: 2023-11-13T22:46:29Z
-@@ -503030,7 +498107,6 @@
+@@ -503030,7 +498112,6 @@
  comment: While the term suggest this activity may be proton-gated, the mechanism of pH-gating for transporters is by protonation of specific residues in the protein, and not by H+ binding.
  synonym: "acid-sensing ion channel activity" RELATED []
  synonym: "proton-gated ion channel activity" EXACT []
@@ -33733,7 +33772,7 @@
  is_a: GO:0015276 ! ligand-gated monoatomic ion channel activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26444" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26520" xsd:anyURI
-@@ -503532,8 +498608,10 @@
+@@ -503532,8 +498613,10 @@
  def: "Catalysis of the reaction: 2-oxoadipate + H+ + N(6)-[(R)-lipoyl]-L-lysyl-[dihydrolipoyllysine-residue succinyltransferase] = CO2 + N(6)-[(R)-S(8)-glutaryldihydrolipoyl]-L-lysyl-[dihydrolipoyllysine-residue succinyltransferase]." [PMID:29191460, PMID:32695416, RHEA:69576]
  xref: RHEA:69576
  is_a: GO:0016624 ! oxidoreductase activity, acting on the aldehyde or oxo group of donors, disulfide as acceptor
@@ -33744,7 +33783,7 @@
  created_by: rynl
  creation_date: 2024-03-06T18:27:05Z
  
-@@ -503746,6 +498824,7 @@
+@@ -503746,6 +498829,7 @@
  name: phospholipase C activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of the enzyme phospholipase C." [PMID:28130414]
@@ -33752,7 +33791,7 @@
  is_a: GO:0016004 ! phospholipase activator activity
  relationship: positively_regulates GO:0004629 ! C-type glycerophospholipase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27845" xsd:anyURI
-@@ -503757,6 +498836,7 @@
+@@ -503757,6 +498841,7 @@
  name: phospholipase C inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of the enzyme phospholipase C." [PMID:28130414]
@@ -33760,7 +33799,7 @@
  is_a: GO:0004859 ! phospholipase inhibitor activity
  relationship: negatively_regulates GO:0004629 ! C-type glycerophospholipase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27845" xsd:anyURI
-@@ -503865,6 +498945,7 @@
+@@ -503865,6 +498950,7 @@
  name: L-lactate dehydrogenase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of L-lactate dehydrogenase." [PMID:33406399]
@@ -33768,7 +33807,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0004459 ! L-lactate dehydrogenase (NAD+) activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28309" xsd:anyURI
-@@ -503902,7 +498983,6 @@
+@@ -503902,7 +498988,6 @@
  def: "Catalysis of the reaction: a di-trans,poly-cis-polyprenol + NAD+ = a di-trans,poly-cis-polyprenal + NADH + H+." [PMID:38821050, RHEA:80719]
  synonym: "polyprenol dehydrogenase activity" BROAD []
  xref: MetaCyc:RXN-24567
@@ -33776,7 +33815,7 @@
  xref: RHEA:80719
  is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
  property_value: skos:broadMatch EC:1.1.1.441
-@@ -503935,7 +499015,6 @@
+@@ -503935,7 +499020,6 @@
  def: "Catalysis of the reaction: ditrans,polycis-polyprenal+ H+ + NADPH = ditrans,polycis-dolichal+ NADP." [PMID:38821050, RHEA:80727]
  xref: EC:1.3.1.94
  xref: MetaCyc:RXN-9971
@@ -33784,7 +33823,7 @@
  xref: RHEA:80727
  is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
  property_value: skos:exactMatch EC:1.3.1.94
-@@ -504395,7 +499474,7 @@
+@@ -504395,7 +499479,7 @@
  def: "Catalysis of the reaction: 5,10-methylenetetrahydrofolate + taurine + GTP + H2O + uridine34 in tRNA + A = 7,8-dihydrofolate + GDP + phosphate + 5-taurinomethyluridine34 in tRNA + H+ + AH2." [PMID:29390138, PMID:33619562, RHEA:83279]
  xref: MetaCyc:RXN-16822
  xref: RHEA:83279
@@ -33793,7 +33832,7 @@
  is_a: GO:0140101 ! catalytic activity, acting on a tRNA
  property_value: skos:exactMatch RHEA:83279
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29535" xsd:anyURI
-@@ -504521,7 +499600,6 @@
+@@ -504521,7 +499605,6 @@
  name: NADPH-iron-sulfur [2Fe-2S] protein oxidoreductase activity
  namespace: molecular_function
  def: "Catalysis of the reaction: 2 oxidized [2Fe-2S]-[protein] + NADPH = 2 reduced [2Fe-2S]-[protein] + NADP+ + H+." [RHEA:67716]
@@ -33801,7 +33840,7 @@
  xref: RHEA:67716
  is_a: GO:0016731 ! oxidoreductase activity, acting on iron-sulfur proteins as donors, NAD or NADP as acceptor
  property_value: skos:exactMatch RHEA:67716
-@@ -504537,7 +499615,7 @@
+@@ -504537,7 +499620,7 @@
  synonym: "autophagy adaptor activity" EXACT []
  synonym: "selective autophagy receptor activity" EXACT []
  is_a: GO:0030674 ! protein-macromolecule adaptor activity
@@ -33810,7 +33849,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28283" xsd:anyURI
  created_by: rynl
  creation_date: 2025-02-10T16:57:01Z
-@@ -504802,21 +499880,26 @@
+@@ -504802,21 +499885,26 @@
  synonym: "sweating" EXACT []
  is_a: GO:0007589 ! body fluid secretion
  is_a: GO:0032941 ! secretion by tissue
@@ -33839,7 +33878,7 @@
  created_by: rynl
  creation_date: 2025-05-20T21:28:18Z
  
-@@ -505077,9 +500160,12 @@
+@@ -505077,9 +500165,12 @@
  
  [Term]
  id: GO:0160291
@@ -33853,7 +33892,7 @@
  xref: RHEA:84179
  is_a: GO:0120014 ! phospholipid transfer activity
  is_a: GO:0120020 ! cholesterol transfer activity
-@@ -505087,6 +500173,7 @@
+@@ -505087,6 +500178,7 @@
  property_value: skos:exactMatch RHEA:84179
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27059" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30432" xsd:anyURI
@@ -33861,7 +33900,7 @@
  created_by: rynl
  creation_date: 2025-07-16T17:44:49Z
  
-@@ -505274,7 +500361,7 @@
+@@ -505274,7 +500366,7 @@
  synonym: "protein synthesis" EXACT []
  is_a: GO:0009059 ! macromolecule biosynthetic process
  is_a: GO:0019538 ! protein metabolic process
@@ -33870,7 +33909,7 @@
  relationship: part_of GO:0010467 ! gene expression
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/15375" xsd:anyURI
  created_by: rynl
-@@ -505503,6 +500590,7 @@
+@@ -505503,6 +500595,7 @@
  name: cyclic nucleotide phosphodiesterase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of cyclic nucleotide phosphodiesterase." [PMID:6087882, PMID:6259174, PMID:6667031]
@@ -33878,7 +33917,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  relationship: positively_regulates GO:0004112 ! cyclic-nucleotide phosphodiesterase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24706" xsd:anyURI
-@@ -505524,8 +500612,6 @@
+@@ -505524,8 +500617,6 @@
  name: endoplasmic reticulum-lipid droplet tether activity
  namespace: molecular_function
  def: "The binding activity of a molecule that brings together a lipid droplet with an endoplasmic reticulum membrane, via membrane lipid binding, to establish membrane contact sites and mediate exchange and communication." [PMID:35389430]
@@ -33887,7 +33926,7 @@
  is_a: GO:0043495 ! protein-membrane adaptor activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25428" xsd:anyURI
  created_by: ew
-@@ -505536,7 +500622,8 @@
+@@ -505536,7 +500627,8 @@
  name: mRNA phosphatase activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of mRNA phosphatase." [PMID:22323607]
@@ -33897,7 +33936,7 @@
  relationship: positively_regulates GO:0140818 ! mRNA 5'-triphosphate monophosphatase activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24720" xsd:anyURI
  created_by: ew
-@@ -505694,8 +500781,6 @@
+@@ -505694,8 +500786,6 @@
  comment: The reason for obsoletion is that this is an unnecessary grouping term.
  synonym: "L-alpha-amino acid metabolism" EXACT []
  synonym: "L-amino acid metabolism" EXACT []
@@ -33906,7 +33945,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23268" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32062" xsd:anyURI
  is_obsolete: true
-@@ -505777,6 +500862,7 @@
+@@ -505777,6 +500867,7 @@
  def: "The chemical reactions and pathways involving any amino acid that is incorporated into protein naturally by ribosomal translation of mRNA, and that has a specific codon for translation from mRNA to protein." [GOC:ew]
  subset: gocheck_do_not_annotate
  synonym: "proteinogenic amino acid metabolism" EXACT []
@@ -33914,7 +33953,7 @@
  is_a: GO:0006520 ! amino acid metabolic process
  is_a: GO:0019752 ! carboxylic acid metabolic process
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23268" xsd:anyURI
-@@ -505942,6 +501028,7 @@
+@@ -505942,6 +501033,7 @@
  name: nuclease activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a nuclease." [PMID:24736845]
@@ -33922,7 +33961,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  relationship: positively_regulates GO:0004518 ! nuclease activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27178" xsd:anyURI
-@@ -505953,6 +501040,7 @@
+@@ -505953,6 +501045,7 @@
  name: ribonuclease activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a ribonuclease." [PMID:24736845]
@@ -33930,7 +33969,7 @@
  synonym: "RNA nuclease activator activity" EXACT []
  is_a: GO:0170053 ! nuclease activator activity
  relationship: positively_regulates GO:0004540 ! RNA nuclease activity
-@@ -506163,13 +501251,14 @@
+@@ -506163,13 +501256,14 @@
  def: "A quality control pathway that degrades peroxisomal matrix protein receptors when the recycling machinery is blocked. When recycling to the cytosol fails, cargo-free receptors accumulate at the peroxisomal membrane, where they are polyubiquitinated and subsequently degraded by the ubiquitin-proteasome system (UPS)." [PMID:16390998, PMID:17011644, PMID:41076631]
  synonym: "Receptor Accumulation and Degradation in the Absence of Recycling" EXACT []
  is_a: GO:0043161 ! proteasome-mediated ubiquitin-dependent protein catabolic process
@@ -33946,7 +33985,7 @@
  namespace: biological_process
  def: "Any process that stops, prevents or reduces the frequency, rate or extent of nuclear-transcribed mRNA catabolic process, no-go decay." [PMID:41607283]
  synonym: "negative regulation of no-go decay" EXACT []
-@@ -506186,10 +501275,198 @@
+@@ -506186,10 +501280,198 @@
  creation_date: 2026-03-23T21:12:37Z
  
  [Term]
@@ -34145,7 +34184,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24785" xsd:anyURI
  created_by: vw
-@@ -506400,6 +501677,7 @@
+@@ -506400,6 +501682,7 @@
  name: SUMO ligase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of a SUMO ligase." [PMID:19363481, PMID:33446573]
@@ -34153,7 +34192,7 @@
  is_a: GO:0055103 ! ligase regulator activity
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25052" xsd:anyURI
  created_by: vw
-@@ -506469,7 +501747,7 @@
+@@ -506469,7 +501752,7 @@
  id: GO:0180022
  name: RQC-trigger complex
  namespace: cellular_component
@@ -34162,7 +34201,7 @@
  synonym: "activating signal cointegrator 1 complex" EXACT []
  synonym: "ASC-1 complex" EXACT [PMID:12077347]
  synonym: "RQT complex" EXACT []
-@@ -506485,8 +501763,9 @@
+@@ -506485,8 +501768,9 @@
  namespace: biological_process
  def: "The aggregation, arrangement and bonding together of a set of components to form a cytosolic large ribosomal subunit." [PMID:30467428]
  is_a: GO:0000027 ! ribosomal large subunit assembly
@@ -34173,7 +34212,7 @@
  created_by: vw
  creation_date: 2023-11-03T16:06:38Z
  
-@@ -506506,8 +501785,9 @@
+@@ -506506,8 +501790,9 @@
  namespace: biological_process
  def: "The aggregation, arrangement and bonding together of a set of components to form a cytosolic small ribosomal subunit." [PMID:30467428]
  is_a: GO:0000028 ! ribosomal small subunit assembly
@@ -34184,7 +34223,7 @@
  created_by: vw
  creation_date: 2023-11-03T16:22:03Z
  
-@@ -506517,8 +501797,9 @@
+@@ -506517,8 +501802,9 @@
  namespace: biological_process
  def: "The aggregation, arrangement and bonding together of a set of components to form a mitochondrial small ribosomal subunit." [PMID:30467428]
  is_a: GO:0000028 ! ribosomal small subunit assembly
@@ -34195,7 +34234,7 @@
  created_by: vw
  creation_date: 2023-11-03T16:24:18Z
  
-@@ -506568,12 +501849,16 @@
+@@ -506568,12 +501854,16 @@
  id: GO:0180031
  name: snoRNA 2,2,7-trimethylguanosine (TMG) capping
  namespace: biological_process
@@ -34213,7 +34252,7 @@
  created_by: vw
  creation_date: 2024-02-07T13:55:54Z
  
-@@ -506877,7 +502162,7 @@
+@@ -506877,7 +502167,7 @@
  id: GO:0180056
  name: citrate:2-oxoglutarate antiporter activity
  namespace: molecular_function
@@ -34222,7 +34261,7 @@
  is_a: GO:0015139 ! alpha-ketoglutarate transmembrane transporter activity
  is_a: GO:0015297 ! antiporter activity
  is_a: GO:0071913 ! citrate secondary active transmembrane transporter activity
-@@ -508107,6 +503392,7 @@
+@@ -508107,6 +503397,7 @@
  synonym: "regulation of sulphate assimilation" EXACT [GOC:TermGenie]
  synonym: "regulation of sulphate assimilation, phosphoadenylyl sulphate reduction by an oxidoreductase, acting on sulphur group of donors, NAD or NADP as acceptor" NARROW [GOC:TermGenie]
  is_a: GO:0042762 ! regulation of sulfur metabolic process
@@ -34230,7 +34269,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0000103 ! sulfate assimilation
  relationship: regulates GO:0000103 ! sulfate assimilation
-@@ -508137,7 +503423,7 @@
+@@ -508137,7 +503428,7 @@
  synonym: "upregulation of sulfate assimilation, phosphoadenylyl sulfate reduction by an oxidoreductase, acting on sulfur group of donors, NAD or NADP as acceptor" NARROW [GOC:TermGenie]
  synonym: "upregulation of sulphate assimilation" EXACT [GOC:TermGenie]
  synonym: "upregulation of sulphate assimilation, phosphoadenylyl sulphate reduction by an oxidoreductase, acting on sulphur group of donors, NAD or NADP as acceptor" NARROW [GOC:TermGenie]
@@ -34239,7 +34278,7 @@
  is_a: GO:1900058 ! regulation of sulfate assimilation
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: positively_regulates GO:0000103 ! sulfate assimilation
-@@ -514873,7 +510159,6 @@
+@@ -514873,7 +510164,6 @@
  synonym: "regulation of purine nucleotide formation" EXACT [GOC:TermGenie]
  synonym: "regulation of purine nucleotide synthesis" EXACT [GOC:TermGenie]
  is_a: GO:0030808 ! regulation of nucleotide biosynthetic process
@@ -34247,7 +34286,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0006164 ! purine nucleotide biosynthetic process
  relationship: regulates GO:0006164 ! purine nucleotide biosynthetic process
-@@ -514911,7 +510196,6 @@
+@@ -514911,7 +510201,6 @@
  synonym: "negative regulation of purine nucleotide synthesis" EXACT [GOC:TermGenie]
  is_a: GO:0030809 ! negative regulation of nucleotide biosynthetic process
  is_a: GO:1900371 ! regulation of purine nucleotide biosynthetic process
@@ -34255,7 +34294,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: negatively_regulates GO:0006164 ! purine nucleotide biosynthetic process
  relationship: negatively_regulates GO:0006164 ! purine nucleotide biosynthetic process
-@@ -514949,7 +510233,6 @@
+@@ -514949,7 +510238,6 @@
  synonym: "upregulation of purine nucleotide synthesis" EXACT [GOC:TermGenie]
  is_a: GO:0030810 ! positive regulation of nucleotide biosynthetic process
  is_a: GO:1900371 ! regulation of purine nucleotide biosynthetic process
@@ -34263,7 +34302,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: positively_regulates GO:0006164 ! purine nucleotide biosynthetic process
  relationship: positively_regulates GO:0006164 ! purine nucleotide biosynthetic process
-@@ -517681,23 +512964,25 @@
+@@ -517681,23 +512969,25 @@
  
  [Term]
  id: GO:1900515
@@ -34293,7 +34332,7 @@
  synonym: "down regulation of xylose catabolic process to ethanol" EXACT [GOC:TermGenie]
  synonym: "down regulation of xylose catabolism to ethanol" EXACT [GOC:TermGenie]
  synonym: "down-regulation of xylose catabolic process to ethanol" EXACT [GOC:TermGenie]
-@@ -517706,25 +512991,28 @@
+@@ -517706,25 +512996,28 @@
  synonym: "downregulation of xylose catabolism to ethanol" EXACT [GOC:TermGenie]
  synonym: "inhibition of xylose catabolic process to ethanol" NARROW [GOC:TermGenie]
  synonym: "inhibition of xylose catabolism to ethanol" EXACT [GOC:TermGenie]
@@ -34325,7 +34364,7 @@
  synonym: "positive regulation of xylose catabolism to ethanol" EXACT [GOC:TermGenie]
  synonym: "up regulation of xylose catabolic process to ethanol" EXACT [GOC:TermGenie]
  synonym: "up regulation of xylose catabolism to ethanol" EXACT [GOC:TermGenie]
-@@ -517735,10 +513023,11 @@
+@@ -517735,10 +513028,11 @@
  is_a: GO:0009896 ! positive regulation of catabolic process
  is_a: GO:0045913 ! positive regulation of carbohydrate metabolic process
  is_a: GO:0062013 ! positive regulation of small molecule metabolic process
@@ -34338,7 +34377,7 @@
  created_by: tt
  creation_date: 2012-05-02T04:09:26Z
  
-@@ -518118,24 +513407,26 @@
+@@ -518118,24 +513412,26 @@
  
  [Term]
  id: GO:1900542
@@ -34373,7 +34412,7 @@
  synonym: "down regulation of purine metabolic process" NARROW [GOC:TermGenie]
  synonym: "down regulation of purine metabolism" NARROW [GOC:TermGenie]
  synonym: "down regulation of purine nucleotide metabolic process" EXACT [GOC:TermGenie]
-@@ -518155,19 +513446,19 @@
+@@ -518155,19 +513451,19 @@
  synonym: "negative regulation of purine metabolic process" NARROW [GOC:TermGenie]
  synonym: "negative regulation of purine metabolism" NARROW [GOC:TermGenie]
  synonym: "negative regulation of purine nucleotide metabolism" EXACT [GOC:TermGenie]
@@ -34400,7 +34439,7 @@
  synonym: "activation of purine metabolic process" NARROW [GOC:TermGenie]
  synonym: "activation of purine metabolism" NARROW [GOC:TermGenie]
  synonym: "activation of purine nucleotide metabolic process" NARROW [GOC:TermGenie]
-@@ -518187,11 +513478,10 @@
+@@ -518187,11 +513483,10 @@
  synonym: "upregulation of purine metabolism" NARROW [GOC:TermGenie]
  synonym: "upregulation of purine nucleotide metabolic process" EXACT [GOC:TermGenie]
  synonym: "upregulation of purine nucleotide metabolism" EXACT [GOC:TermGenie]
@@ -34416,7 +34455,7 @@
  created_by: krc
  creation_date: 2012-05-11T05:44:43Z
  
-@@ -522522,7 +517812,6 @@
+@@ -522522,7 +517817,6 @@
  synonym: "regulation of protein insertion into mitochondrion membrane during induction of apoptosis" NARROW [GOC:TermGenie]
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26245" xsd:anyURI
  is_obsolete: true
@@ -34424,7 +34463,7 @@
  created_by: pr
  creation_date: 2012-05-28T02:28:18Z
  
-@@ -522558,7 +517847,6 @@
+@@ -522558,7 +517852,6 @@
  synonym: "upregulation of protein insertion into mitochondrion membrane during induction of apoptosis" NARROW [GOC:TermGenie]
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26245" xsd:anyURI
  is_obsolete: true
@@ -34432,7 +34471,7 @@
  created_by: pr
  creation_date: 2012-05-28T02:28:40Z
  
-@@ -522848,6 +518136,8 @@
+@@ -522848,6 +518141,8 @@
  intersection_of: GO:0016485 ! protein processing
  intersection_of: occurs_in GO:0045335 ! phagocytic vesicle
  relationship: occurs_in GO:0045335 ! phagocytic vesicle
@@ -34441,7 +34480,7 @@
  created_by: rjd
  creation_date: 2012-05-29T09:55:14Z
  
-@@ -530497,8 +525787,8 @@
+@@ -530497,8 +525792,8 @@
  is_a: GO:0043254 ! regulation of protein-containing complex assembly
  is_a: GO:1904688 ! regulation of cytoplasmic translational initiation
  intersection_of: GO:0065007 ! biological regulation
@@ -34452,7 +34491,7 @@
  created_by: ss
  creation_date: 2012-07-25T02:31:20Z
  
-@@ -530525,8 +525815,8 @@
+@@ -530525,8 +525820,8 @@
  is_a: GO:1901193 ! regulation of formation of translation preinitiation complex
  is_a: GO:1904689 ! negative regulation of cytoplasmic translational initiation
  intersection_of: GO:0065007 ! biological regulation
@@ -34463,7 +34502,7 @@
  created_by: ss
  creation_date: 2012-07-25T02:31:41Z
  
-@@ -530552,8 +525842,8 @@
+@@ -530552,8 +525847,8 @@
  is_a: GO:0031334 ! positive regulation of protein-containing complex assembly
  is_a: GO:1901193 ! regulation of formation of translation preinitiation complex
  intersection_of: GO:0065007 ! biological regulation
@@ -34474,7 +34513,7 @@
  created_by: ss
  creation_date: 2012-07-25T02:31:50Z
  
-@@ -532430,7 +527720,6 @@
+@@ -532430,7 +527725,6 @@
  synonym: "succinyl-CoA degradation" EXACT [GOC:TermGenie]
  is_a: GO:0006104 ! succinyl-CoA metabolic process
  is_a: GO:0044273 ! sulfur compound catabolic process
@@ -34482,7 +34521,7 @@
  is_a: GO:1901292 ! nucleoside phosphate catabolic process
  created_by: yaf
  creation_date: 2012-08-17T16:13:37Z
-@@ -532632,24 +527921,25 @@
+@@ -532632,24 +527926,25 @@
  
  [Term]
  id: GO:1901301
@@ -34516,7 +34555,7 @@
  synonym: "down regulation of cargo loading into COPII vesicle" EXACT [GOC:TermGenie]
  synonym: "down regulation of cargo loading into COPII-coated vesicle" EXACT [GOC:TermGenie]
  synonym: "down regulation of cargo selection into COPII-coated vesicle" EXACT [GOC:TermGenie]
-@@ -532671,11 +527961,9 @@
+@@ -532671,11 +527966,9 @@
  synonym: "negative regulation of cargo loading into COPII vesicle" EXACT [GOC:TermGenie]
  synonym: "negative regulation of cargo selection into COPII-coated vesicle" EXACT [GOC:TermGenie]
  synonym: "negative regulation of COPII coat-cargo complex assembly" RELATED [GOC:TermGenie]
@@ -34531,7 +34570,7 @@
  created_by: bf
  creation_date: 2012-08-21T13:05:46Z
  
-@@ -533649,13 +528937,15 @@
+@@ -533649,13 +528942,15 @@
  
  [Term]
  id: GO:1901357
@@ -34550,7 +34589,7 @@
  created_by: di
  creation_date: 2012-09-13T22:19:30Z
  
-@@ -540876,16 +536166,16 @@
+@@ -540876,16 +536171,16 @@
  
  [Term]
  id: GO:1901770
@@ -34573,7 +34612,7 @@
  created_by: yaf
  creation_date: 2013-01-15T10:14:29Z
  
-@@ -540893,7 +536183,7 @@
+@@ -540893,7 +536188,7 @@
  id: GO:1901771
  name: daunorubicin biosynthetic process
  namespace: biological_process
@@ -34582,7 +34621,7 @@
  synonym: "daunorubicin anabolism" EXACT [GOC:TermGenie]
  synonym: "daunorubicin biosynthesis" EXACT [GOC:TermGenie]
  synonym: "daunorubicin formation" EXACT [GOC:TermGenie]
-@@ -540901,7 +536191,6 @@
+@@ -540901,7 +536196,6 @@
  is_a: GO:0030639 ! polyketide biosynthetic process
  is_a: GO:0030648 ! aminoglycoside antibiotic biosynthetic process
  is_a: GO:0042181 ! ketone biosynthetic process
@@ -34590,7 +34629,7 @@
  created_by: yaf
  creation_date: 2013-01-15T10:14:33Z
  
-@@ -541131,7 +536420,6 @@
+@@ -541131,7 +536425,6 @@
  xref: MetaCyc:P321-PWY
  xref: MetaCyc:PWY-1361
  is_a: GO:0044273 ! sulfur compound catabolic process
@@ -34598,7 +34637,7 @@
  is_a: GO:1901292 ! nucleoside phosphate catabolic process
  is_a: GO:1901787 ! benzoyl-CoA metabolic process
  property_value: skos:narrowMatch MetaCyc:CENTBENZCOA-PWY
-@@ -542795,7 +538083,6 @@
+@@ -542795,7 +538088,6 @@
  is_a: GO:0006637 ! acyl-CoA metabolic process
  is_a: GO:0019336 ! phenol-containing compound catabolic process
  is_a: GO:0044273 ! sulfur compound catabolic process
@@ -34606,7 +34645,7 @@
  is_a: GO:1901292 ! nucleoside phosphate catabolic process
  created_by: ms
  creation_date: 2013-02-06T14:06:08Z
-@@ -544639,9 +539926,9 @@
+@@ -544639,9 +539931,9 @@
  
  [Term]
  id: GO:1901997
@@ -34618,7 +34657,7 @@
  synonym: "down regulation of IAA biosynthetic process" EXACT [GOC:TermGenie]
  synonym: "down regulation of indoleacetic acid anabolism" EXACT [GOC:TermGenie]
  synonym: "down regulation of indoleacetic acid biosynthetic process" EXACT [GOC:TermGenie]
-@@ -544662,9 +539949,9 @@
+@@ -544662,9 +539954,9 @@
  synonym: "inhibition of indoleacetic acid biosynthetic process" NARROW [GOC:TermGenie]
  synonym: "inhibition of indoleacetic acid formation" EXACT [GOC:TermGenie]
  synonym: "inhibition of indoleacetic acid synthesis" EXACT [GOC:TermGenie]
@@ -34629,7 +34668,7 @@
  synonym: "negative regulation of indoleacetic acid formation" EXACT [GOC:TermGenie]
  synonym: "negative regulation of indoleacetic acid synthesis" EXACT [GOC:TermGenie]
  is_a: GO:0010600 ! regulation of auxin biosynthetic process
-@@ -544675,6 +539962,7 @@
+@@ -544675,6 +539967,7 @@
  intersection_of: negatively_regulates GO:0009684 ! indoleacetic acid biosynthetic process
  relationship: negatively_regulates GO:0009684 ! indoleacetic acid biosynthetic process
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31933" xsd:anyURI
@@ -34637,7 +34676,7 @@
  created_by: tb
  creation_date: 2013-03-19T19:14:13Z
  
-@@ -545237,7 +540525,9 @@
+@@ -545237,7 +540530,9 @@
  synonym: "regulation of reduced NADP metabolism" EXACT [GOC:TermGenie]
  synonym: "regulation of reduced nicotinamide adenine dinucleotide phosphate metabolic process" EXACT [GOC:TermGenie]
  synonym: "regulation of reduced nicotinamide adenine dinucleotide phosphate metabolism" EXACT [GOC:TermGenie]
@@ -34648,7 +34687,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0006739 ! NADP+ metabolic process
  relationship: regulates GO:0006739 ! NADP+ metabolic process
-@@ -546003,17 +541293,18 @@
+@@ -546003,17 +541298,18 @@
  
  [Term]
  id: GO:1902066
@@ -34673,7 +34712,7 @@
  created_by: tb
  creation_date: 2013-04-17T20:05:56Z
  
-@@ -548783,7 +544074,6 @@
+@@ -548783,7 +544079,6 @@
  def: "OBSOLETE. The chemical reactions and pathways involving ketone body." [GOC:pr, GOC:TermGenie]
  comment: This term was obsoleted because it is an unnecessary grouping term.
  synonym: "ketone body metabolism" EXACT [GOC:TermGenie]
@@ -34681,7 +34720,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22938" xsd:anyURI
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31806" xsd:anyURI
  is_obsolete: true
-@@ -550711,12 +546001,13 @@
+@@ -550711,12 +546006,13 @@
  
  [Term]
  id: GO:1902334
@@ -34696,7 +34735,7 @@
  created_by: tb
  creation_date: 2013-07-26T22:18:12Z
  
-@@ -551684,14 +546975,14 @@
+@@ -551684,14 +546980,14 @@
  id: GO:1902388
  name: ceramide 1-phosphate transfer activity
  namespace: molecular_function
@@ -34714,7 +34753,7 @@
  created_by: uh
  creation_date: 2013-09-05T05:57:55Z
  
-@@ -554140,7 +549431,6 @@
+@@ -554140,7 +549436,6 @@
  is_a: GO:0015868 ! purine ribonucleotide transport
  is_a: GO:0051503 ! adenine nucleotide transport
  is_a: GO:0072348 ! sulfur compound transport
@@ -34722,7 +34761,7 @@
  is_a: GO:1901679 ! nucleotide transmembrane transport
  created_by: mcc
  creation_date: 2013-12-09T23:16:01Z
-@@ -554152,7 +549442,6 @@
+@@ -554152,7 +549447,6 @@
  def: "The process in which 3'-phospho-5'-adenylyl sulfate is transported across a membrane." [GOC:TermGenie, PMID:24296033]
  synonym: "3'-phosphoadenosine 5'-phosphosulfate transmembrane transport" EXACT [PMID:24296033]
  is_a: GO:0046963 ! 3'-phosphoadenosine 5'-phosphosulfate transport
@@ -34730,7 +34769,7 @@
  is_a: GO:1901679 ! nucleotide transmembrane transport
  created_by: mcc
  creation_date: 2013-12-09T23:19:04Z
-@@ -555068,7 +550357,8 @@
+@@ -555068,7 +550362,8 @@
  synonym: "66S preribosome formation" NARROW [GOC:TermGenie]
  synonym: "preribosome, large subunit precursor formation" EXACT [GOC:TermGenie]
  is_a: GO:0022618 ! protein-RNA complex assembly
@@ -34740,7 +34779,7 @@
  created_by: tb
  creation_date: 2014-01-16T19:38:05Z
  
-@@ -556327,7 +551617,9 @@
+@@ -556327,7 +551622,9 @@
  synonym: "regulation of oxidized NAD metabolism" EXACT [GOC:TermGenie]
  synonym: "regulation of oxidized nicotinamide adenine dinucleotide metabolic process" EXACT [GOC:TermGenie]
  synonym: "regulation of oxidized nicotinamide adenine dinucleotide metabolism" EXACT [GOC:TermGenie]
@@ -34751,7 +34790,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0019674 ! NAD+ metabolic process
  relationship: regulates GO:0019674 ! NAD+ metabolic process
-@@ -556336,9 +551628,10 @@
+@@ -556336,9 +551633,10 @@
  
  [Term]
  id: GO:1902689
@@ -34764,7 +34803,7 @@
  synonym: "down regulation of NAD (oxidized) metabolic process" EXACT [GOC:TermGenie]
  synonym: "down regulation of NAD (oxidized) metabolism" EXACT [GOC:TermGenie]
  synonym: "down regulation of NAD metabolic process" EXACT [GOC:TermGenie]
-@@ -556393,19 +551686,18 @@
+@@ -556393,19 +551691,18 @@
  synonym: "negative regulation of oxidized NAD metabolism" EXACT [GOC:TermGenie]
  synonym: "negative regulation of oxidized nicotinamide adenine dinucleotide metabolic process" EXACT [GOC:TermGenie]
  synonym: "negative regulation of oxidized nicotinamide adenine dinucleotide metabolism" EXACT [GOC:TermGenie]
@@ -34790,7 +34829,7 @@
  synonym: "activation of NAD (oxidized) metabolic process" NARROW [GOC:TermGenie]
  synonym: "activation of NAD (oxidized) metabolism" NARROW [GOC:TermGenie]
  synonym: "activation of NAD metabolic process" NARROW [GOC:TermGenie]
-@@ -556460,11 +551752,9 @@
+@@ -556460,11 +551757,9 @@
  synonym: "upregulation of oxidized NAD metabolism" EXACT [GOC:TermGenie]
  synonym: "upregulation of oxidized nicotinamide adenine dinucleotide metabolic process" EXACT [GOC:TermGenie]
  synonym: "upregulation of oxidized nicotinamide adenine dinucleotide metabolism" EXACT [GOC:TermGenie]
@@ -34805,7 +34844,7 @@
  created_by: di
  creation_date: 2014-02-12T18:59:09Z
  
-@@ -557756,7 +553046,8 @@
+@@ -557756,7 +553051,8 @@
  synonym: "39S ribosomal subunit, mitochondrial formation" NARROW [GOC:TermGenie]
  synonym: "mitochondrial large ribosomal subunit formation" EXACT [GOC:TermGenie]
  is_a: GO:0000027 ! ribosomal large subunit assembly
@@ -34815,7 +34854,7 @@
  created_by: mcc
  creation_date: 2014-03-18T14:32:19Z
  
-@@ -560669,7 +555960,6 @@
+@@ -560669,7 +555965,6 @@
  namespace: molecular_function
  def: "Binding to phosphatidylinositol bisphosphate." [GO_REF:0000067, GOC:bhm, GOC:TermGenie, PMID:18690034]
  comment: An example of this is KCNJ2 in human (P63252) in PMID:18690034 (inferred from direct assay)
@@ -34823,7 +34862,7 @@
  is_a: GO:0043168 ! anion binding
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27059" xsd:anyURI
  created_by: bhm
-@@ -562259,21 +557549,23 @@
+@@ -562259,21 +557554,23 @@
  
  [Term]
  id: GO:1902986
@@ -34856,7 +34895,7 @@
  created_by: al
  creation_date: 2014-05-07T08:07:08Z
  
-@@ -566544,7 +561836,6 @@
+@@ -566544,7 +561841,6 @@
  synonym: "regulation of protein-mitochondrial targeting" EXACT [GOC:TermGenie]
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30349" xsd:anyURI
  is_obsolete: true
@@ -34864,7 +34903,7 @@
  created_by: bf
  creation_date: 2014-07-24T10:17:13Z
  
-@@ -566585,7 +561876,6 @@
+@@ -566585,7 +561881,6 @@
  synonym: "negative regulation of protein-mitochondrial targeting" EXACT [GOC:TermGenie]
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30349" xsd:anyURI
  is_obsolete: true
@@ -34872,7 +34911,7 @@
  created_by: bf
  creation_date: 2014-07-24T10:17:19Z
  
-@@ -566599,7 +561889,6 @@
+@@ -566599,7 +561894,6 @@
  synonym: "regulation of mitochondrial protein processing during import" RELATED [GOC:TermGenie]
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30349" xsd:anyURI
  is_obsolete: true
@@ -34880,7 +34919,7 @@
  created_by: bf
  creation_date: 2014-07-24T10:20:54Z
  
-@@ -566620,7 +561909,6 @@
+@@ -566620,7 +561914,6 @@
  synonym: "negative regulation of mitochondrial protein processing during import" RELATED [GOC:TermGenie]
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30349" xsd:anyURI
  is_obsolete: true
@@ -34888,7 +34927,7 @@
  created_by: bf
  creation_date: 2014-07-24T10:21:00Z
  
-@@ -573066,50 +568354,48 @@
+@@ -573066,50 +568359,48 @@
  
  [Term]
  id: GO:1903551
@@ -34957,7 +34996,7 @@
  created_by: pga
  creation_date: 2014-10-20T15:37:42Z
  
-@@ -573651,7 +568937,9 @@
+@@ -573651,7 +568942,9 @@
  namespace: biological_process
  def: "Any process that modulates the frequency, rate or extent of ATP metabolic process." [GO_REF:0000058, GOC:TermGenie, PMID:20695849]
  synonym: "regulation of ATP metabolism" EXACT [GOC:TermGenie]
@@ -34968,7 +35007,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0046034 ! ATP metabolic process
  relationship: regulates GO:0046034 ! ATP metabolic process
-@@ -573672,7 +568960,9 @@
+@@ -573672,7 +568965,9 @@
  synonym: "inhibition of ATP metabolic process" NARROW [GOC:TermGenie]
  synonym: "inhibition of ATP metabolism" NARROW [GOC:TermGenie]
  synonym: "negative regulation of ATP metabolism" EXACT [GOC:TermGenie]
@@ -34979,7 +35018,7 @@
  is_a: GO:1903578 ! regulation of ATP metabolic process
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: negatively_regulates GO:0046034 ! ATP metabolic process
-@@ -573694,7 +568984,8 @@
+@@ -573694,7 +568989,8 @@
  synonym: "up-regulation of ATP metabolism" EXACT [GOC:TermGenie]
  synonym: "upregulation of ATP metabolic process" EXACT [GOC:TermGenie]
  synonym: "upregulation of ATP metabolism" EXACT [GOC:TermGenie]
@@ -34989,7 +35028,7 @@
  is_a: GO:1903578 ! regulation of ATP metabolic process
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: positively_regulates GO:0046034 ! ATP metabolic process
-@@ -574257,14 +569548,16 @@
+@@ -574257,14 +569553,16 @@
  
  [Term]
  id: GO:1903608
@@ -35009,7 +35048,7 @@
  created_by: mah
  creation_date: 2014-11-14T16:20:32Z
  
-@@ -575688,6 +570981,7 @@
+@@ -575688,6 +570986,7 @@
  name: regulation of sprouting angiogenesis
  namespace: biological_process
  def: "Any process that modulates the frequency, rate or extent of sprouting angiogenesis." [GO_REF:0000058, GOC:TermGenie, PMID:16756958]
@@ -35017,7 +35056,7 @@
  is_a: GO:0045765 ! regulation of angiogenesis
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0002040 ! sprouting angiogenesis
-@@ -576858,44 +572152,36 @@
+@@ -576858,44 +572157,36 @@
  
  [Term]
  id: GO:1903747
@@ -35077,7 +35116,7 @@
  created_by: krc
  creation_date: 2014-12-12T22:18:26Z
  
-@@ -577758,7 +573044,6 @@
+@@ -577758,7 +573049,6 @@
  def: "The process in which a guanyl nucleotide is transported across a membrane." [GO_REF:0000069, GOC:dph, GOC:TermGenie, GOC:vw, PMID:25320081]
  synonym: "guanyl nucleotide transmembrane transport" EXACT []
  is_a: GO:0001408 ! guanine nucleotide transport
@@ -35085,7 +35124,7 @@
  is_a: GO:1901679 ! nucleotide transmembrane transport
  created_by: dph
  creation_date: 2015-01-10T13:51:54Z
-@@ -578736,7 +574021,7 @@
+@@ -578736,7 +574026,7 @@
  namespace: biological_process
  def: "Any process that modulates the frequency, rate or extent of cristae formation." [GO_REF:0000058, GOC:pad, GOC:PARL, GOC:TermGenie, PMID:19279012]
  comment: AN example of this is PINK1 in human (Q9BXM7) in PMID:19279012 inferred from mutant phenotype
@@ -35094,7 +35133,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0042407 ! cristae formation
  relationship: regulates GO:0042407 ! cristae formation
-@@ -578753,7 +574038,7 @@
+@@ -578753,7 +574043,7 @@
  synonym: "down-regulation of cristae formation" EXACT [GOC:TermGenie]
  synonym: "downregulation of cristae formation" EXACT [GOC:TermGenie]
  synonym: "inhibition of cristae formation" NARROW [GOC:TermGenie]
@@ -35103,7 +35142,7 @@
  is_a: GO:1903850 ! regulation of cristae formation
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: negatively_regulates GO:0042407 ! cristae formation
-@@ -578771,7 +574056,7 @@
+@@ -578771,7 +574061,7 @@
  synonym: "up regulation of cristae formation" EXACT [GOC:TermGenie]
  synonym: "up-regulation of cristae formation" EXACT [GOC:TermGenie]
  synonym: "upregulation of cristae formation" EXACT [GOC:TermGenie]
@@ -35112,7 +35151,7 @@
  is_a: GO:1903850 ! regulation of cristae formation
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: positively_regulates GO:0042407 ! cristae formation
-@@ -581223,7 +576508,6 @@
+@@ -581223,7 +576513,6 @@
  synonym: "upregulation of protein-mitochondrial targeting" EXACT [GOC:TermGenie]
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30349" xsd:anyURI
  is_obsolete: true
@@ -35120,7 +35159,7 @@
  created_by: pad
  creation_date: 2015-02-24T16:58:21Z
  
-@@ -582353,118 +577637,58 @@
+@@ -582353,118 +577642,58 @@
  
  [Term]
  id: GO:1904023
@@ -35261,7 +35300,7 @@
  created_by: dph
  creation_date: 2015-03-11T16:57:44Z
  
-@@ -582927,7 +578151,6 @@
+@@ -582927,7 +578156,6 @@
  alt_id: GO:0070283
  def: "Binding to S-adenosyl-L-methionine." [GO_REF:0000067, GOC:BHF, GOC:hal, GOC:TermGenie, PMID:22985361]
  synonym: "radical SAM enzyme activity" NARROW []
@@ -35269,7 +35308,7 @@
  is_a: GO:0043169 ! cation binding
  is_a: GO:1901681 ! sulfur compound binding
  created_by: hal
-@@ -584385,11 +579608,12 @@
+@@ -584385,11 +579613,12 @@
  id: GO:1904121
  name: phosphatidylethanolamine transfer activity
  namespace: molecular_function
@@ -35284,7 +35323,7 @@
  created_by: sl
  creation_date: 2015-04-07T22:51:34Z
  
-@@ -584866,24 +580090,25 @@
+@@ -584866,24 +580095,25 @@
  
  [Term]
  id: GO:1904152
@@ -35318,7 +35357,7 @@
  synonym: "down regulation of protein dislocation from ER" EXACT [GOC:TermGenie]
  synonym: "down regulation of retrograde protein transport, endoplasmic reticulum to cytosol" EXACT [GOC:TermGenie]
  synonym: "down regulation of retrograde protein transport, ER to cytosol" EXACT [GOC:TermGenie]
-@@ -584899,19 +580124,18 @@
+@@ -584899,19 +580129,18 @@
  synonym: "negative regulation of protein dislocation from ER" EXACT [GOC:TermGenie]
  synonym: "negative regulation of protein retrotranslocation from ER" EXACT [GOC:bf]
  synonym: "negative regulation of retrograde protein transport, endoplasmic reticulum to cytosol" EXACT [GOC:TermGenie]
@@ -35344,7 +35383,7 @@
  synonym: "activation of protein dislocation from ER" NARROW [GOC:TermGenie]
  synonym: "activation of retrograde protein transport, endoplasmic reticulum to cytosol" NARROW [GOC:TermGenie]
  synonym: "activation of retrograde protein transport, ER to cytosol" NARROW [GOC:TermGenie]
-@@ -584928,11 +580152,9 @@
+@@ -584928,11 +580157,9 @@
  synonym: "upregulation of protein dislocation from ER" EXACT [GOC:TermGenie]
  synonym: "upregulation of retrograde protein transport, endoplasmic reticulum to cytosol" EXACT [GOC:TermGenie]
  synonym: "upregulation of retrograde protein transport, ER to cytosol" EXACT [GOC:TermGenie]
@@ -35359,7 +35398,7 @@
  created_by: bf
  creation_date: 2015-04-15T09:23:19Z
  
-@@ -588352,10 +583574,9 @@
+@@ -588352,10 +583579,9 @@
  synonym: "regulation of endoplasmic reticulum-associated protein degradation pathway" RELATED [GOC:TermGenie]
  synonym: "regulation of ER-associated degradation pathway" RELATED [GOC:TermGenie]
  is_a: GO:0061136 ! regulation of proteasomal protein catabolic process
@@ -35372,7 +35411,7 @@
  created_by: bf
  creation_date: 2015-06-09T14:44:27Z
  
-@@ -588384,11 +583605,10 @@
+@@ -588384,11 +583610,10 @@
  synonym: "negative regulation of endoplasmic reticulum-associated protein degradation pathway" RELATED [GOC:TermGenie]
  synonym: "negative regulation of ER-associated degradation pathway" RELATED [GOC:TermGenie]
  is_a: GO:1901799 ! negative regulation of proteasomal protein catabolic process
@@ -35386,7 +35425,7 @@
  created_by: bf
  creation_date: 2015-06-09T14:44:33Z
  
-@@ -588418,10 +583638,9 @@
+@@ -588418,10 +583643,9 @@
  synonym: "upregulation of ERAD pathway" EXACT [GOC:TermGenie]
  is_a: GO:1901800 ! positive regulation of proteasomal protein catabolic process
  is_a: GO:1904292 ! regulation of ERAD pathway
@@ -35399,7 +35438,7 @@
  created_by: bf
  creation_date: 2015-06-09T14:44:39Z
  
-@@ -592731,7 +587950,6 @@
+@@ -592731,7 +587955,6 @@
  def: "OBSOLETE. Any process that modulates the frequency, rate or extent of glycolytic process through fructose-6-phosphate." [GO_REF:0000058, GOC:dph, GOC:TermGenie, ISBN:0201090910, ISBN:0879010479]
  comment: This term was obsoleted because it is an unnecessary grouping term.
  synonym: "regulation of glycolysis through fructose-6-phosphate" EXACT [GOC:TermGenie]
@@ -35407,7 +35446,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31933" xsd:anyURI
  is_obsolete: true
  replaced_by: GO:0006110
-@@ -592740,9 +587958,10 @@
+@@ -592740,9 +587963,10 @@
  
  [Term]
  id: GO:1904539
@@ -35420,7 +35459,7 @@
  synonym: "down regulation of glycolysis through fructose-6-phosphate" EXACT [GOC:TermGenie]
  synonym: "down regulation of glycolytic process through fructose-6-phosphate" EXACT [GOC:TermGenie]
  synonym: "down-regulation of glycolysis through fructose-6-phosphate" EXACT [GOC:TermGenie]
-@@ -592752,18 +587971,18 @@
+@@ -592752,18 +587976,18 @@
  synonym: "inhibition of glycolysis through fructose-6-phosphate" NARROW [GOC:TermGenie]
  synonym: "inhibition of glycolytic process through fructose-6-phosphate" NARROW [GOC:TermGenie]
  synonym: "negative regulation of glycolysis through fructose-6-phosphate" EXACT [GOC:TermGenie]
@@ -35445,7 +35484,7 @@
  synonym: "activation of glycolysis through fructose-6-phosphate" NARROW [GOC:TermGenie]
  synonym: "activation of glycolytic process through fructose-6-phosphate" NARROW [GOC:TermGenie]
  synonym: "positive regulation of glycolysis through fructose-6-phosphate" EXACT [GOC:TermGenie]
-@@ -592773,10 +587992,9 @@
+@@ -592773,10 +587997,9 @@
  synonym: "up-regulation of glycolytic process through fructose-6-phosphate" EXACT [GOC:TermGenie]
  synonym: "upregulation of glycolysis through fructose-6-phosphate" EXACT [GOC:TermGenie]
  synonym: "upregulation of glycolytic process through fructose-6-phosphate" EXACT [GOC:TermGenie]
@@ -35459,7 +35498,7 @@
  created_by: dph
  creation_date: 2015-08-07T11:35:22Z
  
-@@ -595067,7 +590285,6 @@
+@@ -595067,7 +590290,6 @@
  def: "Enables the transfer of a peptide from one side of a membrane to the other." [GO_REF:0000070, GOC:TermGenie, GOC:vw]
  synonym: "peptide transporter activity" RELATED []
  synonym: "peptide uptake permease activity" RELATED []
@@ -35467,7 +35506,7 @@
  is_a: GO:0022857 ! transmembrane transporter activity
  created_by: tb
  creation_date: 2015-09-22T18:50:41Z
-@@ -597453,8 +592670,6 @@
+@@ -597453,8 +592675,6 @@
  name: all-trans-retinol binding
  namespace: molecular_function
  def: "Binding to all-trans-retinol." [GO_REF:0000067, GOC:kmv, GOC:TermGenie, PMID:19828452]
@@ -35476,7 +35515,7 @@
  is_a: GO:0019841 ! retinol binding
  created_by: kmv
  creation_date: 2015-10-27T21:14:47Z
-@@ -598549,7 +593764,7 @@
+@@ -598549,7 +593769,7 @@
  namespace: biological_process
  def: "The process in which a purine nucleobase is transported across a membrane." [GO_REF:0000069, GOC:TermGenie]
  is_a: GO:0006863 ! purine nucleobase transport
@@ -35485,7 +35524,7 @@
  created_by: vw
  creation_date: 2015-11-19T09:07:56Z
  
-@@ -600883,8 +596098,8 @@
+@@ -600883,8 +596103,8 @@
  synonym: "Wnt-PCP signaling pathway involved in axon pathfinding" RELATED [GOC:TermGenie]
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25766" xsd:anyURI
  is_obsolete: true
@@ -35495,7 +35534,7 @@
  created_by: bf
  creation_date: 2016-02-02T14:46:26Z
  
-@@ -601390,7 +596605,7 @@
+@@ -601390,7 +596610,7 @@
  synonym: "Wnt-PCP signaling pathway involved in midbrain dopaminergic neuron production" RELATED [GOC:TermGenie]
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25766" xsd:anyURI
  is_obsolete: true
@@ -35504,7 +35543,7 @@
  consider: GO:1904948
  created_by: bf
  creation_date: 2016-02-09T11:04:56Z
-@@ -602657,70 +597872,68 @@
+@@ -602657,70 +597877,68 @@
  
  [Term]
  id: GO:1905012
@@ -35613,7 +35652,7 @@
  created_by: bf
  creation_date: 2016-03-03T10:01:10Z
  
-@@ -609044,6 +604257,7 @@
+@@ -609044,6 +604262,7 @@
  synonym: "ciliary transition zone formation" EXACT [GOC:TermGenie]
  synonym: "cilium transition zone assembly" EXACT [GOC:TermGenie]
  synonym: "cilium transition zone formation" EXACT [GOC:TermGenie]
@@ -35621,7 +35660,7 @@
  is_a: GO:0022607 ! cellular component assembly
  relationship: part_of GO:0060271 ! cilium assembly
  created_by: pr
-@@ -609255,22 +604469,22 @@
+@@ -609255,22 +604474,22 @@
  
  [Term]
  id: GO:1905365
@@ -35652,7 +35691,7 @@
  synonym: "down regulation of endosome membrane budding" EXACT [GOC:TermGenie]
  synonym: "down regulation of intralumenal vesicle formation" EXACT [GOC:TermGenie]
  synonym: "down-regulation of endosome membrane budding" EXACT [GOC:TermGenie]
-@@ -609280,20 +604494,17 @@
+@@ -609280,20 +604499,17 @@
  synonym: "inhibition of endosome membrane budding" NARROW [GOC:TermGenie]
  synonym: "inhibition of intralumenal vesicle formation" NARROW [GOC:TermGenie]
  synonym: "negative regulation of endosome membrane budding" EXACT [GOC:TermGenie]
@@ -35678,7 +35717,7 @@
  synonym: "activation of endosome membrane budding" NARROW [GOC:TermGenie]
  synonym: "activation of intralumenal vesicle formation" NARROW [GOC:TermGenie]
  synonym: "positive regulation of endosome membrane budding" EXACT [GOC:TermGenie]
-@@ -609303,12 +604514,8 @@
+@@ -609303,12 +604519,8 @@
  synonym: "up-regulation of intralumenal vesicle formation" EXACT [GOC:TermGenie]
  synonym: "upregulation of endosome membrane budding" EXACT [GOC:TermGenie]
  synonym: "upregulation of intralumenal vesicle formation" EXACT [GOC:TermGenie]
@@ -35693,7 +35732,7 @@
  created_by: bc
  creation_date: 2016-08-16T12:00:16Z
  
-@@ -617221,53 +612428,45 @@
+@@ -617221,53 +612433,45 @@
  
  [Term]
  id: GO:1905749
@@ -35765,7 +35804,7 @@
  created_by: pga
  creation_date: 2016-12-09T13:46:30Z
  
-@@ -619286,8 +614485,10 @@
+@@ -619286,8 +614490,10 @@
  name: negative regulation of pentose-phosphate shunt
  namespace: biological_process
  def: "Any process that stops, prevents or reduces the frequency, rate or extent of pentose-phosphate shunt." [GO_REF:0000058, GOC:TermGenie, PMID:19015259]
@@ -35777,7 +35816,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: negatively_regulates GO:0006098 ! pentose-phosphate shunt
  relationship: negatively_regulates GO:0006098 ! pentose-phosphate shunt
-@@ -619299,8 +614500,9 @@
+@@ -619299,8 +614505,9 @@
  name: positive regulation of pentose-phosphate shunt
  namespace: biological_process
  def: "Any process that activates or increases the frequency, rate or extent of pentose-phosphate shunt." [GO_REF:0000058, GOC:TermGenie, PMID:19015259]
@@ -35788,7 +35827,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: positively_regulates GO:0006098 ! pentose-phosphate shunt
  relationship: positively_regulates GO:0006098 ! pentose-phosphate shunt
-@@ -621390,7 +616592,6 @@
+@@ -621390,7 +616597,6 @@
  namespace: biological_process
  def: "OBSOLETE. Any process that prevents the activation of an inactive cysteine-type endopeptidase involved in an apoptotic process." [GOC:mtg_apoptosis, PMID:11943137]
  comment: The reason for obsoletion is that this term represents a GO-CAM model.
@@ -35796,7 +35835,7 @@
  is_obsolete: true
  created_by: pr
  creation_date: 2012-12-05T15:42:50Z
-@@ -621421,7 +616622,6 @@
+@@ -621421,7 +616627,6 @@
  synonym: "inosine diphosphatase activity" EXACT []
  synonym: "inosine-diphosphatase activity" EXACT []
  xref: EC:3.6.1.64
@@ -35804,7 +35843,7 @@
  xref: RHEA:35207
  is_a: GO:0017110 ! nucleoside diphosphate phosphatase activity
  property_value: skos:exactMatch EC:3.6.1.64
-@@ -621932,12 +617132,13 @@
+@@ -621932,12 +617137,13 @@
  id: GO:1990050
  name: phosphatidic acid transfer activity
  namespace: molecular_function
@@ -35820,7 +35859,7 @@
  created_by: rb
  creation_date: 2013-02-21T00:45:28Z
  
-@@ -622171,6 +617372,7 @@
+@@ -622171,6 +617377,7 @@
  is_a: GO:0030008 ! TRAPP complex
  relationship: part_of GO:0005768 ! endosome
  relationship: part_of GO:0005794 ! Golgi apparatus
@@ -35828,7 +35867,7 @@
  created_by: bhm
  creation_date: 2013-03-28T14:24:08Z
  
-@@ -622662,6 +617864,8 @@
+@@ -622662,6 +617869,8 @@
  synonym: "ribosome-associated ubiquitin-dependent protein catabolism" EXACT []
  synonym: "ribosome-associated ubiquitin-dependent protein degradation" EXACT []
  is_a: GO:0043161 ! proteasome-mediated ubiquitin-dependent protein catabolic process
@@ -35837,7 +35876,7 @@
  created_by: pr
  creation_date: 2013-06-05T11:46:01Z
  
-@@ -622684,6 +617888,7 @@
+@@ -622684,6 +617893,7 @@
  name: RNA helicase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of an RNA helicase." [GOC:rb, PMID:23721653]
@@ -35845,7 +35884,7 @@
  synonym: "ATP-dependent RNA helicase inhibitor activity" EXACT []
  is_a: GO:0004857 ! enzyme inhibitor activity
  is_a: GO:0042030 ! ATPase inhibitor activity
-@@ -623251,8 +618456,6 @@
+@@ -623251,8 +618461,6 @@
  namespace: molecular_function
  def: "Catalysis of the removal of the cap from an unmethylated 5'-end capped RNA resulting in the release of the entire cap structure (GpppN) and a 5' monophosphorylated RNA." [GOC:dgf, PMID:20802481]
  synonym: "G(5')pppN pyrophosphatase activity" RELATED []
@@ -35854,7 +35893,7 @@
  is_a: GO:0016891 ! RNA endonuclease activity producing 5'-phosphomonoesters, hydrolytic mechanism
  created_by: tb
  creation_date: 2013-08-26T17:51:00Z
-@@ -623362,7 +618565,6 @@
+@@ -623362,7 +618570,6 @@
  synonym: "secretion of exosome" EXACT [PMID:18617898]
  is_a: GO:0006887 ! exocytosis
  is_a: GO:0051650 ! establishment of vesicle localization
@@ -35862,7 +35901,7 @@
  created_by: hjd
  creation_date: 2013-09-04T21:08:14Z
  
-@@ -624414,14 +619616,18 @@
+@@ -624414,14 +619621,18 @@
  id: GO:1990273
  name: snRNA 2,2,7-trimethylguanosine (TMG) capping
  namespace: biological_process
@@ -35882,7 +35921,7 @@
  created_by: al
  creation_date: 2014-01-15T15:32:06Z
  
-@@ -624994,12 +620200,14 @@
+@@ -624994,12 +620205,14 @@
  
  [Term]
  id: GO:1990343
@@ -35901,7 +35940,7 @@
  created_by: mah
  creation_date: 2014-03-21T15:40:48Z
  
-@@ -625362,8 +620570,6 @@
+@@ -625362,8 +620575,6 @@
  synonym: "K48-specific deubiquitinase activity" EXACT []
  synonym: "K48-specific deubiquitinating activity" EXACT [PMID:22970133]
  synonym: "Lys48-specific deubiquitinase activity" EXACT [PMID:22970133]
@@ -35910,7 +35949,7 @@
  is_a: GO:0101005 ! deubiquitinase activity
  created_by: bf
  creation_date: 2014-05-15T14:31:07Z
-@@ -625805,12 +621011,16 @@
+@@ -625805,12 +621016,16 @@
  
  [Term]
  id: GO:1990422
@@ -35929,7 +35968,7 @@
  created_by: bf
  creation_date: 2014-07-21T09:00:21Z
  
-@@ -627185,7 +622395,6 @@
+@@ -627185,7 +622400,6 @@
  namespace: biological_process
  def: "The process in which ATP is transported across a mitochondrial membrane, into or out of the mitochondrion." [PMID:18485069]
  is_a: GO:0015867 ! ATP transport
@@ -35937,7 +35976,7 @@
  is_a: GO:1901679 ! nucleotide transmembrane transport
  created_by: vw
  creation_date: 2014-11-19T11:43:33Z
-@@ -627599,6 +622808,7 @@
+@@ -627599,6 +622813,7 @@
  name: phospholipase D activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of the enzyme phospholipase D." [PMID:7972129]
@@ -35945,7 +35984,7 @@
  is_a: GO:0016004 ! phospholipase activator activity
  relationship: positively_regulates GO:0004630 ! D-type glycerophospholipase activity
  created_by: sl
-@@ -627778,6 +622988,7 @@
+@@ -627778,6 +622993,7 @@
  name: single-stranded DNA endodeoxyribonuclease activator activity
  namespace: molecular_function
  def: "Increases the activity of a single-stranded DNA endodeoxyribonuclease activator activity." [PMID:25203555]
@@ -35953,7 +35992,7 @@
  is_a: GO:0140656 ! endodeoxyribonuclease activator activity
  relationship: positively_regulates GO:0000014 ! single-stranded DNA endonuclease activity
  created_by: al
-@@ -627885,6 +623096,7 @@
+@@ -627885,6 +623101,7 @@
  name: glutamate-cysteine ligase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of glutamate-cysteine ligase." [PMID:8103521]
@@ -35961,7 +36000,7 @@
  is_a: GO:0055103 ! ligase regulator activity
  relationship: regulates GO:0004357 ! glutamate-cysteine ligase activity
  created_by: vw
-@@ -627895,6 +623107,7 @@
+@@ -627895,6 +623112,7 @@
  name: acetolactate synthase regulator activity
  namespace: molecular_function
  def: "Binds to and modulates the activity of acetolactate synthase." [PMID:8972574]
@@ -35969,7 +36008,7 @@
  is_a: GO:0030234 ! enzyme regulator activity
  relationship: regulates GO:0003984 ! acetolactate synthase activity
  created_by: vw
-@@ -628007,6 +623220,7 @@
+@@ -628007,6 +623225,7 @@
  is_a: GO:0098796 ! membrane protein complex
  is_a: GO:1904949 ! ATPase complex
  relationship: part_of GO:0010008 ! endosome membrane
@@ -35977,7 +36016,7 @@
  created_by: pr
  creation_date: 2015-01-29T10:02:30Z
  
-@@ -628039,6 +623253,7 @@
+@@ -628039,6 +623258,7 @@
  name: guanyl nucleotide exchange factor inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of a guanyl nucleotide exchange factor." [GOC:vw, PMID:25635048]
@@ -35985,7 +36024,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  created_by: vw
  creation_date: 2015-01-31T15:17:01Z
-@@ -629010,7 +624225,6 @@
+@@ -629010,7 +624230,6 @@
  comment: An example of this is MutS in E. coli (UniProt symbol P23909) in PMID:21666597 (inferred from physical interaction).
  synonym: "MutS mismatch repair complex" EXACT []
  is_a: GO:0032300 ! mismatch repair complex
@@ -35993,7 +36032,7 @@
  created_by: bhm
  creation_date: 2015-03-25T11:42:56Z
  
-@@ -629270,10 +624484,13 @@
+@@ -629270,10 +624489,13 @@
  
  [Term]
  id: GO:1990734
@@ -36010,7 +36049,7 @@
  created_by: vw
  creation_date: 2015-04-28T12:15:18Z
  
-@@ -629418,6 +624635,7 @@
+@@ -629418,6 +624640,7 @@
  name: polynucleotide adenylyltransferase activator activity
  namespace: molecular_function
  def: "Increases the activity of the enzyme polynucleotide adenylyltransferase." [GOC:kmv, PMID:19460348]
@@ -36018,7 +36057,7 @@
  is_a: GO:0008047 ! enzyme activator activity
  relationship: positively_regulates GO:1990817 ! poly(A) RNA polymerase activity
  created_by: kmv
-@@ -629508,6 +624726,7 @@
+@@ -629508,6 +624731,7 @@
  namespace: molecular_function
  alt_id: GO:0061636
  def: "Binds to and increases the activity of a ubiquitin ligase." [GOC:dph, PMID:25619242]
@@ -36026,7 +36065,7 @@
  synonym: "mitotic anaphase-promoting complex activator activity" NARROW []
  is_a: GO:0097027 ! ubiquitin-protein transferase activator activity
  relationship: part_of GO:1904668 ! positive regulation of ubiquitin protein ligase activity
-@@ -629552,11 +624771,13 @@
+@@ -629552,11 +624776,13 @@
  
  [Term]
  id: GO:1990762
@@ -36044,7 +36083,7 @@
  created_by: vw
  creation_date: 2015-06-08T15:56:51Z
  
-@@ -630050,12 +625271,13 @@
+@@ -630050,12 +625276,13 @@
  
  [Term]
  id: GO:1990810
@@ -36063,7 +36102,7 @@
  created_by: vw
  creation_date: 2015-07-24T12:52:25Z
  
-@@ -630140,11 +625362,6 @@
+@@ -630140,11 +625367,6 @@
  synonym: "RNA adenylyltransferase activity" EXACT []
  xref: EC:2.7.7.19
  xref: MetaCyc:POLYNUCLEOTIDE-ADENYLYLTRANSFERASE-RXN
@@ -36075,7 +36114,7 @@
  xref: RHEA:11332
  is_a: GO:0070566 ! adenylyltransferase activity
  property_value: skos:exactMatch EC:2.7.7.19
-@@ -630446,6 +625663,7 @@
+@@ -630446,6 +625668,7 @@
  name: ribonucleoside-diphosphate reductase inhibitor activity
  namespace: molecular_function
  def: "Binds to and stops, prevents or reduces the activity of ribonucleoside-diphosphate reductase." [PMID:16317005]
@@ -36083,7 +36122,7 @@
  is_a: GO:0004857 ! enzyme inhibitor activity
  relationship: negatively_regulates GO:0061731 ! ribonucleoside-diphosphate reductase activity
  created_by: vw
-@@ -630919,10 +626137,13 @@
+@@ -630919,10 +626142,13 @@
  
  [Term]
  id: GO:1990888
@@ -36100,7 +36139,7 @@
  created_by: sl
  creation_date: 2015-10-28T22:31:13Z
  
-@@ -631100,7 +626321,7 @@
+@@ -631100,7 +626326,7 @@
  id: GO:1990905
  name: dinoflagellate peduncle
  namespace: cellular_component
@@ -36109,7 +36148,7 @@
  comment: The term name refers to a taxonomic group to make the label unique with respect to similarly-named anatomical structures.
  is_a: GO:0120025 ! plasma membrane bounded cell projection
  created_by: pr
-@@ -631550,6 +626771,7 @@
+@@ -631550,6 +626776,7 @@
  alt_id: GO:0061637
  alt_id: GO:0090645
  def: "Binds to and stops, prevents or reduces the activity of a ubiquitin ligase." [GOC:dph, GOC:vw, PMID:21389117]
@@ -36117,7 +36156,7 @@
  synonym: "APC-Cdc20 complex inhibitor activity" NARROW []
  synonym: "mitotic anaphase-promoting complex inhibitor activity" NARROW []
  is_a: GO:0055105 ! ubiquitin-protein transferase inhibitor activity
-@@ -632576,41 +627798,39 @@
+@@ -632576,41 +627803,39 @@
  
  [Term]
  id: GO:2000047
@@ -36177,7 +36216,7 @@
  created_by: jl
  creation_date: 2010-08-20T12:56:57Z
  
-@@ -633307,9 +628527,10 @@
+@@ -633307,9 +628532,10 @@
  
  [Term]
  id: GO:2000095
@@ -36190,7 +36229,7 @@
  synonym: "regulation of non-canonical Wnt signaling pathway" RELATED [GOC:obol]
  synonym: "regulation of PCP pathway" EXACT [GOC:obol]
  synonym: "regulation of Wnt receptor signaling pathway, planar cell polarity pathway" EXACT []
-@@ -633317,18 +628538,19 @@
+@@ -633317,18 +628543,19 @@
  synonym: "regulation of Wnt-activated signaling pathway, planar cell polarity pathway" EXACT [GOC:signaling]
  synonym: "regulation of Wnt-JNK signaling pathway" RELATED [GOC:obol]
  synonym: "regulation of Wnt-PCP signaling pathway" RELATED [GOC:obol]
@@ -36216,7 +36255,7 @@
  synonym: "positive regulation of non-canonical Wnt signaling pathway" RELATED [GOC:obol]
  synonym: "positive regulation of PCP pathway" EXACT [GOC:obol]
  synonym: "positive regulation of Wnt receptor signaling pathway, planar cell polarity pathway" EXACT []
-@@ -633336,11 +628558,10 @@
+@@ -633336,11 +628563,10 @@
  synonym: "positive regulation of Wnt-activated signaling pathway, planar cell polarity pathway" EXACT [GOC:signaling]
  synonym: "positive regulation of Wnt-JNK signaling pathway" RELATED [GOC:obol]
  synonym: "positive regulation of Wnt-PCP signaling pathway" RELATED [GOC:obol]
@@ -36232,7 +36271,7 @@
  created_by: jl
  creation_date: 2010-09-08T01:07:42Z
  
-@@ -633383,14 +628604,13 @@
+@@ -633383,14 +628609,13 @@
  
  [Term]
  id: GO:2000100
@@ -36253,7 +36292,7 @@
  created_by: dph
  creation_date: 2010-09-14T04:44:57Z
  
-@@ -633605,13 +628825,13 @@
+@@ -633605,13 +628830,13 @@
  
  [Term]
  id: GO:2000115
@@ -36273,7 +36312,7 @@
  created_by: dph
  creation_date: 2010-09-21T06:33:26Z
  
-@@ -634078,7 +629298,7 @@
+@@ -634078,7 +629303,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25766" xsd:anyURI
  is_obsolete: true
  consider: GO:0060412
@@ -36282,7 +36321,7 @@
  created_by: dph
  creation_date: 2010-10-01T07:09:49Z
  
-@@ -634102,7 +629322,7 @@
+@@ -634102,7 +629327,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25766" xsd:anyURI
  is_obsolete: true
  consider: GO:0055008
@@ -36291,7 +36330,7 @@
  created_by: dph
  creation_date: 2010-10-01T07:11:11Z
  
-@@ -634254,7 +629474,7 @@
+@@ -634254,7 +629479,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25766" xsd:anyURI
  is_obsolete: true
  consider: GO:0003213
@@ -36300,7 +36339,7 @@
  created_by: dph
  creation_date: 2010-10-05T01:05:21Z
  
-@@ -634267,7 +629487,7 @@
+@@ -634267,7 +629492,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25766" xsd:anyURI
  is_obsolete: true
  consider: GO:0003209
@@ -36309,7 +36348,7 @@
  created_by: dph
  creation_date: 2010-10-05T01:05:24Z
  
-@@ -634280,7 +629500,7 @@
+@@ -634280,7 +629505,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25766" xsd:anyURI
  is_obsolete: true
  consider: GO:0003151
@@ -36318,7 +36357,7 @@
  created_by: dph
  creation_date: 2010-10-05T01:06:13Z
  
-@@ -634304,7 +629524,7 @@
+@@ -634304,7 +629529,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25766" xsd:anyURI
  is_obsolete: true
  consider: GO:0003344
@@ -36327,7 +36366,7 @@
  created_by: dph
  creation_date: 2010-10-05T01:07:36Z
  
-@@ -635480,14 +630700,13 @@
+@@ -635480,14 +630705,13 @@
  
  [Term]
  id: GO:2000247
@@ -36348,7 +36387,7 @@
  created_by: vw
  creation_date: 2010-11-11T11:39:34Z
  
-@@ -637651,45 +632870,40 @@
+@@ -637651,45 +632875,40 @@
  
  [Term]
  id: GO:2000395
@@ -36412,7 +36451,7 @@
  created_by: mah
  creation_date: 2011-02-22T11:25:42Z
  
-@@ -642623,14 +637837,13 @@
+@@ -642623,14 +637842,13 @@
  
  [Term]
  id: GO:2000750
@@ -36433,7 +36472,7 @@
  created_by: mah
  creation_date: 2011-06-16T11:51:49Z
  
-@@ -644464,8 +639677,8 @@
+@@ -644464,8 +639682,8 @@
  synonym: "regulation of starch breakdown" EXACT [GOC:obol]
  synonym: "regulation of starch catabolism" EXACT [GOC:obol]
  synonym: "regulation of starch degradation" EXACT [GOC:obol]
@@ -36443,7 +36482,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0005983 ! starch catabolic process
  relationship: regulates GO:0005983 ! starch catabolic process
-@@ -644734,14 +639947,15 @@
+@@ -644734,14 +639952,15 @@
  
  [Term]
  id: GO:2000904
@@ -36465,7 +36504,7 @@
  created_by: tb
  creation_date: 2011-07-28T11:33:13Z
  
-@@ -647745,43 +642959,52 @@
+@@ -647745,43 +642964,52 @@
  
  [Term]
  id: GO:2001135
@@ -36532,7 +36571,7 @@
  created_by: kmv
  creation_date: 2011-10-14T03:34:49Z
  
-@@ -647992,35 +643215,39 @@
+@@ -647992,35 +643220,39 @@
  
  [Term]
  id: GO:2001154
@@ -36578,7 +36617,7 @@
  created_by: mcc
  creation_date: 2011-10-27T02:39:05Z
  
-@@ -648273,17 +643500,19 @@
+@@ -648273,17 +643505,19 @@
  
  [Term]
  id: GO:2001172
@@ -36601,7 +36640,7 @@
  created_by: mcc
  creation_date: 2011-10-27T02:39:09Z
  
-@@ -648534,17 +643763,19 @@
+@@ -648534,17 +643768,19 @@
  
  [Term]
  id: GO:2001196
@@ -36626,7 +36665,7 @@
  created_by: mcc
  creation_date: 2011-11-03T07:57:24Z
  
-@@ -649843,7 +645074,6 @@
+@@ -649843,7 +645079,6 @@
  synonym: "regulation of caveolae-mediated endocytosis" EXACT [GOC:obol]
  synonym: "regulation of caveolin-dependent endocytosis" EXACT [GOC:obol]
  is_a: GO:0030100 ! regulation of endocytosis
@@ -36634,7 +36673,7 @@
  intersection_of: GO:0065007 ! biological regulation
  intersection_of: regulates GO:0072584 ! caveolin-mediated endocytosis
  relationship: regulates GO:0072584 ! caveolin-mediated endocytosis
-@@ -649884,9 +645114,10 @@
+@@ -649884,9 +645119,10 @@
  
  [Term]
  id: GO:2001289
@@ -36647,7 +36686,7 @@
  synonym: "2,3-Bis(3-hydroxytetradecanoyl)-beta-D-glucosaminyl 1-phosphate metabolic process" RELATED [GOC:obol]
  synonym: "2,3-Bis(3-hydroxytetradecanoyl)-beta-D-glucosaminyl 1-phosphate metabolism" RELATED [GOC:obol]
  synonym: "2,3-Bis(beta-hydoroxymyristoyl)-beta-D-glucosaminyl 1-phosphate metabolic process" RELATED [GOC:obol]
-@@ -649894,8 +645125,8 @@
+@@ -649894,8 +645130,8 @@
  synonym: "2-deoxy-3-O-[(3R)-3-hydroxytetradecanoyl]-2-{[(3R)-3-hydroxytetradecanoyl]amino}-1-O-phosphono-alpha-D-glucopyranose metabolic process" EXACT [GOC:obol]
  synonym: "2-deoxy-3-O-[(3R)-3-hydroxytetradecanoyl]-2-{[(3R)-3-hydroxytetradecanoyl]amino}-1-O-phosphono-alpha-D-glucopyranose metabolism" EXACT [GOC:obol]
  synonym: "lipid X metabolism" EXACT [GOC:obol]
@@ -36658,7 +36697,7 @@
  created_by: tb
  creation_date: 2012-01-13T11:28:58Z
  
-@@ -649953,7 +645184,6 @@
+@@ -649953,7 +645189,6 @@
  synonym: "malonyl-CoA catabolism" EXACT [GOC:obol]
  synonym: "malonyl-CoA degradation" EXACT [GOC:obol]
  is_a: GO:0044273 ! sulfur compound catabolic process
@@ -36666,7 +36705,7 @@
  is_a: GO:1901292 ! nucleoside phosphate catabolic process
  is_a: GO:2001293 ! malonyl-CoA metabolic process
  created_by: pr
-@@ -650455,8 +645685,10 @@
+@@ -650455,8 +645690,10 @@
  name: lipid exchange activity
  namespace: molecular_function
  def: "Enables the transfer of a specific lipid molecule from one membrane to another, coupled with the simultaneous counter-transfer of a different lipid molecule in the opposite direction." [PMID:32793602]
@@ -36677,7 +36716,7 @@
  created_by: dragon-ai-agent
  creation_date: 2025-01-24T00:00:00Z
  
-@@ -650503,10 +645735,11 @@
+@@ -650503,10 +645740,11 @@
  id: GO:7770015
  name: intermembrane lipid transporter complex
  namespace: cellular_component
@@ -36690,7 +36729,7 @@
  created_by: dragon-ai-agent
  
  [Term]
-@@ -650514,8 +645747,9 @@
+@@ -650514,8 +645752,9 @@
  name: rescue of stalled mitochondrial ribosome
  namespace: biological_process
  def: "A process of mitochondrial translational elongation that takes place when a mitochondrial ribosome has stalled during translation, and results in freeing the ribosome from the stalled translation complex." [PMID:33243891]
@@ -36701,7 +36740,7 @@
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30547" xsd:anyURI
  created_by: dragon-ai-agent
  
-@@ -650961,8 +646195,8 @@
+@@ -650961,8 +646200,8 @@
  def: "Catalysis of the reaction: S-adenosyl-L-methionine + adenosine(37) in tRNA(Val) = S-adenosyl-L-homocysteine + N(6)-methyladenosine(37) in tRNA(Val) + H+." [PMID:19383770, RHEA:43160]
  xref: EC:2.1.1.223
  xref: RHEA:43160
@@ -36711,7 +36750,7 @@
  property_value: skos:exactMatch EC:2.1.1.223
  property_value: skos:exactMatch RHEA:43160
  property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31644" xsd:anyURI
-@@ -651013,9 +646247,13 @@
+@@ -651013,9 +646252,13 @@
  name: mitochondrial protein import pathway
  namespace: biological_process
  def: "The import of proteins from the cytosol to their final destination in the mitochondria." [PMID:36931257]
@@ -36725,7 +36764,7 @@
  created_by: dragon-ai-agent
  creation_date: 2026-04-01T10:06:36Z
  
-@@ -651027,12 +646265,9 @@
+@@ -651027,12 +646270,9 @@
  comment: In yeast, the insertase is the mitochondrial import (MIM) complex, composed of Mim1 and Mim2. In higher eukaryotes, the functional counterpart MTCH performs a similar role despite lacking sequence and structural homology, reflecting convergent evolution.
  synonym: "MIM pathway" NARROW []
  synonym: "MTCH pathway" NARROW []
@@ -36739,7 +36778,7 @@
  created_by: dragon-ai-agent
  creation_date: 2026-04-01T12:53:29Z
  
-@@ -651045,7 +646280,10 @@
+@@ -651045,7 +646285,10 @@
  synonym: "stop-transfer pathway" RELATED []
  synonym: "TOM-TIM23-SORT pathway" EXACT []
  is_a: GO:0045039 ! protein insertion into mitochondrial inner membrane
@@ -36750,7 +36789,7 @@
  created_by: dragon-ai-agent
  creation_date: 2026-04-01T13:32:53Z
  
-@@ -651057,7 +646295,10 @@
+@@ -651057,7 +646300,10 @@
  synonym: "carrier import pathway" NARROW []
  synonym: "carrier pathway" NARROW []
  is_a: GO:0045039 ! protein insertion into mitochondrial inner membrane
@@ -36761,7 +36800,7 @@
  created_by: dragon-ai-agent
  creation_date: 2026-04-01T16:37:07Z
  
-@@ -651079,12 +646320,9 @@
+@@ -651079,12 +646325,9 @@
  namespace: biological_process
  def: "The import of beta barrel proteins from the cytosol and their insertion into the mitochondrial outer membrane." [PMID:36931257]
  synonym: "TOM-SAM pathway" EXACT []
@@ -36775,7 +36814,7 @@
  created_by: dragon-ai-agent
  creation_date: 2026-04-15T13:26:12Z
  
-@@ -651398,7 +646636,7 @@
+@@ -651398,7 +646641,7 @@
  name: sodium channel activator activity
  namespace: molecular_function
  def: "Binds to and increases the activity of a sodium channel." [PMID:25492945, PMID:27246624]
@@ -36784,7 +36823,7 @@
  synonym: "sodium channel inactivation inhibitor activity" NARROW []
  synonym: "voltage-gated sodium channel activator activity" NARROW []
  synonym: "voltage-gated sodium channel inactivation inhibitor activity" NARROW []
-@@ -651420,6 +646658,1338 @@
+@@ -651420,6 +646663,1338 @@
  created_by: dragon-ai-agent
  creation_date: 2026-07-22T21:20:31Z
  
