@@ -267718,11 +267718,12 @@ creation_date: 2012-04-18T02:46:24Z
 id: GO:0044571
 name: [2Fe-2S] cluster assembly
 namespace: biological_process
-def: "The incorporation of two iron atoms and two sulfur atoms into an iron-sulfur cluster." [GOC:jl, GOC:mengo_curators, GOC:pde, GOC:tt, GOC:vw, PMID:15952888]
+def: "The formation of a [2Fe-2S] cluster as part of the maturation of an iron-sulfur protein." [GOC:jl, GOC:mengo_curators, GOC:pde, GOC:tt, GOC:vw, PMID:15952888]
 synonym: "2Fe-2S cluster assembly" EXACT []
 synonym: "[2Fe-2S] cluster biosynthetic process" RELATED []
 intersection_of: GO:0022607 ! cellular component assembly
 intersection_of: results_in_assembly_of CHEBI:49601 ! Fe2S2 iron-sulfur cluster
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29551" xsd:anyURI
 created_by: jl
 creation_date: 2012-04-18T03:06:30Z
 
@@ -267730,12 +267731,13 @@ creation_date: 2012-04-18T03:06:30Z
 id: GO:0044572
 name: [4Fe-4S] cluster assembly
 namespace: biological_process
-def: "The incorporation of four iron atoms and four sulfur atoms into an iron-sulfur cluster." [GOC:jl, GOC:mengo_curators, GOC:pde, GOC:tt, GOC:vw, PMID:15952888]
+def: "The formation of a [4Fe-4S] cluster as part of the maturation of an iron-sulfur protein." [GOC:jl, GOC:mengo_curators, GOC:pde, GOC:tt, GOC:vw, PMID:15952888]
 synonym: "4Fe-4S cluster assembly" EXACT []
 synonym: "[4Fe-4S] cluster biosynthetic process" RELATED []
 is_a: GO:0016226 ! iron-sulfur cluster assembly
 intersection_of: GO:0022607 ! cellular component assembly
 intersection_of: results_in_assembly_of CHEBI:64607 ! Fe4S4 iron-sulfur cluster
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29551" xsd:anyURI
 created_by: jl
 creation_date: 2012-04-18T03:19:23Z
 
