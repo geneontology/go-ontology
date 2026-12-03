@@ -623405,6 +623405,24 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 created_by: pg
 creation_date: 2026-11-30T20:18:03Z
 
+[Term]
+id: GO:7770172
+name: 2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity
+namespace: molecular_function
+def: "Catalysis of the reactions: a (2E,4E)-dienoyl-CoA + H+ + NADPH = a 4,5-saturated-(3E)-enoyl-CoA + NADP+, and a (2E,4Z)-dienoyl-CoA + H+ + NADPH = a 4,5-saturated-(3E)-enoyl-CoA + NADP+." [EC:1.3.1.124]
+synonym: "(3E)-3-enoyl-CoA:NADP+ 4-oxidoreductase activity" RELATED [EC:1.3.1.124]
+synonym: "Delta(2),Delta(4)-dienoyl-CoA reductase activity" RELATED [EC:1.3.1.124]
+xref: EC:1.3.1.124 {source="skos:exactMatch"}
+xref: MetaCyc:RXN-7835 {source="skos:narrowMatch"}
+xref: MetaCyc:RXN-7911 {source="skos:narrowMatch"}
+xref: RHEA:45912 {source="skos:narrowMatch"}
+xref: RHEA:61892 {source="skos:narrowMatch"}
+is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
+is_a: onlyin:2759
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33035" xsd:anyURI
+created_by: pg
+creation_date: 2026-12-03T13:22:01Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
