@@ -29653,11 +29653,16 @@ creation_date: 2009-12-17T08:38:14Z
 
 [Term]
 id: GO:0003401
-name: axis elongation
+name: body axis elongation
 namespace: biological_process
-def: "The developmental growth that results in the elongation of a line that defines polarity or symmetry in an anatomical structure." [GOC:ascb_2009, GOC:dph, GOC:tb]
+def: "The morphogenetic process in which the body or body primordium of an organism, typically an embryo, lengthens along its primary body axis (the anterior/posterior axis in bilaterians). Body axis elongation can be driven by convergent extension, addition of cells from posterior progenitor populations, and cell proliferation, and is not necessarily accompanied by growth." [PMID:23048180, PMID:23808844, PMID:30283977]
+synonym: "axis elongation" BROAD []
+synonym: "axis extension" BROAD []
+synonym: "body axis extension" EXACT [PMID:19395637]
 synonym: "elongation of an axis" RELATED [GOC:ascb_2009, GOC:dph, GOC:tb]
-is_a: GO:0060560 ! developmental growth involved in morphogenesis
+is_a: GO:0010171 ! body morphogenesis
+is_a: onlyin:33208
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
 created_by: dph
 creation_date: 2009-12-21T01:12:15Z
 
@@ -74753,8 +74758,10 @@ id: GO:0007377
 name: germ-band extension
 namespace: biological_process
 def: "Elongation of the germ band on the ventral side of the embryo, accompanied by a halving in width. The elongation process pushes the posterior midgut invagination closed and compresses the amnioserosa further." [ISBN:0879694238]
+is_a: GO:0003401 ! body axis elongation
 is_a: GO:0048598 ! embryonic morphogenesis
 relationship: part_of GO:0010004 ! gastrulation involving germ band extension
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
 
 [Term]
 id: GO:0007378
@@ -359041,8 +359048,9 @@ name: bud dilation involved in lung branching
 namespace: biological_process
 def: "The process in which a bud in the lung increases radially." [GOC:dph]
 synonym: "bud expansion" EXACT [GOC:dph]
-is_a: GO:0003401 ! axis elongation
+is_a: GO:0060560 ! developmental growth involved in morphogenesis
 relationship: part_of GO:0060441 ! epithelial tube branching involved in lung morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
 
 [Term]
 id: GO:0060504
@@ -360136,8 +360144,9 @@ id: GO:0060602
 name: branch elongation of an epithelium
 namespace: biological_process
 def: "The growth process in which a branch increases in length from its base to its tip." [GOC:dph]
-is_a: GO:0003401 ! axis elongation
+is_a: GO:0060560 ! developmental growth involved in morphogenesis
 relationship: part_of GO:0061138 ! morphogenesis of a branching epithelium
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
 created_by: dph
 creation_date: 2009-05-14T02:45:44Z
 
