@@ -131894,8 +131894,10 @@ name: antibiotic metabolic process
 namespace: biological_process
 def: "The chemical reactions and pathways involving an antibiotic, a substance produced by or derived from certain fungi, bacteria, and other organisms, that can destroy or inhibit the growth of other microorganisms." [GOC:cab2]
 synonym: "antibiotic metabolism" EXACT []
+is_a: neverin:4895
 intersection_of: GO:0008152 ! metabolic process
 intersection_of: has_primary_input_or_output GOCHE:33281 ! substance with antimicrobial agent role
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32988" xsd:anyURI
 
 [Term]
 id: GO:0017000
