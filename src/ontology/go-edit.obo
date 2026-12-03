@@ -68427,17 +68427,20 @@ intersection_of: has_primary_input_or_output CHEBI:37445 ! folic acids
 
 [Term]
 id: GO:0006761
-name: dihydrofolate biosynthetic process
+name: obsolete dihydrofolate biosynthetic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the formation of dihydrofolate, the dihydroxylated derivative of folate." [GOC:ai]
+def: "OBSOLETE. The chemical reactions and pathways resulting in the formation of dihydrofolate, the dihydroxylated derivative of folate." [GOC:ai]
+comment: The reason for obsoletion is that the terms are not clearly defined and usage has been inconsistent.
 synonym: "7,8-dihydrofolate biosynthesis" EXACT []
 synonym: "7,8-dihydrofolate biosynthetic process" EXACT []
 synonym: "dihydrofolate anabolism" EXACT []
 synonym: "dihydrofolate biosynthesis" EXACT []
 synonym: "dihydrofolate formation" EXACT []
 synonym: "dihydrofolate synthesis" EXACT []
-intersection_of: GO:0009058 ! biosynthetic process
-intersection_of: has_primary_output CHEBI:57451 ! dihydrofolate(2-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33025" xsd:anyURI
+is_obsolete: true
+consider: GO:0006235
+consider: GO:0046654
 
 [Term]
 id: GO:0006762
@@ -68448,7 +68451,7 @@ comment: This term was made obsolete because it represents a molecular function 
 synonym: "dihydrofolate reduction" EXACT []
 is_obsolete: true
 consider: GO:0004146
-consider: GO:0046452
+consider: GO:0046654
 
 [Term]
 id: GO:0006766
@@ -87372,7 +87375,7 @@ xref: EC:6.3.2.12 {source="skos:exactMatch"}
 xref: MetaCyc:DIHYDROFOLATESYNTH-RXN
 xref: RHEA:23584 {source="skos:exactMatch"}
 is_a: GO:0016881 ! acid-amino acid ligase activity
-relationship: part_of GO:0006761 ! dihydrofolate biosynthetic process
+relationship: part_of GO:0046654 ! tetrahydrofolate biosynthetic process
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 
 [Term]
@@ -286956,13 +286959,16 @@ is_obsolete: true
 
 [Term]
 id: GO:0046452
-name: dihydrofolate metabolic process
+name: obsolete dihydrofolate metabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways involving dihydrofolate, the dihydroxylated derivative of folate." [ISBN:0198506732]
+def: "OBSOLETE. The chemical reactions and pathways involving dihydrofolate, the dihydroxylated derivative of folate." [ISBN:0198506732]
+comment: The reason for obsoletion is that the terms are not clearly defined and usage has been inconsistent.
 synonym: "dihydrofolate metabolism" EXACT []
 synonym: "dihydrofolate reduction" NARROW []
-intersection_of: GO:0008152 ! metabolic process
-intersection_of: has_primary_input_or_output CHEBI:57451 ! dihydrofolate(2-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33025" xsd:anyURI
+is_obsolete: true
+consider: GO:0006235
+consider: GO:0046654
 
 [Term]
 id: GO:0046453
