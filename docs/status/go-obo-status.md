@@ -1,10 +1,10 @@
 ---
-id: obo:go/releases/2026-12-02go.owl-statistics
+id: obo:go/releases/2026-12-03go.owl-statistics
 ontologies:
 - id: go
-  version: obo:go/releases/2026-12-02go.owl
+  version: obo:go/releases/2026-12-03go.owl
 was_generated_by:
-  started_at_time: '2026-12-02T05:59:11.660802'
+  started_at_time: '2026-12-03T06:01:03.547580'
   was_associated_with: OAK
   acted_on_behalf_of: root
 partitions:
@@ -18,13 +18,13 @@ partitions:
     edge_count_by_predicate:
       rdfs:subClassOf:
         facet: rdfs:subClassOf
-        filtered_count: 40037
+        filtered_count: 40034
       RO:0002211:
         facet: RO:0002211
         filtered_count: 2868
       BFO:0000050:
         facet: BFO:0000050
-        filtered_count: 4436
+        filtered_count: 4437
       BFO:0000051:
         facet: BFO:0000051
         filtered_count: 315
@@ -46,22 +46,22 @@ partitions:
     distinct_synonym_count: 93700
     synonym_statement_count: 94490
     change_summary:
-      EdgeDeletion: 261
       NodeUnobsoletion: 265
-      EdgeCreation: 801
       NodeRename: 318
-      NodeTextDefinitionChange: 412
-      RemoveSynonym: 163
-      NewSynonym: 166
+      EdgeCreation: 804
+      NodeTextDefinitionChange: 417
+      EdgeDeletion: 262
       NodeDeletion: 46
+      RemoveSynonym: 163
+      RemoveNodeFromSubset: 26
       RemoveMapping: 79
+      NewSynonym: 166
       MappingCreation: 51
-      RemoveNodeFromSubset: 25
-      NodeObsoletion: 1
       AddNodeToSubset: 2
+      NodeObsoletion: 1
       All_Obsoletion: 1
       All_Synonym: 329
-    edge_count: 52887
+    edge_count: 52885
   molecular_function:
     id: molecular_function
     class_count: 12915
@@ -95,17 +95,17 @@ partitions:
     synonym_statement_count: 29972
     change_summary:
       MappingCreation: 6774
-      RemoveMapping: 232
       NodeTextDefinitionChange: 141
-      RemoveSynonym: 94
-      NewSynonym: 46
       NodeDeletion: 60
       EdgeDeletion: 154
-      EdgeCreation: 100
-      NodeRename: 78
+      RemoveMapping: 232
       NodeUnobsoletion: 37
-      RemoveNodeFromSubset: 1
+      NodeRename: 78
+      EdgeCreation: 100
+      RemoveSynonym: 94
+      NewSynonym: 46
       NodeObsoletionWithDirectReplacement: 1
+      RemoveNodeFromSubset: 1
       All_Obsoletion: 1
       All_Synonym: 140
     edge_count: 13582
@@ -129,15 +129,15 @@ partitions:
     distinct_synonym_count: 5136
     synonym_statement_count: 5335
     change_summary:
-      NodeUnobsoletion: 3
-      NodeRename: 6
-      EdgeCreation: 15
       NodeTextDefinitionChange: 30
-      EdgeDeletion: 21
-      NodeDeletion: 9
+      NodeRename: 6
       RemoveMapping: 2
       MappingCreation: 2
+      NodeUnobsoletion: 3
+      EdgeCreation: 15
       RemoveSynonym: 4
+      NodeDeletion: 9
+      EdgeDeletion: 21
       NewSynonym: 4
       RemoveNodeFromSubset: 1
       All_Obsoletion: 0
