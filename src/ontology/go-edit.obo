@@ -457749,12 +457749,24 @@ creation_date: 2022-09-16T18:24:35Z
 
 [Term]
 id: GO:0106434
-name: retinal isomerization
+name: visual cycle
 namespace: biological_process
-def: "The reactions involved in isomerization of all trans to all cis retnal." [PMID:21447403]
+def: "A retinoid metabolic process by which the all-trans-retinal released from photobleached visual pigments is converted back into 11-cis-retinal, which recombines with opsin to regenerate light-sensitive visual pigment. In vertebrates, all-trans-retinal is reduced to all-trans-retinol in photoreceptor cells. In the canonical pathway, all-trans-retinol is carried to the retinal pigment epithelium, esterified, isomerohydrolysed to 11-cis-retinol and oxidized to 11-cis-retinal, which is returned to photoreceptor outer segments. A second, intraretinal pathway through Muller glia supplies 11-cis-retinoid mainly to cone photoreceptors." [PMID:21447403, PMID:22809103, PMID:23905688]
 comment: This process term replaces 'retinal isomerase' because the Enzyme Commission has determined that the reaction is known to be catalyzed by a pathway involving multiple steps, catalyzed by EC:1.1.1.300, EC:2.3.1.135, EC:3.1.1.64, and EC:1.1.1.315.
+synonym: "canonical visual cycle" NARROW []
+synonym: "chromophore regeneration" RELATED []
+synonym: "intraretinal visual cycle" NARROW []
+synonym: "retinal isomerization" RELATED []
+synonym: "retinoid cycle" EXACT []
+synonym: "retinoid visual cycle" EXACT []
+synonym: "rhodopsin regeneration" NARROW []
+synonym: "visual pigment regeneration" RELATED []
+xref: Reactome:R-HSA-2187335 "The retinoid cycle in cones (daylight vision)"
+xref: Reactome:R-HSA-2453902 "The canonical retinoid cycle in rods (twilight vision)"
 is_a: GO:0042574 ! retinal metabolic process
+relationship: part_of GO:0007601 ! visual perception
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23669" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33034" xsd:anyURI
 created_by: hjd
 creation_date: 2022-09-28T16:44:26Z
 
