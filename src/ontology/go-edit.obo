@@ -354278,18 +354278,20 @@ relationship: part_of GO:0050803 ! regulation of synapse structure or activity
 id: GO:0060026
 name: convergent extension
 namespace: biological_process
-def: "The morphogenetic process in which an epithelium narrows along one axis and lengthens in a perpendicular axis." [GOC:dgf, GOC:dph, PMID:12062082]
+def: "The morphogenetic process in which a tissue narrows along one axis and lengthens along the perpendicular axis, mainly through polarized cell rearrangements such as cell intercalation. Convergent extension occurs in both epithelial and mesenchymal tissues." [GOC:dgf, GOC:dph, PMID:12062082, PMID:17008934, PMID:19737641]
 xref: Wikipedia:Convergent_extension
-is_a: GO:0002009 ! morphogenesis of an epithelium
+is_a: GO:0048729 ! tissue morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33044" xsd:anyURI
 
 [Term]
 id: GO:0060027
 name: convergent extension involved in gastrulation
 namespace: biological_process
-def: "The morphogenetic process in which an epithelium narrows along one axis and lengthens in a perpendicular axis usually resulting in the formation of the three primary germ layers, ectoderm, mesoderm and endoderm." [GOC:dph, PMID:12062082]
+def: "The morphogenetic process in which a tissue narrows along one axis and lengthens along the perpendicular axis, contributing to the shaping of the germ layers and the elongation of the embryo during gastrulation." [GOC:dph, PMID:12062082]
 is_a: GO:0048598 ! embryonic morphogenesis
 intersection_of: GO:0060026 ! convergent extension
 intersection_of: part_of GO:0007369 ! gastrulation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33044" xsd:anyURI
 
 [Term]
 id: GO:0060028
@@ -354303,9 +354305,10 @@ intersection_of: part_of GO:0003401 ! axis elongation
 id: GO:0060029
 name: convergent extension involved in organogenesis
 namespace: biological_process
-def: "The morphogenetic process in which an epithelium narrows along one axis and lengthens in a perpendicular axis contribution to the shaping of an organ." [GOC:dph, PMID:12062082]
+def: "The morphogenetic process in which a tissue narrows along one axis and lengthens along the perpendicular axis, contributing to the shaping of an organ." [GOC:dph, PMID:12062082]
 intersection_of: GO:0060026 ! convergent extension
 intersection_of: part_of GO:0048513 ! animal organ development
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33044" xsd:anyURI
 
 [Term]
 id: GO:0060030
