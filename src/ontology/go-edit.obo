@@ -70573,8 +70573,10 @@ is_obsolete: true
 id: GO:0006970
 name: response to osmotic stress
 namespace: biological_process
+alt_id: GO:0043575
 def: "Any process that results in a change in state or activity of a cell or an organism (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a stimulus indicating an increase or decrease in the concentration of solutes outside the organism or cell." [GOC:jl]
 subset: goslim_yeast
+synonym: "detection of osmotic stimulus" NARROW []
 synonym: "osmotic response" EXACT []
 synonym: "osmotic stress response" EXACT []
 is_a: GO:0006950 ! response to stress
@@ -256677,14 +256679,6 @@ def: "Transport of substances into, out of or within a peroxisome, a small, memb
 intersection_of: GO:0006810 ! transport
 intersection_of: occurs_in GO:0005622 ! intracellular anatomical structure
 intersection_of: results_in_transport_to_from_or_in GO:0005777 ! peroxisome
-
-[Term]
-id: GO:0043575
-name: detection of osmotic stimulus
-namespace: biological_process
-def: "The series of events in which a stimulus indicating an increase or decrease in the concentration of solutes outside the organism or cell is received and converted into a molecular signal." [GOC:jl]
-is_a: GO:0006970 ! response to osmotic stress
-is_a: GO:0009582 ! detection of abiotic stimulus
 
 [Term]
 id: GO:0043576
