@@ -29653,11 +29653,16 @@ creation_date: 2009-12-17T08:38:14Z
 
 [Term]
 id: GO:0003401
-name: axis elongation
+name: body axis elongation
 namespace: biological_process
-def: "The developmental growth that results in the elongation of a line that defines polarity or symmetry in an anatomical structure." [GOC:ascb_2009, GOC:dph, GOC:tb]
+def: "The morphogenetic process in which the body or body primordium of an organism, typically an embryo, lengthens along its primary body axis (the anterior/posterior axis in bilaterians). Body axis elongation can be driven by convergent extension, addition of cells from posterior progenitor populations, and cell proliferation, and is not necessarily accompanied by growth." [PMID:23048180, PMID:23808844, PMID:30283977]
+synonym: "axis elongation" BROAD []
+synonym: "axis extension" BROAD []
+synonym: "body axis extension" EXACT [PMID:19395637]
 synonym: "elongation of an axis" RELATED [GOC:ascb_2009, GOC:dph, GOC:tb]
-is_a: GO:0060560 ! developmental growth involved in morphogenesis
+is_a: GO:0010171 ! body morphogenesis
+is_a: onlyin:33208
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
 created_by: dph
 creation_date: 2009-12-21T01:12:15Z
 
@@ -68427,17 +68432,20 @@ intersection_of: has_primary_input_or_output CHEBI:37445 ! folic acids
 
 [Term]
 id: GO:0006761
-name: dihydrofolate biosynthetic process
+name: obsolete dihydrofolate biosynthetic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the formation of dihydrofolate, the dihydroxylated derivative of folate." [GOC:ai]
+def: "OBSOLETE. The chemical reactions and pathways resulting in the formation of dihydrofolate, the dihydroxylated derivative of folate." [GOC:ai]
+comment: The reason for obsoletion is that the terms are not clearly defined and usage has been inconsistent.
 synonym: "7,8-dihydrofolate biosynthesis" EXACT []
 synonym: "7,8-dihydrofolate biosynthetic process" EXACT []
 synonym: "dihydrofolate anabolism" EXACT []
 synonym: "dihydrofolate biosynthesis" EXACT []
 synonym: "dihydrofolate formation" EXACT []
 synonym: "dihydrofolate synthesis" EXACT []
-intersection_of: GO:0009058 ! biosynthetic process
-intersection_of: has_primary_output CHEBI:57451 ! dihydrofolate(2-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33025" xsd:anyURI
+is_obsolete: true
+consider: GO:0006235
+consider: GO:0046654
 
 [Term]
 id: GO:0006762
@@ -68448,7 +68456,7 @@ comment: This term was made obsolete because it represents a molecular function 
 synonym: "dihydrofolate reduction" EXACT []
 is_obsolete: true
 consider: GO:0004146
-consider: GO:0046452
+consider: GO:0046654
 
 [Term]
 id: GO:0006766
@@ -74750,8 +74758,10 @@ id: GO:0007377
 name: germ-band extension
 namespace: biological_process
 def: "Elongation of the germ band on the ventral side of the embryo, accompanied by a halving in width. The elongation process pushes the posterior midgut invagination closed and compresses the amnioserosa further." [ISBN:0879694238]
+is_a: GO:0003401 ! body axis elongation
 is_a: GO:0048598 ! embryonic morphogenesis
 relationship: part_of GO:0010004 ! gastrulation involving germ band extension
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
 
 [Term]
 id: GO:0007378
@@ -84667,9 +84677,10 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0008670
-name: 2,4-dienoyl-CoA reductase (NADPH) activity
+name: 2,4-dienoyl-CoA reductase [(2E)-enoyl-CoA-producing] activity
 namespace: molecular_function
 def: "Catalysis of the reactions: a 4,5-saturated-(2E)-enoyl-CoA + NADP+ = a (2E,4E)-dienoyl-CoA + H+ + NADPH, and a (2E,4Z)-dienoyl-CoA + H+ + NADPH = a 4,5-saturated-(2E)-enoyl-CoA + NADP+." [EC:1.3.1.34]
+synonym: "2,4-dienoyl-CoA reductase (NADPH) activity" RELATED [EC:1.3.1.34]
 synonym: "4-enoyl coenzyme A (reduced nicotinamide adenine dinucleotide phosphate) reductase activity" RELATED [EC:1.3.1.34]
 synonym: "4-enoyl-CoA reductase (NADPH) activity" RELATED [EC:1.3.1.34]
 synonym: "4-enoyl-CoA reductase (NADPH2)" RELATED [EC:1.3.1.34]
@@ -84684,6 +84695,7 @@ xref: RHEA:53296 {source="skos:narrowMatch"}
 xref: RHEA:53708 {source="skos:narrowMatch"}
 is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28199" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33035" xsd:anyURI
 
 [Term]
 id: GO:0008671
@@ -87372,7 +87384,7 @@ xref: EC:6.3.2.12 {source="skos:exactMatch"}
 xref: MetaCyc:DIHYDROFOLATESYNTH-RXN
 xref: RHEA:23584 {source="skos:exactMatch"}
 is_a: GO:0016881 ! acid-amino acid ligase activity
-relationship: part_of GO:0006761 ! dihydrofolate biosynthetic process
+relationship: part_of GO:0046654 ! tetrahydrofolate biosynthetic process
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 
 [Term]
@@ -163393,10 +163405,13 @@ is_a: GO:0051261 ! protein depolymerization
 
 [Term]
 id: GO:0030043
-name: actin filament fragmentation
+name: obsolete actin filament fragmentation
 namespace: biological_process
-def: "The severing of actin filaments into numerous short fragments, usually mediated by actin severing proteins." [GOC:mah, ISBN:0815316194]
-is_a: GO:0030042 ! actin filament depolymerization
+def: "OBSOLETE. The severing of actin filaments into numerous short fragments, usually mediated by actin severing proteins." [GOC:mah, ISBN:0815316194]
+comment: The reason for obsoletion is that this term represents a molecular function.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18555" xsd:anyURI
+is_obsolete: true
+consider: GO:0003789
 
 [Term]
 id: GO:0030046
@@ -286958,13 +286973,16 @@ is_obsolete: true
 
 [Term]
 id: GO:0046452
-name: dihydrofolate metabolic process
+name: obsolete dihydrofolate metabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways involving dihydrofolate, the dihydroxylated derivative of folate." [ISBN:0198506732]
+def: "OBSOLETE. The chemical reactions and pathways involving dihydrofolate, the dihydroxylated derivative of folate." [ISBN:0198506732]
+comment: The reason for obsoletion is that the terms are not clearly defined and usage has been inconsistent.
 synonym: "dihydrofolate metabolism" EXACT []
 synonym: "dihydrofolate reduction" NARROW []
-intersection_of: GO:0008152 ! metabolic process
-intersection_of: has_primary_input_or_output CHEBI:57451 ! dihydrofolate(2-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33025" xsd:anyURI
+is_obsolete: true
+consider: GO:0006235
+consider: GO:0046654
 
 [Term]
 id: GO:0046453
@@ -332379,29 +332397,33 @@ is_obsolete: true
 id: GO:0051108
 name: carnitine-CoA ligase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: D-carnitine + CoA + ATP = AMP + diphosphate + D-carnitinyl-CoA." [MetaCyc:DCARNCOALIG-RXN]
+def: "Catalysis of the reaction: D-carnitine + CoA + ATP = AMP + diphosphate + D-carnitinyl-CoA." [MetaCyc:DCARNCOALIG-RXN, PMID:18266698]
 synonym: "carnitine synthetase activity" EXACT []
 synonym: "crotonobetaine/carnitine-CoA ligase activity" BROAD []
 xref: MetaCyc:DCARNCOALIG-RXN
 xref: RHEA:30543 {source="skos:exactMatch"}
 is_a: GO:0016405 ! CoA-ligase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32927" xsd:anyURI
 
 [Term]
 id: GO:0051109
-name: crotonobetaine-CoA ligase activity
+name: trimethylammonium betaine-CoA ligase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (R)-carnitine + ATP + CoA = (R)-carnitinyl-CoA + AMP + diphosphate. Also catalyzes the transfer of CoA to crotonobetaine and gamma-butyrobetaine." [EC:6.2.1.48]
-synonym: "crotonobetaine-CoA synthase activity" EXACT []
-synonym: "crotonobetaine/carnitine-CoA ligase activity" BROAD []
+synonym: "carnitine--CoA ligase activity" RELATED [EC:6.2.1.48]
+synonym: "crotonobetaine-CoA ligase activity" NARROW []
+synonym: "crotonobetaine-CoA synthase activity" NARROW []
+synonym: "crotonobetaine/carnitine-CoA ligase activity" RELATED []
 xref: EC:6.2.1.48 {source="skos:exactMatch"}
-xref: MetaCyc:CROTCOALIG-RXN
+xref: MetaCyc:CROTCOALIG-RXN {source="skos:narrowMatch"}
 xref: RHEA:28514 {source="skos:narrowMatch"}
 xref: RHEA:30079 {source="skos:narrowMatch"}
 xref: RHEA:55960 {source="skos:narrowMatch"}
 is_a: GO:0016405 ! CoA-ligase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31616" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33049" xsd:anyURI
 
 [Term]
 id: GO:0051110
@@ -359037,8 +359059,9 @@ name: bud dilation involved in lung branching
 namespace: biological_process
 def: "The process in which a bud in the lung increases radially." [GOC:dph]
 synonym: "bud expansion" EXACT [GOC:dph]
-is_a: GO:0003401 ! axis elongation
+is_a: GO:0060560 ! developmental growth involved in morphogenesis
 relationship: part_of GO:0060441 ! epithelial tube branching involved in lung morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
 
 [Term]
 id: GO:0060504
@@ -360132,8 +360155,9 @@ id: GO:0060602
 name: branch elongation of an epithelium
 namespace: biological_process
 def: "The growth process in which a branch increases in length from its base to its tip." [GOC:dph]
-is_a: GO:0003401 ! axis elongation
+is_a: GO:0060560 ! developmental growth involved in morphogenesis
 relationship: part_of GO:0061138 ! morphogenesis of a branching epithelium
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
 created_by: dph
 creation_date: 2009-05-14T02:45:44Z
 
@@ -457751,12 +457775,24 @@ creation_date: 2022-09-16T18:24:35Z
 
 [Term]
 id: GO:0106434
-name: retinal isomerization
+name: visual cycle
 namespace: biological_process
-def: "The reactions involved in isomerization of all trans to all cis retnal." [PMID:21447403]
+def: "A retinoid metabolic process by which the all-trans-retinal released from photobleached visual pigments is converted back into 11-cis-retinal, which recombines with opsin to regenerate light-sensitive visual pigment. In vertebrates, all-trans-retinal is reduced to all-trans-retinol in photoreceptor cells. In the canonical pathway, all-trans-retinol is carried to the retinal pigment epithelium, esterified, isomerohydrolysed to 11-cis-retinol and oxidized to 11-cis-retinal, which is returned to photoreceptor outer segments. A second, intraretinal pathway through Muller glia supplies 11-cis-retinoid mainly to cone photoreceptors." [PMID:21447403, PMID:22809103, PMID:23905688]
 comment: This process term replaces 'retinal isomerase' because the Enzyme Commission has determined that the reaction is known to be catalyzed by a pathway involving multiple steps, catalyzed by EC:1.1.1.300, EC:2.3.1.135, EC:3.1.1.64, and EC:1.1.1.315.
+synonym: "canonical visual cycle" NARROW []
+synonym: "chromophore regeneration" RELATED []
+synonym: "intraretinal visual cycle" NARROW []
+synonym: "retinal isomerization" RELATED []
+synonym: "retinoid cycle" EXACT []
+synonym: "retinoid visual cycle" EXACT []
+synonym: "rhodopsin regeneration" NARROW []
+synonym: "visual pigment regeneration" RELATED []
+xref: Reactome:R-HSA-2187335 "The retinoid cycle in cones (daylight vision)"
+xref: Reactome:R-HSA-2453902 "The canonical retinoid cycle in rods (twilight vision)"
 is_a: GO:0042574 ! retinal metabolic process
+relationship: part_of GO:0007601 ! visual perception
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23669" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33034" xsd:anyURI
 created_by: hjd
 creation_date: 2022-09-28T16:44:26Z
 
@@ -623394,6 +623430,24 @@ is_a: GO:0140006 ! histone H3 reader activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33018" xsd:anyURI
 created_by: pg
 creation_date: 2026-11-30T20:18:03Z
+
+[Term]
+id: GO:7770172
+name: 2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity
+namespace: molecular_function
+def: "Catalysis of the reactions: a (2E,4E)-dienoyl-CoA + H+ + NADPH = a 4,5-saturated-(3E)-enoyl-CoA + NADP+, and a (2E,4Z)-dienoyl-CoA + H+ + NADPH = a 4,5-saturated-(3E)-enoyl-CoA + NADP+." [EC:1.3.1.124]
+synonym: "(3E)-3-enoyl-CoA:NADP+ 4-oxidoreductase activity" RELATED [EC:1.3.1.124]
+synonym: "Delta(2),Delta(4)-dienoyl-CoA reductase activity" RELATED [EC:1.3.1.124]
+xref: EC:1.3.1.124 {source="skos:exactMatch"}
+xref: MetaCyc:RXN-7835 {source="skos:narrowMatch"}
+xref: MetaCyc:RXN-7911 {source="skos:narrowMatch"}
+xref: RHEA:45912 {source="skos:narrowMatch"}
+xref: RHEA:61892 {source="skos:narrowMatch"}
+is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
+is_a: onlyin:2759
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33035" xsd:anyURI
+created_by: pg
+creation_date: 2026-12-03T13:22:01Z
 
 [Typedef]
 id: acts_on_population_of
