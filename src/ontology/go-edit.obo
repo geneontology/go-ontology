@@ -225750,9 +225750,11 @@ def: "Any process that modulates the amount of urine excreted from the body over
 synonym: "regulation of urinary volume" EXACT []
 synonym: "regulation of urine flow" EXACT []
 is_a: GO:0003014 ! renal system process
+is_a: GO:0003091 ! renal water homeostasis
 is_a: GO:0050878 ! regulation of body fluid levels
 intersection_of: GO:0065007 ! biological regulation
 intersection_of: regulates_characteristic OBA:0000173 ! urinary volume
+property_value: term_tracker_item https://github.com/geneontology/go-ontology/issues/24284 xsd:anyURI
 created_by: bf
 creation_date: 2011-04-20T01:17:38Z
 
