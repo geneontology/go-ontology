@@ -332406,19 +332406,22 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0051109
-name: crotonobetaine-CoA ligase activity
+name: trimethylammonium betaine-CoA ligase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (R)-carnitine + ATP + CoA = (R)-carnitinyl-CoA + AMP + diphosphate. Also catalyzes the transfer of CoA to crotonobetaine and gamma-butyrobetaine." [EC:6.2.1.48]
-synonym: "crotonobetaine-CoA synthase activity" EXACT []
-synonym: "crotonobetaine/carnitine-CoA ligase activity" BROAD []
+synonym: "carnitine--CoA ligase activity" RELATED [EC:6.2.1.48]
+synonym: "crotonobetaine-CoA ligase activity" NARROW []
+synonym: "crotonobetaine-CoA synthase activity" NARROW []
+synonym: "crotonobetaine/carnitine-CoA ligase activity" RELATED []
 xref: EC:6.2.1.48 {source="skos:exactMatch"}
-xref: MetaCyc:CROTCOALIG-RXN
+xref: MetaCyc:CROTCOALIG-RXN {source="skos:narrowMatch"}
 xref: RHEA:28514 {source="skos:narrowMatch"}
 xref: RHEA:30079 {source="skos:narrowMatch"}
 xref: RHEA:55960 {source="skos:narrowMatch"}
 is_a: GO:0016405 ! CoA-ligase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31616" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33049" xsd:anyURI
 
 [Term]
 id: GO:0051110
