@@ -332395,13 +332395,14 @@ is_obsolete: true
 id: GO:0051108
 name: carnitine-CoA ligase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: D-carnitine + CoA + ATP = AMP + diphosphate + D-carnitinyl-CoA." [MetaCyc:DCARNCOALIG-RXN]
+def: "Catalysis of the reaction: D-carnitine + CoA + ATP = AMP + diphosphate + D-carnitinyl-CoA." [MetaCyc:DCARNCOALIG-RXN, PMID:18266698]
 synonym: "carnitine synthetase activity" EXACT []
 synonym: "crotonobetaine/carnitine-CoA ligase activity" BROAD []
 xref: MetaCyc:DCARNCOALIG-RXN
 xref: RHEA:30543 {source="skos:exactMatch"}
 is_a: GO:0016405 ! CoA-ligase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32927" xsd:anyURI
 
 [Term]
 id: GO:0051109
