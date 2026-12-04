@@ -84677,9 +84677,10 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0008670
-name: 2,4-dienoyl-CoA reductase (NADPH) activity
+name: 2,4-dienoyl-CoA reductase [(2E)-enoyl-CoA-producing] activity
 namespace: molecular_function
 def: "Catalysis of the reactions: a 4,5-saturated-(2E)-enoyl-CoA + NADP+ = a (2E,4E)-dienoyl-CoA + H+ + NADPH, and a (2E,4Z)-dienoyl-CoA + H+ + NADPH = a 4,5-saturated-(2E)-enoyl-CoA + NADP+." [EC:1.3.1.34]
+synonym: "2,4-dienoyl-CoA reductase (NADPH) activity" RELATED [EC:1.3.1.34]
 synonym: "4-enoyl coenzyme A (reduced nicotinamide adenine dinucleotide phosphate) reductase activity" RELATED [EC:1.3.1.34]
 synonym: "4-enoyl-CoA reductase (NADPH) activity" RELATED [EC:1.3.1.34]
 synonym: "4-enoyl-CoA reductase (NADPH2)" RELATED [EC:1.3.1.34]
@@ -84694,6 +84695,7 @@ xref: RHEA:53296 {source="skos:narrowMatch"}
 xref: RHEA:53708 {source="skos:narrowMatch"}
 is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28199" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33035" xsd:anyURI
 
 [Term]
 id: GO:0008671
