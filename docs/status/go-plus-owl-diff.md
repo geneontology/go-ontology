@@ -7,7 +7,7 @@
 
 ## Right
 - Ontology IRI: `http://purl.obolibrary.org/obo/go/extensions/go-plus.owl`
-- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-03/extensions/go-plus.owl`
+- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-04/extensions/go-plus.owl`
 - Loaded from: `file:/__w/go-ontology/go-ontology/src/ontology/extensions/go-plus.ofn`
 
 ### Ontology imports 
@@ -19,7 +19,7 @@
 - [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-07-26" 
 
 #### Added
-- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-03" 
+- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-04" 
 
 
 ### 'de novo' NAD+ biosynthetic process `http://purl.obolibrary.org/obo/GO_0034628`
@@ -12606,6 +12606,57 @@
 
 #### Added
 - [2,4-didehydro-3-deoxy-L-rhamnonic acid](http://purl.obolibrary.org/obo/CHEBI_132125) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### 2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity `http://purl.obolibrary.org/obo/GO_7770172`
+
+#### Added
+- Class: [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33035"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "pg" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-12-03T13:22:01Z" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.3.1.124" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MetaCyc:RXN-7835" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MetaCyc:RXN-7911" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:45912" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:61892" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "molecular_function" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [id](http://www.geneontology.org/formats/oboInOwl#id) "GO:7770172" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [exactMatch](http://www.w3.org/2004/02/skos/core#exactMatch) [1.3.1.124](http://purl.uniprot.org/enzyme/1.3.1.124) 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [RXN-7835](http://identifiers.org/metacyc.reaction/RXN-7835) 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [RXN-7911](http://identifiers.org/metacyc.reaction/RXN-7911) 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [45912](http://rdf.rhea-db.org/45912) 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [61892](http://rdf.rhea-db.org/61892) 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reactions: a (2E,4E)-dienoyl-CoA + H+ + NADPH = a 4,5-saturated-(3E)-enoyl-CoA + NADP+, and a (2E,4Z)-dienoyl-CoA + H+ + NADPH = a 4,5-saturated-(3E)-enoyl-CoA + NADP+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.3.1.124" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "(3E)-3-enoyl-CoA:NADP+ 4-oxidoreductase activity" 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.3.1.124" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "Delta(2),Delta(4)-dienoyl-CoA reductase activity" 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.3.1.124" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) [label](http://www.w3.org/2000/01/rdf-schema#label) "2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity" 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) SubClassOf [oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor](http://purl.obolibrary.org/obo/GO_0016628) 
+
+- [2,4-dienoyl-CoA reductase [(3E)-enoyl-CoA-producing] activity](http://purl.obolibrary.org/obo/GO_7770172) SubClassOf [in taxon](http://purl.obolibrary.org/obo/RO_0002162) some [Eukaryota](http://purl.obolibrary.org/obo/NCBITaxon_2759) 
 
 
 ### 2,4-dihydroxyhept-2-enedioic acid `http://purl.obolibrary.org/obo/CHEBI_915`
@@ -55771,6 +55822,45 @@
 
 
 
+### body axis elongation `http://purl.obolibrary.org/obo/GO_0003401`
+#### Removed
+- [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The developmental growth that results in the elongation of a line that defines polarity or symmetry in an anatomical structure." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tb" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ascb_2009" 
+
+- [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) [label](http://www.w3.org/2000/01/rdf-schema#label) "axis elongation" 
+
+- [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) SubClassOf [developmental growth involved in morphogenesis](http://purl.obolibrary.org/obo/GO_0060560) 
+
+- [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) SubClassOf [in taxon](http://purl.obolibrary.org/obo/RO_0002162) some [cellular organisms](http://purl.obolibrary.org/obo/NCBITaxon_131567) 
+
+#### Added
+- [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) [has_broad_synonym](http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym) "axis elongation" 
+
+- [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) [has_broad_synonym](http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym) "axis extension" 
+
+- [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "body axis extension" 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:19395637" 
+
+- [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The morphogenetic process in which the body or body primordium of an organism, typically an embryo, lengthens along its primary body axis (the anterior/posterior axis in bilaterians). Body axis elongation can be driven by convergent extension, addition of cells from posterior progenitor populations, and cell proliferation, and is not necessarily accompanied by growth." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23808844" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23048180" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:30283977" 
+
+- [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) [label](http://www.w3.org/2000/01/rdf-schema#label) "body axis elongation" 
+
+- [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) SubClassOf [body morphogenesis](http://purl.obolibrary.org/obo/GO_0010171) 
+
+- [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) SubClassOf [in taxon](http://purl.obolibrary.org/obo/RO_0002162) some [Metazoa](http://purl.obolibrary.org/obo/NCBITaxon_33208) 
+
+
 ### bone density conservation agent `http://purl.obolibrary.org/obo/CHEBI_50646`
 
 #### Added
@@ -56119,6 +56209,16 @@
 - [brainstem serotonergic neuron](http://purl.obolibrary.org/obo/CL_0020137) SubClassOf [has soma location](http://purl.obolibrary.org/obo/RO_0002100) some [brainstem](http://purl.obolibrary.org/obo/UBERON_0002298) 
 
 
+### branch elongation of an epithelium `http://purl.obolibrary.org/obo/GO_0060602`
+#### Removed
+- [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) SubClassOf [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) 
+
+#### Added
+- [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) SubClassOf [developmental growth involved in morphogenesis](http://purl.obolibrary.org/obo/GO_0060560) 
+
+
 ### branched-chain amino acid transmembrane transporter activity `http://purl.obolibrary.org/obo/GO_0015658`
 #### Removed
 - [branched-chain amino acid transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015658) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-9672770" 
@@ -56308,6 +56408,16 @@
 
 #### Added
 - [bronchopulmonary segment](http://purl.obolibrary.org/obo/UBERON_8600017) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [added_by_HRA](http://purl.obolibrary.org/obo/uberon/core#added_by_HRA) 
+
+
+### bud dilation involved in lung branching `http://purl.obolibrary.org/obo/GO_0060503`
+#### Removed
+- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) SubClassOf [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) 
+
+#### Added
+- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) SubClassOf [developmental growth involved in morphogenesis](http://purl.obolibrary.org/obo/GO_0060560) 
 
 
 ### bulbocapnine `http://purl.obolibrary.org/obo/CHEBI_3211`
@@ -66707,6 +66817,14 @@
 
 
 
+### dihydrofolate synthase activity `http://purl.obolibrary.org/obo/GO_0008841`
+#### Removed
+- [dihydrofolate synthase activity](http://purl.obolibrary.org/obo/GO_0008841) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) 
+
+#### Added
+- [dihydrofolate synthase activity](http://purl.obolibrary.org/obo/GO_0008841) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [tetrahydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0046654) 
+
+
 ### dihydrofolates `http://purl.obolibrary.org/obo/CHEBI_67014`
 
 #### Added
@@ -73588,6 +73706,14 @@
 
 #### Added
 - [geranylgeranylglycerol 1-phosphate](http://purl.obolibrary.org/obo/CHEBI_24232) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### germ-band extension `http://purl.obolibrary.org/obo/GO_0007377`
+
+#### Added
+- [germ-band extension](http://purl.obolibrary.org/obo/GO_0007377) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [germ-band extension](http://purl.obolibrary.org/obo/GO_0007377) SubClassOf [body axis elongation](http://purl.obolibrary.org/obo/GO_0003401) 
 
 
 ### germacra-1(10),4,11(13)-trien-12-oic acid `http://purl.obolibrary.org/obo/CHEBI_61305`
@@ -98821,6 +98947,80 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 - [obsolete dihydrobiopterin reduction](http://purl.obolibrary.org/obo/GO_0006134) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [obsolete dihydrobiopterin metabolic process](http://purl.obolibrary.org/obo/GO_0051066) 
 
+
+
+### obsolete dihydrofolate biosynthetic process `http://purl.obolibrary.org/obo/GO_0006761`
+#### Removed
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the formation of dihydrofolate, the dihydroxylated derivative of folate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) [label](http://www.w3.org/2000/01/rdf-schema#label) "dihydrofolate biosynthetic process" 
+
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) EquivalentTo [biosynthetic process](http://purl.obolibrary.org/obo/GO_0009058) and ([has primary output](http://purl.obolibrary.org/obo/RO_0004008) some [dihydrofolate(2-)](http://purl.obolibrary.org/obo/CHEBI_57451)) 
+
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) SubClassOf [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) 
+
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) SubClassOf [dicarboxylic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0043650) 
+
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) SubClassOf [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) 
+
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) SubClassOf [has primary output](http://purl.obolibrary.org/obo/RO_0004008) some [dihydrofolate(2-)](http://purl.obolibrary.org/obo/CHEBI_57451) 
+
+#### Added
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33025"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [dTTP biosynthetic process](http://purl.obolibrary.org/obo/GO_0006235) 
+
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [tetrahydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0046654) 
+
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The chemical reactions and pathways resulting in the formation of dihydrofolate, the dihydroxylated derivative of folate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that the terms are not clearly defined and usage has been inconsistent." 
+
+- [obsolete dihydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0006761) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete dihydrofolate biosynthetic process" 
+
+
+### obsolete dihydrofolate metabolic process `http://purl.obolibrary.org/obo/GO_0046452`
+#### Removed
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways involving dihydrofolate, the dihydroxylated derivative of folate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
+
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) [label](http://www.w3.org/2000/01/rdf-schema#label) "dihydrofolate metabolic process" 
+
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) EquivalentTo [metabolic process](http://purl.obolibrary.org/obo/GO_0008152) and ([has primary input or output](http://purl.obolibrary.org/obo/RO_0004007) some [dihydrofolate(2-)](http://purl.obolibrary.org/obo/CHEBI_57451)) 
+
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) SubClassOf [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) 
+
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) SubClassOf [dicarboxylic acid metabolic process](http://purl.obolibrary.org/obo/GO_0043648) 
+
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) SubClassOf [has primary input or output](http://purl.obolibrary.org/obo/RO_0004007) some [dihydrofolate(2-)](http://purl.obolibrary.org/obo/CHEBI_57451) 
+
+#### Added
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33025"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [dTTP biosynthetic process](http://purl.obolibrary.org/obo/GO_0006235) 
+
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [tetrahydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0046654) 
+
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The chemical reactions and pathways involving dihydrofolate, the dihydroxylated derivative of folate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
+
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that the terms are not clearly defined and usage has been inconsistent." 
+
+- [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete dihydrofolate metabolic process" 
+
+
+### obsolete dihydrofolate reduction `http://purl.obolibrary.org/obo/GO_0006762`
+#### Removed
+- [obsolete dihydrofolate reduction](http://purl.obolibrary.org/obo/GO_0006762) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [obsolete dihydrofolate metabolic process](http://purl.obolibrary.org/obo/GO_0046452) 
+
+#### Added
+- [obsolete dihydrofolate reduction](http://purl.obolibrary.org/obo/GO_0006762) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [tetrahydrofolate biosynthetic process](http://purl.obolibrary.org/obo/GO_0046654) 
 
 
 ### obsolete dihydropteridine metabolic process `http://purl.obolibrary.org/obo/GO_0051067`
@@ -141234,6 +141434,52 @@ TA: Transit Amplifying Cells"
 
 #### Added
 - [visceral striated muscle tissue](http://purl.obolibrary.org/obo/UBERON_8600006) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [added_by_HRA](http://purl.obolibrary.org/obo/uberon/core#added_by_HRA) 
+
+
+### visual cycle `http://purl.obolibrary.org/obo/GO_0106434`
+#### Removed
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The reactions involved in isomerization of all trans to all cis retnal." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21447403" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [label](http://www.w3.org/2000/01/rdf-schema#label) "retinal isomerization" 
+
+#### Added
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33034"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "retinoid cycle" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "retinoid visual cycle" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [has narrow synonym](http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym) "canonical visual cycle" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [has narrow synonym](http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym) "intraretinal visual cycle" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [has narrow synonym](http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym) "rhodopsin regeneration" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "chromophore regeneration" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "retinal isomerization" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "visual pigment regeneration" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A retinoid metabolic process by which the all-trans-retinal released from photobleached visual pigments is converted back into 11-cis-retinal, which recombines with opsin to regenerate light-sensitive visual pigment. In vertebrates, all-trans-retinal is reduced to all-trans-retinol in photoreceptor cells. In the canonical pathway, all-trans-retinol is carried to the retinal pigment epithelium, esterified, isomerohydrolysed to 11-cis-retinol and oxidized to 11-cis-retinal, which is returned to photoreceptor outer segments. A second, intraretinal pathway through Muller glia supplies 11-cis-retinoid mainly to cone photoreceptors." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:22809103" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21447403" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:23905688" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-2453902" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "The canonical retinoid cycle in rods (twilight vision)" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-2187335" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "The retinoid cycle in cones (daylight vision)" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) [label](http://www.w3.org/2000/01/rdf-schema#label) "visual cycle" 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [visual perception](http://purl.obolibrary.org/obo/GO_0007601) 
+
+- [visual cycle](http://purl.obolibrary.org/obo/GO_0106434) SubClassOf [in taxon](http://purl.obolibrary.org/obo/RO_0002162) some [Metazoa](http://purl.obolibrary.org/obo/NCBITaxon_33208) 
 
 
 ### visual indicator `http://purl.obolibrary.org/obo/CHEBI_50408`
