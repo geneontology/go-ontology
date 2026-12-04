@@ -163403,10 +163403,13 @@ is_a: GO:0051261 ! protein depolymerization
 
 [Term]
 id: GO:0030043
-name: actin filament fragmentation
+name: obsolete actin filament fragmentation
 namespace: biological_process
-def: "The severing of actin filaments into numerous short fragments, usually mediated by actin severing proteins." [GOC:mah, ISBN:0815316194]
-is_a: GO:0030042 ! actin filament depolymerization
+def: "OBSOLETE. The severing of actin filaments into numerous short fragments, usually mediated by actin severing proteins." [GOC:mah, ISBN:0815316194]
+comment: The reason for obsoletion is that this term represents a molecular function.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18555" xsd:anyURI
+is_obsolete: true
+consider: GO:0003789
 
 [Term]
 id: GO:0030046
