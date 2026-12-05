@@ -7,7 +7,6 @@ http://purl.obolibrary.org/obo/GO_0031147	1-(3,5-dichloro-2,6-dihydroxy-4-methox
 http://purl.obolibrary.org/obo/GO_0080179	1-methylguanosine metabolic process	http://purl.obolibrary.org/obo/CHEBI_19062	1-methylguanosine
 http://purl.obolibrary.org/obo/GO_1903100	1-phosphatidyl-1D-myo-inositol 3,5-bisphosphate metabolic process	http://purl.obolibrary.org/obo/CHEBI_57923	1-phosphatidyl-1D-myo-inositol 3,5-bisphosphate(5-)
 http://purl.obolibrary.org/obo/GO_1902633	1-phosphatidyl-1D-myo-inositol 4,5-bisphosphate metabolic process	http://purl.obolibrary.org/obo/CHEBI_58456	1-phosphatidyl-1D-myo-inositol 4,5-bisphosphate(5-)
-http://purl.obolibrary.org/obo/GO_0009256	10-formyltetrahydrofolate metabolic process	http://purl.obolibrary.org/obo/CHEBI_57454	10-formyltetrahydrofolate(2-)
 http://purl.obolibrary.org/obo/GO_0009120	2'-deoxyribonucleoside metabolic process	http://purl.obolibrary.org/obo/CHEBI_18274	2'-deoxyribonucleoside
 http://purl.obolibrary.org/obo/GO_0009394	2'-deoxyribonucleotide metabolic process	http://purl.obolibrary.org/obo/CHEBI_19260	2'-deoxyribonucleotide
 http://purl.obolibrary.org/obo/GO_0018901	2,4-dichlorophenoxyacetic acid metabolic process	http://purl.obolibrary.org/obo/CHEBI_19351	(2,4-dichlorophenoxy)acetate
@@ -220,7 +219,6 @@ http://purl.obolibrary.org/obo/GO_0018894	dibenzo-p-dioxin metabolic process	htt
 http://purl.obolibrary.org/obo/GO_0018893	dibenzofuran metabolic process	http://purl.obolibrary.org/obo/CHEBI_28145	dibenzofuran
 http://purl.obolibrary.org/obo/GO_0043648	dicarboxylic acid metabolic process	http://purl.obolibrary.org/obo/CHEBI_28965	dicarboxylic acid dianion
 http://purl.obolibrary.org/obo/GO_0018900	dichloromethane metabolic process	http://purl.obolibrary.org/obo/CHEBI_15767	dichloromethane
-http://purl.obolibrary.org/obo/GO_0046452	dihydrofolate metabolic process	http://purl.obolibrary.org/obo/CHEBI_57451	dihydrofolate(2-)
 http://purl.obolibrary.org/obo/GO_0051068	dihydrolipoamide metabolic process	http://purl.obolibrary.org/obo/CHEBI_17694	dihydrolipoamide
 http://purl.obolibrary.org/obo/GO_0018907	dimethyl sulfoxide metabolic process	http://purl.obolibrary.org/obo/CHEBI_28262	dimethyl sulfoxide
 http://purl.obolibrary.org/obo/GO_0050993	dimethylallyl diphosphate metabolic process	http://purl.obolibrary.org/obo/CHEBI_57623	prenyl diphosphate(3-)
