@@ -120997,7 +120997,7 @@ name: ADP transport
 namespace: biological_process
 def: "The directed movement of ADP, adenosine diphosphate, into, out of or within a cell, or between cells, by means of some agent such as a transporter or pore." [GOC:ai]
 intersection_of: GO:0006810 ! transport
-intersection_of: has_primary_input CHEBI:456216 ! ADP(3-)
+intersection_of: has_primary_input CHEBI:11060 ! (S)-carnitine
 
 [Term]
 id: GO:0015867
