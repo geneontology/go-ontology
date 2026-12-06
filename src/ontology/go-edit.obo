@@ -791,6 +791,7 @@ name: regulation of cyclin-dependent protein serine/threonine kinase activity
 namespace: biological_process
 def: "Any process that modulates the frequency, rate or extent of cyclin-dependent protein serine/threonine kinase activity." [GOC:curators, GOC:pr]
 subset: gocheck_obsoletion_candidate
+subset: gocheck_obsoletion_candidate
 synonym: "regulation of CDK activity" EXACT []
 synonym: "regulation of cyclin-dependent protein kinase activity" BROAD []
 intersection_of: GO:0065007 ! biological regulation
@@ -64798,6 +64799,7 @@ id: GO:0006469
 name: negative regulation of protein kinase activity
 namespace: biological_process
 def: "Any process that stops, prevents, or reduces the frequency, rate or extent of protein kinase activity." [GOC:curators]
+subset: gocheck_obsoletion_candidate
 subset: gocheck_obsoletion_candidate
 synonym: "down regulation of protein kinase activity" EXACT []
 synonym: "down-regulation of protein kinase activity" EXACT []
