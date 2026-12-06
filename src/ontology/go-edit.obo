@@ -243633,10 +243633,8 @@ id: GO:0042309
 name: homoiothermy
 namespace: biological_process
 def: "Any homoeostatic process in which an organism maintains its internal body temperature at a relatively constant value. This is achieved by using metabolic processes to counteract fluctuations in the temperature of the environment." [ISBN:0192801023]
-synonym: "antifreeze activity" RELATED []
-synonym: "ice nucleation activity" RELATED []
-synonym: "ice nucleation inhibitor activity" RELATED []
 is_a: GO:0001659 ! temperature homeostasis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31127" xsd:anyURI
 
 [Term]
 id: GO:0042310
@@ -329183,9 +329181,8 @@ id: GO:0050826
 name: response to freezing
 namespace: biological_process
 def: "Any process that results in a change in state or activity of a cell or an organism (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a freezing stimulus, temperatures below 0 degrees Celsius." [GOC:jl]
-synonym: "antifreeze activity" RELATED []
-synonym: "ice nucleation inhibitor activity" RELATED []
 is_a: GO:0009409 ! response to cold
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31127" xsd:anyURI
 
 [Term]
 id: GO:0050829
@@ -394910,10 +394907,9 @@ id: GO:0071497
 name: cellular response to freezing
 namespace: biological_process
 def: "Any process that results in a change in state or activity of a cell (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a freezing stimulus, temperatures below 0 degrees Celsius." [GOC:mah]
-synonym: "antifreeze activity" RELATED [GOC:mah]
-synonym: "ice nucleation inhibitor activity" RELATED [GOC:mah]
 is_a: GO:0050826 ! response to freezing
 is_a: GO:0070417 ! cellular response to cold
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31127" xsd:anyURI
 created_by: mah
 creation_date: 2009-12-18T02:41:02Z
 
