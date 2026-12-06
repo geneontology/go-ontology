@@ -440482,14 +440482,13 @@ is_a: GO:0042391 ! regulation of membrane potential
 
 [Term]
 id: GO:0099506
-name: synaptic vesicle transport along actin filament
+name: obsolete synaptic vesicle transport along actin filament
 namespace: biological_process
-def: "The directed movement of synaptic vesicles along actin filaments within a cell, powered by molecular motors." [GOC:dos]
-subset: goslim_synapse
-is_a: GO:0030050 ! vesicle transport along actin filament
-intersection_of: GO:0046907 ! intracellular transport
-intersection_of: has_primary_input GO:0008021 ! synaptic vesicle
-intersection_of: results_in_transport_along GO:0005884 ! actin filament
+def: "OBSOLETE. The directed movement of synaptic vesicles along actin filaments within a cell, powered by molecular motors." [GOC:dos]
+comment: This term was obsoleted because it is an unnecessary grouping term.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29071" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0048489
 
 [Term]
 id: GO:0099507
@@ -440577,14 +440576,13 @@ relationship: part_of GO:0005856 ! cytoskeleton
 
 [Term]
 id: GO:0099514
-name: synaptic vesicle cytoskeletal transport
+name: obsolete synaptic vesicle cytoskeletal transport
 namespace: biological_process
-def: "The directed movement of synaptic vesicles along cytoskeletal fibers such as microfilaments or microtubules within a cell, powered by molecular motors." [GOC:dos]
-subset: goslim_synapse
-is_a: GO:0030705 ! cytoskeleton-dependent intracellular transport
-intersection_of: GO:0046907 ! intracellular transport
-intersection_of: has_primary_input GO:0008021 ! synaptic vesicle
-intersection_of: results_in_transport_along GO:0099513 ! polymeric cytoskeletal fiber
+def: "OBSOLETE. The directed movement of synaptic vesicles along cytoskeletal fibers such as microfilaments or microtubules within a cell, powered by molecular motors." [GOC:dos]
+comment: This term was obsoleted because it is an unnecessary grouping term.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29071" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0048489
 
 [Term]
 id: GO:0099515
@@ -440598,13 +440596,13 @@ creation_date: 2009-05-27T10:56:08Z
 
 [Term]
 id: GO:0099517
-name: synaptic vesicle transport along microtubule
+name: obsolete synaptic vesicle transport along microtubule
 namespace: biological_process
-def: "The directed movement of synaptic vesicles along microtubules within a cell, powered by molecular motors." [GOC:dos]
-subset: goslim_synapse
-intersection_of: GO:0046907 ! intracellular transport
-intersection_of: has_primary_input GO:0008021 ! synaptic vesicle
-intersection_of: results_in_transport_along GO:0005874 ! microtubule
+def: "OBSOLETE. The directed movement of synaptic vesicles along microtubules within a cell, powered by molecular motors." [GOC:dos]
+comment: This term was obsoleted because it is an unnecessary grouping term.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29071" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0048489
 
 [Term]
 id: GO:0099518
