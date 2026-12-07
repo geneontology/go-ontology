@@ -623449,6 +623449,20 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 created_by: pg
 creation_date: 2026-12-03T13:22:01Z
 
+[Term]
+id: GO:7770173
+name: single-stranded DNA-protein adaptor activity
+namespace: molecular_function
+def: "An adaptor activity that brings together a protein and a region of single-stranded DNA, such as a resected DNA end or the single-stranded DNA exposed at a stalled replication fork, to establish or maintain the localization of the protein, or the complex to which it belongs, at that single-stranded DNA region." [PMID:12791985, PMID:25403473, PMID:41729970]
+synonym: "protein-single-stranded DNA adaptor activity" EXACT []
+synonym: "single-stranded DNA-protein adaptor" EXACT []
+synonym: "ssDNA-protein adaptor" EXACT []
+is_a: GO:0030674 ! protein-macromolecule adaptor activity
+relationship: has_part GO:0003697 ! single-stranded DNA binding
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33054" xsd:anyURI
+created_by: pg
+creation_date: 2026-12-07T15:44:53Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
