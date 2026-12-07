@@ -65608,8 +65608,8 @@ synonym: "glutamic acid metabolic process" EXACT []
 synonym: "glutamic acid metabolism" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31172" xsd:anyURI
 is_obsolete: true
-consider: GO:0097054
 consider: GO:0006538
+consider: GO:0097054
 
 [Term]
 id: GO:0006537
@@ -65850,8 +65850,8 @@ synonym: "L-leucine metabolism" EXACT []
 synonym: "leucine metabolic process" BROAD []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31172" xsd:anyURI
 is_obsolete: true
-consider: GO:0009098
 consider: GO:0006552
+consider: GO:0009098
 
 [Term]
 id: GO:0006552
@@ -65910,12 +65910,12 @@ comment: The reason for obsoletion is that this term is an unnecessary grouping 
 synonym: "methionine and threonine metabolic process" BROAD []
 synonym: "methionine and threonine metabolism" BROAD []
 synonym: "methionine metabolism" EXACT []
-property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31318" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31172" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31318" xsd:anyURI
 is_obsolete: true
-consider: GO:0071265
 consider: GO:0009087
 consider: GO:0033353
+consider: GO:0071265
 
 [Term]
 id: GO:0006556
@@ -65994,8 +65994,8 @@ comment: The reason for obsoletion is that this term is an unnecessary grouping 
 synonym: "proline metabolism" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31172" xsd:anyURI
 is_obsolete: true
-consider: GO:0055129
 consider: GO:0006562
+consider: GO:0055129
 
 [Term]
 id: GO:0006561
@@ -84677,9 +84677,10 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0008670
-name: 2,4-dienoyl-CoA reductase (NADPH) activity
+name: 2,4-dienoyl-CoA reductase [(2E)-enoyl-CoA-producing] activity
 namespace: molecular_function
 def: "Catalysis of the reactions: a 4,5-saturated-(2E)-enoyl-CoA + NADP+ = a (2E,4E)-dienoyl-CoA + H+ + NADPH, and a (2E,4Z)-dienoyl-CoA + H+ + NADPH = a 4,5-saturated-(2E)-enoyl-CoA + NADP+." [EC:1.3.1.34]
+synonym: "2,4-dienoyl-CoA reductase (NADPH) activity" RELATED [EC:1.3.1.34]
 synonym: "4-enoyl coenzyme A (reduced nicotinamide adenine dinucleotide phosphate) reductase activity" RELATED [EC:1.3.1.34]
 synonym: "4-enoyl-CoA reductase (NADPH) activity" RELATED [EC:1.3.1.34]
 synonym: "4-enoyl-CoA reductase (NADPH2)" RELATED [EC:1.3.1.34]
@@ -84694,6 +84695,7 @@ xref: RHEA:53296 {source="skos:narrowMatch"}
 xref: RHEA:53708 {source="skos:narrowMatch"}
 is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28199" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33035" xsd:anyURI
 
 [Term]
 id: GO:0008671
@@ -87057,7 +87059,7 @@ id: GO:0008822
 name: obsolete crotonobetaine/carnitine-CoA ligase activity
 namespace: molecular_function
 def: "OBSOLETE. (Was not defined before being made obsolete)." [GOC:ai]
-comment: This term was made obsolete because it represents a bifunctional gene product.
+comment: This term was made obsolete because it was not defined becore obsoletion and was misused.
 synonym: "crotonobetaine/carnitine-CoA ligase activity" EXACT []
 is_obsolete: true
 consider: GO:0051108
@@ -131904,8 +131906,10 @@ name: antibiotic metabolic process
 namespace: biological_process
 def: "The chemical reactions and pathways involving an antibiotic, a substance produced by or derived from certain fungi, bacteria, and other organisms, that can destroy or inhibit the growth of other microorganisms." [GOC:cab2]
 synonym: "antibiotic metabolism" EXACT []
+is_a: neverin:4895
 intersection_of: GO:0008152 ! metabolic process
 intersection_of: has_primary_input_or_output GOCHE:33281 ! substance with antimicrobial agent role
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32988" xsd:anyURI
 
 [Term]
 id: GO:0017000
@@ -143601,9 +143605,9 @@ comment: This term was made obsolete because its use of 'and' was causing violat
 synonym: "methionine and threonine metabolic process" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31172" xsd:anyURI
 is_obsolete: true
-consider: GO:0071265
-consider: GO:0009087
 consider: GO:0006566
+consider: GO:0009087
+consider: GO:0071265
 
 [Term]
 id: GO:0018928
@@ -152180,8 +152184,8 @@ is_a: GO:0006541 ! L-glutamine metabolic process
 is_a: GO:0019740 ! nitrogen utilization
 is_a: GO:7770097 ! nutrient assimilation
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28527" xsd:anyURI
-property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32376" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31172" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32376" xsd:anyURI
 
 [Term]
 id: GO:0019677
@@ -163401,10 +163405,13 @@ is_a: GO:0051261 ! protein depolymerization
 
 [Term]
 id: GO:0030043
-name: actin filament fragmentation
+name: obsolete actin filament fragmentation
 namespace: biological_process
-def: "The severing of actin filaments into numerous short fragments, usually mediated by actin severing proteins." [GOC:mah, ISBN:0815316194]
-is_a: GO:0030042 ! actin filament depolymerization
+def: "OBSOLETE. The severing of actin filaments into numerous short fragments, usually mediated by actin severing proteins." [GOC:mah, ISBN:0815316194]
+comment: The reason for obsoletion is that this term represents a molecular function.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18555" xsd:anyURI
+is_obsolete: true
+consider: GO:0003789
 
 [Term]
 id: GO:0030046
@@ -327706,9 +327713,9 @@ synonym: "Hcy metabolism" EXACT []
 synonym: "homocysteine metabolism" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31172" xsd:anyURI
 is_obsolete: true
-consider: GO:0071269
-consider: GO:0043418
 consider: GO:0033353
+consider: GO:0043418
+consider: GO:0071269
 
 [Term]
 id: GO:0050668
@@ -332390,29 +332397,33 @@ is_obsolete: true
 id: GO:0051108
 name: carnitine-CoA ligase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: D-carnitine + CoA + ATP = AMP + diphosphate + D-carnitinyl-CoA." [MetaCyc:DCARNCOALIG-RXN]
+def: "Catalysis of the reaction: D-carnitine + CoA + ATP = AMP + diphosphate + D-carnitinyl-CoA." [MetaCyc:DCARNCOALIG-RXN, PMID:18266698]
 synonym: "carnitine synthetase activity" EXACT []
 synonym: "crotonobetaine/carnitine-CoA ligase activity" BROAD []
 xref: MetaCyc:DCARNCOALIG-RXN
 xref: RHEA:30543 {source="skos:exactMatch"}
 is_a: GO:0016405 ! CoA-ligase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32927" xsd:anyURI
 
 [Term]
 id: GO:0051109
-name: crotonobetaine-CoA ligase activity
+name: crotonobetaine/carnitine-CoA ligase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (R)-carnitine + ATP + CoA = (R)-carnitinyl-CoA + AMP + diphosphate. Also catalyzes the transfer of CoA to crotonobetaine and gamma-butyrobetaine." [EC:6.2.1.48]
-synonym: "crotonobetaine-CoA synthase activity" EXACT []
-synonym: "crotonobetaine/carnitine-CoA ligase activity" BROAD []
+synonym: "carnitine--CoA ligase activity" RELATED [EC:6.2.1.48]
+synonym: "crotonobetaine-CoA ligase activity" NARROW []
+synonym: "crotonobetaine-CoA synthase activity" NARROW []
+synonym: "trimethylammonium betaine-CoA ligase activity" RELATED []
 xref: EC:6.2.1.48 {source="skos:exactMatch"}
-xref: MetaCyc:CROTCOALIG-RXN
+xref: MetaCyc:CROTCOALIG-RXN {source="skos:narrowMatch"}
 xref: RHEA:28514 {source="skos:narrowMatch"}
 xref: RHEA:30079 {source="skos:narrowMatch"}
 xref: RHEA:55960 {source="skos:narrowMatch"}
 is_a: GO:0016405 ! CoA-ligase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31616" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33049" xsd:anyURI
 
 [Term]
 id: GO:0051110
@@ -354299,7 +354310,7 @@ name: convergent extension involved in axis elongation
 namespace: biological_process
 def: "The morphogenetic process in which an epithelium narrows along one axis and lengthens in a perpendicular axis contributing to the lengthening of the axis of an organism." [GOC:dph, PMID:12062082]
 intersection_of: GO:0060026 ! convergent extension
-intersection_of: part_of GO:0003401 ! axis elongation
+intersection_of: part_of GO:0003401 ! body axis elongation
 
 [Term]
 id: GO:0060029
@@ -418874,7 +418885,7 @@ id: GO:0090245
 name: axis elongation involved in somitogenesis
 namespace: biological_process
 def: "The developmental growth that results in the elongation of the rostral-caudal axis that contributes to somitogenesis." [GOC:ascb_2009, GOC:dph, GOC:tb]
-intersection_of: GO:0003401 ! axis elongation
+intersection_of: GO:0003401 ! body axis elongation
 intersection_of: part_of GO:0001756 ! somitogenesis
 created_by: tb
 creation_date: 2010-01-22T10:54:29Z
@@ -575155,8 +575166,8 @@ synonym: "Wnt-PCP signaling pathway involved in axon guidance" RELATED [GOC:Term
 synonym: "Wnt-PCP signaling pathway involved in axon pathfinding" RELATED [GOC:TermGenie]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25766" xsd:anyURI
 is_obsolete: true
-consider: GO:0007411
 consider: GO:0001736
+consider: GO:0007411
 created_by: bf
 creation_date: 2016-02-02T14:46:26Z
 
@@ -623440,6 +623451,20 @@ is_a: onlyin:2759
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33035" xsd:anyURI
 created_by: pg
 creation_date: 2026-12-03T13:22:01Z
+
+[Term]
+id: GO:7770173
+name: single-stranded DNA-protein adaptor activity
+namespace: molecular_function
+def: "An adaptor activity that brings together a protein and a region of single-stranded DNA, such as a resected DNA end or the single-stranded DNA exposed at a stalled replication fork, to establish or maintain the localization of the protein, or the complex to which it belongs, at that single-stranded DNA region." [PMID:12791985, PMID:25403473, PMID:41729970]
+synonym: "protein-single-stranded DNA adaptor activity" EXACT []
+synonym: "single-stranded DNA-protein adaptor" EXACT []
+synonym: "ssDNA-protein adaptor" EXACT []
+is_a: GO:0030674 ! protein-macromolecule adaptor activity
+relationship: has_part GO:0003697 ! single-stranded DNA binding
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33054" xsd:anyURI
+created_by: pg
+creation_date: 2026-12-07T15:44:53Z
 
 [Typedef]
 id: acts_on_population_of
