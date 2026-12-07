@@ -87059,7 +87059,7 @@ id: GO:0008822
 name: obsolete crotonobetaine/carnitine-CoA ligase activity
 namespace: molecular_function
 def: "OBSOLETE. (Was not defined before being made obsolete)." [GOC:ai]
-comment: This term was made obsolete because it represents a bifunctional gene product.
+comment: This term was made obsolete because it was not defined becore obsoletion and was misused.
 synonym: "crotonobetaine/carnitine-CoA ligase activity" EXACT []
 is_obsolete: true
 consider: GO:0051108
