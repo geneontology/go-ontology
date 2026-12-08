@@ -51886,13 +51886,14 @@ is_a: GO:0005102 ! signaling receptor binding
 id: GO:0005125
 name: cytokine activity
 namespace: molecular_function
-def: "The activity of a soluble extracellular gene product that interacts with a receptor to effect a change in the activity of the receptor to control the survival, growth, differentiation and effector function of tissues and cells." [ISBN:0198599471, PMID:11530802]
+def: "The activity of a soluble extracellular gene product that interacts with a receptor to activate it, thereby controlling the survival, growth, differentiation and effector function of tissues and cells." [ISBN:0198599471, PMID:11530802]
 subset: goslim_chembl
 synonym: "autocrine activity" RELATED [GOC:rl]
 synonym: "paracrine activity" RELATED [GOC:rl]
 synonym: "phytocytokine activity" NARROW [PMID:23072994]
 is_a: GO:0048018 ! receptor ligand activity
 is_a: neverin:4751
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14275" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/19116" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29424" xsd:anyURI
 
@@ -168620,11 +168621,12 @@ intersection_of: directly_positively_regulates GO:0038023 ! signaling receptor a
 id: GO:0030547
 name: signaling receptor inhibitor activity
 namespace: molecular_function
-def: "Binds to and modulates the activity of a signaling receptor." [GOC:ceb]
+def: "Binds to and decreases the activity of a signaling receptor." [GOC:ceb]
 comment: This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
 synonym: "receptor inhibitor activity" BROAD []
 intersection_of: GO:0140678 ! molecular function inhibitor activity
 intersection_of: directly_negatively_regulates GO:0038023 ! signaling receptor activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14275" xsd:anyURI
 
 [Term]
 id: GO:0030548
@@ -309076,12 +309078,12 @@ id: GO:0048018
 name: receptor ligand activity
 namespace: molecular_function
 alt_id: GO:0071884
-def: "The activity of a gene product that interacts with a receptor to effect a change in the activity of the receptor. Ligands may be produced by the same cell that expresses the receptor. Ligands may also be expressed at the plasma membrane of an adjacent cell (e.g. Notch ligands) or be secreted and diffuse extracellularly from their point of origin to the receiving cell (e.g. interleukins)." [GOC:kv, GOC:molecular_function_refactoring, GOC:pdt]
+def: "The activity of a gene product that interacts with a receptor to activate it. Ligands may be produced by the same cell that expresses the receptor. Ligands may also be expressed at the plasma membrane of an adjacent cell (e.g. Notch ligands) or be secreted and diffuse extracellularly from their point of origin to the receiving cell (e.g. interleukins)." [GOC:kv, GOC:molecular_function_refactoring, GOC:pdt]
 subset: goslim_chembl
 subset: goslim_drosophila
 subset: goslim_generic
 synonym: "agonist" BROAD []
-synonym: "receptor agonist activity" RELATED [GOC:molecular_function_refactoring]
+synonym: "receptor agonist activity" EXACT [GOC:molecular_function_refactoring]
 synonym: "signaling molecule" BROAD []
 synonym: "signaling receptor ligand activity" EXACT []
 is_a: GO:0030546 ! signaling receptor activator activity
@@ -309090,6 +309092,7 @@ relationship: part_of GO:0007165 ! signal transduction
 relationship: positively_regulates GO:0038023 ! signaling receptor activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14220" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27076" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14275" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31015" xsd:anyURI
 created_by: mah
 creation_date: 2010-09-13T04:51:59Z
@@ -309100,9 +309103,9 @@ name: receptor antagonist activity
 namespace: molecular_function
 def: "The activity of a gene product that interacts with a receptor to decrease the ability of the receptor agonist to bind and activate the receptor." [GOC:ceb, ISBN:0198506732]
 comment: This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
-synonym: "receptor ligand activity" BROAD [GOC:mtg_signaling]
 is_a: GO:0030547 ! signaling receptor inhibitor activity
 relationship: has_part GO:0005102 ! signaling receptor binding
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14275" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31015" xsd:anyURI
 
 [Term]
@@ -623430,9 +623433,9 @@ def: "The activity of a gene product that interacts with an integrin to decrease
 comment: Examples include snake venom disintegrins, which compete with endogenous ligands for integrin binding, and endostatin, a collagen XVIII-derived fragment that competes with fibronectin for binding to integrin alpha5-beta1. This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
 synonym: "disintegrin activity" RELATED []
 synonym: "integrin inhibitory activity" RELATED []
-synonym: "integrin ligand activity" BROAD []
 is_a: GO:0048019 ! receptor antagonist activity
 relationship: has_part GO:0005178 ! integrin binding
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14275" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32913" xsd:anyURI
 created_by: ai4c-agent
 creation_date: 2026-11-12T09:35:33Z
