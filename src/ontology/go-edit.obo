@@ -476935,6 +476935,8 @@ xref: RHEA:37103 {source="skos:narrowMatch"}
 xref: RHEA:65384 {source="skos:narrowMatch"}
 xref: RHEA:65388 {source="skos:narrowMatch"}
 is_a: GO:0016462 ! pyrophosphatase activity
+is_a: GO:0140098 ! catalytic activity, acting on RNA
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24720" xsd:anyURI
 created_by: pg
 creation_date: 2022-10-24T15:37:32Z
 
@@ -600089,7 +600091,9 @@ namespace: molecular_function
 def: "OBSOLETE. Binds to and increases the activity of m7G(5')pppN diphosphatase." [PMID:22323607]
 comment: This term was obsoleted because the obsoleted EC was obsoleted.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23290" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24720" xsd:anyURI
 is_obsolete: true
+consider: GO:0170008
 created_by: vw
 creation_date: 2014-10-23T11:20:56Z
 
