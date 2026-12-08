@@ -309081,7 +309081,7 @@ def: "The activity of a gene product that interacts with a receptor to activate 
 subset: goslim_chembl
 subset: goslim_drosophila
 subset: goslim_generic
-synonym: "agonist" RELATED []
+synonym: "agonist" BROAD []
 synonym: "receptor agonist activity" EXACT [GOC:molecular_function_refactoring]
 synonym: "signaling molecule" BROAD []
 synonym: "signaling receptor ligand activity" EXACT []
