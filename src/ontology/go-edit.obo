@@ -372333,9 +372333,11 @@ creation_date: 2014-11-17T08:06:21Z
 
 [Term]
 id: GO:0061671
-name: Cbp3p-Cbp6 complex
+name: Cbp3-Cbp6 complex
 namespace: cellular_component
-def: "A protein complex located at the mitochondrial ribosome tunnel exit that is involved in efficient translation and protein complex assembly." [GOC:dph, GOC:rb, PMID:21670217]
+def: "A protein complex associated with the matrix side of the mitochondrial inner membrane that binds newly synthesized cytochrome b and is required for its maturation and assembly into respiratory chain complex III. In Saccharomyces cerevisiae the complex consists of Cbp3 and Cbp6, in humans UQCC1 and UQCC2." [GOC:dph, GOC:rb, PMID:21670217, PMID:24385928]
+synonym: "Cbp3p-Cbp6 complex" EXACT []
+synonym: "UQCC1-UQCC2 complex" EXACT [PMID:24385928]
 is_a: GO:0098798 ! mitochondrial protein-containing complex
 relationship: capable_of GO:0097177 ! mitochondrial ribosome binding
 created_by: dph
