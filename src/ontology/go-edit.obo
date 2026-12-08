@@ -623558,6 +623558,20 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 created_by: pg
 creation_date: 2026-12-07T15:44:53Z
 
+[Term]
+id: GO:7770174
+name: Nvj1-Vac8 complex
+namespace: cellular_component
+def: "A membrane protein complex that tethers the outer nuclear membrane to the vacuole membrane at the nucleus-vacuole junction. In S. cerevisiae, it consists of the outer nuclear membrane protein Nvj1p bound to the vacuolar membrane-anchored armadillo repeat protein Vac8p." [PMID:10888680, PMID:28533415]
+synonym: "Nvj1p-Vac8p complex" EXACT []
+synonym: "nucleus-vacuole junction complex" EXACT []
+synonym: "Vac8-Nvj1 complex" EXACT []
+is_a: GO:0098796 ! membrane protein complex
+relationship: part_of GO:0071561 ! nucleus-vacuole junction
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/15280" xsd:anyURI
+created_by: pg
+creation_date: 2026-12-08T16:21:37Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
