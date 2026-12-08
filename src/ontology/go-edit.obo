@@ -36748,6 +36748,7 @@ is_a: GO:0016406 ! carnitine O-acyltransferase activity
 is_a: GO:0016413 ! O-acetyltransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32928" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0004095
@@ -36775,6 +36776,7 @@ xref: RHEA:12661 {source="skos:exactMatch"}
 is_a: GO:0016406 ! carnitine O-acyltransferase activity
 is_a: GO:0016416 ! O-palmitoyltransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0004096
@@ -42573,6 +42575,7 @@ xref: RHEA:13521 {source="skos:exactMatch"}
 is_a: GO:0016898 ! oxidoreductase activity, acting on the CH-OH group of donors, cytochrome as acceptor
 is_a: GO:0047809 ! (R)-lactate dehydrogenase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0004459
@@ -42590,6 +42593,7 @@ is_a: GO:0102443 ! (2S)-2-hydroxycarboxylate dehydrogenase (NAD+) activity
 is_a: GO:0140171 ! (S)-lactate dehydrogenase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30132" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0004460
@@ -42616,6 +42620,7 @@ xref: RHEA:19909 {source="skos:exactMatch"}
 is_a: GO:0016898 ! oxidoreductase activity, acting on the CH-OH group of donors, cytochrome as acceptor
 is_a: GO:0140171 ! (S)-lactate dehydrogenase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0004461
@@ -45323,6 +45328,7 @@ is_a: GO:0016868 ! intramolecular phosphotransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24905" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25780" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0004620
@@ -54584,6 +54590,7 @@ intersection_of: GO:0015297 ! antiporter activity
 intersection_of: has_primary_input CHEBI:16347 ! (R)-carnitine
 intersection_of: has_primary_input CHEBI:75659 ! O-acyl-L-carnitine
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32916" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0005477
@@ -82407,6 +82414,7 @@ xref: RHEA:17905 {source="skos:exactMatch"}
 is_a: GO:0016618 ! hydroxypyruvate reductase [NAD(P)H] activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25789" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008466
@@ -84875,6 +84883,7 @@ xref: RHEA:18845 {source="skos:narrowMatch"}
 is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25302" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008681
@@ -85500,6 +85509,7 @@ is_a: GO:0047809 ! (R)-lactate dehydrogenase activity
 is_a: GO:0140175 ! (2R)-2-hydroxyacid dehydrogenase (NAD+) activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30132" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008721
@@ -85620,6 +85630,7 @@ xref: MetaCyc:LTARTDEHYDRA-RXN
 xref: RHEA:15413 {source="skos:exactMatch"}
 is_a: GO:0016836 ! hydro-lyase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008732
@@ -85677,6 +85688,7 @@ is_a: GO:0008410 ! CoA-transferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23098" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23472" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30910" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008736
@@ -86834,6 +86846,7 @@ namespace: molecular_function
 def: "Catalysis of the reaction: (S)-carnitine = (R)-carnitine." [MetaCyc:CARNRACE-RXN]
 xref: MetaCyc:CARNRACE-RXN
 is_a: GO:0016856 ! racemase and epimerase activity, acting on hydroxy acids and derivatives
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008810
@@ -88640,6 +88653,7 @@ is_a: GO:0016615 ! malate dehydrogenase activity
 is_a: GO:0016901 ! oxidoreductase activity, acting on the CH-OH group of donors, quinone or similar compound as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28070" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28526" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008925
@@ -114109,6 +114123,7 @@ intersection_of: has_primary_input CHEBI:24996 ! lactate
 relationship: part_of GO:0035873 {source="GO_REF:0000090"} ! lactate transmembrane transport
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24076" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0015130
@@ -119821,6 +119836,7 @@ namespace: biological_process
 def: "The directed movement of lactate into, out of or within a cell, or between cells, by means of some agent such as a transporter or pore. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; (S)-lactate is formed by anaerobic glycolysis in animal tissues, and racemic (RS)-lactate is found in sour milk, molasses and certain fruit juices." [GOC:ai, ISBN:0198506732]
 intersection_of: GO:0006810 ! transport
 intersection_of: has_primary_input CHEBI:24996 ! lactate
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0015728
@@ -128055,6 +128071,7 @@ xref: MetaCyc:HYDROXYPYRUVATE-REDUCTASE-RXN
 is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25789" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0016620
@@ -131709,6 +131726,7 @@ xref: EC:4.1.1.39 {source="skos:exactMatch"}
 xref: MetaCyc:RIBULOSE-BISPHOSPHATE-CARBOXYLASE-RXN
 xref: RHEA:23124 {source="skos:exactMatch"}
 is_a: GO:0016831 ! carboxy-lyase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0016985
@@ -146294,6 +146312,7 @@ xref: RHEA:27754 {source="skos:exactMatch"}
 is_a: GO:0016836 ! hydro-lyase activity
 relationship: part_of GO:0051596 ! methylglyoxal catabolic process
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0019174
@@ -146904,6 +146923,7 @@ xref: MetaCyc:PWY-8274 {source="skos:narrowMatch"}
 intersection_of: GO:0019660 ! pyruvate fermentation
 intersection_of: has_primary_output CHEBI:24996 ! lactate
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31679" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0019245
@@ -152262,6 +152282,7 @@ synonym: "L-methylmalonyl-CoA synthesis" EXACT []
 xref: MetaCyc:PWY0-43
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:57326 ! (R)-methylmalonyl-CoA(5-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0019681
@@ -163599,6 +163620,7 @@ is_a: GO:0016615 ! malate dehydrogenase activity
 is_a: GO:0102443 ! (2S)-2-hydroxycarboxylate dehydrogenase (NAD+) activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32501" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0030061
@@ -211470,6 +211492,7 @@ xref: MetaCyc:RXN-11102
 xref: RHEA:27381 {source="skos:exactMatch"}
 is_a: GO:0016791 ! phosphatase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0034418
@@ -226562,6 +226585,7 @@ comment: Note that this term is not intended for use in annotating lateral movem
 synonym: "lactate membrane transport" EXACT []
 intersection_of: GO:0055085 ! transmembrane transport
 intersection_of: has_primary_input CHEBI:24996 ! lactate
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: bf
 creation_date: 2011-05-31T09:26:59Z
 
@@ -255491,6 +255515,7 @@ intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:15589 ! (S)-malate(2-)
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29511" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31634" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0043465
@@ -258790,6 +258815,7 @@ synonym: "F420-0 gamma-glutamyl ligase activity" EXACT []
 is_a: GO:0016881 ! acid-amino acid ligase activity
 relationship: has_part GO:0052618 ! coenzyme F420-0:L-glutamate ligase activity
 relationship: has_part GO:0052619 ! coenzyme F420-1:gamma-L-glutamate ligase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0043774
@@ -259000,6 +259026,7 @@ xref: RHEA:30783 {source="skos:narrowMatch"}
 xref: RHEA:36047 {source="skos:exactMatch"}
 is_a: GO:0016903 ! oxidoreductase activity, acting on the aldehyde or oxo group of donors
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0043796
@@ -260148,6 +260175,7 @@ xref: RHEA:46276 {source="skos:exactMatch"}
 is_a: GO:0016831 ! carboxy-lyase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28324" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29701" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0043884
@@ -287449,6 +287477,7 @@ synonym: "L-methylmalonyl-CoA metabolic process" EXACT []
 synonym: "L-methylmalonyl-CoA metabolism" EXACT []
 intersection_of: GO:0008152 ! metabolic process
 intersection_of: has_primary_input_or_output CHEBI:57326 ! (R)-methylmalonyl-CoA(5-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0046492
@@ -288199,6 +288228,7 @@ xref: RHEA:18365 {source="skos:exactMatch"}
 is_a: GO:0016615 ! malate dehydrogenase activity
 is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0046554
@@ -288219,6 +288249,7 @@ xref: RHEA:10824 {source="skos:exactMatch"}
 is_a: GO:0016615 ! malate dehydrogenase activity
 is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0046555
@@ -292479,6 +292510,7 @@ is_a: GO:0044283 ! small molecule biosynthetic process
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:73693 ! ketone body
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31806" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0046952
@@ -292496,6 +292528,7 @@ intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:73693 ! ketone body
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31806" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32092" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0046956
@@ -293867,6 +293900,7 @@ xref: MetaCyc:1.1.2.5-RXN
 xref: RHEA:16465 {source="skos:exactMatch"}
 is_a: GO:0016898 ! oxidoreductase activity, acting on the CH-OH group of donors, cytochrome as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047052
@@ -295293,6 +295327,7 @@ xref: RHEA:14233 {source="skos:exactMatch"}
 is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
 is_a: GO:0042171 ! lysophosphatidic acid acyltransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047145
@@ -295466,6 +295501,7 @@ xref: RHEA:20764 {source="skos:exactMatch"}
 xref: UM-BBD_reactionID:r0923
 is_a: GO:0016743 ! carboxyl- or carbamoyltransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047155
@@ -302863,6 +302899,7 @@ xref: RHEA:17101 {source="skos:exactMatch"}
 is_a: GO:0052689 ! carboxylic ester hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32928" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047620
@@ -305888,6 +305925,7 @@ xref: MetaCyc:D--TARTRATE-DEHYDRATASE-RXN
 xref: RHEA:18289 {source="skos:exactMatch"}
 is_a: GO:0016836 ! hydro-lyase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047809
@@ -305908,6 +305946,7 @@ is_a: GO:0016614 ! oxidoreductase activity, acting on CH-OH group of donors
 is_a: GO:0033719 ! (2R)-oxo-acid reductase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30132" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047810
@@ -306146,6 +306185,7 @@ xref: MetaCyc:D-LACTATE-2-SULFATASE-RXN
 xref: RHEA:20337 {source="skos:exactMatch"}
 is_a: GO:0008484 ! sulfuric ester hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047826
@@ -308820,6 +308860,7 @@ xref: MetaCyc:HYOSCYAMINE-6-DIOXYGENASE-RXN
 xref: RHEA:12629 {source="skos:exactMatch"}
 is_a: GO:0016706 ! 2-oxoglutarate-dependent dioxygenase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047999
@@ -322640,6 +322681,7 @@ xref: MetaCyc:TARTRATE-EPIMERASE-RXN
 xref: RHEA:22212 {source="skos:exactMatch"}
 is_a: GO:0016856 ! racemase and epimerase activity, acting on hydroxy acids and derivatives
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0050321
@@ -398541,6 +398583,7 @@ synonym: "bacillithiol formation" EXACT [GOC:mah]
 synonym: "bacillithiol synthesis" EXACT [GOC:mah]
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:64876 ! bacillithiol(1-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: mah
 creation_date: 2010-09-02T11:16:04Z
 
@@ -443050,6 +443093,7 @@ is_a: GO:0047809 ! (R)-lactate dehydrogenase activity
 is_a: GO:1990464 ! (2R)-hydroxyacid dehydrogenase (quinone) activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30138" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0102030
@@ -446893,6 +446937,7 @@ xref: RHEA:34555 {source="skos:exactMatch"}
 xref: RHEA:36371 {source="skos:narrowMatch"}
 is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0102444
@@ -447925,6 +447970,7 @@ xref: MetaCyc:RXN-14900 {source="skos:exactMatch"}
 xref: RHEA:58456 {source="skos:exactMatch"}
 is_a: GO:0016803 ! ether hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28776" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0102547
@@ -447936,6 +447982,7 @@ xref: MetaCyc:RXN-14901 {source="skos:exactMatch"}
 xref: RHEA:32059 {source="skos:exactMatch"}
 is_a: GO:0016803 ! ether hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28776" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0102549
@@ -458572,6 +458619,7 @@ xref: MetaCyc:RXN-18999 {source="skos:exactMatch"}
 xref: RHEA:55268 {source="skos:exactMatch"}
 is_a: GO:0004645 ! 1,4-alpha-oligoglucan phosphorylase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30910" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: kmv
 creation_date: 2017-11-21T21:50:10Z
 
@@ -464036,6 +464084,7 @@ xref: RHEA:18657 {source="skos:exactMatch"}
 is_a: GO:0016618 ! hydroxypyruvate reductase [NAD(P)H] activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25789" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: sjm
 creation_date: 2024-05-10T14:03:36Z
 
@@ -464455,6 +464504,7 @@ synonym: "non-phosphorylating glyceraldehyde-3-phosphate dehydrogenase activity"
 xref: EC:1.2.1.90 {source="skos:exactMatch"}
 is_a: GO:0016620 ! oxidoreductase activity, acting on the aldehyde or oxo group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28144" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: sjm
 creation_date: 2024-11-28T16:08:56Z
 
@@ -464963,6 +465013,7 @@ xref: MetaCyc:LACTATE-2-MONOOXYGENASE-RXN {source="skos:exactMatch"}
 xref: RHEA:55868 {source="skos:exactMatch"}
 is_a: GO:0003973 ! (S)-2-hydroxy-acid oxidase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30905#issuecomment-3389060260" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: sjm
 creation_date: 2026-01-20T09:45:52Z
 
@@ -467101,6 +467152,7 @@ is_a: GO:0047809 ! (R)-lactate dehydrogenase activity
 is_a: GO:0140174 ! (2R)-2-hydroxycarboxylate dehydrogenase (FAD) activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30132" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32501" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: pg
 creation_date: 2025-04-17T08:20:22Z
 
@@ -467112,6 +467164,7 @@ def: "Catalysis of the reaction: (S)-lactate + A = AH(2) + pyruvate." [GOC:pg]
 synonym: "L-lactate dehydrogenase activity" EXACT []
 is_a: GO:0004457 ! lactate dehydrogenase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30132" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: pg
 creation_date: 2025-04-17T08:24:35Z
 
@@ -484055,6 +484108,7 @@ synonym: "L-lactate dehydrogenase inhibitor activity" EXACT []
 intersection_of: GO:0140678 ! molecular function inhibitor activity
 intersection_of: directly_negatively_regulates GO:0004459 ! (S)-lactate dehydrogenase (NAD+) activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28309" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: rynl
 creation_date: 2024-07-08T17:25:44Z
 
