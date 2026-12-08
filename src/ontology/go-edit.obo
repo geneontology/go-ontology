@@ -122410,8 +122410,10 @@ relationship: part_of GO:0016010 ! dystrophin-associated glycoprotein complex
 id: GO:0016015
 name: morphogen activity
 namespace: molecular_function
-def: "Acts as a trigger for a pattern specification process when present at a specific concentration within a gradient." [GOC:curators]
+def: "The activity of a secreted receptor ligand that spreads from a localized source to form a concentration gradient across a field of cells, such that cells at different positions are exposed to different signal levels and adopt distinct fates." [GOC:curators, PMID:14757636, PMID:21801015]
+comment: Secreted proteins that bind and inhibit a morphogen, such as DAN-family BMP antagonists, should be annotated to GO:0141069 receptor ligand inhibitor activity.
 is_a: GO:0048018 ! receptor ligand activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33068" xsd:anyURI
 
 [Term]
 id: GO:0016016
