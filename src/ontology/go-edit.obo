@@ -71199,10 +71199,13 @@ id: GO:0007034
 name: vacuolar transport
 namespace: biological_process
 def: "The directed movement of substances into, out of or within a vacuole." [GOC:ai]
+comment: This term should not be used for direct annotation. It should be possible to make a more specific annotation to one of the children of this term.
+subset: gocheck_do_not_annotate
 subset: goslim_chembl
 is_a: GO:0009987 ! cellular process
 intersection_of: GO:0046907 ! intracellular transport
 intersection_of: results_in_transport_to_from_or_in GO:0005773 ! vacuole
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33051" xsd:anyURI
 
 [Term]
 id: GO:0007035
@@ -71260,10 +71263,13 @@ id: GO:0007041
 name: lysosomal transport
 namespace: biological_process
 def: "The directed movement of substances into, out of or within a lysosome." [GOC:ai]
+comment: This term should not be used for direct annotation. It should be possible to make a more specific annotation to one of the children of this term.
+subset: gocheck_do_not_annotate
 is_a: GO:0007034 ! vacuolar transport
 is_a: neverin:4751
 intersection_of: GO:0006810 ! transport
 intersection_of: results_in_transport_to_from_or_in GO:0005764 ! lysosome
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33051" xsd:anyURI
 
 [Term]
 id: GO:0007042
@@ -310470,10 +310476,13 @@ id: GO:0048193
 name: Golgi vesicle transport
 namespace: biological_process
 def: "The directed movement of substances into, out of or within the Golgi apparatus, mediated by vesicles." [GOC:jid, ISBN:0716731363, PMID:10219233]
+comment: This term should not be used for direct annotation. It should be possible to make a more specific annotation to one of the children of this term.
+subset: gocheck_do_not_annotate
 subset: goslim_yeast
 synonym: "Golgi-derived vesicle transport" RELATED []
 intersection_of: GO:0016192 ! vesicle-mediated transport
 intersection_of: results_in_transport_to_from_or_in GO:0005798 ! Golgi-associated vesicle
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33051" xsd:anyURI
 
 [Term]
 id: GO:0048194
@@ -333260,11 +333269,14 @@ id: GO:0051169
 name: nuclear transport
 namespace: biological_process
 def: "The directed movement of substances into, out of, or within the nucleus." [GOC:ai]
+comment: This term should not be used for direct annotation. It should be possible to make a more specific annotation to one of the children of this term.
+subset: gocheck_do_not_annotate
 subset: goslim_yeast
 synonym: "nucleus transport" EXACT []
 xref: Wikipedia:Nuclear_transport
 intersection_of: GO:0046907 ! intracellular transport
 intersection_of: results_in_transport_to_from_or_in GO:0005634 ! nucleus
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33051" xsd:anyURI
 
 [Term]
 id: GO:0051170
