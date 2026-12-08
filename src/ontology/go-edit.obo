@@ -623444,8 +623444,24 @@ synonym: "Delta(2),Delta(4)-dienoyl-CoA reductase activity" RELATED [EC:1.3.1.12
 xref: EC:1.3.1.124 {source="skos:exactMatch"}
 xref: MetaCyc:RXN-7835 {source="skos:narrowMatch"}
 xref: MetaCyc:RXN-7911 {source="skos:narrowMatch"}
+xref: RHEA:44912 {source="skos:narrowMatch"}
+xref: RHEA:44916 {source="skos:narrowMatch"}
+xref: RHEA:44920 {source="skos:narrowMatch"}
 xref: RHEA:45912 {source="skos:narrowMatch"}
+xref: RHEA:47472 {source="skos:narrowMatch"}
 xref: RHEA:61892 {source="skos:narrowMatch"}
+xref: RHEA:83171 {source="skos:narrowMatch"}
+xref: RHEA:83227 {source="skos:narrowMatch"}
+xref: RHEA:84567 {source="skos:narrowMatch"}
+xref: RHEA:84571 {source="skos:narrowMatch"}
+xref: RHEA:84575 {source="skos:narrowMatch"}
+xref: RHEA:84579 {source="skos:narrowMatch"}
+xref: RHEA:84583 {source="skos:narrowMatch"}
+xref: RHEA:84587 {source="skos:narrowMatch"}
+xref: RHEA:84755 {source="skos:narrowMatch"}
+xref: RHEA:84759 {source="skos:narrowMatch"}
+xref: RHEA:84763 {source="skos:narrowMatch"}
+xref: RHEA:84863 {source="skos:narrowMatch"}
 is_a: GO:0016628 ! oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor
 is_a: onlyin:2759
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33035" xsd:anyURI
