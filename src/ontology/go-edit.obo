@@ -476935,6 +476935,8 @@ xref: RHEA:37103 {source="skos:narrowMatch"}
 xref: RHEA:65384 {source="skos:narrowMatch"}
 xref: RHEA:65388 {source="skos:narrowMatch"}
 is_a: GO:0016462 ! pyrophosphatase activity
+is_a: GO:0140098 ! catalytic activity, acting on RNA
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24720" xsd:anyURI
 created_by: pg
 creation_date: 2022-10-24T15:37:32Z
 
@@ -476950,7 +476952,9 @@ xref: RHEA:60868 {source="skos:narrowMatch"}
 xref: RHEA:60872 {source="skos:narrowMatch"}
 xref: RHEA:67484 {source="skos:exactMatch"}
 is_a: GO:0016462 ! pyrophosphatase activity
+is_a: GO:0140098 ! catalytic activity, acting on RNA
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23290" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24720" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 created_by: pg
 creation_date: 2022-10-24T15:48:42Z
@@ -485778,12 +485782,14 @@ creation_date: 2023-06-06T18:21:51Z
 
 [Term]
 id: GO:0170008
-name: mRNA phosphatase activator activity
+name: m(7)GpppN-mRNA hydrolase activator activity
 namespace: molecular_function
-def: "Binds to and increases the activity of mRNA phosphatase." [PMID:22323607]
+def: "Binds to and increases the activity of an m(7)GpppN-mRNA hydrolase, an enzyme that removes the 5' N7-methylguanosine cap from mRNA, releasing N7-methyl-GDP." [PMID:22323607]
+synonym: "5'-(N(7)-methylguanosine 5'-triphospho)-[mRNA] hydrolase activator activity" EXACT []
+synonym: "mRNA phosphatase activator activity" RELATED []
 comment: This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
 intersection_of: GO:0140677 ! molecular function activator activity
-intersection_of: directly_positively_regulates GO:0140818 ! mRNA 5'-triphosphate monophosphatase activity
+intersection_of: directly_positively_regulates GO:0140933 ! 5'-(N(7)-methylguanosine 5'-triphospho)-[mRNA] hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24720" xsd:anyURI
 created_by: ew
 creation_date: 2023-01-25T18:31:14Z
@@ -600085,7 +600091,9 @@ namespace: molecular_function
 def: "OBSOLETE. Binds to and increases the activity of m7G(5')pppN diphosphatase." [PMID:22323607]
 comment: This term was obsoleted because the obsoleted EC was obsoleted.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23290" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24720" xsd:anyURI
 is_obsolete: true
+consider: GO:0170008
 created_by: vw
 creation_date: 2014-10-23T11:20:56Z
 
