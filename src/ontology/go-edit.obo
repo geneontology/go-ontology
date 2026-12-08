@@ -36729,7 +36729,7 @@ name: carnitine O-acetyltransferase activity
 namespace: molecular_function
 alt_id: GO:0004093
 alt_id: GO:0004094
-def: "Catalysis of the reaction: acetyl-CoA + L-carnitine = O-acetyl-L-carnitine + CoA." [EC:2.3.1.7, RHEA:21136]
+def: "Catalysis of the reaction: acetyl-CoA + (R)-carnitine = O-acetyl-(R)-carnitine + CoA." [EC:2.3.1.7, RHEA:21136]
 synonym: "acetyl-CoA-carnitine O-acetyltransferase activity" RELATED [EC:2.3.1.7]
 synonym: "acetyl-CoA:carnitine O-acetyltransferase activity" RELATED [EC:2.3.1.7]
 synonym: "acetylcarnitine transferase activity" RELATED [EC:2.3.1.7]
@@ -36748,12 +36748,13 @@ is_a: GO:0016406 ! carnitine O-acyltransferase activity
 is_a: GO:0016413 ! O-acetyltransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32928" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0004095
 name: carnitine O-palmitoyltransferase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: palmitoyl-CoA + L-carnitine = CoA + L-palmitoylcarnitine." [EC:2.3.1.21]
+def: "Catalysis of the reaction: palmitoyl-CoA + (R)-carnitine = CoA + O-palmitoyl-(R)-carnitine." [EC:2.3.1.21]
 synonym: "acylcarnitine transferase activity" RELATED [EC:2.3.1.21]
 synonym: "carnitine palmitoyltransferase activity" RELATED [EC:2.3.1.21]
 synonym: "carnitine palmitoyltransferase I" RELATED [EC:2.3.1.21]
@@ -36775,6 +36776,7 @@ xref: RHEA:12661 {source="skos:exactMatch"}
 is_a: GO:0016406 ! carnitine O-acyltransferase activity
 is_a: GO:0016416 ! O-palmitoyltransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0004096
@@ -42555,13 +42557,14 @@ is_a: GO:0016614 ! oxidoreductase activity, acting on CH-OH group of donors
 
 [Term]
 id: GO:0004458
-name: D-lactate dehydrogenase (cytochrome) activity
+name: (R)-lactate dehydrogenase (cytochrome) activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (R)-lactate + 2 [Fe(III)cytochrome c] = 2 [Fe(II)cytochrome c] + 2 H+ + pyruvate." [RHEA:13521]
 synonym: "(R)-lactate:ferricytochrome-c 2-oxidoreductase activity" EXACT []
 synonym: "cytochrome-dependent D-(-)-lactate dehydrogenase activity" RELATED []
 synonym: "D-(-)-lactic cytochrome c reductase activity" RELATED [EC:1.1.2.4]
 synonym: "D-lactate (cytochrome) dehydrogenase activity" RELATED [EC:1.1.2.4]
+synonym: "D-lactate dehydrogenase (cytochrome) activity" EXACT []
 synonym: "D-lactate dehydrogenase activity" BROAD []
 synonym: "D-lactate ferricytochrome c oxidoreductase activity" RELATED [EC:1.1.2.4]
 synonym: "D-lactate-cytochrome c reductase activity" RELATED []
@@ -42570,28 +42573,31 @@ xref: EC:1.1.2.4 {source="skos:exactMatch"}
 xref: MetaCyc:D-LACTATE-DEHYDROGENASE-CYTOCHROME-RXN
 xref: RHEA:13521 {source="skos:exactMatch"}
 is_a: GO:0016898 ! oxidoreductase activity, acting on the CH-OH group of donors, cytochrome as acceptor
-is_a: GO:0047809 ! D-lactate dehydrogenase activity
+is_a: GO:0047809 ! (R)-lactate dehydrogenase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0004459
-name: L-lactate dehydrogenase (NAD+) activity
+name: (S)-lactate dehydrogenase (NAD+) activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (S)-lactate + NAD+ = pyruvate + NADH + H+." [RHEA:23444]
+synonym: "L-lactate dehydrogenase (NAD+) activity" EXACT []
 synonym: "L-lactate dehydrogenase activity" BROAD []
 synonym: "L-lactic acid dehydrogenase activity" RELATED [EC:1.1.1.27]
 synonym: "L-lactic dehydrogenase activity" RELATED [EC:1.1.1.27]
 xref: EC:1.1.1.27 {source="skos:exactMatch"}
 xref: MetaCyc:L-LACTATE-DEHYDROGENASE-RXN
 xref: RHEA:23444 {source="skos:exactMatch"}
-is_a: GO:0102443 ! L-2-hydroxycarboxylate dehydrogenase (NAD+) activity
-is_a: GO:0140171 ! L-lactate dehydrogenase activity
+is_a: GO:0102443 ! (2S)-2-hydroxycarboxylate dehydrogenase (NAD+) activity
+is_a: GO:0140171 ! (S)-lactate dehydrogenase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30132" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0004460
-name: L-lactate dehydrogenase (cytochrome) activity
+name: (S)-lactate dehydrogenase (cytochrome) activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (S)-lactate + 2 [Fe(III)cytochrome c] = 2 [Fe(II)cytochrome c] + 2 H+ + pyruvate." [RHEA:19909]
 synonym: "(S)-lactate:ferricytochrome-c 2-oxidoreductase activity" RELATED [EC:1.1.2.3]
@@ -42602,6 +42608,7 @@ synonym: "flavocytochrome b2" RELATED [EC:1.1.2.3]
 synonym: "L(+)-lactate:cytochrome c oxidoreductase activity" RELATED [EC:1.1.2.3]
 synonym: "L-lactate cytochrome c oxidoreductase activity" RELATED [EC:1.1.2.3]
 synonym: "L-lactate cytochrome c reductase activity" RELATED [EC:1.1.2.3]
+synonym: "L-lactate dehydrogenase (cytochrome) activity" EXACT []
 synonym: "L-lactate dehydrogenase activity" BROAD []
 synonym: "L-lactate ferricytochrome c oxidoreductase activity" RELATED [EC:1.1.2.3]
 synonym: "lactate dehydrogenase (cytochrome)" RELATED [EC:1.1.2.3]
@@ -42611,8 +42618,9 @@ xref: EC:1.1.2.3 {source="skos:exactMatch"}
 xref: MetaCyc:L-LACTATE-DEHYDROGENASE-CYTOCHROME-RXN
 xref: RHEA:19909 {source="skos:exactMatch"}
 is_a: GO:0016898 ! oxidoreductase activity, acting on the CH-OH group of donors, cytochrome as acceptor
-is_a: GO:0140171 ! L-lactate dehydrogenase activity
+is_a: GO:0140171 ! (S)-lactate dehydrogenase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0004461
@@ -45301,7 +45309,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0004619
 name: phosphoglycerate mutase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: (2R)-2-phosphoglycerate = (2R)-3-phosphoglycerate." [RHEA:15901]
+def: "Catalysis of the reaction: 2-phospho-D-glycerate = 3-phospho-D-glycerate." [RHEA:15901]
 synonym: "2,3-bisphosphoglycerate-dependent phosphoglycerate mutase activity" NARROW []
 synonym: "2,3-bisphosphoglycerate-independent phosphoglycerate mutase activity" NARROW []
 synonym: "D-phosphoglycerate 2,3-phosphomutase activity" RELATED []
@@ -45320,6 +45328,7 @@ is_a: GO:0016868 ! intramolecular phosphotransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24905" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25780" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0004620
@@ -54564,14 +54573,14 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0005476
-name: L-carnitine:O-acyl-L-carnitine antiporter activity
+name: (R)-carnitine:O-acyl-(R)-carnitine antiporter activity
 namespace: molecular_function
-def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: O-acyl-L-carnitine(in) + L-carnitine(out) = O-acyl-L-carnitine(out) + L-carnitine(in)." [PMID:9032458, PMID:9731180, RHEA:49924]
-synonym: "(R)-carnitine:O-acyl-(R)-carnitine antiporter activity" EXACT []
+def: "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: O-acyl-(R)-carnitine(in) + (R)-carnitine(out) = O-acyl-(R)-carnitine(out) + (R)-carnitine(in)." [PMID:9032458, PMID:9731180, RHEA:49924]
 synonym: "carnitine/acyl carnitine carrier activity" EXACT []
 synonym: "carnitine:acyl carnitine carrier activity" EXACT []
 synonym: "carnitine:O-acyl-L-carnitine antiporter activity" EXACT []
 synonym: "fatty acyl carnitine carrier" EXACT []
+synonym: "L-carnitine:O-acyl-L-carnitine antiporter activity" EXACT []
 xref: RHEA:49908 {source="skos:narrowMatch"}
 xref: RHEA:49912 {source="skos:narrowMatch"}
 xref: RHEA:49916 {source="skos:narrowMatch"}
@@ -54581,6 +54590,7 @@ intersection_of: GO:0015297 ! antiporter activity
 intersection_of: has_primary_input CHEBI:16347 ! (R)-carnitine
 intersection_of: has_primary_input CHEBI:75659 ! O-acyl-L-carnitine
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32916" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0005477
@@ -82394,7 +82404,7 @@ replaced_by: GO:0008242
 id: GO:0008465
 name: hydroxypyruvate reductase (NADH) activity
 namespace: molecular_function
-def: "Catalysis of the reaction: (R)-glycerate + NAD+ = 3-hydroxypyruvate + NADH + H+." [EC:1.1.1.29]
+def: "Catalysis of the reaction: D-glycerate + NAD+ = 3-hydroxypyruvate + NADH + H+." [EC:1.1.1.29]
 synonym: "glycerate dehydrogenase (NAD+) activity" EXACT []
 synonym: "glycerate dehydrogenase activity" BROAD []
 synonym: "hydroxypyruvate dehydrogenase activity" BROAD [EC:1.1.1.29]
@@ -82404,6 +82414,7 @@ xref: RHEA:17905 {source="skos:exactMatch"}
 is_a: GO:0016618 ! hydroxypyruvate reductase [NAD(P)H] activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25789" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008466
@@ -84862,7 +84873,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0008679
 name: 2-hydroxy-3-oxopropionate reductase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: (R)-glycerate + NADP+ = 2-hydroxy-3-oxopropanoate + NADPH + H+." [EC:1.1.1.60]
+def: "Catalysis of the reaction: D-glycerate + NADP+ = 2-hydroxy-3-oxopropanoate + NADPH + H+." [EC:1.1.1.60]
 synonym: "(R)-glycerate:NAD(P)+ oxidoreductase activity" RELATED [EC:1.1.1.60]
 synonym: "tartronate semialdehyde reductase (NADPH) activity" RELATED [EC:1.1.1.60]
 xref: EC:1.1.1.60 {source="skos:exactMatch"}
@@ -84872,6 +84883,7 @@ xref: RHEA:18845 {source="skos:narrowMatch"}
 is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25302" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008681
@@ -85482,9 +85494,10 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0008720
-name: D-lactate dehydrogenase (NAD+) activity
+name: (R)-lactate dehydrogenase (NAD+) activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (R)-lactate + NAD+ = H+ + NADH + pyruvate." [RHEA:16369]
+synonym: "D-lactate dehydrogenase (NAD+) activity" EXACT []
 synonym: "D-lactate dehydrogenase activity" BROAD []
 synonym: "D-lactic acid dehydrogenase activity" RELATED [EC:1.1.1.28]
 synonym: "D-lactic dehydrogenase activity" RELATED [EC:1.1.1.28]
@@ -85492,10 +85505,11 @@ xref: EC:1.1.1.28 {source="skos:exactMatch"}
 xref: KEGG_REACTION:R00704
 xref: MetaCyc:DLACTDEHYDROGNAD-RXN
 xref: RHEA:16369 {source="skos:exactMatch"}
-is_a: GO:0047809 ! D-lactate dehydrogenase activity
+is_a: GO:0047809 ! (R)-lactate dehydrogenase activity
 is_a: GO:0140175 ! (2R)-2-hydroxyacid dehydrogenase (NAD+) activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30132" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008721
@@ -85601,13 +85615,13 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0008730
-name: L(+)-tartrate dehydratase activity
+name: L-tartrate dehydratase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: L-tartrate = H2O + oxaloacetate." [EC:4.2.1.32, RHEA:15413]
 synonym: "(R,R)-tartrate hydro-lyase (oxaloacetate-forming)" RELATED [EC:4.2.1.32]
 synonym: "(R,R)-tartrate hydro-lyase activity" RELATED [EC:4.2.1.32]
+synonym: "L(+)-tartrate dehydratase activity" EXACT []
 synonym: "L-(+)-tartaric acid dehydratase activity" RELATED [EC:4.2.1.32]
-synonym: "L-tartrate dehydratase activity" RELATED [EC:4.2.1.32]
 synonym: "tartaric acid dehydrase activity" RELATED [EC:4.2.1.32]
 synonym: "tartrate dehydratase activity" RELATED [EC:4.2.1.32]
 xref: EC:4.2.1.32 {source="skos:exactMatch"}
@@ -85616,6 +85630,7 @@ xref: MetaCyc:LTARTDEHYDRA-RXN
 xref: RHEA:15413 {source="skos:exactMatch"}
 is_a: GO:0016836 ! hydro-lyase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008732
@@ -85660,9 +85675,10 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0008735
-name: L-carnitine CoA-transferase activity
+name: (R)-carnitine CoA-transferase activity
 namespace: molecular_function
-def: "Catalysis of the reactions: (E)-4-(trimethylammonio)but-2-enoyl-CoA + L-carnitine = (E)-4-(trimethylammonio)but-2-enoate + L-carnitinyl-CoA and 4-trimethylammoniobutanoyl-CoA + L-carnitine = 4-trimethylammoniobutanoate + L-carnitinyl-CoA." [EC:2.8.3.21, PMID:7815937, PMID:8188598]
+def: "Catalysis of the reactions: (E)-4-(trimethylammonio)but-2-enoyl-CoA + (R)-carnitine = (E)-4-(trimethylammonio)but-2-enoate + (R)-carnitinyl-CoA and 4-trimethylammoniobutanoyl-CoA + (R)-carnitine = 4-trimethylammoniobutanoate + (R)-carnitinyl-CoA." [EC:2.8.3.21, PMID:7815937, PMID:8188598]
+synonym: "L-carnitine CoA-transferase activity" EXACT []
 synonym: "L-carnitine dehydratase activity" EXACT []
 synonym: "L-carnitine hydro-lyase [4-(trimethylammonio)but-2-enoate-forming]" RELATED []
 synonym: "L-carnitine hydro-lyase activity" RELATED []
@@ -85672,6 +85688,7 @@ is_a: GO:0008410 ! CoA-transferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23098" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23472" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30910" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008736
@@ -86826,9 +86843,10 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0008809
 name: carnitine racemase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: D-carnitine = L-carnitine." [MetaCyc:CARNRACE-RXN]
+def: "Catalysis of the reaction: (S)-carnitine = (R)-carnitine." [MetaCyc:CARNRACE-RXN]
 xref: MetaCyc:CARNRACE-RXN
 is_a: GO:0016856 ! racemase and epimerase activity, acting on hydroxy acids and derivatives
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008810
@@ -88616,12 +88634,13 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0008924
-name: L-malate dehydrogenase (quinone) activity
+name: (S)-malate dehydrogenase (quinone) activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (S)-malate + a quinone = oxaloacetate + a quinol. Vitamin K (menaquinone) and several other quinones can act as acceptors." [PMID:234747, RHEA:46012]
 synonym: "(S)-malate:(quinone) oxidoreductase activity" RELATED [EC:1.1.5.4]
 synonym: "(S)-malate:quinone oxidoreductase activity" RELATED [EC:1.1.5.4]
 synonym: "FAD-dependent malate dehydrogenase activity" RELATED [EC:1.1.5.4]
+synonym: "L-malate dehydrogenase (quinone) activity" EXACT []
 synonym: "MQO activity" BROAD [EC:1.1.5.4]
 xref: EC:1.1.5.4 {source="skos:exactMatch"}
 xref: MetaCyc:MALATE-DEHYDROGENASE-ACCEPTOR-RXN {source="skos:exactMatch"}
@@ -88634,6 +88653,7 @@ is_a: GO:0016615 ! malate dehydrogenase activity
 is_a: GO:0016901 ! oxidoreductase activity, acting on the CH-OH group of donors, quinone or similar compound as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28070" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28526" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0008925
@@ -114096,13 +114116,14 @@ relationship: part_of GO:0035429 {source="GO_REF:0000090"} ! gluconate transmemb
 id: GO:0015129
 name: lactate transmembrane transporter activity
 namespace: molecular_function
-def: "Enables the transfer of lactate from one side of a membrane to the other. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; L(+)-lactate is formed by anaerobic glycolysis in animal tissues, and DL-lactate is found in sour milk, molasses and certain fruit juices." [GOC:ai, ISBN:0198506732]
+def: "Enables the transfer of lactate from one side of a membrane to the other. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; (S)-lactate is formed by anaerobic glycolysis in animal tissues, and racemic (RS)-lactate is found in sour milk, molasses and certain fruit juices." [GOC:ai, ISBN:0198506732]
 synonym: "monocarboxylate (lactate, pyruvate, mevalonate) uptake/efflux porter activity" RELATED []
 intersection_of: GO:0022857 ! transmembrane transporter activity
 intersection_of: has_primary_input CHEBI:24996 ! lactate
 relationship: part_of GO:0035873 {source="GO_REF:0000090"} ! lactate transmembrane transport
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24076" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27521" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0015130
@@ -119812,9 +119833,10 @@ intersection_of: has_primary_input CHEBI:17796 ! L-idonate
 id: GO:0015727
 name: lactate transport
 namespace: biological_process
-def: "The directed movement of lactate into, out of or within a cell, or between cells, by means of some agent such as a transporter or pore. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; L(+)-lactate is formed by anaerobic glycolysis in animal tissues, and DL-lactate is found in sour milk, molasses and certain fruit juices." [GOC:ai, ISBN:0198506732]
+def: "The directed movement of lactate into, out of or within a cell, or between cells, by means of some agent such as a transporter or pore. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; (S)-lactate is formed by anaerobic glycolysis in animal tissues, and racemic (RS)-lactate is found in sour milk, molasses and certain fruit juices." [GOC:ai, ISBN:0198506732]
 intersection_of: GO:0006810 ! transport
 intersection_of: has_primary_input CHEBI:24996 ! lactate
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0015728
@@ -128038,7 +128060,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0016618
 name: hydroxypyruvate reductase [NAD(P)H] activity
 namespace: molecular_function
-def: "Catalysis of the reaction: (R)-glycerate + NAD(P)+ = 3-hydroxypyruvate + NAD(P)H + H+." [EC:1.1.1.81]
+def: "Catalysis of the reaction: D-glycerate + NAD(P)+ = 3-hydroxypyruvate + NAD(P)H + H+." [EC:1.1.1.81]
 synonym: "beta-hydroxypyruvate reductase activity" RELATED [EC:1.1.1.81]
 synonym: "D-glycerate dehydrogenase activity" RELATED [EC:1.1.1.81]
 synonym: "D-glycerate:NADP+ 2-oxidoreductase activity" RELATED [EC:1.1.1.81]
@@ -128049,6 +128071,7 @@ xref: MetaCyc:HYDROXYPYRUVATE-REDUCTASE-RXN
 is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25789" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0016620
@@ -131685,7 +131708,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0016984
 name: ribulose-bisphosphate carboxylase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: 2 (2R)-3-phosphoglycerate + 2 H+ = CO2 + D-ribulose 1,5-bisphosphate + H2O." [RHEA:23124]
+def: "Catalysis of the reaction: 2 3-phospho-D-glycerate + 2 H+ = CO2 + D-ribulose 1,5-bisphosphate + H2O." [RHEA:23124]
 synonym: "carboxydismutase activity" RELATED [EC:4.1.1.39]
 synonym: "D-ribulose 1,5-diphosphate carboxylase activity" EXACT [EC:4.1.1.39]
 synonym: "D-ribulose-1,5-bisphosphate carboxylase activity" EXACT [EC:4.1.1.39]
@@ -131703,6 +131726,7 @@ xref: EC:4.1.1.39 {source="skos:exactMatch"}
 xref: MetaCyc:RIBULOSE-BISPHOSPHATE-CARBOXYLASE-RXN
 xref: RHEA:23124 {source="skos:exactMatch"}
 is_a: GO:0016831 ! carboxy-lyase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0016985
@@ -146277,8 +146301,8 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0019172
 name: glyoxalase III activity
 namespace: molecular_function
-def: "Catalysis of the reaction: methylglyoxal + H2O = D-lactate + H+." [PMID:21696459, PMID:7848303, RHEA:27754]
-comment: Note that this term was reinstated from obsolete. Also note that this enzymatic activity converts methylglyoxal to D-lactate in a single glutathione (GSH)-independent step. The other known route for this conversion is the two-step GSH-dependent pathway catalyzed by EC:4.4.1.5 (lactoylglutathione lyase) and EC:3.1.2.6 (hydroxyacylglutathione hydrolase).
+def: "Catalysis of the reaction: methylglyoxal + H2O = (R)-lactate + H+." [PMID:21696459, PMID:7848303, RHEA:27754]
+comment: Note that this term was reinstated from obsolete. Also note that this enzymatic activity converts methylglyoxal to (R)-lactate in a single glutathione (GSH)-independent step. The other known route for this conversion is the two-step GSH-dependent pathway catalyzed by EC:4.4.1.5 (lactoylglutathione lyase) and EC:3.1.2.6 (hydroxyacylglutathione hydrolase).
 synonym: "(R)-lactate hydro-lyase" EXACT []
 synonym: "D-lactate dehydratase" EXACT []
 synonym: "glutathione-independent glyoxalase activity" RELATED []
@@ -146288,6 +146312,7 @@ xref: RHEA:27754 {source="skos:exactMatch"}
 is_a: GO:0016836 ! hydro-lyase activity
 relationship: part_of GO:0051596 ! methylglyoxal catabolic process
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0019174
@@ -146888,7 +146913,7 @@ replaced_by: GO:0051596
 id: GO:0019244
 name: pyruvate fermentation to lactate
 namespace: biological_process
-def: "The anaerobic chemical reactions and pathways resulting in the breakdown of pyruvate into D-lactate or L-lactate." [GOC:curators]
+def: "The anaerobic chemical reactions and pathways resulting in the breakdown of pyruvate into (R)-lactate or (S)-lactate." [GOC:curators]
 synonym: "lactate anabolism from pyruvate" EXACT []
 synonym: "lactate biosynthetic process from pyruvate" EXACT []
 synonym: "lactate formation from pyruvate" EXACT []
@@ -146898,6 +146923,7 @@ xref: MetaCyc:PWY-8274 {source="skos:narrowMatch"}
 intersection_of: GO:0019660 ! pyruvate fermentation
 intersection_of: has_primary_output CHEBI:24996 ! lactate
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31679" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0019245
@@ -152245,16 +152271,18 @@ replaced_by: GO:0019543
 
 [Term]
 id: GO:0019680
-name: L-methylmalonyl-CoA biosynthetic process
+name: (R)-methylmalonyl-CoA biosynthetic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the formation of L-methylmalonyl-CoA, the L-enantiomer of 2-carboxypropanoyl-CoA." [GOC:ai, GOC:jsg, GOC:mah]
+def: "The chemical reactions and pathways resulting in the formation of (R)-methylmalonyl-CoA, the (R)-enantiomer of 2-carboxypropanoyl-CoA." [GOC:ai, GOC:jsg, GOC:mah]
 synonym: "L-methylmalonyl-CoA anabolism" EXACT []
 synonym: "L-methylmalonyl-CoA biosynthesis" EXACT []
+synonym: "L-methylmalonyl-CoA biosynthetic process" EXACT []
 synonym: "L-methylmalonyl-CoA formation" EXACT []
 synonym: "L-methylmalonyl-CoA synthesis" EXACT []
 xref: MetaCyc:PWY0-43
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:57326 ! (R)-methylmalonyl-CoA(5-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0019681
@@ -163568,10 +163596,11 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0030060
-name: L-malate dehydrogenase (NAD+) activity
+name: (S)-malate dehydrogenase (NAD+) activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (S)-malate + NAD+ = oxaloacetate + NADH + H+." [RHEA:21432]
 synonym: "(S)-malate:NAD+ oxidoreductase activity" RELATED [EC:1.1.1.37]
+synonym: "L-malate dehydrogenase (NAD+) activity" EXACT []
 synonym: "L-malate-NAD+ oxidoreductase activity" RELATED [EC:1.1.1.37]
 synonym: "malate (NAD) dehydrogenase activity" RELATED [EC:1.1.1.37]
 synonym: "malic acid dehydrogenase activity" RELATED [EC:1.1.1.37]
@@ -163588,9 +163617,10 @@ xref: EC:1.1.1.37 {source="skos:exactMatch"}
 xref: MetaCyc:MALATE-DEH-RXN
 xref: RHEA:21432 {source="skos:exactMatch"}
 is_a: GO:0016615 ! malate dehydrogenase activity
-is_a: GO:0102443 ! L-2-hydroxycarboxylate dehydrogenase (NAD+) activity
+is_a: GO:0102443 ! (2S)-2-hydroxycarboxylate dehydrogenase (NAD+) activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32501" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0030061
@@ -211454,7 +211484,7 @@ replaced_by: GO:0034417
 id: GO:0034417
 name: bisphosphoglycerate 3-phosphatase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: (2R)-2,3-bisphosphoglycerate + H2O = (2R)-2-phosphoglycerate + phosphate." [GOC:mah, PMID:18413611, RHEA:27381]
+def: "Catalysis of the reaction: 2,3-bisphospho-D-glycerate + H2O = 2-phospho-D-glycerate + phosphate." [GOC:mah, PMID:18413611, RHEA:27381]
 synonym: "2,3-bisphospho-D-glycerate 3-phosphohydrolase activity" RELATED [EC:3.1.3.80]
 xref: EC:3.1.3.80 {source="skos:exactMatch"}
 xref: KEGG_REACTION:R09532
@@ -211462,6 +211492,7 @@ xref: MetaCyc:RXN-11102
 xref: RHEA:27381 {source="skos:exactMatch"}
 is_a: GO:0016791 ! phosphatase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0034418
@@ -226549,11 +226580,12 @@ creation_date: 2011-05-26T03:30:36Z
 id: GO:0035873
 name: lactate transmembrane transport
 namespace: biological_process
-def: "The process in which lactate is transported across a membrane. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; L(+)-lactate is formed by anaerobic glycolysis in animal tissues, and DL-lactate is found in sour milk, molasses and certain fruit juices." [GOC:mcc, ISBN:0198506732]
+def: "The process in which lactate is transported across a membrane. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; (S)-lactate is formed by anaerobic glycolysis in animal tissues, and racemic (RS)-lactate is found in sour milk, molasses and certain fruit juices." [GOC:mcc, ISBN:0198506732]
 comment: Note that this term is not intended for use in annotating lateral movement within membranes.
 synonym: "lactate membrane transport" EXACT []
 intersection_of: GO:0055085 ! transmembrane transport
 intersection_of: has_primary_input CHEBI:24996 ! lactate
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: bf
 creation_date: 2011-05-31T09:26:59Z
 
@@ -255466,10 +255498,11 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0043464
-name: L-malate catabolic process
+name: (S)-malate catabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the breakdown of L-malate." [PMID:10427020, PMID:8808948]
+def: "The chemical reactions and pathways resulting in the breakdown of (S)-malate." [PMID:10427020, PMID:8808948]
 comment: Despite the synonym 'malolactic fermentation', this is not an ATP-generating fermentation process. See MetaCyc:PWY-7685.
+synonym: "L-malate catabolic process" EXACT []
 synonym: "L-malate fermentation" BROAD []
 synonym: "malate fermentation" BROAD []
 synonym: "malo-lactate fermentation" EXACT []
@@ -255479,9 +255512,10 @@ xref: MetaCyc:PWY-7685 {source="skos:narrowMatch"}
 xref: MetaCyc:PWY-7686 {source="skos:narrowMatch"}
 xref: Wikipedia:Malolactic_fermentation
 intersection_of: GO:0009056 ! catabolic process
-intersection_of: has_primary_input CHEBI:15595 ! malate(2-)
+intersection_of: has_primary_input CHEBI:15589 ! (S)-malate(2-)
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29511" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31634" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0043465
@@ -255731,7 +255765,7 @@ xref: MetaCyc:MALATE-ASPARTATE-SHUTTLE-PWY
 xref: Wikipedia:Malate-aspartate_shuttle
 intersection_of: GO:0008152 ! metabolic process
 intersection_of: has_part GO:0004069 ! L-aspartate:2-oxoglutarate transaminase activity
-intersection_of: has_part GO:0030060 ! L-malate dehydrogenase (NAD+) activity
+intersection_of: has_part GO:0030060 ! (S)-malate dehydrogenase (NAD+) activity
 intersection_of: has_primary_input CHEBI:57945 ! NADH(2-)
 intersection_of: has_primary_output CHEBI:57540 ! NAD(1-)
 relationship: has_part GO:1990542 ! mitochondrial transmembrane transport
@@ -258776,11 +258810,12 @@ is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amin
 id: GO:0043773
 name: coenzyme F420-0 gamma-glutamyl ligase activity
 namespace: molecular_function
-def: "Catalysis of the reactions: (1) GTP + F420-0 + L-glutamate = GDP + phosphate + F420-1, and (2) GTP + F420-1 + L-glutamate = GDP + phosphate + gamma-F420-2. This is the GTP-dependent successive addition of two L-glutamates to the L-lactyl phosphodiester of 7,8-didemethyl-8-hydroxy-5-deazariboflavin (F420-0) to form F420-0-glutamyl-glutamate (F420-2), with a gamma-linkage between the two glutamates." [PMID:17669425]
+def: "Catalysis of the reactions: (1) GTP + F420-0 + L-glutamate = GDP + phosphate + F420-1, and (2) GTP + F420-1 + L-glutamate = GDP + phosphate + gamma-F420-2. This is the GTP-dependent successive addition of two L-glutamates to the (S)-lactyl phosphodiester of 7,8-didemethyl-8-hydroxy-5-deazariboflavin (F420-0) to form F420-0-glutamyl-glutamate (F420-2), with a gamma-linkage between the two glutamates." [PMID:17669425]
 synonym: "F420-0 gamma-glutamyl ligase activity" EXACT []
 is_a: GO:0016881 ! acid-amino acid ligase activity
 relationship: has_part GO:0052618 ! coenzyme F420-0:L-glutamate ligase activity
 relationship: has_part GO:0052619 ! coenzyme F420-1:gamma-L-glutamate ligase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0043774
@@ -258985,12 +259020,13 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0043795
 name: glyceraldehyde oxidoreductase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: A + D-glyceraldehyde + H2O = (R)-glycerate + AH2 + H+." [PMID:10095793, RHEA:36047]
+def: "Catalysis of the reaction: A + D-glyceraldehyde + H2O = D-glycerate + AH2 + H+." [PMID:10095793, RHEA:36047]
 xref: EC:1.2.99.8 {source="skos:exactMatch"}
 xref: RHEA:30783 {source="skos:narrowMatch"}
 xref: RHEA:36047 {source="skos:exactMatch"}
 is_a: GO:0016903 ! oxidoreductase activity, acting on the aldehyde or oxo group of donors
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0043796
@@ -260131,7 +260167,7 @@ id: GO:0043883
 name: malolactic enzyme activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (S)-malate + H+ = (S)-lactate + CO2." [PMID:3139053, RHEA:46276]
-comment: This function is part of the process of degradation of L-malic acid by lactic acid bacteria.
+comment: This function is part of the process of degradation of (S)-malic acid by lactic acid bacteria.
 synonym: "MleS" RELATED []
 xref: EC:4.1.1.101 {source="skos:exactMatch"}
 xref: MetaCyc:RXN-16819 {source="skos:exactMatch"}
@@ -260139,6 +260175,7 @@ xref: RHEA:46276 {source="skos:exactMatch"}
 is_a: GO:0016831 ! carboxy-lyase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28324" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29701" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0043884
@@ -287433,12 +287470,14 @@ intersection_of: has_primary_input_or_output CHEBI:128769 ! isopentenyl diphosph
 
 [Term]
 id: GO:0046491
-name: L-methylmalonyl-CoA metabolic process
+name: (R)-methylmalonyl-CoA metabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways involving L-methylmalonyl-CoA, the L-enantiomer of 2-carboxypropanoyl-CoA. S-methylmalonyl-CoA is an intermediate in the beta oxidation of odd-numbered fatty acids in animals." [GOC:jsg, GOC:mah, ISBN:0198506732]
+def: "The chemical reactions and pathways involving (R)-methylmalonyl-CoA, the (R)-enantiomer of 2-carboxypropanoyl-CoA. (R)-methylmalonyl-CoA is an intermediate in the beta oxidation of odd-numbered fatty acids in animals." [GOC:jsg, GOC:mah, ISBN:0198506732]
+synonym: "L-methylmalonyl-CoA metabolic process" EXACT []
 synonym: "L-methylmalonyl-CoA metabolism" EXACT []
 intersection_of: GO:0008152 ! metabolic process
 intersection_of: has_primary_input_or_output CHEBI:57326 ! (R)-methylmalonyl-CoA(5-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0046492
@@ -288174,11 +288213,12 @@ relationship: part_of GO:0046530 ! photoreceptor cell differentiation
 
 [Term]
 id: GO:0046553
-name: D-malate dehydrogenase (decarboxylating) (NAD+) activity
+name: (R)-malate dehydrogenase (decarboxylating) (NAD+) activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (R)-malate + NAD+ = CO2 + NADH + pyruvate." [RHEA:18365]
 synonym: "(R)-malate:NAD+ oxidoreductase (decarboxylating)" RELATED [EC:1.1.1.83]
 synonym: "bifunctional L(+)-tartrate dehydrogenase-D(+)-malate (decarboxylating)" RELATED [EC:1.1.1.83]
+synonym: "D-malate dehydrogenase (decarboxylating) (NAD+) activity" EXACT []
 synonym: "D-malate dehydrogenase activity" RELATED [EC:1.1.1.83]
 synonym: "D-malic enzyme" RELATED [EC:1.1.1.83]
 xref: EC:1.1.1.83 {source="skos:exactMatch"}
@@ -288188,13 +288228,15 @@ xref: RHEA:18365 {source="skos:exactMatch"}
 is_a: GO:0016615 ! malate dehydrogenase activity
 is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0046554
-name: L-malate dehydrogenase (NADP+) activity
+name: (S)-malate dehydrogenase (NADP+) activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (S)-malate + NADP+ = oxaloacetate + NADPH + H+." [RHEA:10824]
 synonym: "(S)-malate:NADP+ oxidoreductase activity" RELATED [EC:1.1.1.82, KEGG_REACTION:R00343]
+synonym: "L-malate dehydrogenase (NADP+) activity" EXACT []
 synonym: "malate NADP dehydrogenase activity" RELATED [EC:1.1.1.82]
 synonym: "malic dehydrogenase (nicotinamide adenine dinucleotide phosphate)" RELATED [EC:1.1.1.82]
 synonym: "NADP malate dehydrogenase activity" RELATED [EC:1.1.1.82]
@@ -288207,6 +288249,7 @@ xref: RHEA:10824 {source="skos:exactMatch"}
 is_a: GO:0016615 ! malate dehydrogenase activity
 is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0046555
@@ -292456,7 +292499,7 @@ consider: GO:0046952
 id: GO:0046951
 name: ketone body biosynthetic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the formation of ketone bodies, any one of the three substances: acetoacetate, D-3-hydroxybutyrate (beta-hydroxybutyrate) or acetone. Biosynthesis involves the formation of hydroxymethylglutaryl-CoA, which is cleaved to acetate and acetyl-CoA." [MetaCyc:PWY66-367]
+def: "The chemical reactions and pathways resulting in the formation of ketone bodies, any one of the three substances: acetoacetate, (R)-3-hydroxybutyrate (beta-hydroxybutyrate) or acetone. Biosynthesis involves the formation of hydroxymethylglutaryl-CoA, which is cleaved to acetate and acetyl-CoA." [MetaCyc:PWY66-367]
 synonym: "ketogenesis" EXACT []
 synonym: "ketone body anabolism" EXACT []
 synonym: "ketone body biosynthesis" EXACT []
@@ -292467,12 +292510,13 @@ is_a: GO:0044283 ! small molecule biosynthetic process
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:73693 ! ketone body
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31806" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0046952
 name: ketone body catabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the breakdown of ketone bodies, any one of the three substances: acetoacetate, D-3-hydroxybutyrate (beta-hydroxybutyrate) or acetone. Ketone bodies can be used as an energy source as an alternative to glucose. Utilization of ketone bodies in peripheral tissues involves conversion of acetoacetate to acetoacetyl-CoA, which is then converted to two molecules of acetyl-CoA." [MetaCyc:PWY66-368]
+def: "The chemical reactions and pathways resulting in the breakdown of ketone bodies, any one of the three substances: acetoacetate, (R)-3-hydroxybutyrate (beta-hydroxybutyrate) or acetone. Ketone bodies can be used as an energy source as an alternative to glucose. Utilization of ketone bodies in peripheral tissues involves conversion of acetoacetate to acetoacetyl-CoA, which is then converted to two molecules of acetyl-CoA." [MetaCyc:PWY66-368]
 synonym: "ketolysis" EXACT [MetaCyc:PWY66-368]
 synonym: "ketone body breakdown" EXACT []
 synonym: "ketone body catabolism" EXACT []
@@ -292484,6 +292528,7 @@ intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:73693 ! ketone body
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31806" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32092" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0046956
@@ -293845,15 +293890,17 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0047051
-name: D-lactate dehydrogenase (cytochrome c-553) activity
+name: (R)-lactate dehydrogenase (cytochrome c-553) activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (R)-lactate + 2 [Fe(III)cytochrome c553] = 2 [Fe(II)cytochrome c553] + 2 H+ + pyruvate." [RHEA:16465]
 synonym: "(R)-lactate:ferricytochrome-c-553 2-oxidoreductase activity" RELATED [EC:1.1.2.5]
+synonym: "D-lactate dehydrogenase (cytochrome c-553) activity" EXACT []
 xref: EC:1.1.2.5 {source="skos:exactMatch"}
 xref: MetaCyc:1.1.2.5-RXN
 xref: RHEA:16465 {source="skos:exactMatch"}
 is_a: GO:0016898 ! oxidoreductase activity, acting on the CH-OH group of donors, cytochrome as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047052
@@ -295271,7 +295318,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0047144
 name: 2-acylglycerol-3-phosphate O-acyltransferase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: 2-acyl-sn-glycerol 3-phosphate + acyl-CoA = L-phosphatidate + CoA." [GOC:ab, RHEA:14233]
+def: "Catalysis of the reaction: 2-acyl-sn-glycerol 3-phosphate + acyl-CoA = a 1,2-diacyl-sn-glycerol 3-phosphate + CoA." [GOC:ab, RHEA:14233]
 synonym: "2-acylglycerophosphate acyltransferase activity" RELATED [EC:2.3.1.52]
 synonym: "acyl-CoA:2-acyl-sn-glycerol 3-phosphate O-acyltransferase activity" RELATED [EC:2.3.1.52]
 xref: EC:2.3.1.52 {source="skos:exactMatch"}
@@ -295280,6 +295327,7 @@ xref: RHEA:14233 {source="skos:exactMatch"}
 is_a: GO:0016747 ! acyltransferase activity, transferring groups other than amino-acyl groups
 is_a: GO:0042171 ! lysophosphatidic acid acyltransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047145
@@ -295437,7 +295485,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0047154
 name: methylmalonyl-CoA carboxytransferase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: pyruvate + D-methylmalonyl-CoA = oxaloacetic acid + propionyl-CoA." [EC:2.1.3.1, MetaCyc:2.1.3.1-RXN]
+def: "Catalysis of the reaction: pyruvate + (S)-methylmalonyl-CoA = oxaloacetic acid + propionyl-CoA." [EC:2.1.3.1, MetaCyc:2.1.3.1-RXN]
 synonym: "(S)-2-methyl-3-oxopropanoyl-CoA:pyruvate" RELATED [EC:2.1.3.1]
 synonym: "(S)-2-methyl-3-oxopropanoyl-CoA:pyruvate carboxyltransferase activity" RELATED [EC:2.1.3.1]
 synonym: "(S)-methylmalonyl-CoA:pyruvate carboxyltransferase activity" RELATED [EC:2.1.3.1]
@@ -295453,6 +295501,7 @@ xref: RHEA:20764 {source="skos:exactMatch"}
 xref: UM-BBD_reactionID:r0923
 is_a: GO:0016743 ! carboxyl- or carbamoyltransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047155
@@ -302835,7 +302884,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0047619
 name: acylcarnitine hydrolase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: an O-acyl-L-carnitine + H2O = L-carnitine + a fatty acid + H+." [EC:3.1.1.28, MetaCyc:ACYLCARNITINE-HYDROLASE-RXN, RHEA:17101]
+def: "Catalysis of the reaction: an O-acyl-(R)-carnitine + H2O = (R)-carnitine + a fatty acid + H+." [EC:3.1.1.28, MetaCyc:ACYLCARNITINE-HYDROLASE-RXN, RHEA:17101]
 synonym: "carnitine ester hydrolase activity" RELATED [EC:3.1.1.28]
 synonym: "HACH" RELATED [EC:3.1.1.28]
 synonym: "high activity acylcarnitine hydrolase activity" RELATED [EC:3.1.1.28]
@@ -302850,6 +302899,7 @@ xref: RHEA:17101 {source="skos:exactMatch"}
 is_a: GO:0052689 ! carboxylic ester hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32928" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047620
@@ -305863,28 +305913,29 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0047808
-name: D(-)-tartrate dehydratase activity
+name: D-tartrate dehydratase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: D-tartrate = H2O + oxaloacetate." [EC:4.2.1.81, RHEA:18289]
 synonym: "(S,S)-tartrate hydro-lyase (oxaloacetate-forming)" RELATED [EC:4.2.1.81]
 synonym: "(S,S)-tartrate hydro-lyase activity" RELATED [EC:4.2.1.81]
-synonym: "D-tartrate dehydratase activity" RELATED [EC:4.2.1.81]
+synonym: "D(-)-tartrate dehydratase activity" EXACT []
 xref: EC:4.2.1.81 {source="skos:exactMatch"}
 xref: KEGG_REACTION:R00340
 xref: MetaCyc:D--TARTRATE-DEHYDRATASE-RXN
 xref: RHEA:18289 {source="skos:exactMatch"}
 is_a: GO:0016836 ! hydro-lyase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047809
-name: D-lactate dehydrogenase activity
+name: (R)-lactate dehydrogenase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (R)-lactate + A = AH(2) + pyruvate." [RHEA:15089]
 synonym: "(R)-2-hydroxy-acid:(acceptor) 2-oxidoreductase activity" RELATED [EC:1.1.99.6]
-synonym: "(R)-lactate dehydrogenase activity" EXACT []
 synonym: "2-hydroxy acid dehydrogenase activity" RELATED [EC:1.1.99.6]
 synonym: "D-2-hydroxy-acid dehydrogenase activity" BROAD []
+synonym: "D-lactate dehydrogenase activity" EXACT []
 xref: EC:1.1.99.6 {source="skos:exactMatch"}
 xref: KEGG_REACTION:R00297
 xref: MetaCyc:D-2-HYDROXY-ACID-DEHYDROGENASE-RXN
@@ -305895,6 +305946,7 @@ is_a: GO:0016614 ! oxidoreductase activity, acting on CH-OH group of donors
 is_a: GO:0033719 ! (2R)-oxo-acid reductase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30132" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047810
@@ -306121,10 +306173,11 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0047825
-name: D-lactate-2-sulfatase activity
+name: (R)-lactate-2-sulfatase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (R)-2-O-sulfolactate + H2O = (R)-lactate + H+ + sulfate." [EC:3.1.6.17, RHEA:20337]
 synonym: "(S)-2-O-sulfolactate 2-sulfohydrolase activity" RELATED [EC:3.1.6.17]
+synonym: "D-lactate-2-sulfatase activity" EXACT []
 synonym: "D-lactate-2-sulphatase activity" EXACT []
 xref: EC:3.1.6.17 {source="skos:exactMatch"}
 xref: KEGG_REACTION:R01448
@@ -306132,6 +306185,7 @@ xref: MetaCyc:D-LACTATE-2-SULFATASE-RXN
 xref: RHEA:20337 {source="skos:exactMatch"}
 is_a: GO:0008484 ! sulfuric ester hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047826
@@ -308793,7 +308847,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0047998
 name: hyoscyamine (6S)-dioxygenase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: 2-oxoglutarate + L-hyoscyamine + O2 = (6S)-6-hydroxyhyoscyamine + CO2 + succinate." [EC:1.14.11.11, RHEA:12629]
+def: "Catalysis of the reaction: 2-oxoglutarate + (S)-hyoscyamine + O2 = (6S)-6-hydroxyhyoscyamine + CO2 + succinate." [EC:1.14.11.11, RHEA:12629]
 synonym: "hyoscyamine (6S)-hydroxylase activity" RELATED [EC:1.14.11.11]
 synonym: "hyoscyamine 6-beta-hydroxylase activity" RELATED [EC:1.14.11.11]
 synonym: "hyoscyamine 6-hydroxylase activity" RELATED [EC:1.14.11.11]
@@ -308806,6 +308860,7 @@ xref: MetaCyc:HYOSCYAMINE-6-DIOXYGENASE-RXN
 xref: RHEA:12629 {source="skos:exactMatch"}
 is_a: GO:0016706 ! 2-oxoglutarate-dependent dioxygenase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047999
@@ -322618,7 +322673,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0050320
 name: tartrate epimerase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: L-tartrate = (2R,3S)-tartrate." [EC:5.1.2.5, RHEA:22212]
+def: "Catalysis of the reaction: L-tartrate = meso-tartrate." [EC:5.1.2.5, RHEA:22212]
 synonym: "tartaric racemase activity" RELATED [EC:5.1.2.5]
 xref: EC:5.1.2.5 {source="skos:exactMatch"}
 xref: KEGG_REACTION:R02546
@@ -322626,6 +322681,7 @@ xref: MetaCyc:TARTRATE-EPIMERASE-RXN
 xref: RHEA:22212 {source="skos:exactMatch"}
 is_a: GO:0016856 ! racemase and epimerase activity, acting on hydroxy acids and derivatives
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0050321
@@ -398526,13 +398582,14 @@ creation_date: 2010-09-02T11:13:47Z
 id: GO:0071793
 name: bacillithiol biosynthetic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the formation of bacillithiol, the alpha-anomeric glycoside of L-cysteinyl-D-glucosamine with L-malic acid. Bacillithiol, produced widely in the Firmicutes and sporadically in other bacterial lineages, is a low-molecular-weight thiol analogous to mycothiol in the Actinomycetes and glutathione in many species." [GOC:dh, PMID:20308541]
+def: "The chemical reactions and pathways resulting in the formation of bacillithiol, the alpha-anomeric glycoside of L-cysteinyl-D-glucosamine with (S)-malic acid. Bacillithiol, produced widely in the Firmicutes and sporadically in other bacterial lineages, is a low-molecular-weight thiol analogous to mycothiol in the Actinomycetes and glutathione in many species." [GOC:dh, PMID:20308541]
 synonym: "bacillithiol anabolism" EXACT [GOC:mah]
 synonym: "bacillithiol biosynthesis" EXACT [GOC:mah]
 synonym: "bacillithiol formation" EXACT [GOC:mah]
 synonym: "bacillithiol synthesis" EXACT [GOC:mah]
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:64876 ! bacillithiol(1-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: mah
 creation_date: 2010-09-02T11:16:04Z
 
@@ -443028,19 +443085,21 @@ replaced_by: GO:0003962
 
 [Term]
 id: GO:0102029
-name: D-lactate dehydrogenase (quinone) activity
+name: (R)-lactate dehydrogenase (quinone) activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (R)-lactate + an ubiquinone = pyruvate + an ubiquinol." [PMID:10944213, PMID:4575624, RHEA:51468]
+synonym: "D-lactate dehydrogenase (quinone) activity" EXACT []
 synonym: "D-lactate dehydrogenase activity" BROAD []
 xref: EC:1.1.5.12 {source="skos:exactMatch"}
 xref: MetaCyc:DLACTDEHYDROGFAD-RXN
 xref: RHEA:29079 {source="skos:narrowMatch"}
 xref: RHEA:51468 {source="skos:exactMatch"}
 is_a: GO:0016901 ! oxidoreductase activity, acting on the CH-OH group of donors, quinone or similar compound as acceptor
-is_a: GO:0047809 ! D-lactate dehydrogenase activity
+is_a: GO:0047809 ! (R)-lactate dehydrogenase activity
 is_a: GO:1990464 ! (2R)-hydroxyacid dehydrogenase (quinone) activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30138" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0102030
@@ -446872,9 +446931,10 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0102443
-name: L-2-hydroxycarboxylate dehydrogenase (NAD+) activity
+name: (2S)-2-hydroxycarboxylate dehydrogenase (NAD+) activity
 namespace: molecular_function
 def: "Catalysis of the reaction: a (2S)-2-hydroxycarboxylate + NAD+ = a 2-oxocarboxylate + NADH + H+." [RHEA:34555]
+synonym: "L-2-hydroxycarboxylate dehydrogenase (NAD+) activity" EXACT []
 xref: EC:1.1.1.337 {source="skos:exactMatch"}
 xref: MetaCyc:RXN-13927
 xref: RHEA:10176 {source="skos:narrowMatch"}
@@ -446883,6 +446943,7 @@ xref: RHEA:34555 {source="skos:exactMatch"}
 xref: RHEA:36371 {source="skos:narrowMatch"}
 is_a: GO:0016616 ! oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0102444
@@ -447909,23 +447970,25 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0102546
 name: mannosylglycerate hydrolase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: (2R)-2-O-(alpha-D-mannosyl)-glycerate + H2O = (R)-glycerate + D-mannose." [RHEA:58456]
+def: "Catalysis of the reaction: 2-O-(alpha-D-mannosyl)-D-glycerate + H2O = D-glycerate + D-mannose." [RHEA:58456]
 xref: EC:3.2.1.170 {source="skos:exactMatch"}
 xref: MetaCyc:RXN-14900 {source="skos:exactMatch"}
 xref: RHEA:58456 {source="skos:exactMatch"}
 is_a: GO:0016803 ! ether hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28776" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0102547
 name: glucosylglycerate hydrolase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: (2R)-2-O-(alpha-D-glucopyranosyl)-glycerate + H2O = (R)-glycerate + D-glucose." [RHEA:32059]
+def: "Catalysis of the reaction: 2-O-(alpha-D-glucopyranosyl)-D-glycerate + H2O = D-glycerate + D-glucose." [RHEA:32059]
 xref: EC:3.2.1.208 {source="skos:exactMatch"}
 xref: MetaCyc:RXN-14901 {source="skos:exactMatch"}
 xref: RHEA:32059 {source="skos:exactMatch"}
 is_a: GO:0016803 ! ether hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28776" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0102549
@@ -458556,12 +458619,13 @@ creation_date: 2017-11-20T15:21:10Z
 id: GO:0110068
 name: glucosylglycerate phosphorylase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: (2R)-2-O-(alpha-D-glucopyranosyl)-glycerate + phosphate = (R)-glycerate + alpha-D-glucose 1-phosphate." [PMID:28754708, RHEA:55268]
+def: "Catalysis of the reaction: 2-O-(alpha-D-glucopyranosyl)-D-glycerate + phosphate = D-glycerate + alpha-D-glucose 1-phosphate." [PMID:28754708, RHEA:55268]
 xref: EC:2.4.1.352 {source="skos:exactMatch"}
 xref: MetaCyc:RXN-18999 {source="skos:exactMatch"}
 xref: RHEA:55268 {source="skos:exactMatch"}
 is_a: GO:0004645 ! 1,4-alpha-oligoglucan phosphorylase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30910" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: kmv
 creation_date: 2017-11-21T21:50:10Z
 
@@ -464020,12 +464084,13 @@ creation_date: 2024-05-04T08:30:37Z
 id: GO:0120509
 name: hydroxypyruvate reductase (NADPH) activity
 namespace: molecular_function
-def: "Catalysis of the reaction: (R)-glycerate + NADP+ = 3-hydroxypyruvate + NADPH + H+." [RHEA:18657]
+def: "Catalysis of the reaction: D-glycerate + NADP+ = 3-hydroxypyruvate + NADPH + H+." [RHEA:18657]
 xref: MetaCyc:RXN0-300
 xref: RHEA:18657 {source="skos:exactMatch"}
 is_a: GO:0016618 ! hydroxypyruvate reductase [NAD(P)H] activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25789" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: sjm
 creation_date: 2024-05-10T14:03:36Z
 
@@ -464439,12 +464504,13 @@ creation_date: 2024-11-27T13:13:42Z
 id: GO:0120533
 name: glyceraldehyde-3-phosphate dehydrogenase (non-phosphorylating, [NAD(P)+] ) activity
 namespace: molecular_function
-def: "Catalysis of the reaction: D-glyceraldehyde 3-phosphate + NAD(P)+ + H2O = (2R)-3-phosphoglycerate + NAD(P)H + 2 H+." [EC:1.2.1.90]
+def: "Catalysis of the reaction: D-glyceraldehyde 3-phosphate + NAD(P)+ + H2O = 3-phospho-D-glycerate + NAD(P)H + 2 H+." [EC:1.2.1.90]
 synonym: "GAPN activity" BROAD [EC:1.2.1.90]
 synonym: "non-phosphorylating glyceraldehyde-3-phosphate dehydrogenase activity" BROAD [EC:1.2.1.90]
 xref: EC:1.2.1.90 {source="skos:exactMatch"}
 is_a: GO:0016620 ! oxidoreductase activity, acting on the aldehyde or oxo group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28144" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: sjm
 creation_date: 2024-11-28T16:08:56Z
 
@@ -464944,14 +465010,16 @@ creation_date: 2026-01-07T15:48:37Z
 
 [Term]
 id: GO:0120572
-name: L-lactate oxidase activity
+name: (S)-lactate oxidase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (S)-lactate + O2 = pyruvate + H2O2." [PMID:34555022, PMID:8589073, RHEA:55868]
+synonym: "L-lactate oxidase activity" EXACT []
 xref: KEGG_REACTION:R11996 {source="skos:exactMatch"}
 xref: MetaCyc:LACTATE-2-MONOOXYGENASE-RXN {source="skos:exactMatch"}
 xref: RHEA:55868 {source="skos:exactMatch"}
 is_a: GO:0003973 ! (S)-2-hydroxy-acid oxidase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30905#issuecomment-3389060260" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: sjm
 creation_date: 2026-01-20T09:45:52Z
 
@@ -467081,24 +467149,28 @@ creation_date: 2025-04-09T15:19:24Z
 
 [Term]
 id: GO:0140170
-name: D-lactate dehydrogenase (FAD) activity
+name: (R)-lactate dehydrogenase (FAD) activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (R)-lactate + FAD + H+ = FADH2 + pyruvate." [RHEA:82479]
+synonym: "D-lactate dehydrogenase (FAD) activity" EXACT []
 xref: RHEA:82479 {source="skos:exactMatch"}
-is_a: GO:0047809 ! D-lactate dehydrogenase activity
+is_a: GO:0047809 ! (R)-lactate dehydrogenase activity
 is_a: GO:0140174 ! (2R)-2-hydroxycarboxylate dehydrogenase (FAD) activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30132" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32501" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: pg
 creation_date: 2025-04-17T08:20:22Z
 
 [Term]
 id: GO:0140171
-name: L-lactate dehydrogenase activity
+name: (S)-lactate dehydrogenase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (S)-lactate + A = AH(2) + pyruvate." [GOC:pg]
+synonym: "L-lactate dehydrogenase activity" EXACT []
 is_a: GO:0004457 ! lactate dehydrogenase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30132" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: pg
 creation_date: 2025-04-17T08:24:35Z
 
@@ -484034,13 +484106,15 @@ creation_date: 2024-07-03T16:58:30Z
 
 [Term]
 id: GO:0160193
-name: L-lactate dehydrogenase inhibitor activity
+name: (S)-lactate dehydrogenase inhibitor activity
 namespace: molecular_function
-def: "Binds to and stops, prevents or reduces the activity of L-lactate dehydrogenase." [PMID:33406399]
+def: "Binds to and stops, prevents or reduces the activity of (S)-lactate dehydrogenase." [PMID:33406399]
 comment: This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
+synonym: "L-lactate dehydrogenase inhibitor activity" EXACT []
 intersection_of: GO:0140678 ! molecular function inhibitor activity
-intersection_of: directly_negatively_regulates GO:0004459 ! L-lactate dehydrogenase (NAD+) activity
+intersection_of: directly_negatively_regulates GO:0004459 ! (S)-lactate dehydrogenase (NAD+) activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28309" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: rynl
 creation_date: 2024-07-08T17:25:44Z
 
@@ -622495,7 +622569,7 @@ synonym: "non-canonical TCA cycle" RELATED []
 xref: Wikipedia:Citrate-malate_shuttle {source="skos:exactMatch"}
 intersection_of: GO:0008152 ! metabolic process
 intersection_of: has_part GO:0003878 ! ATP citrate synthase activity
-intersection_of: has_part GO:0030060 ! L-malate dehydrogenase (NAD+) activity
+intersection_of: has_part GO:0030060 ! (S)-malate dehydrogenase (NAD+) activity
 relationship: has_part GO:0006843 ! mitochondrial citrate transmembrane transport
 relationship: has_primary_input CHEBI:16947 ! citrate(3-)
 relationship: has_primary_output CHEBI:57288 ! acetyl-CoA(4-)
