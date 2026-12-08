@@ -51886,13 +51886,14 @@ is_a: GO:0005102 ! signaling receptor binding
 id: GO:0005125
 name: cytokine activity
 namespace: molecular_function
-def: "The activity of a soluble extracellular gene product that interacts with a receptor to effect a change in the activity of the receptor to control the survival, growth, differentiation and effector function of tissues and cells." [ISBN:0198599471, PMID:11530802]
+def: "The activity of a soluble extracellular gene product that interacts with a receptor to activate it, thereby controlling the survival, growth, differentiation and effector function of tissues and cells." [ISBN:0198599471, PMID:11530802]
 subset: goslim_chembl
 synonym: "autocrine activity" RELATED [GOC:rl]
 synonym: "paracrine activity" RELATED [GOC:rl]
 synonym: "phytocytokine activity" NARROW [PMID:23072994]
 is_a: GO:0048018 ! receptor ligand activity
 is_a: neverin:4751
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14275" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/19116" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29424" xsd:anyURI
 
