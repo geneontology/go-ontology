@@ -115051,14 +115051,16 @@ relationship: part_of GO:1902603 {source="GO_REF:0000090"} ! carnitine transmemb
 
 [Term]
 id: GO:0015227
-name: O-acyl-L-carnitine transmembrane transporter activity
+name: O-acyl-(R)-carnitine transmembrane transporter activity
 namespace: molecular_function
-def: "Enables the transfer of O-acyl-L-carnitine from one side of a membrane to the other." [GOC:ai]
+def: "Enables the transfer of O-acyl-(R)-carnitine from one side of a membrane to the other." [GOC:ai]
 synonym: "acylcarnitine transporter activity" BROAD []
+synonym: "O-acyl-L-carnitine transmembrane transporter activity" EXACT []
 intersection_of: GO:0022857 ! transmembrane transporter activity
 intersection_of: has_primary_input CHEBI:75659 ! O-acyl-L-carnitine
-relationship: part_of GO:1902616 {source="GO_REF:0000090"} ! O-acyl-L-carnitine transmembrane transport
+relationship: part_of GO:1902616 {source="GO_REF:0000090"} ! O-acyl-(R)-carnitine transmembrane transport
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32916" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0015228
@@ -258433,13 +258435,15 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0043743
-name: LPPG:FO 2-phospho-L-lactate transferase activity
+name: LPPG:FO (2S)-2-phospholactate transferase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: 7,8-didemethyl-8-hydroxy-5-deazariboflavin + lactyl-2-diphospho-5'-guanosine = coenzyme F420-0 + GMP." [PMID:11888293]
+synonym: "LPPG:FO 2-phospho-L-lactate transferase activity" EXACT []
 xref: EC:2.7.8.28 {source="skos:exactMatch"}
 xref: RHEA:27510 {source="skos:exactMatch"}
 is_a: GO:0016773 ! phosphotransferase activity, alcohol group as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0043744
@@ -259264,11 +259268,12 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0043814
 name: phospholactate guanylyltransferase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: 2-phospho-(S)-lactate + GTP = lactyl-2-diphospho-5'-guanosine + diphosphate." [PMID:18260642, RHEA:63424]
+def: "Catalysis of the reaction: (2S)-2-phospholactate + GTP = lactyl-2-diphospho-5'-guanosine + diphosphate." [PMID:18260642, RHEA:63424]
 xref: EC:2.7.7.68 {source="skos:exactMatch"}
 xref: RHEA:63424 {source="skos:exactMatch"}
 is_a: GO:0070568 ! guanylyltransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0043815
@@ -261102,14 +261107,16 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0043959
-name: L-erythro-3-methylmalyl-CoA lyase activity
+name: (2R,3S)-3-methylmalyl-CoA lyase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (2R,3S)-beta-methylmalyl-CoA = glyoxylate + propanoyl-CoA." [RHEA:38259]
 synonym: "HpcH/HpaI aldolase" RELATED []
+synonym: "L-erythro-3-methylmalyl-CoA lyase activity" EXACT []
 xref: EC:4.1.3.24 {source="skos:broadMatch"}
 xref: RHEA:38259 {source="skos:exactMatch"}
 is_a: GO:0016833 ! oxo-acid-lyase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28011" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0043960
@@ -294999,10 +295006,11 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0047124
-name: L-erythro-3,5-diaminohexanoate dehydrogenase activity
+name: (3S,5S)-3,5-diaminohexanoate dehydrogenase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: (3S,5S)-3,5-diaminohexanoate + H2O + NAD+ = (S)-5-amino-3-oxo-hexanoate + H+ + NADH + NH4." [EC:1.4.1.11, RHEA:19633]
 synonym: "L-3,5-diaminohexanoate dehydrogenase activity" RELATED [EC:1.4.1.11]
+synonym: "L-erythro-3,5-diaminohexanoate dehydrogenase activity" EXACT []
 synonym: "L-erythro-3,5-diaminohexanoate:NAD+ oxidoreductase (deaminating)" RELATED [EC:1.4.1.11]
 xref: EC:1.4.1.11 {source="skos:exactMatch"}
 xref: KEGG_REACTION:R03349
@@ -295010,6 +295018,7 @@ xref: MetaCyc:1.4.1.11-RXN
 xref: RHEA:19633 {source="skos:exactMatch"}
 is_a: GO:0016639 ! oxidoreductase activity, acting on the CH-NH2 group of donors, NAD or NADP as acceptor
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 
 [Term]
 id: GO:0047125
@@ -532380,12 +532389,14 @@ creation_date: 2014-01-10T01:29:25Z
 
 [Term]
 id: GO:1902616
-name: O-acyl-L-carnitine transmembrane transport
+name: O-acyl-(R)-carnitine transmembrane transport
 namespace: biological_process
-def: "The process in which O-acyl-L-carnitine is transported across a membrane." [GO_REF:0000069, GOC:pr, GOC:TermGenie]
+def: "The process in which O-acyl-(R)-carnitine is transported across a membrane." [GO_REF:0000069, GOC:pr, GOC:TermGenie]
+synonym: "O-acyl-L-carnitine transmembrane transport" EXACT []
 synonym: "O-acylcarnitine transmembrane transport" EXACT []
 intersection_of: GO:0055085 ! transmembrane transport
 intersection_of: has_primary_input CHEBI:75659 ! O-acyl-L-carnitine
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33059" xsd:anyURI
 created_by: pr
 creation_date: 2014-01-10T11:07:30Z
 
