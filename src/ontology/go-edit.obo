@@ -141836,15 +141836,16 @@ is_obsolete: true
 id: GO:0018773
 name: acetylpyruvate hydrolase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: acetylpyruvate + H2O = acetate + H+ + pyruvate." [RHEA:16097]
+def: "Catalysis of the reaction: acetylpyruvate + H2O = acetate + pyruvate + H+." [RHEA:16097]
 synonym: "2,4-dioxopentanoate acetylhydrolase activity" RELATED [EC:3.7.1.6]
 xref: EC:3.7.1.6 {source="skos:exactMatch"}
 xref: KEGG_REACTION:R00324
 xref: MetaCyc:ACETYLPYRUVATE-HYDROLASE-RXN
 xref: RHEA:16097 {source="skos:exactMatch"}
 xref: UM-BBD_reactionID:r0095
-is_a: GO:0016823 ! hydrolase activity, acting on carbon-carbon bonds, in ketonic substances
+is_a: GO:0047621 ! acylpyruvate hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33066" xsd:anyURI
 
 [Term]
 id: GO:0018774
@@ -212692,12 +212693,13 @@ is_obsolete: true
 id: GO:0034545
 name: fumarylpyruvate hydrolase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: fumarylpyruvate + H2O = fumarate + pyruvate + H+." [UM-BBD_reactionID:r0811]
+def: "Catalysis of the reaction: 3-fumarylpyruvate + H2O = fumarate + pyruvate + H+." [RHEA:26168]
 xref: EC:3.7.1.20 {source="skos:exactMatch"}
 xref: RHEA:26168 {source="skos:exactMatch"}
 xref: UM-BBD_reactionID:r0811
-is_a: GO:0016823 ! hydrolase activity, acting on carbon-carbon bonds, in ketonic substances
+is_a: GO:0047621 ! acylpyruvate hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33066" xsd:anyURI
 
 [Term]
 id: GO:0034546
@@ -302950,7 +302952,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0047621
 name: acylpyruvate hydrolase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: a 3-acylpyruvate + H2O = a carboxylate + pyruvate." [RHEA:19009]
+def: "Catalysis of the reaction: a 3-acylpyruvate + H2O = a carboxylate + pyruvate + H+." [RHEA:19009]
 synonym: "3-acylpyruvate acylhydrolase activity" RELATED [EC:3.7.1.5]
 xref: EC:3.7.1.5 {source="skos:exactMatch"}
 xref: MetaCyc:ACYLPYRUVATE-HYDROLASE-RXN
@@ -302958,6 +302960,7 @@ xref: RHEA:19009 {source="skos:exactMatch"}
 xref: UM-BBD_reactionID:r1401
 is_a: GO:0016823 ! hydrolase activity, acting on carbon-carbon bonds, in ketonic substances
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33066" xsd:anyURI
 
 [Term]
 id: GO:0047622
@@ -443362,12 +443365,13 @@ replaced_by: GO:0080123
 id: GO:0102054
 name: maleylpyruvate hydrolase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: 3-maleylpyruvate(2-) + H2O = H+ + maleate(2-) + pyruvate." [GOC:pz, PMID:7400101, RHEA:47956]
+def: "Catalysis of the reaction: 3-maleylpyruvate + H2O = maleate + pyruvate + H+." [PMID:7400101, RHEA:47956]
 xref: EC:3.7.1.23 {source="skos:exactMatch"}
 xref: MetaCyc:RXN-10447
 xref: RHEA:47956 {source="skos:exactMatch"}
-is_a: GO:0016823 ! hydrolase activity, acting on carbon-carbon bonds, in ketonic substances
+is_a: GO:0047621 ! acylpyruvate hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33066" xsd:anyURI
 
 [Term]
 id: GO:0102055
