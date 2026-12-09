@@ -5399,16 +5399,17 @@ name: photoreactive repair
 namespace: biological_process
 def: "The repair of UV-induced T-T, C-T and C-C dimers by directly reversing the damage to restore the original pyrimidines." [GOC:elh, PMID:10915863]
 synonym: "pyrimidine-dimer repair by photolyase" NARROW []
-is_a: GO:0006290 ! pyrimidine dimer repair
+is_a: GO:0006281 ! DNA repair
 
 [Term]
 id: GO:0000720
-name: pyrimidine dimer repair by nucleotide-excision repair
+name: obsolete pyrimidine dimer repair by nucleotide-excision repair
 namespace: biological_process
-def: "The repair of UV-induced T-T, C-T, and C-C dimers by the recognition and removal of the damaged DNA strand from the DNA helix as an oligonucleotide. The small gap left in the DNA helix is filled in by the sequential action of DNA polymerase and DNA ligase." [GOC:elh]
-comment: Note that the repair of pyrimidine dimers by nucleotide excision repair involves the same gene products that are involved in general nucleotide excision repair. Consider also annotating to other children of the biological process term 'nucleotide-excision repair ; GO:0006289'.
-is_a: GO:0006289 ! nucleotide-excision repair
-is_a: GO:0006290 ! pyrimidine dimer repair
+def: "OBSOLETE. The repair of UV-induced T-T, C-T, and C-C dimers by the recognition and removal of the damaged DNA strand from the DNA helix as an oligonucleotide. The small gap left in the DNA helix is filled in by the sequential action of DNA polymerase and DNA ligase." [GOC:elh]
+comment: The reason for obsoletion is that these terms represent lesions, not repair pathways.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32725" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0006289
 
 [Term]
 id: GO:0000721
@@ -63104,10 +63105,17 @@ is_a: GO:0006281 ! DNA repair
 
 [Term]
 id: GO:0006290
-name: pyrimidine dimer repair
+name: obsolete pyrimidine dimer repair
 namespace: biological_process
-def: "The repair of UV-induced T-T, C-T and C-C dimers." [ISBN:0815316194]
-is_a: GO:0006281 ! DNA repair
+def: "OBSOLETE. The repair of UV-induced T-T, C-T and C-C dimers." [ISBN:0815316194]
+comment: The reason for obsoletion is that these terms represent lesions, not repair pathways.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32725" xsd:anyURI
+is_obsolete: true
+consider: GO:0000719
+consider: GO:0006281
+consider: GO:0006289
+consider: GO:0019985
+consider: GO:0070914
 
 [Term]
 id: GO:0006291
