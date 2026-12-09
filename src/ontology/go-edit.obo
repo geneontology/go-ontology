@@ -361775,6 +361775,7 @@ synonym: "regulation of ER stress-induced eIF2 alpha phosphorylation" EXACT [GOC
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
 is_obsolete: true
+replaced_by: GO:0036499
 created_by: dph
 creation_date: 2009-06-12T02:15:16Z
 
