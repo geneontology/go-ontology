@@ -447477,6 +447477,7 @@ def: "OBSOLETE. Catalysis of the reaction: 8-oxo-dGTP + 2 H2O = 8-oxo-dGMP + 2 h
 comment: This term has been obsoleted because it represents two molecular functions, 'nucleoside diphosphate phosphatase activity' and 'ribonucleoside triphosphate phosphatase activity'.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23454" xsd:anyURI
 is_obsolete: true
+consider: GO:0008413
 consider: GO:0017110
 consider: GO:0017111
 
