@@ -54,6 +54,7 @@ http://purl.obolibrary.org/obo/GO_2000454	positive regulation of CD8-positive, a
 http://purl.obolibrary.org/obo/GO_0140217	positive regulation of D-aspartate import across plasma membrane	http://purl.obolibrary.org/obo/GO_0070779	D-aspartate import across plasma membrane
 http://purl.obolibrary.org/obo/GO_0046326	positive regulation of D-glucose import across plasma membrane	http://purl.obolibrary.org/obo/GO_0098708	D-glucose import across plasma membrane
 http://purl.obolibrary.org/obo/GO_0010828	positive regulation of D-glucose transmembrane transport	http://purl.obolibrary.org/obo/GO_1904659	D-glucose transmembrane transport
+http://purl.obolibrary.org/obo/GO_1900517	positive regulation of D-xylose fermentation	http://purl.obolibrary.org/obo/GO_0044577	D-xylose fermentation
 http://purl.obolibrary.org/obo/GO_1904525	positive regulation of DNA amplification	http://purl.obolibrary.org/obo/GO_0006277	DNA amplification
 http://purl.obolibrary.org/obo/GO_0043388	positive regulation of DNA binding	http://purl.obolibrary.org/obo/GO_0003677	DNA binding
 http://purl.obolibrary.org/obo/GO_2000573	positive regulation of DNA biosynthetic process	http://purl.obolibrary.org/obo/GO_0071897	DNA biosynthetic process
@@ -113,6 +114,7 @@ http://purl.obolibrary.org/obo/GO_0062134	positive regulation of L-glutamine bio
 http://purl.obolibrary.org/obo/GO_1901036	positive regulation of L-glutamine import across plasma membrane	http://purl.obolibrary.org/obo/GO_1903803	L-glutamine import across plasma membrane
 http://purl.obolibrary.org/obo/GO_2001278	positive regulation of L-leucine biosynthetic process	http://purl.obolibrary.org/obo/GO_0009098	L-leucine biosynthetic process
 http://purl.obolibrary.org/obo/GO_1905534	positive regulation of L-leucine import across plasma membrane	http://purl.obolibrary.org/obo/GO_1903801	L-leucine import across plasma membrane
+http://purl.obolibrary.org/obo/GO_2001196	positive regulation of L-lysine biosynthetic process	http://purl.obolibrary.org/obo/GO_0009085	L-lysine biosynthetic process
 http://purl.obolibrary.org/obo/GO_1905010	positive regulation of L-lysine import across plasma membrane	http://purl.obolibrary.org/obo/GO_0097639	L-lysine import across plasma membrane
 http://purl.obolibrary.org/obo/GO_1905626	positive regulation of L-methionine import across plasma membrane	http://purl.obolibrary.org/obo/GO_1905544	L-methionine import across plasma membrane
 http://purl.obolibrary.org/obo/GO_2001158	positive regulation of L-proline catabolic process	http://purl.obolibrary.org/obo/GO_0006562	L-proline catabolic process
@@ -131,7 +133,6 @@ http://purl.obolibrary.org/obo/GO_1900697	positive regulation of N',N'',N'''-tri
 http://purl.obolibrary.org/obo/GO_0160159	positive regulation of N-acetylmuramic acid catabolic process	http://purl.obolibrary.org/obo/GO_0097173	N-acetylmuramic acid catabolic process
 http://purl.obolibrary.org/obo/GO_2000761	positive regulation of N-terminal peptidyl-lysine acetylation	http://purl.obolibrary.org/obo/GO_0018076	N-terminal peptidyl-lysine acetylation
 http://purl.obolibrary.org/obo/GO_1904665	positive regulation of N-terminal peptidyl-methionine acetylation	http://purl.obolibrary.org/obo/GO_0017196	N-terminal peptidyl-methionine acetylation
-http://purl.obolibrary.org/obo/GO_1902690	positive regulation of NAD metabolic process	http://purl.obolibrary.org/obo/GO_0019674	NAD+ metabolic process
 http://purl.obolibrary.org/obo/GO_0033864	positive regulation of NAD(P)H oxidase activity	http://purl.obolibrary.org/obo/GO_0016174	NAD(P)H oxidase H2O2-forming activity
 http://purl.obolibrary.org/obo/GO_0051135	positive regulation of NK T cell activation	http://purl.obolibrary.org/obo/GO_0051132	NK T cell activation
 http://purl.obolibrary.org/obo/GO_0051138	positive regulation of NK T cell differentiation	http://purl.obolibrary.org/obo/GO_0001865	NK T cell differentiation
@@ -209,7 +210,6 @@ http://purl.obolibrary.org/obo/GO_1904241	positive regulation of VCP-NPL4-UFD1 A
 http://purl.obolibrary.org/obo/GO_0061357	positive regulation of Wnt protein secretion	http://purl.obolibrary.org/obo/GO_0061355	Wnt protein secretion
 http://purl.obolibrary.org/obo/GO_0030177	positive regulation of Wnt signaling pathway	http://purl.obolibrary.org/obo/GO_0016055	Wnt signaling pathway
 http://purl.obolibrary.org/obo/GO_0045813	positive regulation of Wnt signaling pathway, calcium modulating pathway	http://purl.obolibrary.org/obo/GO_0007223	Wnt signaling pathway, calcium modulating pathway
-http://purl.obolibrary.org/obo/GO_2000096	positive regulation of Wnt signaling pathway, planar cell polarity pathway	http://purl.obolibrary.org/obo/GO_0060071	Wnt signaling pathway, planar cell polarity pathway
 http://purl.obolibrary.org/obo/GO_1904712	positive regulation of Wnt-Frizzled-LRP5/6 complex assembly	http://purl.obolibrary.org/obo/GO_1904701	Wnt-Frizzled-LRP5/6 complex assembly
 http://purl.obolibrary.org/obo/GO_1900489	positive regulation of [2Fe-2S] cluster assembly	http://purl.obolibrary.org/obo/GO_0044571	[2Fe-2S] cluster assembly
 http://purl.obolibrary.org/obo/GO_1900493	positive regulation of [4Fe-4S] cluster assembly	http://purl.obolibrary.org/obo/GO_0044572	[4Fe-4S] cluster assembly
@@ -364,6 +364,7 @@ http://purl.obolibrary.org/obo/GO_1905653	positive regulation of artery morphoge
 http://purl.obolibrary.org/obo/GO_1905656	positive regulation of artery smooth muscle contraction	http://purl.obolibrary.org/obo/GO_0014824	artery smooth muscle contraction
 http://purl.obolibrary.org/obo/GO_1900628	positive regulation of arugosin biosynthetic process	http://purl.obolibrary.org/obo/GO_1900587	arugosin biosynthetic process
 http://purl.obolibrary.org/obo/GO_0075296	positive regulation of ascospore formation	http://purl.obolibrary.org/obo/GO_0030437	ascospore formation
+http://purl.obolibrary.org/obo/GO_0140748	positive regulation of ascospore wall (1->3)-beta-D-glucan biosynthetic process	http://purl.obolibrary.org/obo/GO_0034413	ascospore wall (1->3)-beta-D-glucan biosynthetic process
 http://purl.obolibrary.org/obo/GO_1903024	positive regulation of ascospore-type prospore membrane formation	http://purl.obolibrary.org/obo/GO_0032120	ascospore-type prospore membrane formation
 http://purl.obolibrary.org/obo/GO_0075319	positive regulation of ascus development	http://purl.obolibrary.org/obo/GO_0075317	ascus development
 http://purl.obolibrary.org/obo/GO_1903666	positive regulation of asexual reproduction	http://purl.obolibrary.org/obo/GO_0019954	asexual reproduction
@@ -527,7 +528,6 @@ http://purl.obolibrary.org/obo/GO_0050867	positive regulation of cell activation
 http://purl.obolibrary.org/obo/GO_0045785	positive regulation of cell adhesion	http://purl.obolibrary.org/obo/GO_0007155	cell adhesion
 http://purl.obolibrary.org/obo/GO_1900189	positive regulation of cell adhesion involved in single-species biofilm formation	http://purl.obolibrary.org/obo/GO_0043709	cell adhesion involved in single-species biofilm formation
 http://purl.obolibrary.org/obo/GO_0106090	positive regulation of cell adhesion involved in sprouting angiogenesis	http://purl.obolibrary.org/obo/GO_0120078	cell adhesion involved in sprouting angiogenesis
-http://purl.obolibrary.org/obo/GO_0033630	positive regulation of cell adhesion mediated by integrin	http://purl.obolibrary.org/obo/GO_0033627	cell adhesion mediated by integrin
 http://purl.obolibrary.org/obo/GO_0060355	positive regulation of cell adhesion molecule production	http://purl.obolibrary.org/obo/GO_0060352	cell adhesion molecule production
 http://purl.obolibrary.org/obo/GO_0045782	positive regulation of cell budding	http://purl.obolibrary.org/obo/GO_0007114	cell budding
 http://purl.obolibrary.org/obo/GO_1904849	positive regulation of cell chemotaxis to fibroblast growth factor	http://purl.obolibrary.org/obo/GO_0035766	cell chemotaxis to fibroblast growth factor
@@ -567,11 +567,10 @@ http://purl.obolibrary.org/obo/GO_2000497	positive regulation of cell proliferat
 http://purl.obolibrary.org/obo/GO_2000138	positive regulation of cell proliferation involved in heart morphogenesis	http://purl.obolibrary.org/obo/GO_0061323	cell proliferation involved in heart morphogenesis
 http://purl.obolibrary.org/obo/GO_1901724	positive regulation of cell proliferation involved in kidney development	http://purl.obolibrary.org/obo/GO_0072111	cell proliferation involved in kidney development
 http://purl.obolibrary.org/obo/GO_1901893	positive regulation of cell septum assembly	http://purl.obolibrary.org/obo/GO_0090529	cell septum assembly
+http://purl.obolibrary.org/obo/GO_0046427	positive regulation of cell surface receptor signaling pathway via JAK-STAT	http://purl.obolibrary.org/obo/GO_0007259	cell surface receptor signaling pathway via JAK-STAT
 http://purl.obolibrary.org/obo/GO_1903340	positive regulation of cell wall organization or biogenesis	http://purl.obolibrary.org/obo/GO_0071554	cell wall organization or biogenesis
 http://purl.obolibrary.org/obo/GO_2000968	positive regulation of cell wall polysaccharide catabolic process	http://purl.obolibrary.org/obo/GO_0044347	cell wall polysaccharide catabolic process
 http://purl.obolibrary.org/obo/GO_0022409	positive regulation of cell-cell adhesion	http://purl.obolibrary.org/obo/GO_0098609	cell-cell adhesion
-http://purl.obolibrary.org/obo/GO_2000049	positive regulation of cell-cell adhesion mediated by cadherin	http://purl.obolibrary.org/obo/GO_0044331	cell-cell adhesion mediated by cadherin
-http://purl.obolibrary.org/obo/GO_0033634	positive regulation of cell-cell adhesion mediated by integrin	http://purl.obolibrary.org/obo/GO_0033631	cell-cell adhesion mediated by integrin
 http://purl.obolibrary.org/obo/GO_0001954	positive regulation of cell-matrix adhesion	http://purl.obolibrary.org/obo/GO_0007160	cell-matrix adhesion
 http://purl.obolibrary.org/obo/GO_0010811	positive regulation of cell-substrate adhesion	http://purl.obolibrary.org/obo/GO_0031589	cell-substrate adhesion
 http://purl.obolibrary.org/obo/GO_0150117	positive regulation of cell-substrate junction organization	http://purl.obolibrary.org/obo/GO_0150115	cell-substrate junction organization
@@ -678,7 +677,7 @@ http://purl.obolibrary.org/obo/GO_1905445	positive regulation of clathrin coat a
 http://purl.obolibrary.org/obo/GO_2000370	positive regulation of clathrin-dependent endocytosis	http://purl.obolibrary.org/obo/GO_0072583	clathrin-dependent endocytosis
 http://purl.obolibrary.org/obo/GO_0070798	positive regulation of cleistothecium development	http://purl.obolibrary.org/obo/GO_0070791	cleistothecium development
 http://purl.obolibrary.org/obo/GO_0050820	positive regulation of coagulation	http://purl.obolibrary.org/obo/GO_0050817	coagulation
-http://purl.obolibrary.org/obo/GO_0106121	positive regulation of cobalamin catabolic process	http://purl.obolibrary.org/obo/GO_0009235	cobalamin metabolic process
+http://purl.obolibrary.org/obo/GO_0106121	positive regulation of cobalamin catabolic process	http://purl.obolibrary.org/obo/GO_0042366	cobalamin catabolic process
 http://purl.obolibrary.org/obo/GO_1900290	positive regulation of coenzyme F420-dependent bicyclic nitroimidazole catabolic process	http://purl.obolibrary.org/obo/GO_0052799	coenzyme F420-dependent bicyclic nitroimidazole catabolic process
 http://purl.obolibrary.org/obo/GO_0120162	positive regulation of cold-induced thermogenesis	http://purl.obolibrary.org/obo/GO_0106106	cold-induced thermogenesis
 http://purl.obolibrary.org/obo/GO_0032967	positive regulation of collagen biosynthetic process	http://purl.obolibrary.org/obo/GO_0032964	collagen biosynthetic process
@@ -691,6 +690,7 @@ http://purl.obolibrary.org/obo/GO_0048694	positive regulation of collateral spro
 http://purl.obolibrary.org/obo/GO_0048684	positive regulation of collateral sprouting of intact axon in response to injury	http://purl.obolibrary.org/obo/GO_0048673	collateral sprouting of intact axon in response to injury
 http://purl.obolibrary.org/obo/GO_1903816	positive regulation of collecting lymphatic vessel constriction	http://purl.obolibrary.org/obo/GO_1990192	collecting lymphatic vessel constriction
 http://purl.obolibrary.org/obo/GO_1904343	positive regulation of colon smooth muscle contraction	http://purl.obolibrary.org/obo/GO_1990765	colon smooth muscle contraction
+http://purl.obolibrary.org/obo/GO_7770157	positive regulation of common myeloid progenitor cell proliferation	http://purl.obolibrary.org/obo/GO_0035726	common myeloid progenitor cell proliferation
 http://purl.obolibrary.org/obo/GO_0045917	positive regulation of complement activation	http://purl.obolibrary.org/obo/GO_0006956	complement activation
 http://purl.obolibrary.org/obo/GO_0045958	positive regulation of complement activation, alternative pathway	http://purl.obolibrary.org/obo/GO_0006957	complement activation, alternative pathway
 http://purl.obolibrary.org/obo/GO_0045960	positive regulation of complement activation, classical pathway	http://purl.obolibrary.org/obo/GO_0006958	complement activation, classical pathway
@@ -722,6 +722,7 @@ http://purl.obolibrary.org/obo/GO_0051464	positive regulation of cortisol secret
 http://purl.obolibrary.org/obo/GO_1903852	positive regulation of cristae formation	http://purl.obolibrary.org/obo/GO_0042407	cristae formation
 http://purl.obolibrary.org/obo/GO_0042691	positive regulation of crystal cell differentiation	http://purl.obolibrary.org/obo/GO_0042688	crystal cell differentiation
 http://purl.obolibrary.org/obo/GO_0045594	positive regulation of cumulus cell differentiation	http://purl.obolibrary.org/obo/GO_0001549	cumulus cell differentiation
+http://purl.obolibrary.org/obo/GO_7770153	positive regulation of cuproptosis	http://purl.obolibrary.org/obo/GO_0160119	cuproptosis
 http://purl.obolibrary.org/obo/GO_0048081	positive regulation of cuticle pigmentation	http://purl.obolibrary.org/obo/GO_0048067	cuticle pigmentation
 http://purl.obolibrary.org/obo/GO_1901959	positive regulation of cutin biosynthetic process	http://purl.obolibrary.org/obo/GO_0010143	cutin biosynthetic process
 http://purl.obolibrary.org/obo/GO_0048783	positive regulation of cyanophore differentiation	http://purl.obolibrary.org/obo/GO_0048774	cyanophore differentiation
@@ -831,7 +832,6 @@ http://purl.obolibrary.org/obo/GO_0120075	positive regulation of endocardial cus
 http://purl.obolibrary.org/obo/GO_0140051	positive regulation of endocardial cushion to mesenchymal transition	http://purl.obolibrary.org/obo/GO_0090500	endocardial cushion to mesenchymal transition
 http://purl.obolibrary.org/obo/GO_2000802	positive regulation of endocardial cushion to mesenchymal transition involved in heart valve formation	http://purl.obolibrary.org/obo/GO_0003199	endocardial cushion to mesenchymal transition involved in heart valve formation
 http://purl.obolibrary.org/obo/GO_1900669	positive regulation of endocrocin biosynthetic process	http://purl.obolibrary.org/obo/GO_1900602	endocrocin biosynthetic process
-http://purl.obolibrary.org/obo/GO_2001137	positive regulation of endocytic recycling	http://purl.obolibrary.org/obo/GO_0032456	endocytic recycling
 http://purl.obolibrary.org/obo/GO_0045807	positive regulation of endocytosis	http://purl.obolibrary.org/obo/GO_0006897	endocytosis
 http://purl.obolibrary.org/obo/GO_0032079	positive regulation of endodeoxyribonuclease activity	http://purl.obolibrary.org/obo/GO_0004520	DNA endonuclease activity
 http://purl.obolibrary.org/obo/GO_1903226	positive regulation of endodermal cell differentiation	http://purl.obolibrary.org/obo/GO_0035987	endodermal cell differentiation
@@ -841,6 +841,7 @@ http://purl.obolibrary.org/obo/GO_1903373	positive regulation of endoplasmic ret
 http://purl.obolibrary.org/obo/GO_1900103	positive regulation of endoplasmic reticulum unfolded protein response	http://purl.obolibrary.org/obo/GO_0030968	endoplasmic reticulum unfolded protein response
 http://purl.obolibrary.org/obo/GO_1905363	positive regulation of endosomal vesicle fusion	http://purl.obolibrary.org/obo/GO_0034058	endosomal vesicle fusion
 http://purl.obolibrary.org/obo/GO_1904980	positive regulation of endosome organization	http://purl.obolibrary.org/obo/GO_0007032	endosome organization
+http://purl.obolibrary.org/obo/GO_2001137	positive regulation of endosome to plasma membrane transport	http://purl.obolibrary.org/obo/GO_0032456	endosome to plasma membrane transport
 http://purl.obolibrary.org/obo/GO_1904989	positive regulation of endothelial cell activation	http://purl.obolibrary.org/obo/GO_0042118	endothelial cell activation
 http://purl.obolibrary.org/obo/GO_2000353	positive regulation of endothelial cell apoptotic process	http://purl.obolibrary.org/obo/GO_0072577	endothelial cell apoptotic process
 http://purl.obolibrary.org/obo/GO_2001028	positive regulation of endothelial cell chemotaxis	http://purl.obolibrary.org/obo/GO_0035767	endothelial cell chemotaxis
@@ -897,6 +898,7 @@ http://purl.obolibrary.org/obo/GO_0090211	positive regulation of establishment o
 http://purl.obolibrary.org/obo/GO_2000784	positive regulation of establishment of cell polarity regulating cell shape	http://purl.obolibrary.org/obo/GO_0071964	establishment of cell polarity regulating cell shape
 http://purl.obolibrary.org/obo/GO_0045809	positive regulation of establishment of competence for transformation	http://purl.obolibrary.org/obo/GO_0030420	establishment of competence for transformation
 http://purl.obolibrary.org/obo/GO_1903142	positive regulation of establishment of endothelial barrier	http://purl.obolibrary.org/obo/GO_0061028	establishment of endothelial barrier
+http://purl.obolibrary.org/obo/GO_7770160	positive regulation of establishment of planar polarity	http://purl.obolibrary.org/obo/GO_0001736	establishment of planar polarity
 http://purl.obolibrary.org/obo/GO_1904951	positive regulation of establishment of protein localization	http://purl.obolibrary.org/obo/GO_0045184	establishment of protein localization
 http://purl.obolibrary.org/obo/GO_1904851	positive regulation of establishment of protein localization to telomere	http://purl.obolibrary.org/obo/GO_0070200	establishment of protein localization to telomere
 http://purl.obolibrary.org/obo/GO_1904915	positive regulation of establishment of protein-containing complex localization to telomere	http://purl.obolibrary.org/obo/GO_0097695	establishment of protein-containing complex localization to telomere
@@ -916,7 +918,6 @@ http://purl.obolibrary.org/obo/GO_1903017	positive regulation of exo-alpha-siali
 http://purl.obolibrary.org/obo/GO_0001930	positive regulation of exocyst assembly	http://purl.obolibrary.org/obo/GO_0001927	exocyst assembly
 http://purl.obolibrary.org/obo/GO_0045921	positive regulation of exocytosis	http://purl.obolibrary.org/obo/GO_0006887	exocytosis
 http://purl.obolibrary.org/obo/GO_1903543	positive regulation of exosomal secretion	http://purl.obolibrary.org/obo/GO_1990182	exosomal secretion
-http://purl.obolibrary.org/obo/GO_1903553	positive regulation of extracellular exosome assembly	http://purl.obolibrary.org/obo/GO_0071971	extracellular exosome assembly
 http://purl.obolibrary.org/obo/GO_1901203	positive regulation of extracellular matrix assembly	http://purl.obolibrary.org/obo/GO_0085029	extracellular matrix assembly
 http://purl.obolibrary.org/obo/GO_0003331	positive regulation of extracellular matrix constituent secretion	http://purl.obolibrary.org/obo/GO_0070278	extracellular matrix constituent secretion
 http://purl.obolibrary.org/obo/GO_0090091	positive regulation of extracellular matrix disassembly	http://purl.obolibrary.org/obo/GO_0022617	extracellular matrix disassembly
@@ -980,7 +981,7 @@ http://purl.obolibrary.org/obo/GO_1905944	positive regulation of formation of gr
 http://purl.obolibrary.org/obo/GO_0061926	positive regulation of formation of radial glial scaffolds	http://purl.obolibrary.org/obo/GO_0021943	formation of radial glial scaffolds
 http://purl.obolibrary.org/obo/GO_0075031	positive regulation of formation of symbiont germ tube hook structure for appressorium development	http://purl.obolibrary.org/obo/GO_0075029	formation of appressorium germ tube hook structure
 http://purl.obolibrary.org/obo/GO_1901192	positive regulation of formation of translation initiation ternary complex	http://purl.obolibrary.org/obo/GO_0001677	formation of translation initiation ternary complex
-http://purl.obolibrary.org/obo/GO_1901195	positive regulation of formation of translation preinitiation complex	http://purl.obolibrary.org/obo/GO_0001731	formation of translation preinitiation complex
+http://purl.obolibrary.org/obo/GO_1901195	positive regulation of formation of translation preinitiation complex	http://purl.obolibrary.org/obo/GO_0001731	formation of cytoplasmic translation preinitiation complex
 http://purl.obolibrary.org/obo/GO_0090338	positive regulation of formin-nucleated actin cable assembly	http://purl.obolibrary.org/obo/GO_0070649	formin-nucleated actin cable assembly
 http://purl.obolibrary.org/obo/GO_1905850	positive regulation of forward locomotion	http://purl.obolibrary.org/obo/GO_0043056	forward locomotion
 http://purl.obolibrary.org/obo/GO_0032724	positive regulation of fractalkine production	http://purl.obolibrary.org/obo/GO_0032603	fractalkine production
@@ -1030,7 +1031,6 @@ http://purl.obolibrary.org/obo/GO_2000851	positive regulation of glucocorticoid 
 http://purl.obolibrary.org/obo/GO_2000908	positive regulation of glucomannan catabolic process	http://purl.obolibrary.org/obo/GO_2000884	glucomannan catabolic process
 http://purl.obolibrary.org/obo/GO_0035432	positive regulation of gluconate transmembrane transport	http://purl.obolibrary.org/obo/GO_0035429	gluconate transmembrane transport
 http://purl.obolibrary.org/obo/GO_0045722	positive regulation of gluconeogenesis	http://purl.obolibrary.org/obo/GO_0006094	gluconeogenesis
-http://purl.obolibrary.org/obo/GO_1904025	positive regulation of glucose catabolic process to lactate via pyruvate	http://purl.obolibrary.org/obo/GO_0019244	pyruvate fermentation to lactate
 http://purl.obolibrary.org/obo/GO_1902661	positive regulation of glucose mediated signaling pathway	http://purl.obolibrary.org/obo/GO_0010255	glucose mediated signaling pathway
 http://purl.obolibrary.org/obo/GO_0010907	positive regulation of glucose metabolic process	http://purl.obolibrary.org/obo/GO_0006006	glucose metabolic process
 http://purl.obolibrary.org/obo/GO_0046319	positive regulation of glucosylceramide biosynthetic process	http://purl.obolibrary.org/obo/GO_0006679	glucosylceramide biosynthetic process
@@ -1052,6 +1052,7 @@ http://purl.obolibrary.org/obo/GO_0045725	positive regulation of glycogen biosyn
 http://purl.obolibrary.org/obo/GO_0045819	positive regulation of glycogen catabolic process	http://purl.obolibrary.org/obo/GO_0005980	glycogen catabolic process
 http://purl.obolibrary.org/obo/GO_0070875	positive regulation of glycogen metabolic process	http://purl.obolibrary.org/obo/GO_0005977	glycogen metabolic process
 http://purl.obolibrary.org/obo/GO_0045821	positive regulation of glycolysis	http://purl.obolibrary.org/obo/GO_0006096	glycolysis
+http://purl.obolibrary.org/obo/GO_7770151	positive regulation of glycophagy	http://purl.obolibrary.org/obo/GO_0061723	glycophagy
 http://purl.obolibrary.org/obo/GO_0010560	positive regulation of glycoprotein biosynthetic process	http://purl.obolibrary.org/obo/GO_0009101	glycoprotein biosynthetic process
 http://purl.obolibrary.org/obo/GO_1903020	positive regulation of glycoprotein metabolic process	http://purl.obolibrary.org/obo/GO_0009100	glycoprotein metabolic process
 http://purl.obolibrary.org/obo/GO_2000876	positive regulation of glyoxylate cycle	http://purl.obolibrary.org/obo/GO_0006097	glyoxylate cycle
@@ -1252,7 +1253,6 @@ http://purl.obolibrary.org/obo/GO_0032388	positive regulation of intracellular t
 http://purl.obolibrary.org/obo/GO_1901254	positive regulation of intracellular transport of viral material	http://purl.obolibrary.org/obo/GO_0075733	intracellular transport of virus
 http://purl.obolibrary.org/obo/GO_1905798	positive regulation of intraciliary anterograde transport	http://purl.obolibrary.org/obo/GO_0035720	intraciliary anterograde transport
 http://purl.obolibrary.org/obo/GO_1905801	positive regulation of intraciliary retrograde transport	http://purl.obolibrary.org/obo/GO_0035721	intraciliary retrograde transport
-http://purl.obolibrary.org/obo/GO_1905367	positive regulation of intralumenal vesicle formation	http://purl.obolibrary.org/obo/GO_0070676	intralumenal vesicle formation
 http://purl.obolibrary.org/obo/GO_2001244	positive regulation of intrinsic apoptotic signaling pathway	http://purl.obolibrary.org/obo/GO_0097193	intrinsic apoptotic signaling pathway
 http://purl.obolibrary.org/obo/GO_1902255	positive regulation of intrinsic apoptotic signaling pathway by p53 class mediator	http://purl.obolibrary.org/obo/GO_0072332	intrinsic apoptotic signaling pathway by p53 class mediator
 http://purl.obolibrary.org/obo/GO_1902231	positive regulation of intrinsic apoptotic signaling pathway in response to DNA damage	http://purl.obolibrary.org/obo/GO_0008630	intrinsic apoptotic signaling pathway in response to DNA damage
@@ -1371,7 +1371,6 @@ http://purl.obolibrary.org/obo/GO_2000403	positive regulation of lymphocyte migr
 http://purl.obolibrary.org/obo/GO_0050671	positive regulation of lymphocyte proliferation	http://purl.obolibrary.org/obo/GO_0046651	lymphocyte proliferation
 http://purl.obolibrary.org/obo/GO_1905458	positive regulation of lymphoid progenitor cell differentiation	http://purl.obolibrary.org/obo/GO_0002320	lymphoid progenitor cell differentiation
 http://purl.obolibrary.org/obo/GO_0032761	positive regulation of lymphotoxin A production	http://purl.obolibrary.org/obo/GO_0032641	lymphotoxin A production
-http://purl.obolibrary.org/obo/GO_2001196	positive regulation of lysine biosynthetic process via alpha-aminoadipate and saccharopine	http://purl.obolibrary.org/obo/GO_0009085	L-lysine biosynthetic process
 http://purl.obolibrary.org/obo/GO_1905167	positive regulation of lysosomal protein catabolic process	http://purl.obolibrary.org/obo/GO_1905146	lysosomal protein catabolic process
 http://purl.obolibrary.org/obo/GO_1905673	positive regulation of lysosome organization	http://purl.obolibrary.org/obo/GO_0007040	lysosome organization
 http://purl.obolibrary.org/obo/GO_1903592	positive regulation of lysozyme activity	http://purl.obolibrary.org/obo/GO_0003796	lysozyme activity
@@ -1709,12 +1708,10 @@ http://purl.obolibrary.org/obo/GO_2000624	positive regulation of nuclear-transcr
 http://purl.obolibrary.org/obo/GO_0060213	positive regulation of nuclear-transcribed mRNA poly(A) tail shortening	http://purl.obolibrary.org/obo/GO_0000289	nuclear-transcribed mRNA poly(A) tail shortening
 http://purl.obolibrary.org/obo/GO_0032241	positive regulation of nucleobase-containing compound transport	http://purl.obolibrary.org/obo/GO_0015931	nucleobase-containing compound transport
 http://purl.obolibrary.org/obo/GO_0046824	positive regulation of nucleocytoplasmic transport	http://purl.obolibrary.org/obo/GO_0006913	nucleocytoplasmic transport
-http://purl.obolibrary.org/obo/GO_0045979	positive regulation of nucleoside metabolic process	http://purl.obolibrary.org/obo/GO_0009116	nucleoside metabolic process
 http://purl.obolibrary.org/obo/GO_0032244	positive regulation of nucleoside transport	http://purl.obolibrary.org/obo/GO_0015858	nucleoside transport
 http://purl.obolibrary.org/obo/GO_0140887	positive regulation of nucleosome disassembly	http://purl.obolibrary.org/obo/GO_0006334	nucleosome assembly
 http://purl.obolibrary.org/obo/GO_0030810	positive regulation of nucleotide biosynthetic process	http://purl.obolibrary.org/obo/GO_0009165	nucleotide biosynthetic process
 http://purl.obolibrary.org/obo/GO_0030813	positive regulation of nucleotide catabolic process	http://purl.obolibrary.org/obo/GO_0009166	nucleotide catabolic process
-http://purl.obolibrary.org/obo/GO_0045981	positive regulation of nucleotide metabolic process	http://purl.obolibrary.org/obo/GO_0009117	nucleotide metabolic process
 http://purl.obolibrary.org/obo/GO_0070426	positive regulation of nucleotide-binding domain, leucine rich repeat containing receptor signaling pathway	http://purl.obolibrary.org/obo/GO_0035872	nucleotide-binding domain, leucine rich repeat containing receptor signaling pathway
 http://purl.obolibrary.org/obo/GO_0070430	positive regulation of nucleotide-binding oligomerization domain containing 1 signaling pathway	http://purl.obolibrary.org/obo/GO_0070427	nucleotide-binding oligomerization domain containing 1 signaling pathway
 http://purl.obolibrary.org/obo/GO_0070434	positive regulation of nucleotide-binding oligomerization domain containing 2 signaling pathway	http://purl.obolibrary.org/obo/GO_0070431	nucleotide-binding oligomerization domain containing 2 signaling pathway
@@ -2015,18 +2012,16 @@ http://purl.obolibrary.org/obo/GO_0031274	positive regulation of pseudopodium as
 http://purl.obolibrary.org/obo/GO_1900851	positive regulation of pseurotin A biosynthetic process	http://purl.obolibrary.org/obo/GO_1900790	pseurotin A biosynthetic process
 http://purl.obolibrary.org/obo/GO_1905111	positive regulation of pulmonary blood vessel remodeling	http://purl.obolibrary.org/obo/GO_0101010	pulmonary blood vessel remodeling
 http://purl.obolibrary.org/obo/GO_0106025	positive regulation of pupariation	http://purl.obolibrary.org/obo/GO_0035073	pupariation
-http://purl.obolibrary.org/obo/GO_0045983	positive regulation of purine nucleobase metabolic process	http://purl.obolibrary.org/obo/GO_0006144	purine nucleobase metabolic process
 http://purl.obolibrary.org/obo/GO_1900373	positive regulation of purine nucleotide biosynthetic process	http://purl.obolibrary.org/obo/GO_0006164	purine nucleotide biosynthetic process
 http://purl.obolibrary.org/obo/GO_0033123	positive regulation of purine nucleotide catabolic process	http://purl.obolibrary.org/obo/GO_0006195	purine nucleotide catabolic process
-http://purl.obolibrary.org/obo/GO_1900544	positive regulation of purine nucleotide metabolic process	http://purl.obolibrary.org/obo/GO_0006163	purine nucleotide metabolic process
 http://purl.obolibrary.org/obo/GO_0120072	positive regulation of pyloric antrum smooth muscle contraction	http://purl.obolibrary.org/obo/GO_0120065	pyloric antrum smooth muscle contraction
 http://purl.obolibrary.org/obo/GO_0062162	positive regulation of pyocyanine biosynthetic process	http://purl.obolibrary.org/obo/GO_0106220	pyocyanine biosynthetic process
-http://purl.obolibrary.org/obo/GO_0045985	positive regulation of pyrimidine nucleobase metabolic process	http://purl.obolibrary.org/obo/GO_0006206	pyrimidine nucleobase metabolic process
 http://purl.obolibrary.org/obo/GO_1900399	positive regulation of pyrimidine nucleotide biosynthetic process	http://purl.obolibrary.org/obo/GO_0006221	pyrimidine nucleotide biosynthetic process
 http://purl.obolibrary.org/obo/GO_1903931	positive regulation of pyrimidine-containing compound salvage	http://purl.obolibrary.org/obo/GO_0008655	pyrimidine-containing compound salvage
 http://purl.obolibrary.org/obo/GO_0140639	positive regulation of pyroptotic inflammatory response	http://purl.obolibrary.org/obo/GO_0070269	pyroptotic inflammatory response
 http://purl.obolibrary.org/obo/GO_0140176	positive regulation of pyruvate decarboxylation to acetyl-CoA	http://purl.obolibrary.org/obo/GO_0006086	pyruvate decarboxylation to acetyl-CoA
 http://purl.obolibrary.org/obo/GO_2001172	positive regulation of pyruvate fermentation to ethanol	http://purl.obolibrary.org/obo/GO_0019655	pyruvate fermentation to ethanol
+http://purl.obolibrary.org/obo/GO_1904025	positive regulation of pyruvate fermentation to lactate	http://purl.obolibrary.org/obo/GO_0019244	pyruvate fermentation to lactate
 http://purl.obolibrary.org/obo/GO_1904986	positive regulation of quinolinate biosynthetic process	http://purl.obolibrary.org/obo/GO_0019805	quinolinate biosynthetic process
 http://purl.obolibrary.org/obo/GO_2000749	positive regulation of rDNA heterochromatin formation	http://purl.obolibrary.org/obo/GO_0000183	rDNA heterochromatin formation
 http://purl.obolibrary.org/obo/GO_2000234	positive regulation of rRNA processing	http://purl.obolibrary.org/obo/GO_0006364	rRNA processing
@@ -2038,7 +2033,6 @@ http://purl.obolibrary.org/obo/GO_1903911	positive regulation of receptor cluste
 http://purl.obolibrary.org/obo/GO_0002092	positive regulation of receptor internalization	http://purl.obolibrary.org/obo/GO_0031623	receptor internalization
 http://purl.obolibrary.org/obo/GO_1902685	positive regulation of receptor localization to synapse	http://purl.obolibrary.org/obo/GO_0097120	receptor localization to synapse
 http://purl.obolibrary.org/obo/GO_0001921	positive regulation of receptor recycling	http://purl.obolibrary.org/obo/GO_0001881	receptor recycling
-http://purl.obolibrary.org/obo/GO_0046427	positive regulation of receptor signaling pathway via JAK-STAT	http://purl.obolibrary.org/obo/GO_0007259	cell surface receptor signaling pathway via JAK-STAT
 http://purl.obolibrary.org/obo/GO_1904894	positive regulation of receptor signaling pathway via STAT	http://purl.obolibrary.org/obo/GO_0097696	cell surface receptor signaling pathway via STAT
 http://purl.obolibrary.org/obo/GO_0048260	positive regulation of receptor-mediated endocytosis	http://purl.obolibrary.org/obo/GO_0006898	receptor-mediated endocytosis
 http://purl.obolibrary.org/obo/GO_1905602	positive regulation of receptor-mediated endocytosis involved in cholesterol transport	http://purl.obolibrary.org/obo/GO_0090118	receptor-mediated endocytosis involved in cholesterol transport
@@ -2046,7 +2040,6 @@ http://purl.obolibrary.org/obo/GO_1902736	positive regulation of receptor-mediat
 http://purl.obolibrary.org/obo/GO_0010845	positive regulation of reciprocal meiotic recombination	http://purl.obolibrary.org/obo/GO_0007131	reciprocal meiotic recombination
 http://purl.obolibrary.org/obo/GO_0090228	positive regulation of red or far-red light signaling pathway	http://purl.obolibrary.org/obo/GO_0010017	red or far-red light signaling pathway
 http://purl.obolibrary.org/obo/GO_1903307	positive regulation of regulated secretory pathway	http://purl.obolibrary.org/obo/GO_0045055	regulated exocytosis
-http://purl.obolibrary.org/obo/GO_0140748	positive regulation of regulation of ascospore wall (1->3)-beta-D-glucan biosynthetic process	http://purl.obolibrary.org/obo/GO_0034413	ascospore wall (1->3)-beta-D-glucan biosynthetic process
 http://purl.obolibrary.org/obo/GO_1904199	positive regulation of regulation of vascular associated smooth muscle cell membrane depolarization	http://purl.obolibrary.org/obo/GO_1990736	regulation of vascular associated smooth muscle cell membrane depolarization
 http://purl.obolibrary.org/obo/GO_0045591	positive regulation of regulatory T cell differentiation	http://purl.obolibrary.org/obo/GO_0045066	regulatory T cell differentiation
 http://purl.obolibrary.org/obo/GO_1901899	positive regulation of relaxation of cardiac muscle	http://purl.obolibrary.org/obo/GO_0055119	relaxation of cardiac muscle
@@ -2524,7 +2517,6 @@ http://purl.obolibrary.org/obo/GO_1905701	positive regulation of xenobiotic deto
 http://purl.obolibrary.org/obo/GO_1904417	positive regulation of xenophagy	http://purl.obolibrary.org/obo/GO_0098792	xenophagy
 http://purl.obolibrary.org/obo/GO_2001002	positive regulation of xylan catabolic process	http://purl.obolibrary.org/obo/GO_0045493	xylan catabolic process
 http://purl.obolibrary.org/obo/GO_2000953	positive regulation of xyloglucan catabolic process	http://purl.obolibrary.org/obo/GO_2000899	xyloglucan catabolic process
-http://purl.obolibrary.org/obo/GO_1900517	positive regulation of xylose catabolic process to ethanol	http://purl.obolibrary.org/obo/GO_0044577	D-xylose fermentation
 http://purl.obolibrary.org/obo/GO_0075220	positive regulation of zoospore encystment on host	http://purl.obolibrary.org/obo/GO_0075218	zoospore encystment on host
 http://purl.obolibrary.org/obo/GO_0075241	positive regulation of zoospore formation	http://purl.obolibrary.org/obo/GO_0075239	zoospore formation
 http://purl.obolibrary.org/obo/GO_0075273	positive regulation of zygosporangium development	http://purl.obolibrary.org/obo/GO_0075271	zygosporangium development

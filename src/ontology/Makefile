@@ -102,8 +102,8 @@ travis_test: check_taxon_constraint_idspaces check_all_taxon_constraints_columns
 #       moved to Soufflé. Runs before the merges, so it sees only the edit file
 #       (Rhea-filtered, two imports trimmed).
 #
-#   the three merged modules    all three are GO modules, not external content --
-#       see GO MODULES vs EXTERNAL IMPORTS below. They are merged for three
+#   the two merged modules      both are GO modules, not external content --
+#       see GO MODULES vs EXTERNAL IMPORTS below. They are merged for two
 #       different reasons:
 #
 #       go-taxon-constraint-classes.ofn carries the EquivalentClasses
@@ -117,9 +117,11 @@ travis_test: check_taxon_constraint_idspaces check_all_taxon_constraints_columns
 #       form (GO term and in_taxon some Taxon), which expose a violation for a
 #       term that carries no offending assertion of its own.
 #
-#       go-catalytic-activities-participants.owl IS still imported, and is
-#       merged only so that verify -- which does not see imports -- can check it,
-#       e.g. an obsoleted MF term whose participant axioms were not regenerated.
+#       go-catalytic-activities-participants.owl, which enhanced.ofn merges, is
+#       left out. Its has_participant axioms give no GO term a new parent, and
+#       the one way they can fail reasoning -- a Rhea xref on a continuant
+#       term, outside has_participant's occurrent domain -- fails the release
+#       build instead, without generating the module on every pull request.
 #
 #   reason -e asserted-only     unsatisfiability, inconsistency, and any
 #       equivalence ELK infers that an editor did not assert. Dropping the flag
@@ -140,7 +142,6 @@ travis_build: go-edit-filtered-xrefs.ofn
 	$(ROBOT) verify --input go-edit-filtered-xrefs.ofn --queries $(VARGS) -O reports/ \
 	  merge --collapse-import-closure false \
 	    -i imports/go-taxon-constraint-classes.ofn \
-	    -i imports/go-catalytic-activities-participants.owl \
 	    -i ../taxon_constraints/present_in_taxon.ofn \
 	  reason -r ELK -e asserted-only --exclude-duplicate-axioms true --exclude-tautologies structural \
 	  relax \
@@ -247,24 +248,28 @@ go-obo-status.md: $(PREVIOUS_OBO) go.obo ../gh_pages_templates/go-obo-status.md
 # OWL
 # ----------------------------------------
 
-#Uses file provided by Reactome to generate xrefs for import
-
-../resources/Reactions2GoTerms_human.txt:
-	wget -O $@ --no-check-certificate https://reactome.org/download/current/Reactions2GoTerms_human.txt
+# Reactome xrefs are generated from Reactome's pathway-to-GO file only, which
+# maps Reactome pathways to biological_process terms. Reactome's reaction-to-GO
+# file (Reactions2GoTerms_human.txt), which maps individual reactions to
+# molecular_function terms, is not used: such a reaction names the gene product
+# carrying out the activity, so it corresponds to an annotation rather than to
+# the GO term itself (https://github.com/geneontology/go-ontology/issues/32609).
+#
+# The downloaded file is tracked in git, so the recipe writes its cleaned copy
+# to reactome-tmp/ instead of editing it in place: the header row is renamed for
+# dosdp-tools (GO_Term -> defined_class) and non-ASCII characters are stripped.
+#
+# --no-use-server-timestamps gives the download the current time. By default
+# wget stamps it with the server's Last-Modified date, which is older than a
+# freshly checked-out import, so make would skip regenerating the import.
 
 ../resources/Pathways2GoTerms_human.txt:
-	wget -O $@ --no-check-certificate https://reactome.org/download/current/Pathways2GoTerms_human.txt
+	wget -O $@ --no-check-certificate --no-use-server-timestamps https://reactome.org/download/current/Pathways2GoTerms_human.txt
 
-imports/reactome_xrefs_import.owl: ../resources/Reactions2GoTerms_human.txt ../resources/Pathways2GoTerms_human.txt
+imports/reactome_xrefs_import.owl: ../resources/Pathways2GoTerms_human.txt
 	mkdir -p reactome-tmp
-	sed -i '1s/.*/Identifier\tName\tdefined_class/' ../resources/Reactions2GoTerms_human.txt
-	sed -i '1d' ../resources/Pathways2GoTerms_human.txt
-	perl -i.bak -pe 's/[^[:ascii:]]//g' ../resources/Reactions2GoTerms_human.txt
-	perl -i.bak -pe 's/[^[:ascii:]]//g' ../resources/Pathways2GoTerms_human.txt
-	cat ../resources/Reactions2GoTerms_human.txt ../resources/Pathways2GoTerms_human.txt >reactome-tmp/combined.txt
-	rm ../resources/Reactions2GoTerms_human.txt.bak
-	rm ../resources/Pathways2GoTerms_human.txt.bak
-	$(DOSDP_TOOLS) generate --template=xref_dosdp_yaml/reactome_xref.yaml --infile=reactome-tmp/combined.txt --outfile=reactome-tmp/reactome_xrefs.ofn --obo-prefixes=true
+	sed '1s/.*/Identifier\tName\tdefined_class/' $< | perl -pe 's/[^[:ascii:]]//g' >reactome-tmp/pathways.tsv
+	$(DOSDP_TOOLS) generate --template=xref_dosdp_yaml/reactome_xref.yaml --infile=reactome-tmp/pathways.tsv --outfile=reactome-tmp/reactome_xrefs.ofn --obo-prefixes=true
 	$(ROBOT) convert --input reactome-tmp/reactome_xrefs.ofn --output imports/reactome_xrefs_import.owl annotate --ontology-iri $(BASE)/imports/reactome_xrefs_import.owl -V $(RELEASE_URIBASE)/$@ -o $@
 
 # ----------------------------------------
@@ -282,8 +287,7 @@ imports/reactome_xrefs_import.owl: ../resources/Reactions2GoTerms_human.txt ../r
 #       exception -- it does `merge --collapse-import-closure true` and ships
 #       the external closure, which is much of its point.
 #
-#   GO modules -- go-taxon-constraint-classes.ofn,
-#       go-catalytic-activities-participants.owl, go-taxon-groupings.owl,
+#   GO modules -- go-taxon-constraint-classes.ofn, go-taxon-groupings.owl,
 #       go-pattern-conformance.ttl, x-disjoint.ofn, extensions/go-*.owl.
 #       GO's own content, in separate files because it is generated rather than
 #       hand-edited. A GO module sits on the import list only so go-edit.obo is
@@ -291,9 +295,11 @@ imports/reactome_xrefs_import.owl: ../resources/Reactions2GoTerms_human.txt ../r
 #       there, `is_a: neverin:4896` dangles in Protege. That is an editing
 #       convenience, not a claim that the content is foreign.
 #
-# Being a generated GO module does not imply being imported. reactome_xrefs_import.owl
-# and ../taxon_constraints/present_in_taxon.ofn are never declared as imports;
-# targets that want them merge them directly.
+# Being a generated GO module does not imply being imported. reactome_xrefs_import.owl,
+# go-catalytic-activities-participants.owl and ../taxon_constraints/present_in_taxon.ofn
+# are never declared as imports; targets that want them merge them directly.
+# The participants module is derived from go-edit.obo itself, so importing it
+# would only show editors a stale copy of axioms the build regenerates anyway.
 #
 # The strip below is for the imported case only. ROBOT cannot promote a file out
 # of the import closure -- merging a file that is still imported leaves its
@@ -305,10 +311,6 @@ imports/reactome_xrefs_import.owl: ../resources/Reactions2GoTerms_human.txt ../r
 # merge would pull the scaffolding straight back in.
 # The reactome grep is vestigial -- go-edit.obo carries no such import today --
 # and harmless: it keeps the merge correct if one is ever re-added.
-# A GO module whose content is discarded downstream needs no strip at all, which
-# is why go-catalytic-activities-participants.owl is merged in several targets
-# while remaining a plain import: $(ONT)-pre.ofn removes every non-GO class,
-# taking its CHEBI-facing participant restrictions with it.
 go-edit-trimmed-imports.obo: $(SRC)
 	grep -v '^import: http://purl.obolibrary.org/obo/go/imports/reactome_xrefs_import.owl' $< |\
 	grep -v '^import: http://purl.obolibrary.org/obo/go/imports/go-taxon-constraint-classes.ofn' >$@
@@ -322,7 +324,7 @@ go-edit-filtered-xrefs.ofn: go-edit-trimmed-imports.obo ../util/filter-rhea-xref
 # NOTE - the beginning 'annotate' command is used only to work around this ROBOT bug when merge is the first command: 
 # https://github.com/ontodev/robot/issues/1250
 # NOTE - 'convert --add-prefixes prefixes.jsonld' is necessary until ROBOT issue https://github.com/ontodev/robot/issues/1266 is fixed
-enhanced.ofn: go-edit-filtered-xrefs.ofn imports/go-taxon-constraint-classes.ofn ../sparql/add-skos-xrefs.ru ../sparql/remove-broad-xrefs.ru ../sparql/remove-related-xrefs.ru
+enhanced.ofn: go-edit-filtered-xrefs.ofn imports/go-taxon-constraint-classes.ofn imports/go-catalytic-activities-participants.owl ../sparql/add-skos-xrefs.ru ../sparql/remove-broad-xrefs.ru ../sparql/remove-related-xrefs.ru
 	$(ROBOT) annotate -i go-edit-filtered-xrefs.ofn --annotation owl:versionInfo $(RELEASEDATE) merge --collapse-import-closure false -i imports/go-taxon-constraint-classes.ofn -i imports/reactome_xrefs_import.owl -i imports/go-catalytic-activities-participants.owl remove --term 'IAO:0000116' --axioms annotation --signature true query --update ../sparql/add-skos-xrefs.ru --update ../sparql/remove-broad-xrefs.ru --update ../sparql/remove-related-xrefs.ru remove --select 'complement' --drop-axiom-annotations 'oboInOwl:source' annotate --annotation owl:versionInfo $(RELEASEDATE) convert --add-prefixes prefixes.jsonld -o $@
 
 # reasoned.ofn is equivalent to editors source, after materialize-reason-relax-reduce pipeline
@@ -336,10 +338,12 @@ present_in_taxon_check.ofn: enhanced.ofn ../taxon_constraints/present_in_taxon.o
 # equivalent to reasoned, but we rename
 # TODO cleanup redundancies with merge here and with go-base
 # note: do not run 'reason' after go-computed-taxon-constraints.owl is merged; some desired logical redundancy may be lost
-# NOTE - the beginning 'annotate' command is used only to work around this ROBOT bug when merge is the first command: 
+# NOTE - the beginning 'annotate' command is used only to work around this ROBOT bug when merge is the first command:
 # https://github.com/ontodev/robot/issues/1250
+# The ontology and version IRIs name the published go-plus.owl, not this
+# intermediate .ofn file; go-plus.owl and go-plus.json are converted from it.
 $(GO_PLUS).ofn: reasoned.ofn imports/go-computed-taxon-constraints.owl ../sparql/remove-taxon-constraint-class-scaffolding.ru
-	$(ROBOT) annotate -i $< -O $(BASE)/$@ unmerge -i imports/go-taxon-constraint-classes.ofn query --update ../sparql/remove-taxon-constraint-class-scaffolding.ru merge --collapse-import-closure true --include-annotations false merge -i imports/go-computed-taxon-constraints.owl annotate -O $(BASE)/$@ -V $(RELEASE_URIBASE)/$@ -o $@
+	$(ROBOT) annotate -i $< -O $(BASE)/$(GO_PLUS).owl unmerge -i imports/go-taxon-constraint-classes.ofn query --update ../sparql/remove-taxon-constraint-class-scaffolding.ru merge --collapse-import-closure true --include-annotations false merge -i imports/go-computed-taxon-constraints.owl annotate -O $(BASE)/$(GO_PLUS).owl -V $(RELEASE_URIBASE)/$(GO_PLUS).owl -o $@
 
 $(GO_PLUS).owl: $(GO_PLUS).ofn
 	$(ROBOT) convert -i $< -o $@
@@ -479,6 +483,9 @@ all_imports: $(IMPORTS_OWL)
 clean_imports:
 	rm mirror/*
 
+# go-edit.obo does not import the reaction participants, but the CHEBI classes
+# they name still belong in the seed: the release merges the participant axioms,
+# and chebi_import.owl must supply the classes they refer to.
 seed.txt: enhanced.ofn imports/go-taxon-constraint-classes.ofn imports/go-taxon-groupings-edit.owl ../taxon_constraints/present_in_taxon.ofn imports/go-catalytic-activities-participants.owl
 	$(ROBOT) merge --collapse-import-closure false -i enhanced.ofn -i imports/go-taxon-constraint-classes.ofn -i imports/go-taxon-groupings-edit.owl -i ../taxon_constraints/present_in_taxon.ofn -i imports/go-catalytic-activities-participants.owl query -f csv --select ../sparql/terms.sparql $@
 
@@ -576,7 +583,7 @@ imports/%_import.obo: imports/%_import.owl
 # ----------------------------------------
 
 # Fix external ontologies to specific release versions if necessary. These should be updated regularly! Otherwise use the standard PURL.
-CHEBI_SOURCE=http://purl.obolibrary.org/obo/chebi/252/chebi.owl.gz
+CHEBI_SOURCE=http://purl.obolibrary.org/obo/chebi.owl.gz
 CL_SOURCE=http://purl.obolibrary.org/obo/cl/cl-base.owl
 FAO_SOURCE=http://purl.obolibrary.org/obo/fao/fao-base.owl
 PATO_SOURCE=http://purl.obolibrary.org/obo/pato/pato-base.owl
@@ -699,7 +706,10 @@ chebi-ph7_3-slim.ofn: ../biochebi/chebi_pH7_3_mapping.tsv
 	LC_ALL=C sort -u $@.tmp >$@ && rm $@.tmp
 
 # All non-obsolete ChEBI classes. Queried through TDB to avoid loading all of ChEBI into memory.
+# The TDB dir is wiped first: ROBOT only removes it on success, so a leftover from a failed run
+# would be silently reused and could yield a short chebi-terms.txt (see #32656).
 ../biochebi/chebi-terms.txt: mirror/chebi.owl $(SPARQLDIR)/chebi-terms.sparql
+	rm -rf chebi-tdb/ &&\
 	$(ROBOT) query -i $< --tdb true --tdb-directory chebi-tdb/ -f tsv --query $(SPARQLDIR)/chebi-terms.sparql $@.tmp.tsv &&\
 	tail -n +2 $@.tmp.tsv | sed 's/[<>]//g' | LC_ALL=C sort -u >$@ && rm $@.tmp.tsv
 
@@ -798,7 +808,8 @@ extensions/gorel-ro-import.owl: extensions/gorel-edit.owl mirror/ro.owl
 	owltools --map-ontology-iri $(OBO)/ro.owl mirror/ro.owl extensions/gorel-edit.owl --add-support-from-imports --extract-module -c -s $(OBO)/mirror/ro.owl -o $@
 
 extensions/gorel.owl: extensions/gorel-edit.owl extensions/gorel-ro-import.owl
-	owltools --map-ontology-iri $(OBO)/ro.owl extensions/gorel-ro-import.owl extensions/gorel-edit.owl --merge-imports-closure --add-obo-shorthand-to-properties -o $@
+	owltools --map-ontology-iri $(OBO)/ro.owl extensions/gorel-ro-import.owl extensions/gorel-edit.owl --merge-imports-closure --add-obo-shorthand-to-properties -o $@.tmp.owl && \
+	$(ROBOT) annotate -i $@.tmp.owl -O $(BASE)/$@ -V $(RELEASE_URIBASE)/$@ -o $@ && rm -f $@.tmp.owl
 
 extensions/gorel.obo: extensions/gorel.owl
 	owltools $< --add-obo-shorthand-to-properties --remove-tbox -o -f obo --no-check $@.tmp && grep -v ^owl-axioms $@.tmp > $@
@@ -818,12 +829,16 @@ extensions/rhea-reactions-simple.ttl: rhea.ttl
 	$(SCALA_CLI) ../util/construct_rhea_ontology_simplified.sc -- $< rhea-reactions-simple.ofn && \
 	$(ROBOT) annotate -i rhea-reactions-simple.ofn -O $(BASE)/$@ -V $(RELEASE_URIBASE)/$@ -o $@
 
+# Copies each Rhea reaction's has_participant restrictions onto every
+# non-obsolete GO term with a RHEA xref to it, except xrefs marked
+# skos:narrowMatch, skos:broadMatch or skos:relatedMatch. The result is a build
+# intermediate: it is not checked in and not imported by go-edit.obo, and is
+# rebuilt whenever go-edit.obo or the checked-in ../resources/rhea.rdf.gz
+# changes. enhanced.ofn merges it, and seed.txt keeps its CHEBI classes in the
+# ChEBI import (#33006).
 imports/go-catalytic-activities-participants.owl: extensions/rhea-reactions-simple.ttl $(SRC)
 	$(SCALA_CLI) ../util/transfer_rhea_relations.sc -- $< $(SRC) catalog-v001.xml $@.tmp && \
 	$(ROBOT) annotate -i $@.tmp -O $(BASE)/$@ -o $@
-
-imports/go-catalytic-activities-participants.obo: imports/go-catalytic-activities-participants.owl
-	$(ROBOT) convert -i $< -o $@
 
 # ----------------------------------------
 # MAPPINGS
@@ -846,6 +861,67 @@ generate-mappings: $(ONT)-pre.ofn
 	wget https://mirror.geneontology.io/unirule2go -O external2go/unirule2go
 	wget https://mirror.geneontology.io/hamap2go -O external2go/hamap2go
 	wget https://mirror.geneontology.io/rfam2go -O external2go/rfam2go
+
+# ----------------------------------------
+# GITHUB RELEASE
+# ----------------------------------------
+# Assembles the files published as the assets of a GitHub release, in
+# $(GH_RELEASEDIR). .github/workflows/release.yml runs
+#
+#   make RELEASEDATE=YYYY-MM-DD github-release
+#
+# and tags the release vYYYY-MM-DD, the date in the products' version IRIs.
+#
+# Release assets are a flat list, so products from extensions/ are published
+# under their base name (go-plus.owl.gz, gorel.owl). Their ontology IRIs keep
+# the extensions/ path. go.*, go-basic.* and gorel.* are published as they
+# are; every other ontology is published gzipped only, and a JSON file is
+# compressed when its OWL counterpart is. Subsets and mappings are tarballs
+# that unpack to subsets/ and external2go/; subsets.tgz also holds
+# go_subsets_metadata.yaml, which describes the subsets.
+#
+# gorel.owl is checked in, but go-gaf.owl depends on it, so the build remakes
+# it from the freshly downloaded mirror/ro.owl. Listing gorel.obo here remakes
+# that from the new gorel.owl, so the two assets always match.
+#
+# The gate is `test`, the same checks the Jenkins release build runs via `all`.
+
+GH_RELEASEDIR = $(RELEASEDIR)/github-release
+GH_STAGINGDIR = $(RELEASEDIR)/github-staging
+
+GH_RELEASE_PLAIN = go.owl go.obo go.json go-basic.owl go-basic.obo go-basic.json extensions/gorel.owl extensions/gorel.obo
+GH_RELEASE_GZ = go-base.owl $(GO_PLUS).owl $(GO_PLUS).json $(GO_GAF).owl $(GO_LEGO).owl $(GO_AMIGO).owl $(GO_LEGO_REACTO).owl extensions/reacto.owl
+
+# subsets/%.owl also writes the matching .obo and .json.
+GH_RELEASE_SUBSET_FILES = $(foreach s,$(PUBLISH_SUBSETS),$(foreach e,owl obo json tsv,subsets/$(s).$(e))) subsets/go_subsets_metadata.yaml
+
+# RELEASEDATE's default is a backtick expression that the shell re-evaluates
+# in every recipe, so a build that crosses midnight would give products
+# different version IRIs. A release build must pin it.
+ifneq ($(filter github-release,$(MAKECMDGOALS)),)
+ifeq ($(origin RELEASEDATE),file)
+$(error github-release needs an explicit RELEASEDATE=YYYY-MM-DD)
+endif
+endif
+
+.PHONY: github-release
+github-release: test $(GH_RELEASE_PLAIN) $(GH_RELEASE_GZ) $(GH_STAGINGDIR)/subsets.tgz $(GH_STAGINGDIR)/external2go.tgz
+	rm -rf $(GH_RELEASEDIR) && mkdir -p $(GH_RELEASEDIR)
+	cp $(GH_RELEASE_PLAIN) $(GH_RELEASEDIR)/
+	for f in $(GH_RELEASE_GZ); do gzip -c -n $$f >$(GH_RELEASEDIR)/$$(basename $$f).gz || exit 1; done
+	cp $(GH_STAGINGDIR)/subsets.tgz $(GH_STAGINGDIR)/external2go.tgz $(GH_RELEASEDIR)/
+	ls -l $(GH_RELEASEDIR)
+
+$(GH_STAGINGDIR)/subsets.tgz: $(SUBSET_OWLS) $(SUBSET_REPORTS) subsets/go_subsets_metadata.yaml
+	mkdir -p $(GH_STAGINGDIR) && tar -czf $@.tmp $(GH_RELEASE_SUBSET_FILES) && mv $@.tmp $@
+
+# Only the mappings generated from GO's own xrefs. generate-mappings also
+# downloads mappings maintained by other groups (interpro2go, pfam2go, ...)
+# into external2go/; those are not published here.
+$(GH_STAGINGDIR)/external2go.tgz: $(ONT)-pre.ofn
+	rm -rf $(GH_STAGINGDIR)/external2go && mkdir -p $(GH_STAGINGDIR)/external2go
+	$(OWLTOOLS) $< --external-mappings-files -o $(GH_STAGINGDIR)/external2go --label-prefix GO: --externals $(EXTERNAL2GO_DBS)
+	tar -czf $@.tmp -C $(GH_STAGINGDIR) external2go && mv $@.tmp $@
 
 # ----------------------------------------
 # TAXON GROUPINGS
@@ -951,7 +1027,8 @@ qc-selftest: ../util/ontology-qc-selftest.dl ../util/qc/control.dl ../util/qc/se
 	@( [ -s qc-unexpected-violations.tsv ] && { echo "ERROR: violations no control fact expected -- a rule has become too broad, or ../util/qc/control.dl needs an expected_violation:"; cat qc-unexpected-violations.tsv; exit 1; } || true )
 
 reports/neo-violations.report: $(GO_LEGO).owl
-	$(ROBOT) report --input $(GO_LEGO).owl --tdb true --tdb-directory tdb/ -k true -p ../sparql/neo/profile.txt -o $@ --print 50 -v
+	rm -rf tdb/ &&\
+	$(ROBOT) report --input $(GO_LEGO).owl --tdb true --tdb-directory tdb/ -p ../sparql/neo/profile.txt -o $@ --print 50 -v
 
 # intermediate files in this target must be lexically, not numerically sorted, for use with comm
 # terms listed in ../biochebi/chebi-allow.txt are exempted from the pH 7.3 requirement

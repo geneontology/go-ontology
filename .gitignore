@@ -52,3 +52,18 @@ src/ontology/qc-unexpected-violations.tsv
 src/ontology/qc-unexpected-checks.tsv
 src/ontology/qc-unregistered-checks.tsv
 src/ontology/qc-selftest-violations.tsv
+
+# ROBOT TDB working directories (see #32656)
+src/ontology/chebi-tdb/
+src/ontology/tdb/
+
+# Generated ChEBI subset artifacts (see #32648, #32656)
+src/biochebi/chebi-terms.txt
+src/biochebi/chebi-do-not-annotate-terms.txt
+src/ontology/chebi-do-not-annotate.ofn
+
+# Reaction participants, regenerated from go-edit.obo and the Rhea RDF on every build (#33006)
+src/ontology/imports/go-catalytic-activities-participants.owl
+src/ontology/rhea.ttl
+src/ontology/rhea-reactions-simple.ofn
+src/ontology/extensions/rhea-reactions-simple.ttl

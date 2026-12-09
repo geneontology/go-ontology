@@ -63,6 +63,7 @@ http://purl.obolibrary.org/obo/GO_0140215	regulation of D-aspartate import acros
 http://purl.obolibrary.org/obo/GO_0046324	regulation of D-glucose import across plasma membrane	http://purl.obolibrary.org/obo/GO_0098708	D-glucose import across plasma membrane
 http://purl.obolibrary.org/obo/GO_0010827	regulation of D-glucose transmembrane transport	http://purl.obolibrary.org/obo/GO_1904659	D-glucose transmembrane transport
 http://purl.obolibrary.org/obo/GO_0043469	regulation of D-xylose catabolic process	http://purl.obolibrary.org/obo/GO_0042843	D-xylose catabolic process
+http://purl.obolibrary.org/obo/GO_1900515	regulation of D-xylose fermentation	http://purl.obolibrary.org/obo/GO_0044577	D-xylose fermentation
 http://purl.obolibrary.org/obo/GO_1904523	regulation of DNA amplification	http://purl.obolibrary.org/obo/GO_0006277	DNA amplification
 http://purl.obolibrary.org/obo/GO_0051101	regulation of DNA binding	http://purl.obolibrary.org/obo/GO_0003677	DNA binding
 http://purl.obolibrary.org/obo/GO_2000278	regulation of DNA biosynthetic process	http://purl.obolibrary.org/obo/GO_0071897	DNA biosynthetic process
@@ -128,6 +129,7 @@ http://purl.obolibrary.org/obo/GO_0062132	regulation of L-glutamine biosynthetic
 http://purl.obolibrary.org/obo/GO_1901034	regulation of L-glutamine import across plasma membrane	http://purl.obolibrary.org/obo/GO_1903803	L-glutamine import across plasma membrane
 http://purl.obolibrary.org/obo/GO_2001276	regulation of L-leucine biosynthetic process	http://purl.obolibrary.org/obo/GO_0009098	L-leucine biosynthetic process
 http://purl.obolibrary.org/obo/GO_1905532	regulation of L-leucine import across plasma membrane	http://purl.obolibrary.org/obo/GO_1903801	L-leucine import across plasma membrane
+http://purl.obolibrary.org/obo/GO_1902986	regulation of L-lysine biosynthetic process	http://purl.obolibrary.org/obo/GO_0009085	L-lysine biosynthetic process
 http://purl.obolibrary.org/obo/GO_1905008	regulation of L-lysine import across plasma membrane	http://purl.obolibrary.org/obo/GO_0097639	L-lysine import across plasma membrane
 http://purl.obolibrary.org/obo/GO_1905624	regulation of L-methionine import across plasma membrane	http://purl.obolibrary.org/obo/GO_1905544	L-methionine import across plasma membrane
 http://purl.obolibrary.org/obo/GO_1902005	regulation of L-proline biosynthetic process	http://purl.obolibrary.org/obo/GO_0055129	L-proline biosynthetic process
@@ -232,7 +234,6 @@ http://purl.obolibrary.org/obo/GO_1904239	regulation of VCP-NPL4-UFD1 AAA ATPase
 http://purl.obolibrary.org/obo/GO_0061356	regulation of Wnt protein secretion	http://purl.obolibrary.org/obo/GO_0061355	Wnt protein secretion
 http://purl.obolibrary.org/obo/GO_0030111	regulation of Wnt signaling pathway	http://purl.obolibrary.org/obo/GO_0016055	Wnt signaling pathway
 http://purl.obolibrary.org/obo/GO_0008591	regulation of Wnt signaling pathway, calcium modulating pathway	http://purl.obolibrary.org/obo/GO_0007223	Wnt signaling pathway, calcium modulating pathway
-http://purl.obolibrary.org/obo/GO_2000095	regulation of Wnt signaling pathway, planar cell polarity pathway	http://purl.obolibrary.org/obo/GO_0060071	Wnt signaling pathway, planar cell polarity pathway
 http://purl.obolibrary.org/obo/GO_1904711	regulation of Wnt-Frizzled-LRP5/6 complex assembly	http://purl.obolibrary.org/obo/GO_1904701	Wnt-Frizzled-LRP5/6 complex assembly
 http://purl.obolibrary.org/obo/GO_1900487	regulation of [2Fe-2S] cluster assembly	http://purl.obolibrary.org/obo/GO_0044571	[2Fe-2S] cluster assembly
 http://purl.obolibrary.org/obo/GO_1900491	regulation of [4Fe-4S] cluster assembly	http://purl.obolibrary.org/obo/GO_0044572	[4Fe-4S] cluster assembly
@@ -580,7 +581,6 @@ http://purl.obolibrary.org/obo/GO_2001286	regulation of caveolin-mediated endocy
 http://purl.obolibrary.org/obo/GO_0050865	regulation of cell activation	http://purl.obolibrary.org/obo/GO_0001775	cell activation
 http://purl.obolibrary.org/obo/GO_0030155	regulation of cell adhesion	http://purl.obolibrary.org/obo/GO_0007155	cell adhesion
 http://purl.obolibrary.org/obo/GO_0061344	regulation of cell adhesion involved in heart morphogenesis	http://purl.obolibrary.org/obo/GO_0061343	cell adhesion involved in heart morphogenesis
-http://purl.obolibrary.org/obo/GO_0033628	regulation of cell adhesion mediated by integrin	http://purl.obolibrary.org/obo/GO_0033627	cell adhesion mediated by integrin
 http://purl.obolibrary.org/obo/GO_0060353	regulation of cell adhesion molecule production	http://purl.obolibrary.org/obo/GO_0060352	cell adhesion molecule production
 http://purl.obolibrary.org/obo/GO_0007116	regulation of cell budding	http://purl.obolibrary.org/obo/GO_0007114	cell budding
 http://purl.obolibrary.org/obo/GO_1904847	regulation of cell chemotaxis to fibroblast growth factor	http://purl.obolibrary.org/obo/GO_0035766	cell chemotaxis to fibroblast growth factor
@@ -623,16 +623,14 @@ http://purl.obolibrary.org/obo/GO_2000495	regulation of cell proliferation invol
 http://purl.obolibrary.org/obo/GO_0060723	regulation of cell proliferation involved in embryonic placenta development	http://purl.obolibrary.org/obo/GO_0060722	cell proliferation involved in embryonic placenta development
 http://purl.obolibrary.org/obo/GO_2000136	regulation of cell proliferation involved in heart morphogenesis	http://purl.obolibrary.org/obo/GO_0061323	cell proliferation involved in heart morphogenesis
 http://purl.obolibrary.org/obo/GO_1901891	regulation of cell septum assembly	http://purl.obolibrary.org/obo/GO_0090529	cell septum assembly
+http://purl.obolibrary.org/obo/GO_0046425	regulation of cell surface receptor signaling pathway via JAK-STAT	http://purl.obolibrary.org/obo/GO_0007259	cell surface receptor signaling pathway via JAK-STAT
 http://purl.obolibrary.org/obo/GO_0070608	regulation of cell wall (1->3)-alpha-glucan biosynthetic process	http://purl.obolibrary.org/obo/GO_0070598	cell wall (1->3)-alpha-glucan biosynthetic process
 http://purl.obolibrary.org/obo/GO_0090334	regulation of cell wall (1->3)-beta-D-glucan biosynthetic process	http://purl.obolibrary.org/obo/GO_0034411	cell wall (1->3)-beta-D-glucan biosynthetic process
 http://purl.obolibrary.org/obo/GO_0010981	regulation of cell wall macromolecule metabolic process	http://purl.obolibrary.org/obo/GO_0044036	cell wall macromolecule metabolic process
 http://purl.obolibrary.org/obo/GO_1903338	regulation of cell wall organization or biogenesis	http://purl.obolibrary.org/obo/GO_0071554	cell wall organization or biogenesis
-http://purl.obolibrary.org/obo/GO_1902066	regulation of cell wall pectin metabolic process	http://purl.obolibrary.org/obo/GO_0052546	cell wall pectin metabolic process
 http://purl.obolibrary.org/obo/GO_2000966	regulation of cell wall polysaccharide catabolic process	http://purl.obolibrary.org/obo/GO_0044347	cell wall polysaccharide catabolic process
 http://purl.obolibrary.org/obo/GO_0022407	regulation of cell-cell adhesion	http://purl.obolibrary.org/obo/GO_0098609	cell-cell adhesion
 http://purl.obolibrary.org/obo/GO_0070587	regulation of cell-cell adhesion involved in gastrulation	http://purl.obolibrary.org/obo/GO_0070586	cell-cell adhesion involved in gastrulation
-http://purl.obolibrary.org/obo/GO_2000047	regulation of cell-cell adhesion mediated by cadherin	http://purl.obolibrary.org/obo/GO_0044331	cell-cell adhesion mediated by cadherin
-http://purl.obolibrary.org/obo/GO_0033632	regulation of cell-cell adhesion mediated by integrin	http://purl.obolibrary.org/obo/GO_0033631	cell-cell adhesion mediated by integrin
 http://purl.obolibrary.org/obo/GO_0001952	regulation of cell-matrix adhesion	http://purl.obolibrary.org/obo/GO_0007160	cell-matrix adhesion
 http://purl.obolibrary.org/obo/GO_0010810	regulation of cell-substrate adhesion	http://purl.obolibrary.org/obo/GO_0031589	cell-substrate adhesion
 http://purl.obolibrary.org/obo/GO_0090109	regulation of cell-substrate junction assembly	http://purl.obolibrary.org/obo/GO_0007044	cell-substrate junction assembly
@@ -710,7 +708,6 @@ http://purl.obolibrary.org/obo/GO_1904365	regulation of chemokinesis	http://purl
 http://purl.obolibrary.org/obo/GO_0050920	regulation of chemotaxis	http://purl.obolibrary.org/obo/GO_0006935	chemotaxis
 http://purl.obolibrary.org/obo/GO_1904552	regulation of chemotaxis to arachidonate	http://purl.obolibrary.org/obo/GO_0034670	chemotaxis to arachidonate
 http://purl.obolibrary.org/obo/GO_0032883	regulation of chitin biosynthetic process	http://purl.obolibrary.org/obo/GO_0006031	chitin biosynthetic process
-http://purl.obolibrary.org/obo/GO_0032882	regulation of chitin metabolic process	http://purl.obolibrary.org/obo/GO_0006030	chitin metabolic process
 http://purl.obolibrary.org/obo/GO_0007564	regulation of chitin-based cuticle tanning	http://purl.obolibrary.org/obo/GO_0007593	chitin-based cuticle sclerotization
 http://purl.obolibrary.org/obo/GO_2001225	regulation of chloride transport	http://purl.obolibrary.org/obo/GO_0006821	chloride transport
 http://purl.obolibrary.org/obo/GO_0010380	regulation of chlorophyll biosynthetic process	http://purl.obolibrary.org/obo/GO_0015995	chlorophyll biosynthetic process
@@ -756,7 +753,7 @@ http://purl.obolibrary.org/obo/GO_1905443	regulation of clathrin coat assembly	h
 http://purl.obolibrary.org/obo/GO_2000369	regulation of clathrin-dependent endocytosis	http://purl.obolibrary.org/obo/GO_0072583	clathrin-dependent endocytosis
 http://purl.obolibrary.org/obo/GO_0070796	regulation of cleistothecium development	http://purl.obolibrary.org/obo/GO_0070791	cleistothecium development
 http://purl.obolibrary.org/obo/GO_0050818	regulation of coagulation	http://purl.obolibrary.org/obo/GO_0050817	coagulation
-http://purl.obolibrary.org/obo/GO_0106064	regulation of cobalamin catabolic process	http://purl.obolibrary.org/obo/GO_0009235	cobalamin metabolic process
+http://purl.obolibrary.org/obo/GO_0106064	regulation of cobalamin catabolic process	http://purl.obolibrary.org/obo/GO_0042366	cobalamin catabolic process
 http://purl.obolibrary.org/obo/GO_0080020	regulation of coenzyme A biosynthetic process	http://purl.obolibrary.org/obo/GO_0015937	coenzyme A biosynthetic process
 http://purl.obolibrary.org/obo/GO_1900288	regulation of coenzyme F420-dependent bicyclic nitroimidazole catabolic process	http://purl.obolibrary.org/obo/GO_0052799	coenzyme F420-dependent bicyclic nitroimidazole catabolic process
 http://purl.obolibrary.org/obo/GO_0120161	regulation of cold-induced thermogenesis	http://purl.obolibrary.org/obo/GO_0106106	cold-induced thermogenesis
@@ -926,7 +923,6 @@ http://purl.obolibrary.org/obo/GO_0140049	regulation of endocardial cushion to m
 http://purl.obolibrary.org/obo/GO_2000800	regulation of endocardial cushion to mesenchymal transition involved in heart valve formation	http://purl.obolibrary.org/obo/GO_0003199	endocardial cushion to mesenchymal transition involved in heart valve formation
 http://purl.obolibrary.org/obo/GO_0044060	regulation of endocrine process	http://purl.obolibrary.org/obo/GO_0050886	endocrine process
 http://purl.obolibrary.org/obo/GO_1900667	regulation of endocrocin biosynthetic process	http://purl.obolibrary.org/obo/GO_1900602	endocrocin biosynthetic process
-http://purl.obolibrary.org/obo/GO_2001135	regulation of endocytic recycling	http://purl.obolibrary.org/obo/GO_0032456	endocytic recycling
 http://purl.obolibrary.org/obo/GO_0030100	regulation of endocytosis	http://purl.obolibrary.org/obo/GO_0006897	endocytosis
 http://purl.obolibrary.org/obo/GO_0032071	regulation of endodeoxyribonuclease activity	http://purl.obolibrary.org/obo/GO_0004520	DNA endonuclease activity
 http://purl.obolibrary.org/obo/GO_1903224	regulation of endodermal cell differentiation	http://purl.obolibrary.org/obo/GO_0035987	endodermal cell differentiation
@@ -939,6 +935,7 @@ http://purl.obolibrary.org/obo/GO_1900101	regulation of endoplasmic reticulum un
 http://purl.obolibrary.org/obo/GO_0060699	regulation of endoribonuclease activity	http://purl.obolibrary.org/obo/GO_0004521	RNA endonuclease activity
 http://purl.obolibrary.org/obo/GO_1905364	regulation of endosomal vesicle fusion	http://purl.obolibrary.org/obo/GO_0034058	endosomal vesicle fusion
 http://purl.obolibrary.org/obo/GO_1904978	regulation of endosome organization	http://purl.obolibrary.org/obo/GO_0007032	endosome organization
+http://purl.obolibrary.org/obo/GO_2001135	regulation of endosome to plasma membrane transport	http://purl.obolibrary.org/obo/GO_0032456	endosome to plasma membrane transport
 http://purl.obolibrary.org/obo/GO_2000014	regulation of endosperm development	http://purl.obolibrary.org/obo/GO_0009960	endosperm development
 http://purl.obolibrary.org/obo/GO_1904987	regulation of endothelial cell activation	http://purl.obolibrary.org/obo/GO_0042118	endothelial cell activation
 http://purl.obolibrary.org/obo/GO_2000351	regulation of endothelial cell apoptotic process	http://purl.obolibrary.org/obo/GO_0072577	endothelial cell apoptotic process
@@ -1002,7 +999,6 @@ http://purl.obolibrary.org/obo/GO_2000782	regulation of establishment of cell po
 http://purl.obolibrary.org/obo/GO_0045304	regulation of establishment of competence for transformation	http://purl.obolibrary.org/obo/GO_0030420	establishment of competence for transformation
 http://purl.obolibrary.org/obo/GO_1903140	regulation of establishment of endothelial barrier	http://purl.obolibrary.org/obo/GO_0061028	establishment of endothelial barrier
 http://purl.obolibrary.org/obo/GO_0090175	regulation of establishment of planar polarity	http://purl.obolibrary.org/obo/GO_0001736	establishment of planar polarity
-http://purl.obolibrary.org/obo/GO_0090178	regulation of establishment of planar polarity involved in neural tube closure	http://purl.obolibrary.org/obo/GO_0090177	establishment of planar polarity involved in neural tube closure
 http://purl.obolibrary.org/obo/GO_0070201	regulation of establishment of protein localization	http://purl.obolibrary.org/obo/GO_0045184	establishment of protein localization
 http://purl.obolibrary.org/obo/GO_0070202	regulation of establishment of protein localization to chromosome	http://purl.obolibrary.org/obo/GO_0070199	establishment of protein localization to chromosome
 http://purl.obolibrary.org/obo/GO_0070203	regulation of establishment of protein localization to telomere	http://purl.obolibrary.org/obo/GO_0070200	establishment of protein localization to telomere
@@ -1029,7 +1025,6 @@ http://purl.obolibrary.org/obo/GO_0060178	regulation of exocyst localization	htt
 http://purl.obolibrary.org/obo/GO_0099145	regulation of exocytic insertion of neurotransmitter receptor to postsynaptic membrane	http://purl.obolibrary.org/obo/GO_0098967	exocytic insertion of neurotransmitter receptor to postsynaptic membrane
 http://purl.obolibrary.org/obo/GO_0017157	regulation of exocytosis	http://purl.obolibrary.org/obo/GO_0006887	exocytosis
 http://purl.obolibrary.org/obo/GO_1903541	regulation of exosomal secretion	http://purl.obolibrary.org/obo/GO_1990182	exosomal secretion
-http://purl.obolibrary.org/obo/GO_1903551	regulation of extracellular exosome assembly	http://purl.obolibrary.org/obo/GO_0071971	extracellular exosome assembly
 http://purl.obolibrary.org/obo/GO_1901201	regulation of extracellular matrix assembly	http://purl.obolibrary.org/obo/GO_0085029	extracellular matrix assembly
 http://purl.obolibrary.org/obo/GO_0003330	regulation of extracellular matrix constituent secretion	http://purl.obolibrary.org/obo/GO_0070278	extracellular matrix constituent secretion
 http://purl.obolibrary.org/obo/GO_0010715	regulation of extracellular matrix disassembly	http://purl.obolibrary.org/obo/GO_0022617	extracellular matrix disassembly
@@ -1095,7 +1090,7 @@ http://purl.obolibrary.org/obo/GO_0075045	regulation of formation by symbiont of
 http://purl.obolibrary.org/obo/GO_1905942	regulation of formation of growth cone in injured axon	http://purl.obolibrary.org/obo/GO_0048689	formation of growth cone in injured axon
 http://purl.obolibrary.org/obo/GO_0061924	regulation of formation of radial glial scaffolds	http://purl.obolibrary.org/obo/GO_0021943	formation of radial glial scaffolds
 http://purl.obolibrary.org/obo/GO_1901190	regulation of formation of translation initiation ternary complex	http://purl.obolibrary.org/obo/GO_0001677	formation of translation initiation ternary complex
-http://purl.obolibrary.org/obo/GO_1901193	regulation of formation of translation preinitiation complex	http://purl.obolibrary.org/obo/GO_0001731	formation of translation preinitiation complex
+http://purl.obolibrary.org/obo/GO_1901193	regulation of formation of translation preinitiation complex	http://purl.obolibrary.org/obo/GO_0001731	formation of cytoplasmic translation preinitiation complex
 http://purl.obolibrary.org/obo/GO_0090337	regulation of formin-nucleated actin cable assembly	http://purl.obolibrary.org/obo/GO_0070649	formin-nucleated actin cable assembly
 http://purl.obolibrary.org/obo/GO_0043059	regulation of forward locomotion	http://purl.obolibrary.org/obo/GO_0043056	forward locomotion
 http://purl.obolibrary.org/obo/GO_0032644	regulation of fractalkine production	http://purl.obolibrary.org/obo/GO_0032603	fractalkine production
@@ -1153,7 +1148,6 @@ http://purl.obolibrary.org/obo/GO_2000849	regulation of glucocorticoid secretion
 http://purl.obolibrary.org/obo/GO_2000898	regulation of glucomannan catabolic process	http://purl.obolibrary.org/obo/GO_2000884	glucomannan catabolic process
 http://purl.obolibrary.org/obo/GO_0035430	regulation of gluconate transmembrane transport	http://purl.obolibrary.org/obo/GO_0035429	gluconate transmembrane transport
 http://purl.obolibrary.org/obo/GO_0006111	regulation of gluconeogenesis	http://purl.obolibrary.org/obo/GO_0006094	gluconeogenesis
-http://purl.obolibrary.org/obo/GO_1904023	regulation of glucose catabolic process to lactate via pyruvate	http://purl.obolibrary.org/obo/GO_0019244	pyruvate fermentation to lactate
 http://purl.obolibrary.org/obo/GO_1902659	regulation of glucose mediated signaling pathway	http://purl.obolibrary.org/obo/GO_0010255	glucose mediated signaling pathway
 http://purl.obolibrary.org/obo/GO_0010906	regulation of glucose metabolic process	http://purl.obolibrary.org/obo/GO_0006006	glucose metabolic process
 http://purl.obolibrary.org/obo/GO_0010439	regulation of glucosinolate biosynthetic process	http://purl.obolibrary.org/obo/GO_0019761	glucosinolate biosynthetic process
@@ -1175,7 +1169,6 @@ http://purl.obolibrary.org/obo/GO_1904624	regulation of glycine secretion, neuro
 http://purl.obolibrary.org/obo/GO_2000465	regulation of glycogen (starch) synthase activity	http://purl.obolibrary.org/obo/GO_0004373	alpha-1,4-glucan glucosyltransferase (UDP-glucose donor) activity
 http://purl.obolibrary.org/obo/GO_0005979	regulation of glycogen biosynthetic process	http://purl.obolibrary.org/obo/GO_0005978	glycogen biosynthetic process
 http://purl.obolibrary.org/obo/GO_0005981	regulation of glycogen catabolic process	http://purl.obolibrary.org/obo/GO_0005980	glycogen catabolic process
-http://purl.obolibrary.org/obo/GO_0070873	regulation of glycogen metabolic process	http://purl.obolibrary.org/obo/GO_0005977	glycogen metabolic process
 http://purl.obolibrary.org/obo/GO_0006110	regulation of glycolysis	http://purl.obolibrary.org/obo/GO_0006096	glycolysis
 http://purl.obolibrary.org/obo/GO_0010559	regulation of glycoprotein biosynthetic process	http://purl.obolibrary.org/obo/GO_0009101	glycoprotein biosynthetic process
 http://purl.obolibrary.org/obo/GO_1903018	regulation of glycoprotein metabolic process	http://purl.obolibrary.org/obo/GO_0009100	glycoprotein metabolic process
@@ -1386,7 +1379,6 @@ http://purl.obolibrary.org/obo/GO_0032386	regulation of intracellular transport	
 http://purl.obolibrary.org/obo/GO_1901252	regulation of intracellular transport of viral material	http://purl.obolibrary.org/obo/GO_0075733	intracellular transport of virus
 http://purl.obolibrary.org/obo/GO_1905796	regulation of intraciliary anterograde transport	http://purl.obolibrary.org/obo/GO_0035720	intraciliary anterograde transport
 http://purl.obolibrary.org/obo/GO_1905799	regulation of intraciliary retrograde transport	http://purl.obolibrary.org/obo/GO_0035721	intraciliary retrograde transport
-http://purl.obolibrary.org/obo/GO_1905365	regulation of intralumenal vesicle formation	http://purl.obolibrary.org/obo/GO_0070676	intralumenal vesicle formation
 http://purl.obolibrary.org/obo/GO_2001242	regulation of intrinsic apoptotic signaling pathway	http://purl.obolibrary.org/obo/GO_0097193	intrinsic apoptotic signaling pathway
 http://purl.obolibrary.org/obo/GO_1902253	regulation of intrinsic apoptotic signaling pathway by p53 class mediator	http://purl.obolibrary.org/obo/GO_0072332	intrinsic apoptotic signaling pathway by p53 class mediator
 http://purl.obolibrary.org/obo/GO_1902229	regulation of intrinsic apoptotic signaling pathway in response to DNA damage	http://purl.obolibrary.org/obo/GO_0008630	intrinsic apoptotic signaling pathway in response to DNA damage
@@ -1517,7 +1509,6 @@ http://purl.obolibrary.org/obo/GO_2000401	regulation of lymphocyte migration	htt
 http://purl.obolibrary.org/obo/GO_0050670	regulation of lymphocyte proliferation	http://purl.obolibrary.org/obo/GO_0046651	lymphocyte proliferation
 http://purl.obolibrary.org/obo/GO_1905456	regulation of lymphoid progenitor cell differentiation	http://purl.obolibrary.org/obo/GO_0002320	lymphoid progenitor cell differentiation
 http://purl.obolibrary.org/obo/GO_0032681	regulation of lymphotoxin A production	http://purl.obolibrary.org/obo/GO_0032641	lymphotoxin A production
-http://purl.obolibrary.org/obo/GO_1902986	regulation of lysine biosynthetic process via aminoadipic acid	http://purl.obolibrary.org/obo/GO_0009085	L-lysine biosynthetic process
 http://purl.obolibrary.org/obo/GO_1905165	regulation of lysosomal protein catabolic process	http://purl.obolibrary.org/obo/GO_1905146	lysosomal protein catabolic process
 http://purl.obolibrary.org/obo/GO_1905671	regulation of lysosome organization	http://purl.obolibrary.org/obo/GO_0007040	lysosome organization
 http://purl.obolibrary.org/obo/GO_0031440	regulation of mRNA 3'-end processing	http://purl.obolibrary.org/obo/GO_0031124	mRNA 3'-end processing
@@ -1896,11 +1887,9 @@ http://purl.obolibrary.org/obo/GO_0060211	regulation of nuclear-transcribed mRNA
 http://purl.obolibrary.org/obo/GO_0019219	regulation of nucleobase-containing compound metabolic process	http://purl.obolibrary.org/obo/GO_0006139	nucleobase-containing compound metabolic process
 http://purl.obolibrary.org/obo/GO_0032239	regulation of nucleobase-containing compound transport	http://purl.obolibrary.org/obo/GO_0015931	nucleobase-containing compound transport
 http://purl.obolibrary.org/obo/GO_0046822	regulation of nucleocytoplasmic transport	http://purl.obolibrary.org/obo/GO_0006913	nucleocytoplasmic transport
-http://purl.obolibrary.org/obo/GO_0009118	regulation of nucleoside metabolic process	http://purl.obolibrary.org/obo/GO_0009116	nucleoside metabolic process
 http://purl.obolibrary.org/obo/GO_0032242	regulation of nucleoside transport	http://purl.obolibrary.org/obo/GO_0015858	nucleoside transport
 http://purl.obolibrary.org/obo/GO_0030808	regulation of nucleotide biosynthetic process	http://purl.obolibrary.org/obo/GO_0009165	nucleotide biosynthetic process
 http://purl.obolibrary.org/obo/GO_0030811	regulation of nucleotide catabolic process	http://purl.obolibrary.org/obo/GO_0009166	nucleotide catabolic process
-http://purl.obolibrary.org/obo/GO_0006140	regulation of nucleotide metabolic process	http://purl.obolibrary.org/obo/GO_0009117	nucleotide metabolic process
 http://purl.obolibrary.org/obo/GO_0070424	regulation of nucleotide-binding domain, leucine rich repeat containing receptor signaling pathway	http://purl.obolibrary.org/obo/GO_0035872	nucleotide-binding domain, leucine rich repeat containing receptor signaling pathway
 http://purl.obolibrary.org/obo/GO_0070428	regulation of nucleotide-binding oligomerization domain containing 1 signaling pathway	http://purl.obolibrary.org/obo/GO_0070427	nucleotide-binding oligomerization domain containing 1 signaling pathway
 http://purl.obolibrary.org/obo/GO_0070432	regulation of nucleotide-binding oligomerization domain containing 2 signaling pathway	http://purl.obolibrary.org/obo/GO_0070431	nucleotide-binding oligomerization domain containing 2 signaling pathway
@@ -2252,10 +2241,8 @@ http://purl.obolibrary.org/obo/GO_0031272	regulation of pseudopodium assembly	ht
 http://purl.obolibrary.org/obo/GO_1900849	regulation of pseurotin A biosynthetic process	http://purl.obolibrary.org/obo/GO_1900790	pseurotin A biosynthetic process
 http://purl.obolibrary.org/obo/GO_1905109	regulation of pulmonary blood vessel remodeling	http://purl.obolibrary.org/obo/GO_0101010	pulmonary blood vessel remodeling
 http://purl.obolibrary.org/obo/GO_0106023	regulation of pupariation	http://purl.obolibrary.org/obo/GO_0035073	pupariation
-http://purl.obolibrary.org/obo/GO_0006141	regulation of purine nucleobase metabolic process	http://purl.obolibrary.org/obo/GO_0006144	purine nucleobase metabolic process
 http://purl.obolibrary.org/obo/GO_1900371	regulation of purine nucleotide biosynthetic process	http://purl.obolibrary.org/obo/GO_0006164	purine nucleotide biosynthetic process
 http://purl.obolibrary.org/obo/GO_0033121	regulation of purine nucleotide catabolic process	http://purl.obolibrary.org/obo/GO_0006195	purine nucleotide catabolic process
-http://purl.obolibrary.org/obo/GO_1900542	regulation of purine nucleotide metabolic process	http://purl.obolibrary.org/obo/GO_0006163	purine nucleotide metabolic process
 http://purl.obolibrary.org/obo/GO_0120071	regulation of pyloric antrum smooth muscle contraction	http://purl.obolibrary.org/obo/GO_0120065	pyloric antrum smooth muscle contraction
 http://purl.obolibrary.org/obo/GO_0062161	regulation of pyocyanine biosynthetic process	http://purl.obolibrary.org/obo/GO_0106220	pyocyanine biosynthetic process
 http://purl.obolibrary.org/obo/GO_0032246	regulation of pyrimidine nucleoside transport	http://purl.obolibrary.org/obo/GO_0015864	pyrimidine nucleoside transport
@@ -2263,6 +2250,7 @@ http://purl.obolibrary.org/obo/GO_1900397	regulation of pyrimidine nucleotide bi
 http://purl.obolibrary.org/obo/GO_1903930	regulation of pyrimidine-containing compound salvage	http://purl.obolibrary.org/obo/GO_0008655	pyrimidine-containing compound salvage
 http://purl.obolibrary.org/obo/GO_0010510	regulation of pyruvate decarboxylation to acetyl-CoA	http://purl.obolibrary.org/obo/GO_0006086	pyruvate decarboxylation to acetyl-CoA
 http://purl.obolibrary.org/obo/GO_2001154	regulation of pyruvate fermentation to ethanol	http://purl.obolibrary.org/obo/GO_0019655	pyruvate fermentation to ethanol
+http://purl.obolibrary.org/obo/GO_1904023	regulation of pyruvate fermentation to lactate	http://purl.obolibrary.org/obo/GO_0019244	pyruvate fermentation to lactate
 http://purl.obolibrary.org/obo/GO_1903302	regulation of pyruvate kinase activity	http://purl.obolibrary.org/obo/GO_0004743	pyruvate kinase activity
 http://purl.obolibrary.org/obo/GO_1904984	regulation of quinolinate biosynthetic process	http://purl.obolibrary.org/obo/GO_0019805	quinolinate biosynthetic process
 http://purl.obolibrary.org/obo/GO_0061187	regulation of rDNA heterochromatin formation	http://purl.obolibrary.org/obo/GO_0000183	rDNA heterochromatin formation
@@ -2279,7 +2267,6 @@ http://purl.obolibrary.org/obo/GO_1903909	regulation of receptor clustering	http
 http://purl.obolibrary.org/obo/GO_0002090	regulation of receptor internalization	http://purl.obolibrary.org/obo/GO_0031623	receptor internalization
 http://purl.obolibrary.org/obo/GO_1902683	regulation of receptor localization to synapse	http://purl.obolibrary.org/obo/GO_0097120	receptor localization to synapse
 http://purl.obolibrary.org/obo/GO_0001919	regulation of receptor recycling	http://purl.obolibrary.org/obo/GO_0001881	receptor recycling
-http://purl.obolibrary.org/obo/GO_0046425	regulation of receptor signaling pathway via JAK-STAT	http://purl.obolibrary.org/obo/GO_0007259	cell surface receptor signaling pathway via JAK-STAT
 http://purl.obolibrary.org/obo/GO_1904892	regulation of receptor signaling pathway via STAT	http://purl.obolibrary.org/obo/GO_0097696	cell surface receptor signaling pathway via STAT
 http://purl.obolibrary.org/obo/GO_0048259	regulation of receptor-mediated endocytosis	http://purl.obolibrary.org/obo/GO_0006898	receptor-mediated endocytosis
 http://purl.obolibrary.org/obo/GO_1902734	regulation of receptor-mediated virion attachment to host cell	http://purl.obolibrary.org/obo/GO_0046813	receptor-mediated virion attachment to host cell
@@ -2524,7 +2511,6 @@ http://purl.obolibrary.org/obo/GO_1903670	regulation of sprouting angiogenesis	h
 http://purl.obolibrary.org/obo/GO_0048686	regulation of sprouting of injured axon	http://purl.obolibrary.org/obo/GO_0048682	sprouting of injured axon
 http://purl.obolibrary.org/obo/GO_0010581	regulation of starch biosynthetic process	http://purl.obolibrary.org/obo/GO_0019252	starch biosynthetic process
 http://purl.obolibrary.org/obo/GO_2000881	regulation of starch catabolic process	http://purl.obolibrary.org/obo/GO_0005983	starch catabolic process
-http://purl.obolibrary.org/obo/GO_2000904	regulation of starch metabolic process	http://purl.obolibrary.org/obo/GO_0005982	starch metabolic process
 http://purl.obolibrary.org/obo/GO_1900512	regulation of starch utilization system complex assembly	http://purl.obolibrary.org/obo/GO_0044574	starch utilization system complex assembly
 http://purl.obolibrary.org/obo/GO_2000736	regulation of stem cell differentiation	http://purl.obolibrary.org/obo/GO_0048863	stem cell differentiation
 http://purl.obolibrary.org/obo/GO_2000035	regulation of stem cell division	http://purl.obolibrary.org/obo/GO_0017145	stem cell division
@@ -2834,7 +2820,6 @@ http://purl.obolibrary.org/obo/GO_1905699	regulation of xenobiotic detoxificatio
 http://purl.obolibrary.org/obo/GO_1904415	regulation of xenophagy	http://purl.obolibrary.org/obo/GO_0098792	xenophagy
 http://purl.obolibrary.org/obo/GO_2001000	regulation of xylan catabolic process	http://purl.obolibrary.org/obo/GO_0045493	xylan catabolic process
 http://purl.obolibrary.org/obo/GO_2000951	regulation of xyloglucan catabolic process	http://purl.obolibrary.org/obo/GO_2000899	xyloglucan catabolic process
-http://purl.obolibrary.org/obo/GO_1900515	regulation of xylose catabolic process to ethanol	http://purl.obolibrary.org/obo/GO_0044577	D-xylose fermentation
 http://purl.obolibrary.org/obo/GO_0071581	regulation of zinc ion transmembrane import	http://purl.obolibrary.org/obo/GO_0071578	zinc ion import across plasma membrane
 http://purl.obolibrary.org/obo/GO_0071580	regulation of zinc ion transmembrane transport	http://purl.obolibrary.org/obo/GO_0071577	zinc ion transmembrane transport
 http://purl.obolibrary.org/obo/GO_0071579	regulation of zinc ion transport	http://purl.obolibrary.org/obo/GO_0006829	zinc ion transport

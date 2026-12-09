@@ -6,7 +6,8 @@
 # Authenticates as the `ai4c-agent` GitHub App (installation token minted per
 # job), not as a machine account PAT.
 #
-# Required secrets: ANTHROPIC_API_KEY, AI4C_AGENT_APP_ID, AI4C_AGENT_PRIVATE_KEY
+# Required secrets: AI4C_AGENT_APP_ID, AI4C_AGENT_PRIVATE_KEY, and either
+# ANTHROPIC_API_KEY (preferred when set) or CLAUDE_CODE_OAUTH_TOKEN
 # (the app id is not actually sensitive, but is stored as a secret for
 # consistency with the private key; note this is the *app* id, distinct from
 # the AGENT_USER_ID below, which is the bot account's user id)
@@ -41,7 +42,6 @@ env:
   MODEL: claude-opus-5-5
   TOOLS_DIR: ${{ github.workspace }}/tools
   ARTIFACT_RETENTION_DAYS: 90
-  TIMEOUT_MINUTES: 30
 
 on:
   workflow_dispatch:
@@ -110,6 +110,31 @@ jobs:
             const escapeRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
             const mentionAlternation = [agentName, ...legacyNames].map(escapeRe).join('|');
 
+            // Head and base branches of a pull request, which respond-to-mention
+            // fetches with bounded history. Pass the payload's pull_request when
+            // the event has one; otherwise it is looked up. Forks are flagged
+            // because the agent cannot push to them.
+            async function pullRequestRefs(number, pr) {
+              if (!pr) {
+                try {
+                  pr = (await github.rest.pulls.get({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    pull_number: number
+                  })).data;
+                } catch (e) {
+                  console.log(`Could not fetch PR #${number}:`, e.message);
+                  return {};
+                }
+              }
+              return {
+                prHeadRef: pr.head.ref,
+                prBaseRef: pr.base.ref,
+                // head.repo is null when the fork has been deleted
+                prIsFork: pr.head.repo?.full_name !== `${context.repo.owner}/${context.repo.repo}`
+              };
+            }
+
             // Handle workflow_dispatch (manual trigger)
             if (context.eventName === 'workflow_dispatch') {
               const inputs = context.payload.inputs;
@@ -133,6 +158,10 @@ jobs:
                 }
               }
 
+              const prRefs = inputs.item_type === 'pull_request'
+                ? await pullRequestRefs(parseInt(inputs.issue_number))
+                : {};
+
               return {
                 qualifiedMention: true,
                 itemType: inputs.item_type,
@@ -142,7 +171,8 @@ jobs:
                 repo: `${context.repo.owner}/${context.repo.repo}`,
                 branchName: `${agentName}-${inputs.item_type}-${inputs.issue_number}-run${context.runNumber}`,
                 useOdkContainer: !skipOdk,
-                skipOdkNote: skipOdk ? 'NOTE: This is NOT running in the ODK container (SKIP_ODK was specified), so ODK tools like ROBOT, owltools, etc. are unavailable.' : ''
+                skipOdkNote: skipOdk ? 'NOTE: This is NOT running in the ODK container (SKIP_ODK was specified), so ODK tools like ROBOT, owltools, etc. are unavailable.' : '',
+                ...prRefs
               };
             }
 
@@ -253,6 +283,14 @@ jobs:
               }
             }
 
+            // A comment on a PR arrives as issue_comment, with itemType 'issue'
+            let prRefs = {};
+            if (context.payload.pull_request) {
+              prRefs = await pullRequestRefs(itemNumber, context.payload.pull_request);
+            } else if (context.payload.issue?.pull_request) {
+              prRefs = await pullRequestRefs(itemNumber);
+            }
+
             // Return minimal context - Claude will use `gh` for the rest
             // Include run number in branch name to avoid collisions on concurrent runs
             return {
@@ -265,19 +303,33 @@ jobs:
               branchName: `${agentName}-${itemType}-${itemNumber}-run${context.runNumber}`,
               useOdkContainer: !skipOdk,
               skipOdkNote: skipOdk ? 'NOTE: This is NOT running in the ODK container (SKIP_ODK was specified), so ODK tools like ROBOT, owltools, etc. are unavailable.' : '',
-              commentId: commentId
+              commentId: commentId,
+              ...prRefs
             };
 
   respond-to-mention:
     needs: check-mention
     if: fromJSON(needs.check-mention.outputs.result).qualifiedMention == true
-    timeout-minutes: 30
+    timeout-minutes: 45
     permissions:
       contents: write
       pull-requests: write
       issues: write
     runs-on: ubuntu-latest
     container: ${{ fromJSON(needs.check-mention.outputs.result).useOdkContainer && 'obolibrary/odkfull:latest' || null }}
+    env:
+      # claude-code-base-action stops reading at Claude's first result message,
+      # so anything still running in the background when Claude ends its turn
+      # (typically `make travis_test`) is abandoned, along with the uncommitted
+      # work that was waiting on it. The run still reports success. Remove the
+      # background option, so every command finishes before the turn can end.
+      CLAUDE_CODE_DISABLE_BACKGROUND_TASKS: "1"
+      # With backgrounding off, a command that reaches its timeout is stopped
+      # rather than moved to the background. The built-in limits (2 min default,
+      # 10 min max) leave too little room for travis_test, which takes about
+      # 6 min in the QC workflow: allow 20 min by default, 30 min on request.
+      BASH_DEFAULT_TIMEOUT_MS: "1200000"
+      BASH_MAX_TIMEOUT_MS: "1800000"
     steps:
       # Must precede checkout: the token is persisted as the git credential and
       # is what later `git push` calls authenticate with. Valid for 1h, which
@@ -294,6 +346,77 @@ jobs:
         with:
           fetch-depth: 1
           token: ${{ steps.app-token.outputs.token }}
+
+      # Full history is several GB, so an unbounded `git fetch` from the shallow
+      # clone above can outlast the job (attempt 1 of run 40359147519 spent 26
+      # minutes in index-pack). For a PR in this repo, fetch its head and base
+      # here with just enough history to share a merge base, which is what
+      # ahead/behind counts and test merges need. Fetch only, without
+      # switching: a request made on a PR may ask for a new PR, which must not
+      # start from this PR's commits. Forks are skipped because the agent
+      # cannot push to them.
+      - name: Fetch PR branch and base
+        id: pr-refs
+        if: fromJSON(needs.check-mention.outputs.result).prHeadRef && !fromJSON(needs.check-mention.outputs.result).prIsFork
+        continue-on-error: true
+        timeout-minutes: 5
+        shell: bash
+        env:
+          PR_NUMBER: ${{ fromJSON(needs.check-mention.outputs.result).itemNumber }}
+          HEAD_REF: ${{ fromJSON(needs.check-mention.outputs.result).prHeadRef }}
+          BASE_REF: ${{ fromJSON(needs.check-mention.outputs.result).prBaseRef }}
+          NEW_BRANCH: ${{ fromJSON(needs.check-mention.outputs.result).branchName }}
+        run: |
+          head="refs/remotes/origin/$HEAD_REF"
+          base="refs/remotes/origin/$BASE_REF"
+          refspecs=("+refs/heads/$HEAD_REF:$head" "+refs/heads/$BASE_REF:$base")
+          # History is fetched without file contents (a blobless partial clone),
+          # and git downloads a blob the first time something reads it. Nearly
+          # every commit rewrites the 35 MB go-edit.obo, so deepening with
+          # contents costs about a minute per 50 commits; without them the
+          # whole loop takes seconds. Marking origin as a promisor remote is
+          # what allows the later on-demand downloads.
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          # Double the depth until the branches meet, up to max_depth commits
+          # back from each tip (about six months of master).
+          depth=50
+          max_depth=800
+          git fetch --no-tags --filter=blob:none --depth="$depth" origin "${refspecs[@]}"
+          until git merge-base "$base" "$head" >/dev/null; do
+            if (( depth >= max_depth )); then
+              echo "::warning::$HEAD_REF and $BASE_REF share no merge base within $max_depth commits; not fetching more history."
+              break
+            fi
+            git fetch --no-tags --filter=blob:none --deepen="$depth" origin "${refspecs[@]}"
+            depth=$((depth * 2))
+            echo "Deepened to $depth commits"
+          done
+          merge_base=$(git merge-base "$base" "$head") || true
+          if [[ -n $merge_base ]]; then
+            read -r behind ahead < <(git rev-list --left-right --count "$base...$head")
+            echo "Merge base $merge_base: $HEAD_REF is $ahead ahead of and $behind behind $BASE_REF"
+          fi
+
+          # Picked up by the prompt below. Format strings are single-quoted so
+          # the backticks stay literal.
+          {
+            echo 'note<<NOTE_EOF'
+            echo 'PULL REQUEST BRANCHES:'
+            printf 'The head branch of PR #%s, `%s`, and its base, `%s`, are already fetched as `origin/%s` and `origin/%s`' \
+              "$PR_NUMBER" "$HEAD_REF" "$BASE_REF" "$HEAD_REF" "$BASE_REF"
+            if [[ -n $merge_base ]]; then
+              printf ', with enough history to share a merge base. `git merge-base`, `git rev-list --count`, `git diff origin/%s...origin/%s` and `git merge-tree --write-tree` work on them as they are. To refresh either branch, use a plain `git fetch origin <branch>`; never re-fetch them with `--depth`, which would cut the history back and lose the merge base.\n' \
+                "$BASE_REF" "$HEAD_REF"
+            else
+              printf ' (%s commits deep), but they share no merge base within that history, so local ahead/behind counts and test merges will not work. Do not fetch more history; use `gh pr view %s --json mergeable,mergeStateStatus` to check whether the PR merges cleanly.\n' \
+                "$depth" "$PR_NUMBER"
+            fi
+            printf 'HEAD is not on the PR branch. To update this PR, run `git checkout %s`. If the request is for a new PR, branch from the base instead (`git checkout -b %s origin/%s`) so that the new PR does not carry the commits of this one.\n' \
+              "$HEAD_REF" "$NEW_BRANCH" "$BASE_REF"
+            echo 'That history was fetched without file contents, which git downloads the first time a command reads them. Diffs, merges and checkouts need only a few, but avoid commands that read many old versions of a large file, such as `git log -p` or `git blame` on src/ontology/go-edit.obo.'
+            echo 'NOTE_EOF'
+          } >> "$GITHUB_OUTPUT"
 
       - name: Cache Scala CLI dependencies
         if: fromJSON(needs.check-mention.outputs.result).useOdkContainer
@@ -354,10 +477,17 @@ jobs:
             - `gh pr view ${{ fromJSON(needs.check-mention.outputs.result).itemNumber }} --json title,body,comments,reviews`
             - Check for linked issues/PRs mentioned in the body
 
+            GIT HISTORY:
+            This checkout is a shallow clone of a repository whose full history is several GB. Never run `git fetch --unshallow`. Follow these rules for every fetch; otherwise a fetch can download the whole history and outlast this job, or cut off history you already have:
+            - A branch you already have (`origin/<branch>` exists): update it with a plain `git fetch origin <branch>`, which downloads only the commits that are new since your copy. For older commits, use `git fetch --deepen=50 origin <branch>`. Never use `--depth` on it: `--depth` counts from the new tip and can shorten the history you already have, losing a merge base.
+            - A branch you do not have yet: `git fetch --depth=50 origin <branch>`. Never fetch it without `--depth`, and don't use `gh pr checkout`, which fetches without it. A `--depth` fetch can also shorten the history of other branches it overlaps, such as `origin/master`. If you rely on a merge base, run `git merge-base` again afterwards; if it fails, run `git fetch --deepen=50 origin <branch>` for both branches until it succeeds.
+
+            ${{ steps.pr-refs.outputs.note }}
+
             MAKING CHANGES:
             If you need to modify files:
             1. Create a branch: `git checkout -b ${{ fromJSON(needs.check-mention.outputs.result).branchName }}`
-               (unless requested to update an existing branch/PR, in which case check out and work on that branch)
+               (unless requested to update an existing branch/PR, in which case check out and work on that branch; see GIT HISTORY above for how to get it)
             2. Make your changes and commit with descriptive messages
             3. Push the branch: `git push -u origin ${{ fromJSON(needs.check-mention.outputs.result).branchName }}`
             4. Create a PR using `gh pr create` with a clear title and description
@@ -384,8 +514,11 @@ jobs:
           claude_args: |
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,LS,MultiEdit,NotebookEdit,TodoRead,TodoWrite,WebFetch,WebSearch"
             --model "${{ env.MODEL }}"
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          # Auth: the ANTHROPIC_API_KEY secret, when present, is used exclusively
+          # (pay-per-use); delete it to return to CLAUDE_CODE_OAUTH_TOKEN (Claude
+          # subscription). Same convention as monarch-initiative/dismech.
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_code_oauth_token: ${{ secrets.ANTHROPIC_API_KEY == '' && secrets.CLAUDE_CODE_OAUTH_TOKEN || '' }}
           show_full_output: true
 
       - name: Upload Claude output
