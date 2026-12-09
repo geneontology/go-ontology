@@ -169935,7 +169935,7 @@ id: GO:0030674
 name: protein-macromolecule adaptor activity
 namespace: molecular_function
 def: "An adaptor activity that brings together two or more macromolecules in contact, permitting those molecules to function in a coordinated way. The adaptor can bring together two proteins, or a protein and another macromolecule such as a lipid or a nucleic acid." [GOC:bf, GOC:mah, GOC:vw]
-comment: Note that protein complex scaffolds should use GO:0140378 protein complex scaffold activity.
+comment: Note that protein complex scaffolds should use protein complex scaffold activity (GO:0140378). Factors that bind subunits or subcomplexes to help a complex assemble, and that are not part of the finished complex, should use protein-containing complex assembly chaperone activity (GO:7770176).
 subset: goslim_chembl
 subset: goslim_yeast
 synonym: "protein binding, bridging" EXACT []
@@ -263488,7 +263488,7 @@ id: GO:0044183
 name: protein folding chaperone
 namespace: molecular_function
 def: "Binding to a protein or a protein-containing complex to assist the protein folding process." [GOC:mtg_cambridge_2009]
-comment: Note that a protein folding chaperone binds an unfolded protein to fold it. Do not confuse with unfolded protein holdase activity, which binds an unfolded protein and keeps it unfolded to deliver it to its final destination.
+comment: Note that a protein folding chaperone binds an unfolded protein to fold it. Do not confuse with unfolded protein holdase activity (GO:0140309), which binds an unfolded protein and keeps it unfolded to deliver it to its final destination, or with protein-containing complex assembly chaperone activity (GO:7770176), which carries a subunit or subcomplex and hands it on during complex assembly without actively folding it.
 subset: goslim_chembl
 subset: goslim_drosophila
 subset: goslim_generic
@@ -332758,6 +332758,7 @@ name: chaperone-mediated protein complex assembly
 namespace: biological_process
 alt_id: GO:0034619
 def: "The aggregation, arrangement and bonding together of a set of components to form a protein complex, mediated by chaperone molecules that do not form part of the finished complex." [GOC:ai]
+comment: For the molecular function of the assembly factors that carry out this process, consider protein-containing complex assembly chaperone activity (GO:7770176). Proteins that only fold subunits should be annotated to protein folding chaperone (GO:0044183).
 synonym: "cellular chaperone-mediated protein complex assembly" EXACT []
 synonym: "chaperone activity" RELATED []
 synonym: "protein complex assembly, multichaperone pathway" EXACT []
@@ -468980,7 +468981,7 @@ id: GO:0140309
 name: unfolded protein holdase activity
 namespace: molecular_function
 def: "A protein carrier activity that binds to a protein in an unfolded state and escorts it to an acceptor molecule or to a specific location. The unfolded protein carrier prevents aggregation of the target protein until it is delivered to its final destination." [PMID:39488384]
-comment: Note that an holdase binds an unfolded protein and keeps it unfolded, unlike a protein folding chaperone, which binds an unfolded protein to fold it.
+comment: Note that a holdase binds an unfolded protein and keeps it unfolded, unlike a protein folding chaperone (GO:0044183), which binds an unfolded protein to fold it. For factors that carry a subunit or subcomplex and hand it on to an assembly intermediate or partner subunits during complex assembly, use protein-containing complex assembly chaperone activity (GO:7770176).
 synonym: "carbohydrate-binding holdase" NARROW []
 synonym: "holdase" EXACT []
 synonym: "holdase-carrier chaperone" EXACT []
@@ -469841,6 +469842,7 @@ id: GO:0140378
 name: protein complex scaffold activity
 namespace: molecular_function
 def: "A structural molecule activity of a protein-containing complex component that serves to hold the complex together. Protein complex scaffolds are integral members of complexes." [PMID:41298522]
+comment: Note that a protein complex scaffold is a stable component of the complex. Assembly factors that bind subunits or subcomplexes during assembly and leave before the complex is complete should use protein-containing complex assembly chaperone activity (GO:7770176).
 synonym: "protein-complex scaffolding activity" EXACT []
 synonym: "protein-containing complex scaffold activity" EXACT []
 is_a: GO:0005198 ! structural molecule activity
@@ -623605,6 +623607,19 @@ intersection_of: negatively_regulates_in_another_organism GO:0098609 ! cell-cell
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32985" xsd:anyURI
 created_by: pg
 creation_date: 2026-12-08T15:58:25Z
+
+[Term]
+id: GO:7770176
+name: protein-containing complex assembly chaperone activity
+namespace: molecular_function
+def: "A protein carrier activity that binds a subunit or subcomplex of a protein-containing complex and associates with it until it is handed over to an assembly intermediate or to partner subunits for incorporation into the complex. Assembly factors dissociate during complex assembly and are not a component of the final complex." [PMID:24385928, PMID:24841564]
+comment: Note that a complex assembly chaperone binds a subunit or subcomplex and hands it on to an assembly intermediate or to partner subunits; it is not part of the finished complex. Do not confuse with protein folding chaperone (GO:0044183), which actively folds its client; with unfolded protein holdase activity (GO:0140309), which keeps its client unfolded until it is delivered; with protein complex scaffold activity (GO:0140378), which is a stable component of the complex; or with protein-macromolecule adaptor activity (GO:0030674), which brings macromolecules together so they can function in a coordinated way. For histones deposited as nucleosomes, use histone chaperone activity (GO:0140713).
+synonym: "assembly chaperone activity" EXACT []
+is_a: GO:0140597 ! protein carrier activity
+relationship: part_of GO:0051131 ! chaperone-mediated protein complex assembly
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33071" xsd:anyURI
+created_by: pg
+creation_date: 2026-12-09T07:45:13Z
 
 [Typedef]
 id: acts_on_population_of
