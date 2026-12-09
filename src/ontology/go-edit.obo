@@ -263488,7 +263488,7 @@ id: GO:0044183
 name: protein folding chaperone
 namespace: molecular_function
 def: "Binding to a protein or a protein-containing complex to assist the protein folding process." [GOC:mtg_cambridge_2009]
-comment: Note that a protein folding chaperone binds an unfolded protein to fold it. Do not confuse with unfolded protein holdase activity (GO:0140309), which binds an unfolded protein and keeps it unfolded to deliver it to its final destination, or with protein-containing complex assembly chaperone activity (GO:7770176), which carries a subunit or subcomplex and hands it on during complex assembly without actively folding it.
+comment: Note that a protein folding chaperone binds an unfolded protein to fold it. Do not confuse with unfolded protein holdase activity (GO:0140309), which binds an unfolded protein and keeps it unfolded to deliver it to its final destination, or with protein-containing complex assembly chaperone activity (GO:7770176), which binds a subunit or subcomplex and hands it on during complex assembly without actively folding it.
 subset: goslim_chembl
 subset: goslim_drosophila
 subset: goslim_generic
@@ -468981,7 +468981,7 @@ id: GO:0140309
 name: unfolded protein holdase activity
 namespace: molecular_function
 def: "A protein carrier activity that binds to a protein in an unfolded state and escorts it to an acceptor molecule or to a specific location. The unfolded protein carrier prevents aggregation of the target protein until it is delivered to its final destination." [PMID:39488384]
-comment: Note that a holdase binds an unfolded protein and keeps it unfolded, unlike a protein folding chaperone (GO:0044183), which binds an unfolded protein to fold it. For factors that carry a subunit or subcomplex and hand it on to an assembly intermediate or partner subunits during complex assembly, use protein-containing complex assembly chaperone activity (GO:7770176).
+comment: Note that a holdase binds an unfolded protein and keeps it unfolded, unlike a protein folding chaperone (GO:0044183), which binds an unfolded protein to fold it. For factors that bind a subunit or subcomplex and hand it on to an assembly intermediate or partner subunits during complex assembly, use protein-containing complex assembly chaperone activity (GO:7770176).
 synonym: "carbohydrate-binding holdase" NARROW []
 synonym: "holdase" EXACT []
 synonym: "holdase-carrier chaperone" EXACT []
