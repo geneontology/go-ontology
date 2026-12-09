@@ -46571,7 +46571,7 @@ def: "Catalysis of the reaction: ATP + [eukaryotic translation initiation factor
 xref: EC:2.7.11.1 {source="skos:broadMatch"}
 is_a: GO:0004674 ! protein serine/threonine kinase activity
 is_a: onlyin:2759
-relationship: part_of GO:0010998 ! regulation of translational initiation by eIF2 alpha phosphorylation
+relationship: part_of GO:0043558 ! regulation of translational initiation in response to stress
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28520" xsd:anyURI
 
 [Term]
@@ -110262,28 +110262,28 @@ creation_date: 2009-06-10T11:18:22Z
 
 [Term]
 id: GO:0010998
-name: regulation of translational initiation by eIF2 alpha phosphorylation
+name: obsolete regulation of translational initiation by eIF2 alpha phosphorylation
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of translation initiation in response to stress by the phosphorylation of eIF2 alpha." [GOC:BHF, GOC:dph, GOC:hjd, GOC:tb]
-comment: Consider also annotating to 'eukaryotic translation initiation factor 2alpha kinase activity ; GO:0004694'.
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of translation initiation in response to stress by the phosphorylation of eIF2 alpha." [GOC:BHF, GOC:dph, GOC:hjd, GOC:tb]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "eIF2 alpha phosphorylation in response to stress" EXACT [GOC:bf]
 synonym: "regulation of translational initiation by eIF2 alpha phosphorylation in response to stress" EXACT [GOC:bf]
-is_a: GO:0006468 ! protein phosphorylation
-is_a: GO:0043558 ! regulation of translational initiation in response to stress
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0140467
+consider: GO:0004694
 created_by: tb
 creation_date: 2009-06-10T11:27:47Z
 
 [Term]
 id: GO:0010999
-name: regulation of eIF2 alpha phosphorylation by heme
+name: obsolete regulation of eIF2 alpha phosphorylation by heme
 namespace: biological_process
-def: "Any process that modulates the rate, frequency, or extent of eIF2 alpha phosphorylation as a result of heme levels." [GOC:BHF, GOC:dph, GOC:tb]
-subset: gocheck_obsoletion_candidate
-is_a: GO:0001932 ! regulation of protein phosphorylation
-is_a: GO:0080135 ! regulation of cellular response to stress
-relationship: regulates GO:0010998 ! regulation of translational initiation by eIF2 alpha phosphorylation
+def: "OBSOLETE. Any process that modulates the rate, frequency, or extent of eIF2 alpha phosphorylation as a result of heme levels." [GOC:BHF, GOC:dph, GOC:tb]
+comment: The reason for obsoletion is that this term represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
 created_by: tb
 creation_date: 2009-06-10T11:42:10Z
 
@@ -234288,14 +234288,16 @@ creation_date: 2015-02-05T09:52:13Z
 
 [Term]
 id: GO:0036492
-name: eiF2alpha phosphorylation in response to endoplasmic reticulum stress
+name: obsolete eiF2alpha phosphorylation in response to endoplasmic reticulum stress
 namespace: biological_process
-def: "The addition of a phosphate group on to the translation initiation factor eIF2alpha, as a result of endoplasmic reticulum stress." [GOC:bf, GOC:PARL, PMID:14676213, PMID:16835242]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The addition of a phosphate group on to the translation initiation factor eIF2alpha, as a result of endoplasmic reticulum stress." [GOC:bf, GOC:PARL, PMID:14676213, PMID:16835242]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "eiF2alpha phosphorylation in response to ER stress" EXACT [GOC:bf]
 synonym: "regulation of translation initiation by eiF2alpha phosphorylation in response to endoplasmic reticulum stress" EXACT [GOC:bf]
-is_a: GO:0010998 ! regulation of translational initiation by eIF2 alpha phosphorylation
-is_a: GO:0036491 ! regulation of translation initiation in response to endoplasmic reticulum stress
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0036499
+consider: GO:0004694
 created_by: bf
 creation_date: 2015-02-05T09:53:21Z
 
@@ -234337,27 +234339,25 @@ creation_date: 2015-02-05T10:13:38Z
 
 [Term]
 id: GO:0036496
-name: regulation of translational initiation by eIF2 alpha dephosphorylation
+name: obsolete regulation of translational initiation by eIF2 alpha dephosphorylation
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of translation initiation in response to stress by the dephosphorylation of eIF2 alpha." [GOC:bf, GOC:PARL]
-subset: gocheck_obsoletion_candidate
-is_a: GO:0006470 ! protein dephosphorylation
-is_a: GO:0008152 ! metabolic process
-is_a: GO:0032535 ! regulation of cellular component size
-is_a: GO:0043558 ! regulation of translational initiation in response to stress
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of translation initiation in response to stress by the dephosphorylation of eIF2 alpha." [GOC:bf, GOC:PARL]
+comment: The reason for obsoletion is that this term represents a molecular function.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
 created_by: bf
 creation_date: 2015-02-05T10:21:31Z
 
 [Term]
 id: GO:0036497
-name: eIF2alpha dephosphorylation in response to endoplasmic reticulum stress
+name: obsolete eIF2alpha dephosphorylation in response to endoplasmic reticulum stress
 namespace: biological_process
-def: "The removal of a phosphate group from the translation initiation factor eIF2alpha, as a result of endoplasmic reticulum stress." [GOC:bf, GOC:PARL, PMID:16835242]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The removal of a phosphate group from the translation initiation factor eIF2alpha, as a result of endoplasmic reticulum stress." [GOC:bf, GOC:PARL, PMID:16835242]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "eIF2alpha dephosphorylation in response to ER stress" EXACT [GOC:bf]
 synonym: "regulation of translation initiation by eIF2alpha dephosphorylation in response to endoplasmic reticulum stress" EXACT [GOC:bf]
-is_a: GO:0036491 ! regulation of translation initiation in response to endoplasmic reticulum stress
-is_a: GO:0036496 ! regulation of translational initiation by eIF2 alpha dephosphorylation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
 created_by: bf
 creation_date: 2015-02-05T10:24:18Z
 
@@ -234366,7 +234366,6 @@ id: GO:0036498
 name: IRE1-mediated unfolded protein response
 namespace: biological_process
 def: "The series of molecular signals mediated by the endoplasmic reticulum stress sensor IRE1 (Inositol-requiring transmembrane kinase/endonuclease). Begins with activation of IRE1 in response to endoplasmic reticulum (ER) stress, and ends with regulation of a downstream cellular process, e.g. transcription. One target of activated IRE1 is the transcription factor HAC1 in yeast, or XBP1 in mammals; IRE1 cleaves an intron of a mRNA coding for HAC1/XBP1 to generate an activated HAC1/XBP1 transcription factor, which controls the up regulation of UPR-related genes. At least in mammals, IRE1 can also signal through additional intracellular pathways including JNK and NF-kappaB." [GOC:bf, GOC:PARL, PMID:22013210]
-comment: Consider also annotating to 'eiF2alpha phosphorylation in response to endoplasmic reticulum stress ; GO:0036492' or its descendants.
 synonym: "endoplasmic reticulum unfolded protein response; IRE1 signaling" EXACT [GOC:bf]
 synonym: "ERN1-mediated unfolded protein response" RELATED [HGNC:3449]
 synonym: "inositol-requiring enzyme 1-mediated unfolded protein response" RELATED [HGNC:3449]
@@ -361766,34 +361765,31 @@ creation_date: 2009-06-12T01:58:23Z
 
 [Term]
 id: GO:0060734
-name: regulation of endoplasmic reticulum stress-induced eIF2 alpha phosphorylation
+name: obsolete regulation of endoplasmic reticulum stress-induced eIF2 alpha phosphorylation
 namespace: biological_process
-def: "Any process that modulates the rate, frequency, or extent of eIF2 alpha phosphorylation as a cellular response to endoplasmic reticulum stress." [GOC:dph, GOC:tb]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. Any process that modulates the rate, frequency, or extent of eIF2 alpha phosphorylation as a cellular response to endoplasmic reticulum stress." [GOC:dph, GOC:tb]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "regulation of eIF2 alpha phosphorylation by endoplasmic reticulum stress" EXACT []
 synonym: "regulation of eIF2 alpha phosphorylation by ER stress" EXACT [GOC:dph, GOC:tb]
 synonym: "regulation of ER stress-induced eIF2 alpha phosphorylation" EXACT [GOC:bf]
-is_a: GO:0001932 ! regulation of protein phosphorylation
-is_a: GO:0080135 ! regulation of cellular response to stress
-relationship: regulates GO:0034976 ! response to endoplasmic reticulum stress
-relationship: regulates GO:0036492 ! eiF2alpha phosphorylation in response to endoplasmic reticulum stress
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0036499
 created_by: dph
 creation_date: 2009-06-12T02:15:16Z
 
 [Term]
 id: GO:0060735
-name: regulation of eIF2 alpha phosphorylation by dsRNA
+name: obsolete regulation of eIF2 alpha phosphorylation by dsRNA
 namespace: biological_process
-def: "Any process that modulates the rate, frequency, or extent of eIF2 alpha phosphorylation as a cellular response to double-stranded RNA." [GOC:dph, GOC:tb]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. Any process that modulates the rate, frequency, or extent of eIF2 alpha phosphorylation as a cellular response to double-stranded RNA." [GOC:dph, GOC:tb]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "regulation of eIF2 alpha phosphorylation by double-stranded RNA" EXACT [GOC:dph]
 synonym: "regulation of eIF2 alpha phosphorylation by PKR" NARROW [GOC:dph, GOC:tb]
-is_a: GO:0001932 ! regulation of protein phosphorylation
-is_a: GO:0080135 ! regulation of cellular response to stress
-relationship: part_of GO:0071359 ! cellular response to dsRNA
-relationship: regulates GO:0010998 ! regulation of translational initiation by eIF2 alpha phosphorylation
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
 created_by: dph
 creation_date: 2009-06-12T02:27:14Z
 
@@ -556172,10 +556168,10 @@ creation_date: 2015-02-09T10:56:51Z
 
 [Term]
 id: GO:1903912
-name: negative regulation of endoplasmic reticulum stress-induced eIF2 alpha phosphorylation
+name: obsolete negative regulation of endoplasmic reticulum stress-induced eIF2 alpha phosphorylation
 namespace: biological_process
-def: "Any process that stops, prevents or reduces the frequency, rate or extent of endoplasmic reticulum stress-induced eiF2alpha phosphorylation." [GO_REF:0000058, GOC:bf, GOC:PARL, GOC:TermGenie, PMID:16835242]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. Any process that stops, prevents or reduces the frequency, rate or extent of endoplasmic reticulum stress-induced eiF2alpha phosphorylation." [GO_REF:0000058, GOC:bf, GOC:PARL, GOC:TermGenie, PMID:16835242]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "down regulation of eiF2alpha phosphorylation in response to endoplasmic reticulum stress" EXACT [GOC:TermGenie]
 synonym: "down regulation of eiF2alpha phosphorylation in response to ER stress" EXACT [GOC:TermGenie]
 synonym: "down regulation of regulation of translation initiation by eiF2alpha phosphorylation in response to endoplasmic reticulum stress" EXACT [GOC:TermGenie]
@@ -556192,9 +556188,10 @@ synonym: "negative regulation of eiF2alpha phosphorylation in response to endopl
 synonym: "negative regulation of eiF2alpha phosphorylation in response to ER stress" EXACT [GOC:TermGenie]
 synonym: "negative regulation of ER stress-induced eIF2 alpha phosphorylation" EXACT [GOC:bf]
 synonym: "negative regulation of regulation of translation initiation by eiF2alpha phosphorylation in response to endoplasmic reticulum stress" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: negatively_regulates GO:0036492 ! eiF2alpha phosphorylation in response to endoplasmic reticulum stress
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:1903898
 created_by: bf
 creation_date: 2015-02-09T10:58:55Z
 
@@ -623678,6 +623675,20 @@ relationship: part_of GO:0043332 ! mating projection tip
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33046" xsd:anyURI
 created_by: ai4c-agent
 creation_date: 2026-12-09T18:04:14Z
+
+[Term]
+id: GO:7770179
+name: farnesyl phosphate phosphatase activity
+namespace: molecular_function
+def: "Catalysis of the reaction: (2E,6E)-farnesyl phosphate + H2O = (2E,6E)-farnesol + phosphate." [PMID:19168029, PMID:20110354, RHEA:48132]
+synonym: "farnesyl monophosphate phosphatase activity" EXACT []
+synonym: "FMP phosphatase activity" EXACT []
+xref: MetaCyc:RXN-11777
+xref: RHEA:48132 {source="skos:exactMatch"}
+is_a: GO:0016791 ! phosphatase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33038" xsd:anyURI
+created_by: ai4c-agent
+creation_date: 2026-12-09T18:26:36Z
 
 [Typedef]
 id: acts_on_population_of
