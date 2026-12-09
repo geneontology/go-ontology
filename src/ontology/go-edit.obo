@@ -255635,11 +255635,12 @@ is_a: GO:0019865 ! immunoglobulin binding
 id: GO:0043473
 name: pigmentation
 namespace: biological_process
-def: "The accumulation of pigment in an organism, tissue or cell, either by increased deposition or by increased number of cells." [GOC:jl]
+def: "The accumulation or redistribution of pigment in an organism, tissue or cell, by increased deposition of pigment, by an increased number of pigment-containing cells, or by a change in the distribution of pigment within cells or tissues." [GOC:jl]
 subset: goslim_chembl
 subset: goslim_pir
 is_a: GO:0008150 ! biological_process
 is_a: onlyin:131567
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
 
 [Term]
 id: GO:0043474
@@ -255686,7 +255687,8 @@ name: pigment accumulation in response to UV light
 namespace: biological_process
 def: "The aggregation of coloring matter in a particular location in an organism, tissue or cell, occurring in response to a UV light stimulus." [GOC:jl]
 is_a: GO:0009411 ! response to UV
-is_a: GO:0043476 ! pigment accumulation
+is_a: GO:0043473 ! pigmentation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
 
 [Term]
 id: GO:0043479
@@ -309564,6 +309566,8 @@ namespace: biological_process
 def: "The developmental process that results in the deposition of coloring matter in an organism, tissue or cell." [ISBN:0582227089]
 synonym: "pigmentation during development" RELATED []
 is_a: GO:0043473 ! pigmentation
+is_a: GO:0032502 ! developmental process
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
 
 [Term]
 id: GO:0048067
@@ -315957,8 +315961,9 @@ name: pigment granule maturation
 namespace: biological_process
 def: "Steps required to form a membrane-bounded organelle into a pigment granule containing pigment. Maturation is a developmental process, independent of morphogenetic (shape) change, that is required for a cell or structure to attain its fully functional state." [GOC:dgh, GOC:jid, GOC:mh]
 is_a: GO:0021700 ! developmental maturation
-is_a: GO:0043482 ! cellular pigment accumulation
+is_a: GO:0033059 ! cellular pigmentation
 relationship: part_of GO:0050931 ! pigment cell differentiation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
 
 [Term]
 id: GO:0048758
@@ -409355,10 +409360,11 @@ namespace: biological_process
 def: "The process in which melanin is produced in the appressorium of the symbiont. Melanization of the appressorium increases turgor pressure in the appressorium." [GOC:pamgo_curators, PMID:28165657, Wikipedia:Appressorium]
 synonym: "maintenance of turgor in appressorium by melanization" RELATED []
 synonym: "melanization of appressorium to maintain turgor pressure" EXACT []
-is_a: GO:0043476 ! pigment accumulation
+is_a: GO:0043473 ! pigmentation
 relationship: has_part GO:0042438 ! melanin biosynthetic process
 relationship: part_of GO:0075035 ! appressorium maturation
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21505" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
 
 [Term]
 id: GO:0075045
@@ -463524,10 +463530,11 @@ creation_date: 2021-02-09T18:41:07Z
 id: GO:0120305
 name: regulation of pigmentation
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of the deposition or modulates the distribution of coloring matter in an organism." [GOC:krc]
+def: "Any process that modulates the frequency, rate or extent of pigmentation." [GOC:krc]
 intersection_of: GO:0065007 ! biological regulation
 intersection_of: regulates GO:0043473 ! pigmentation
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20524" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
 created_by: krc
 creation_date: 2021-02-09T19:37:35Z
 
