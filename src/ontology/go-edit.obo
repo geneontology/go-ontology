@@ -110271,7 +110271,6 @@ synonym: "regulation of translational initiation by eIF2 alpha phosphorylation i
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
 is_obsolete: true
 consider: GO:0004694
-consider: GO:0032057
 created_by: tb
 creation_date: 2009-06-10T11:27:47Z
 
@@ -110284,7 +110283,6 @@ comment: The reason for obsoletion is that this term represents a molecular func
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
 is_obsolete: true
-consider: GO:0140468
 created_by: tb
 creation_date: 2009-06-10T11:42:10Z
 
@@ -234298,7 +234296,6 @@ synonym: "regulation of translation initiation by eiF2alpha phosphorylation in r
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
 is_obsolete: true
 consider: GO:0004694
-consider: GO:0036495
 created_by: bf
 creation_date: 2015-02-05T09:53:21Z
 
@@ -234346,7 +234343,6 @@ def: "OBSOLETE. Any process that modulates the frequency, rate or extent of tran
 comment: The reason for obsoletion is that this term represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
 is_obsolete: true
-consider: GO:0032058
 created_by: bf
 creation_date: 2015-02-05T10:21:31Z
 
@@ -234360,7 +234356,6 @@ synonym: "eIF2alpha dephosphorylation in response to ER stress" EXACT [GOC:bf]
 synonym: "regulation of translation initiation by eIF2alpha dephosphorylation in response to endoplasmic reticulum stress" EXACT [GOC:bf]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
 is_obsolete: true
-consider: GO:0036494
 created_by: bf
 creation_date: 2015-02-05T10:24:18Z
 
@@ -361778,7 +361773,6 @@ synonym: "regulation of ER stress-induced eIF2 alpha phosphorylation" EXACT [GOC
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
 is_obsolete: true
-consider: GO:1903897
 created_by: dph
 creation_date: 2009-06-12T02:15:16Z
 
@@ -361793,7 +361787,6 @@ synonym: "regulation of eIF2 alpha phosphorylation by PKR" NARROW [GOC:dph, GOC:
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
 is_obsolete: true
-consider: GO:0071359
 created_by: dph
 creation_date: 2009-06-12T02:27:14Z
 
@@ -556195,7 +556188,6 @@ synonym: "negative regulation of regulation of translation initiation by eiF2alp
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
 is_obsolete: true
-consider: GO:1903898
 created_by: bf
 creation_date: 2015-02-09T10:58:55Z
 
