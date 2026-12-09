@@ -623615,6 +623615,7 @@ namespace: molecular_function
 def: "A protein carrier activity that binds a subunit or subcomplex of a protein-containing complex and associates with it until it is handed over to an assembly intermediate or to partner subunits for incorporation into the complex. Assembly factors dissociate during complex assembly and are not a component of the final complex." [PMID:24385928, PMID:24841564]
 comment: Note that a complex assembly chaperone binds a subunit or subcomplex and hands it on to an assembly intermediate or to partner subunits; it is not part of the finished complex. Do not confuse with protein folding chaperone (GO:0044183), which actively folds its client; with unfolded protein holdase activity (GO:0140309), which keeps its client unfolded until it is delivered; with protein complex scaffold activity (GO:0140378), which is a stable component of the complex; or with protein-macromolecule adaptor activity (GO:0030674), which brings macromolecules together so they can function in a coordinated way. For histones deposited as nucleosomes, use histone chaperone activity (GO:0140713).
 synonym: "assembly chaperone activity" EXACT []
+synonym: "protein-containing complex assembly factor activity" RELATED []
 is_a: GO:0140597 ! protein carrier activity
 relationship: part_of GO:0051131 ! chaperone-mediated protein complex assembly
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33071" xsd:anyURI
