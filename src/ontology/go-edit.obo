@@ -474763,7 +474763,7 @@ name: protein-containing complex destabilizing activity
 namespace: molecular_function
 def: "A molecular function that involves direct binding to one of the subunits of a protein-containing complex and promoting the dissociation of one or many subunits. This often happens by changing the conformation of the protein being bound, which decreases its affinity for the rest of the complex." [PMID:23727094, PMID:29779865, PMID:34836783]
 synonym: "protein unfoldase activity" BROAD []
-is_a: GO:0003674 ! molecular_function
+is_a: GO:7770177 ! protein-containing complex chaperone activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23065" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23088" xsd:anyURI
 created_by: pg
@@ -474774,7 +474774,7 @@ id: GO:0140777
 name: protein-containing complex stabilizing activity
 namespace: molecular_function
 def: "A molecular function that involves direct binding to one of the subunits of a protein-containing complex, thus preventing an interaction with a factor that would promote dissociation of the complex." [PMID:34040253]
-is_a: GO:0003674 ! molecular_function
+is_a: GO:7770177 ! protein-containing complex chaperone activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23065" xsd:anyURI
 created_by: pg
 creation_date: 2022-03-23T12:57:00Z
@@ -623620,11 +623620,23 @@ def: "Binding to a subunit or subcomplex of a protein-containing complex and ass
 comment: Note that a complex assembly chaperone binds a subunit or subcomplex and hands it on to an assembly intermediate or to partner subunits; it is not part of the finished complex. Do not confuse with protein folding chaperone (GO:0044183), which actively folds its client; with unfolded protein holdase activity (GO:0140309), which keeps its client unfolded until it is delivered; with protein complex scaffold activity (GO:0140378), which is a stable component of the complex; or with protein-macromolecule adaptor activity (GO:0030674), which brings macromolecules together so they can function in a coordinated way. For histones deposited as nucleosomes, use histone chaperone activity (GO:0140713).
 synonym: "assembly chaperone activity" EXACT []
 synonym: "protein-containing complex assembly factor activity" RELATED []
-is_a: GO:0003674 ! molecular_function
+is_a: GO:7770177 ! protein-containing complex chaperone activity
 relationship: part_of GO:0051131 ! chaperone-mediated protein complex assembly
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33071" xsd:anyURI
 created_by: pg
 creation_date: 2026-12-09T07:45:13Z
+
+[Term]
+id: GO:7770177
+name: protein-containing complex chaperone activity
+namespace: molecular_function
+def: "A molecular function that involves binding to a protein-containing complex, or to one of its subunits or subcomplexes, to promote its assembly, maintain its stability, or promote its disassembly." [GOC:curators]
+comment: Note that this term is in the subset of terms that should not be used for direct gene product annotation. Instead, select a child term or, if no appropriate child term exists, please request a new term. Direct annotations to this term may be amended during annotation QC.
+subset: gocheck_do_not_annotate
+is_a: GO:0003674 ! molecular_function
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33071" xsd:anyURI
+created_by: pg
+creation_date: 2026-12-09T14:09:11Z
 
 [Typedef]
 id: acts_on_population_of
