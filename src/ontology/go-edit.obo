@@ -66572,7 +66572,6 @@ xref: MetaCyc:PWY-4722 {source="skos:narrowMatch"}
 xref: MetaCyc:PWY-4741 {source="skos:narrowMatch"}
 intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:16737 ! creatinine
-property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32990" xsd:anyURI
 
 [Term]
 id: GO:0006603
@@ -148667,7 +148666,6 @@ xref: MetaCyc:P621-PWY
 is_a: GO:0042178 ! xenobiotic catabolic process
 intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:28579 ! epsilon-caprolactam
-property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32990" xsd:anyURI
 
 [Term]
 id: GO:0019385
@@ -169737,7 +169735,6 @@ synonym: "beta-lactam antibiotic synthesis" EXACT []
 is_a: GO:0017000 ! antibiotic biosynthetic process
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:27933 ! beta-lactam antibiotic
-property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32990" xsd:anyURI
 
 [Term]
 id: GO:0030655
@@ -169750,7 +169747,6 @@ synonym: "beta-lactam antibiotic degradation" EXACT []
 is_a: GO:0017001 ! antibiotic catabolic process
 intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:27933 ! beta-lactam antibiotic
-property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32990" xsd:anyURI
 
 [Term]
 id: GO:0030656
@@ -287002,7 +286998,6 @@ synonym: "creatinine metabolism" EXACT []
 is_a: GO:0044281 ! small molecule metabolic process
 intersection_of: GO:0008152 ! metabolic process
 intersection_of: has_primary_input_or_output CHEBI:16737 ! creatinine
-property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32990" xsd:anyURI
 
 [Term]
 id: GO:0046450
@@ -502577,6 +502572,7 @@ synonym: "Pseurotin breakdown" RELATED [GOC:TermGenie]
 synonym: "Pseurotin catabolic process" RELATED [GOC:TermGenie]
 synonym: "Pseurotin catabolism" RELATED [GOC:TermGenie]
 synonym: "Pseurotin degradation" RELATED [GOC:TermGenie]
+is_a: GO:0090487 ! secondary metabolite catabolic process
 intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:64535 ! pseurotin A
 created_by: di
@@ -502596,6 +502592,7 @@ synonym: "Pseurotin biosynthesis" RELATED [GOC:TermGenie]
 synonym: "Pseurotin biosynthetic process" RELATED [GOC:TermGenie]
 synonym: "Pseurotin formation" RELATED [GOC:TermGenie]
 synonym: "Pseurotin synthesis" RELATED [GOC:TermGenie]
+is_a: GO:0044550 ! secondary metabolite biosynthetic process
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:64535 ! pseurotin A
 created_by: di
