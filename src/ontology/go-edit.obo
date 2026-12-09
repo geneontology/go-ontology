@@ -41760,10 +41760,12 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0004408
 name: holocytochrome-c synthase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: holocytochrome c = apocytochrome c + heme." [EC:4.4.1.17]
+def: "Catalysis of the reaction: holo-[c-type cytochrome] = apo-[c-type cytochrome] + heme b. In the reverse direction, heme is covalently attached via thioether bonds to the two cysteines of a CXXCH motif in an apocytochrome, such as cytochrome c or cytochrome c1." [EC:4.4.1.17, PMID:1499554, RHEA:22648]
 synonym: "cytochrome c heme-lyase activity" RELATED [EC:4.4.1.17]
 synonym: "cytochrome c synthase activity" RELATED [EC:4.4.1.17]
+synonym: "cytochrome c1 heme-lyase activity" NARROW [PMID:1499554]
 synonym: "holocytochrome c synthetase activity" RELATED [EC:4.4.1.17]
+synonym: "holocytochrome c-type synthase activity" EXACT []
 synonym: "holocytochrome-c apocytochrome-c-lyase (heme-forming)" RELATED [EC:4.4.1.17]
 synonym: "holocytochrome-c apocytochrome-c-lyase activity" RELATED [EC:4.4.1.17]
 xref: EC:4.4.1.17 {source="skos:exactMatch"}
@@ -41772,6 +41774,7 @@ xref: RHEA:22648 {source="skos:exactMatch"}
 is_a: GO:0016846 ! carbon-sulfur lyase activity
 is_a: GO:0140096 ! catalytic activity, acting on a protein
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32773" xsd:anyURI
 
 [Term]
 id: GO:0004409
