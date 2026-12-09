@@ -195743,9 +195743,10 @@ is_a: GO:0040011 ! locomotion
 id: GO:0033059
 name: cellular pigmentation
 namespace: biological_process
-def: "The deposition or aggregation of coloring matter in a cell." [GOC:mtg_MIT_16mar07]
+def: "The deposition, aggregation or dispersal of coloring matter in a cell." [GOC:mtg_MIT_16mar07, PMID:32898924]
 is_a: GO:0009987 ! cellular process
 is_a: GO:0043473 ! pigmentation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
 
 [Term]
 id: GO:0033060
@@ -255635,7 +255636,7 @@ is_a: GO:0019865 ! immunoglobulin binding
 id: GO:0043473
 name: pigmentation
 namespace: biological_process
-def: "The accumulation or redistribution of pigment in an organism, tissue or cell, by increased deposition of pigment, by an increased number of pigment-containing cells, or by a change in the distribution of pigment within cells or tissues." [GOC:jl]
+def: "The accumulation or redistribution of pigment in an organism, tissue or cell, by increased deposition of pigment, by an increased number of pigment-containing cells, or by a change in the distribution of pigment within cells or tissues." [GOC:jl, PMID:32898924]
 subset: goslim_chembl
 subset: goslim_pir
 is_a: GO:0008150 ! biological_process
