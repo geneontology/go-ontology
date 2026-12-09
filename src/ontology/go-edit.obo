@@ -623668,7 +623668,7 @@ id: GO:7770178
 name: mating projection cell-cell fusion site
 namespace: cellular_component
 def: "The region of the mating projection tip where two mating partner cells make contact, and where the cell wall is locally removed and the plasma membranes fuse to form and expand a fusion pore during cytogamy." [PMID:42838050]
-comment: For the aster-like actin structure that forms at this site, consider GO:1990819 (mating projection actin fusion focus).
+comment: The adjacent cortical actin structure is represented by GO:1990819 (mating projection actin fusion focus).
 synonym: "fusion site" BROAD [PMID:42838050]
 is_a: GO:0110165 ! cellular anatomical structure
 relationship: part_of GO:0043332 ! mating projection tip
