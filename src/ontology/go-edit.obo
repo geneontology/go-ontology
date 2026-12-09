@@ -623663,6 +623663,20 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 created_by: pg
 creation_date: 2026-12-09T14:09:11Z
 
+[Term]
+id: GO:7770179
+name: farnesyl phosphate phosphatase activity
+namespace: molecular_function
+def: "Catalysis of the reaction: (2E,6E)-farnesyl phosphate + H2O = (2E,6E)-farnesol + phosphate." [PMID:19168029, PMID:20110354, RHEA:48132]
+synonym: "farnesyl monophosphate phosphatase activity" EXACT []
+synonym: "FMP phosphatase activity" EXACT []
+xref: MetaCyc:RXN-11777
+xref: RHEA:48132 {source="skos:exactMatch"}
+is_a: GO:0016791 ! phosphatase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33038" xsd:anyURI
+created_by: ai4c-agent
+creation_date: 2026-12-09T18:26:36Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
