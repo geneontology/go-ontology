@@ -484679,7 +484679,7 @@ def: "Catalysis of the reaction: reduced [NADPH-hemoprotein reductase] + O2 + a 
 synonym: "aldehyde oxidative decarbonylase activity" BROAD []
 xref: RHEA:83559 {source="skos:narrowMatch"}
 xref: RHEA:83563 {source="skos:exactMatch"}
-is_a: GO:0016830 ! carbon-carbon lyase activity
+is_a: GO:0016712 ! oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28217" xsd:anyURI
 created_by: rynl
 creation_date: 2025-01-22T22:31:47Z
