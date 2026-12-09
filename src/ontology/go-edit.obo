@@ -623594,6 +623594,18 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 created_by: pg
 creation_date: 2026-12-08T16:21:37Z
 
+[Term]
+id: GO:7770175
+name: venom-mediated suppression of cell-cell adhesion
+namespace: biological_process
+def: "A process in which an organism inhibits or disrupts cell-cell adhesion in another organism via the action of a venom. A common mechanism is the binding of venom proteins, such as disintegrins, to integrins from another organism, which prevents integrin binding to their ligands." [PMID:10212222, PMID:10926928, PMID:11530017, PMID:28425175, PMID:9838213]
+synonym: "envenomation resulting in negative regulation of cell-cell adhesion" EXACT []
+intersection_of: GO:0035738 ! venom-mediated perturbation of biological process
+intersection_of: negatively_regulates_in_another_organism GO:0098609 ! cell-cell adhesion
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32985" xsd:anyURI
+created_by: pg
+creation_date: 2026-12-08T15:58:25Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
