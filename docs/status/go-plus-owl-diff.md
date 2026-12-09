@@ -7,7 +7,7 @@
 
 ## Right
 - Ontology IRI: `http://purl.obolibrary.org/obo/go/extensions/go-plus.owl`
-- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-08/extensions/go-plus.owl`
+- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-09/extensions/go-plus.owl`
 - Loaded from: `file:/__w/go-ontology/go-ontology/src/ontology/extensions/go-plus.ofn`
 
 ### Ontology imports 
@@ -19,7 +19,7 @@
 - [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-07-26" 
 
 #### Added
-- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-08" 
+- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-09" 
 
 
 ### 'de novo' NAD+ biosynthetic process `http://purl.obolibrary.org/obo/GO_0034628`
@@ -2071,6 +2071,18 @@
 - [(2R,3S)-3-isopropylmalic acid](http://purl.obolibrary.org/obo/CHEBI_43468) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
+### (2R,3S)-3-methylmalyl-CoA lyase activity `http://purl.obolibrary.org/obo/GO_0043959`
+#### Removed
+- [(2R,3S)-3-methylmalyl-CoA lyase activity](http://purl.obolibrary.org/obo/GO_0043959) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-erythro-3-methylmalyl-CoA lyase activity" 
+
+#### Added
+- [(2R,3S)-3-methylmalyl-CoA lyase activity](http://purl.obolibrary.org/obo/GO_0043959) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(2R,3S)-3-methylmalyl-CoA lyase activity](http://purl.obolibrary.org/obo/GO_0043959) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-erythro-3-methylmalyl-CoA lyase activity" 
+
+- [(2R,3S)-3-methylmalyl-CoA lyase activity](http://purl.obolibrary.org/obo/GO_0043959) [label](http://www.w3.org/2000/01/rdf-schema#label) "(2R,3S)-3-methylmalyl-CoA lyase activity" 
+
+
 ### (2R,3S)-glycosmisic acid `http://purl.obolibrary.org/obo/CHEBI_132245`
 
 #### Added
@@ -2171,6 +2183,18 @@
 
 #### Added
 - [(2S)-2-hydroxy-3-oxobutyl phosphate](http://purl.obolibrary.org/obo/CHEBI_50608) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### (2S)-2-hydroxycarboxylate dehydrogenase (NAD+) activity `http://purl.obolibrary.org/obo/GO_0102443`
+#### Removed
+- [(2S)-2-hydroxycarboxylate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0102443) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-2-hydroxycarboxylate dehydrogenase (NAD+) activity" 
+
+#### Added
+- [(2S)-2-hydroxycarboxylate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0102443) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(2S)-2-hydroxycarboxylate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0102443) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-2-hydroxycarboxylate dehydrogenase (NAD+) activity" 
+
+- [(2S)-2-hydroxycarboxylate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0102443) [label](http://www.w3.org/2000/01/rdf-schema#label) "(2S)-2-hydroxycarboxylate dehydrogenase (NAD+) activity" 
 
 
 ### (2S)-2-hydroxyphytanate oxidase activity `http://purl.obolibrary.org/obo/GO_0047996`
@@ -3159,6 +3183,18 @@
 
 #### Added
 - [(3S,5S)-3,5-diaminohexanoate](http://purl.obolibrary.org/obo/CHEBI_21282) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### (3S,5S)-3,5-diaminohexanoate dehydrogenase activity `http://purl.obolibrary.org/obo/GO_0047124`
+#### Removed
+- [(3S,5S)-3,5-diaminohexanoate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047124) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-erythro-3,5-diaminohexanoate dehydrogenase activity" 
+
+#### Added
+- [(3S,5S)-3,5-diaminohexanoate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047124) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(3S,5S)-3,5-diaminohexanoate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047124) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-erythro-3,5-diaminohexanoate dehydrogenase activity" 
+
+- [(3S,5S)-3,5-diaminohexanoate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047124) [label](http://www.w3.org/2000/01/rdf-schema#label) "(3S,5S)-3,5-diaminohexanoate dehydrogenase activity" 
 
 
 ### (3S,5S)-3,5-diaminohexanoic acid `http://purl.obolibrary.org/obo/CHEBI_15616`
@@ -5570,6 +5606,95 @@
 - [(R)-carnitine](http://purl.obolibrary.org/obo/CHEBI_16347) SubClassOf [has role](http://purl.obolibrary.org/obo/RO_0000087) some [anti-asthmatic agent](http://purl.obolibrary.org/obo/CHEBI_65023) 
 
 
+### (R)-carnitine CoA-transferase activity `http://purl.obolibrary.org/obo/GO_0008735`
+#### Removed
+- [(R)-carnitine CoA-transferase activity](http://purl.obolibrary.org/obo/GO_0008735) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reactions: (E)-4-(trimethylammonio)but-2-enoyl-CoA + L-carnitine = (E)-4-(trimethylammonio)but-2-enoate + L-carnitinyl-CoA and 4-trimethylammoniobutanoyl-CoA + L-carnitine = 4-trimethylammoniobutanoate + L-carnitinyl-CoA." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:8188598" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:2.8.3.21" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:7815937" 
+
+- [(R)-carnitine CoA-transferase activity](http://purl.obolibrary.org/obo/GO_0008735) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-carnitine CoA-transferase activity" 
+
+#### Added
+- [(R)-carnitine CoA-transferase activity](http://purl.obolibrary.org/obo/GO_0008735) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-carnitine CoA-transferase activity](http://purl.obolibrary.org/obo/GO_0008735) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-carnitine CoA-transferase activity" 
+
+- [(R)-carnitine CoA-transferase activity](http://purl.obolibrary.org/obo/GO_0008735) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reactions: (E)-4-(trimethylammonio)but-2-enoyl-CoA + (R)-carnitine = (E)-4-(trimethylammonio)but-2-enoate + (R)-carnitinyl-CoA and 4-trimethylammoniobutanoyl-CoA + (R)-carnitine = 4-trimethylammoniobutanoate + (R)-carnitinyl-CoA." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:8188598" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:2.8.3.21" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:7815937" 
+
+- [(R)-carnitine CoA-transferase activity](http://purl.obolibrary.org/obo/GO_0008735) [label](http://www.w3.org/2000/01/rdf-schema#label) "(R)-carnitine CoA-transferase activity" 
+
+
+### (R)-carnitine:O-acyl-(R)-carnitine antiporter activity `http://purl.obolibrary.org/obo/GO_0005476`
+#### Removed
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: carnitine (mitochondrial) + O-acyl-L-carnitine (cytoplasm) = carnitine (cytoplasm) + O-acyl-L-carnitine (mitochondrial)." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9032458" 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-200424" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Exchange of acylcarnitine and carnitine across the inner mitochondrial membrane" 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [label](http://www.w3.org/2000/01/rdf-schema#label) "carnitine:O-acyl-L-carnitine antiporter activity" 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) EquivalentTo [antiporter activity](http://purl.obolibrary.org/obo/GO_0015297) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [carnitine](http://purl.obolibrary.org/obo/CHEBI_17126)) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acyl-L-carnitine](http://purl.obolibrary.org/obo/CHEBI_75659)) 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) SubClassOf [carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015226) 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) SubClassOf [has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acyl-L-carnitine](http://purl.obolibrary.org/obo/CHEBI_75659) 
+
+#### Added
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32916"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:49908" 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:49912" 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:49916" 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:49920" 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:49924" 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-carnitine:O-acyl-L-carnitine antiporter activity" 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "carnitine:O-acyl-L-carnitine antiporter activity" 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [exactMatch](http://www.w3.org/2004/02/skos/core#exactMatch) [49924](http://rdf.rhea-db.org/49924) 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [49908](http://rdf.rhea-db.org/49908) 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [49912](http://rdf.rhea-db.org/49912) 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [49916](http://rdf.rhea-db.org/49916) 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [49920](http://rdf.rhea-db.org/49920) 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: O-acyl-(R)-carnitine(in) + (R)-carnitine(out) = O-acyl-(R)-carnitine(out) + (R)-carnitine(in)." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:49924" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9731180" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9032458" 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [label](http://www.w3.org/2000/01/rdf-schema#label) "(R)-carnitine:O-acyl-(R)-carnitine antiporter activity" 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) EquivalentTo [antiporter activity](http://purl.obolibrary.org/obo/GO_0015297) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [(R)-carnitine](http://purl.obolibrary.org/obo/CHEBI_16347)) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acyl-L-carnitine](http://purl.obolibrary.org/obo/CHEBI_75659)) 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) SubClassOf [(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_1901235) 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [(R)-carnitine](http://purl.obolibrary.org/obo/CHEBI_16347) 
+
+- [(R)-carnitine:O-acyl-(R)-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [O-acyl-L-carnitine](http://purl.obolibrary.org/obo/CHEBI_75659) 
+
+
 ### (R)-carnitinium `http://purl.obolibrary.org/obo/CHEBI_39547`
 
 #### Added
@@ -5654,6 +5779,132 @@
 - [(R)-indole-3-lactic acid](http://purl.obolibrary.org/obo/CHEBI_55528) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
+### (R)-lactate dehydrogenase (FAD) activity `http://purl.obolibrary.org/obo/GO_0140170`
+#### Removed
+- [(R)-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) [label](http://www.w3.org/2000/01/rdf-schema#label) "D-lactate dehydrogenase (FAD) activity" 
+
+- [(R)-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [pyruvate](http://purl.obolibrary.org/obo/CHEBI_15361) 
+
+- [(R)-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydron](http://purl.obolibrary.org/obo/CHEBI_15378) 
+
+- [(R)-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [(R)-lactate](http://purl.obolibrary.org/obo/CHEBI_16004) 
+
+- [(R)-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [FAD(3-)](http://purl.obolibrary.org/obo/CHEBI_57692) 
+
+- [(R)-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [FADH2(2-)](http://purl.obolibrary.org/obo/CHEBI_58307) 
+
+#### Added
+- [(R)-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32501"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "D-lactate dehydrogenase (FAD) activity" 
+
+- [(R)-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) [label](http://www.w3.org/2000/01/rdf-schema#label) "(R)-lactate dehydrogenase (FAD) activity" 
+
+- [(R)-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) SubClassOf [(2R)-2-hydroxycarboxylate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140174) 
+
+
+### (R)-lactate dehydrogenase (NAD+) activity `http://purl.obolibrary.org/obo/GO_0008720`
+#### Removed
+- [(R)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) [label](http://www.w3.org/2000/01/rdf-schema#label) "D-lactate dehydrogenase (NAD+) activity" 
+
+- [(R)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [pyruvate](http://purl.obolibrary.org/obo/CHEBI_15361) 
+
+- [(R)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydron](http://purl.obolibrary.org/obo/CHEBI_15378) 
+
+- [(R)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [(R)-lactate](http://purl.obolibrary.org/obo/CHEBI_16004) 
+
+- [(R)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NAD(1-)](http://purl.obolibrary.org/obo/CHEBI_57540) 
+
+- [(R)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NADH(2-)](http://purl.obolibrary.org/obo/CHEBI_57945) 
+
+#### Added
+- [(R)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "D-lactate dehydrogenase (NAD+) activity" 
+
+- [(R)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) [label](http://www.w3.org/2000/01/rdf-schema#label) "(R)-lactate dehydrogenase (NAD+) activity" 
+
+
+### (R)-lactate dehydrogenase (cytochrome c-553) activity `http://purl.obolibrary.org/obo/GO_0047051`
+#### Removed
+- [(R)-lactate dehydrogenase (cytochrome c-553) activity](http://purl.obolibrary.org/obo/GO_0047051) [label](http://www.w3.org/2000/01/rdf-schema#label) "D-lactate dehydrogenase (cytochrome c-553) activity" 
+
+#### Added
+- [(R)-lactate dehydrogenase (cytochrome c-553) activity](http://purl.obolibrary.org/obo/GO_0047051) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-lactate dehydrogenase (cytochrome c-553) activity](http://purl.obolibrary.org/obo/GO_0047051) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "D-lactate dehydrogenase (cytochrome c-553) activity" 
+
+- [(R)-lactate dehydrogenase (cytochrome c-553) activity](http://purl.obolibrary.org/obo/GO_0047051) [label](http://www.w3.org/2000/01/rdf-schema#label) "(R)-lactate dehydrogenase (cytochrome c-553) activity" 
+
+
+### (R)-lactate dehydrogenase (cytochrome) activity `http://purl.obolibrary.org/obo/GO_0004458`
+#### Removed
+- [(R)-lactate dehydrogenase (cytochrome) activity](http://purl.obolibrary.org/obo/GO_0004458) [label](http://www.w3.org/2000/01/rdf-schema#label) "D-lactate dehydrogenase (cytochrome) activity" 
+
+- [(R)-lactate dehydrogenase (cytochrome) activity](http://purl.obolibrary.org/obo/GO_0004458) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [pyruvate](http://purl.obolibrary.org/obo/CHEBI_15361) 
+
+- [(R)-lactate dehydrogenase (cytochrome) activity](http://purl.obolibrary.org/obo/GO_0004458) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [(R)-lactate](http://purl.obolibrary.org/obo/CHEBI_16004) 
+
+#### Added
+- [(R)-lactate dehydrogenase (cytochrome) activity](http://purl.obolibrary.org/obo/GO_0004458) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-lactate dehydrogenase (cytochrome) activity](http://purl.obolibrary.org/obo/GO_0004458) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "D-lactate dehydrogenase (cytochrome) activity" 
+
+- [(R)-lactate dehydrogenase (cytochrome) activity](http://purl.obolibrary.org/obo/GO_0004458) [label](http://www.w3.org/2000/01/rdf-schema#label) "(R)-lactate dehydrogenase (cytochrome) activity" 
+
+
+### (R)-lactate dehydrogenase (quinone) activity `http://purl.obolibrary.org/obo/GO_0102029`
+#### Removed
+- [(R)-lactate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0102029) [label](http://www.w3.org/2000/01/rdf-schema#label) "D-lactate dehydrogenase (quinone) activity" 
+
+- [(R)-lactate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0102029) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [1,4-benzoquinones](http://purl.obolibrary.org/obo/CHEBI_132124) 
+
+- [(R)-lactate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0102029) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [pyruvate](http://purl.obolibrary.org/obo/CHEBI_15361) 
+
+- [(R)-lactate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0102029) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [(R)-lactate](http://purl.obolibrary.org/obo/CHEBI_16004) 
+
+- [(R)-lactate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0102029) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydroquinones](http://purl.obolibrary.org/obo/CHEBI_24646) 
+
+#### Added
+- [(R)-lactate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0102029) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-lactate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0102029) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "D-lactate dehydrogenase (quinone) activity" 
+
+- [(R)-lactate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0102029) [label](http://www.w3.org/2000/01/rdf-schema#label) "(R)-lactate dehydrogenase (quinone) activity" 
+
+
+### (R)-lactate dehydrogenase activity `http://purl.obolibrary.org/obo/GO_0047809`
+#### Removed
+- [(R)-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047809) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "(R)-lactate dehydrogenase activity" 
+
+- [(R)-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047809) [label](http://www.w3.org/2000/01/rdf-schema#label) "D-lactate dehydrogenase activity" 
+
+- [(R)-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047809) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydrogen acceptor](http://purl.obolibrary.org/obo/CHEBI_13193) 
+
+- [(R)-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047809) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydrogen donor](http://purl.obolibrary.org/obo/CHEBI_17499) 
+
+#### Added
+- [(R)-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047809) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047809) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "D-lactate dehydrogenase activity" 
+
+- [(R)-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047809) [label](http://www.w3.org/2000/01/rdf-schema#label) "(R)-lactate dehydrogenase activity" 
+
+
+### (R)-lactate-2-sulfatase activity `http://purl.obolibrary.org/obo/GO_0047825`
+#### Removed
+- [(R)-lactate-2-sulfatase activity](http://purl.obolibrary.org/obo/GO_0047825) [label](http://www.w3.org/2000/01/rdf-schema#label) "D-lactate-2-sulfatase activity" 
+
+#### Added
+- [(R)-lactate-2-sulfatase activity](http://purl.obolibrary.org/obo/GO_0047825) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-lactate-2-sulfatase activity](http://purl.obolibrary.org/obo/GO_0047825) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "D-lactate-2-sulfatase activity" 
+
+- [(R)-lactate-2-sulfatase activity](http://purl.obolibrary.org/obo/GO_0047825) [label](http://www.w3.org/2000/01/rdf-schema#label) "(R)-lactate-2-sulfatase activity" 
+
+
 ### (R)-lactic acid `http://purl.obolibrary.org/obo/CHEBI_42111`
 
 #### Added
@@ -5700,6 +5951,18 @@
 
 #### Added
 - [(R)-lipoyl-GMP](http://purl.obolibrary.org/obo/CHEBI_86459) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### (R)-malate dehydrogenase (decarboxylating) (NAD+) activity `http://purl.obolibrary.org/obo/GO_0046553`
+#### Removed
+- [(R)-malate dehydrogenase (decarboxylating) (NAD+) activity](http://purl.obolibrary.org/obo/GO_0046553) [label](http://www.w3.org/2000/01/rdf-schema#label) "D-malate dehydrogenase (decarboxylating) (NAD+) activity" 
+
+#### Added
+- [(R)-malate dehydrogenase (decarboxylating) (NAD+) activity](http://purl.obolibrary.org/obo/GO_0046553) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-malate dehydrogenase (decarboxylating) (NAD+) activity](http://purl.obolibrary.org/obo/GO_0046553) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "D-malate dehydrogenase (decarboxylating) (NAD+) activity" 
+
+- [(R)-malate dehydrogenase (decarboxylating) (NAD+) activity](http://purl.obolibrary.org/obo/GO_0046553) [label](http://www.w3.org/2000/01/rdf-schema#label) "(R)-malate dehydrogenase (decarboxylating) (NAD+) activity" 
 
 
 ### (R)-malic acid `http://purl.obolibrary.org/obo/CHEBI_30796`
@@ -5750,6 +6013,58 @@
 
 #### Added
 - [(R)-methylmalonyl-CoA](http://purl.obolibrary.org/obo/CHEBI_15465) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### (R)-methylmalonyl-CoA biosynthetic process `http://purl.obolibrary.org/obo/GO_0019680`
+#### Removed
+- [(R)-methylmalonyl-CoA biosynthetic process](http://purl.obolibrary.org/obo/GO_0019680) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the formation of L-methylmalonyl-CoA, the L-enantiomer of 2-carboxypropanoyl-CoA." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:jsg" 
+
+- [(R)-methylmalonyl-CoA biosynthetic process](http://purl.obolibrary.org/obo/GO_0019680) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-methylmalonyl-CoA biosynthetic process" 
+
+#### Added
+- [(R)-methylmalonyl-CoA biosynthetic process](http://purl.obolibrary.org/obo/GO_0019680) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-methylmalonyl-CoA biosynthetic process](http://purl.obolibrary.org/obo/GO_0019680) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-methylmalonyl-CoA biosynthetic process" 
+
+- [(R)-methylmalonyl-CoA biosynthetic process](http://purl.obolibrary.org/obo/GO_0019680) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the formation of (R)-methylmalonyl-CoA, the (R)-enantiomer of 2-carboxypropanoyl-CoA." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:jsg" 
+
+- [(R)-methylmalonyl-CoA biosynthetic process](http://purl.obolibrary.org/obo/GO_0019680) [label](http://www.w3.org/2000/01/rdf-schema#label) "(R)-methylmalonyl-CoA biosynthetic process" 
+
+
+### (R)-methylmalonyl-CoA metabolic process `http://purl.obolibrary.org/obo/GO_0046491`
+#### Removed
+- [(R)-methylmalonyl-CoA metabolic process](http://purl.obolibrary.org/obo/GO_0046491) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways involving L-methylmalonyl-CoA, the L-enantiomer of 2-carboxypropanoyl-CoA. S-methylmalonyl-CoA is an intermediate in the beta oxidation of odd-numbered fatty acids in animals." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:jsg" 
+
+- [(R)-methylmalonyl-CoA metabolic process](http://purl.obolibrary.org/obo/GO_0046491) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-methylmalonyl-CoA metabolic process" 
+
+#### Added
+- [(R)-methylmalonyl-CoA metabolic process](http://purl.obolibrary.org/obo/GO_0046491) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(R)-methylmalonyl-CoA metabolic process](http://purl.obolibrary.org/obo/GO_0046491) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-methylmalonyl-CoA metabolic process" 
+
+- [(R)-methylmalonyl-CoA metabolic process](http://purl.obolibrary.org/obo/GO_0046491) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways involving (R)-methylmalonyl-CoA, the (R)-enantiomer of 2-carboxypropanoyl-CoA. (R)-methylmalonyl-CoA is an intermediate in the beta oxidation of odd-numbered fatty acids in animals." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:jsg" 
+
+- [(R)-methylmalonyl-CoA metabolic process](http://purl.obolibrary.org/obo/GO_0046491) [label](http://www.w3.org/2000/01/rdf-schema#label) "(R)-methylmalonyl-CoA metabolic process" 
 
 
 ### (R)-mevalonic acid `http://purl.obolibrary.org/obo/CHEBI_17710`
@@ -6598,6 +6913,93 @@
 - [(S)-hydratropic acid](http://purl.obolibrary.org/obo/CHEBI_48527) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
+### (S)-lactate dehydrogenase (NAD+) activity `http://purl.obolibrary.org/obo/GO_0004459`
+#### Removed
+- [(S)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-70510" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "LDH tetramer oxidises LACT to PYR" 
+
+- [(S)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-71849" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "LDH tetramer reduces PYR to LACT" 
+
+- [(S)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-6807826" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "LDHAL6B reduces PYR to LACT" 
+
+- [(S)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-lactate dehydrogenase (NAD+) activity" 
+
+- [(S)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydron](http://purl.obolibrary.org/obo/CHEBI_15378) 
+
+- [(S)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NAD(1-)](http://purl.obolibrary.org/obo/CHEBI_57540) 
+
+- [(S)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NADH(2-)](http://purl.obolibrary.org/obo/CHEBI_57945) 
+
+#### Added
+- [(S)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(S)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-lactate dehydrogenase (NAD+) activity" 
+
+- [(S)-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) [label](http://www.w3.org/2000/01/rdf-schema#label) "(S)-lactate dehydrogenase (NAD+) activity" 
+
+
+### (S)-lactate dehydrogenase (cytochrome) activity `http://purl.obolibrary.org/obo/GO_0004460`
+#### Removed
+- [(S)-lactate dehydrogenase (cytochrome) activity](http://purl.obolibrary.org/obo/GO_0004460) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-lactate dehydrogenase (cytochrome) activity" 
+
+#### Added
+- [(S)-lactate dehydrogenase (cytochrome) activity](http://purl.obolibrary.org/obo/GO_0004460) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(S)-lactate dehydrogenase (cytochrome) activity](http://purl.obolibrary.org/obo/GO_0004460) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-lactate dehydrogenase (cytochrome) activity" 
+
+- [(S)-lactate dehydrogenase (cytochrome) activity](http://purl.obolibrary.org/obo/GO_0004460) [label](http://www.w3.org/2000/01/rdf-schema#label) "(S)-lactate dehydrogenase (cytochrome) activity" 
+
+
+### (S)-lactate dehydrogenase activity `http://purl.obolibrary.org/obo/GO_0140171`
+#### Removed
+- [(S)-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0140171) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-lactate dehydrogenase activity" 
+
+#### Added
+- [(S)-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0140171) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(S)-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0140171) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-lactate dehydrogenase activity" 
+
+- [(S)-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0140171) [label](http://www.w3.org/2000/01/rdf-schema#label) "(S)-lactate dehydrogenase activity" 
+
+
+### (S)-lactate dehydrogenase inhibitor activity `http://purl.obolibrary.org/obo/GO_0160193`
+#### Removed
+- [(S)-lactate dehydrogenase inhibitor activity](http://purl.obolibrary.org/obo/GO_0160193) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Binds to and stops, prevents or reduces the activity of L-lactate dehydrogenase." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33406399" 
+
+- [(S)-lactate dehydrogenase inhibitor activity](http://purl.obolibrary.org/obo/GO_0160193) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-lactate dehydrogenase inhibitor activity" 
+
+#### Added
+- [(S)-lactate dehydrogenase inhibitor activity](http://purl.obolibrary.org/obo/GO_0160193) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(S)-lactate dehydrogenase inhibitor activity](http://purl.obolibrary.org/obo/GO_0160193) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-lactate dehydrogenase inhibitor activity" 
+
+- [(S)-lactate dehydrogenase inhibitor activity](http://purl.obolibrary.org/obo/GO_0160193) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Binds to and stops, prevents or reduces the activity of (S)-lactate dehydrogenase." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33406399" 
+
+- [(S)-lactate dehydrogenase inhibitor activity](http://purl.obolibrary.org/obo/GO_0160193) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage." 
+
+- [(S)-lactate dehydrogenase inhibitor activity](http://purl.obolibrary.org/obo/GO_0160193) [label](http://www.w3.org/2000/01/rdf-schema#label) "(S)-lactate dehydrogenase inhibitor activity" 
+
+
+### (S)-lactate oxidase activity `http://purl.obolibrary.org/obo/GO_0120572`
+#### Removed
+- [(S)-lactate oxidase activity](http://purl.obolibrary.org/obo/GO_0120572) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-lactate oxidase activity" 
+
+- [(S)-lactate oxidase activity](http://purl.obolibrary.org/obo/GO_0120572) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [dioxygen](http://purl.obolibrary.org/obo/CHEBI_15379) 
+
+- [(S)-lactate oxidase activity](http://purl.obolibrary.org/obo/GO_0120572) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydrogen peroxide](http://purl.obolibrary.org/obo/CHEBI_16240) 
+
+#### Added
+- [(S)-lactate oxidase activity](http://purl.obolibrary.org/obo/GO_0120572) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(S)-lactate oxidase activity](http://purl.obolibrary.org/obo/GO_0120572) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-lactate oxidase activity" 
+
+- [(S)-lactate oxidase activity](http://purl.obolibrary.org/obo/GO_0120572) [label](http://www.w3.org/2000/01/rdf-schema#label) "(S)-lactate oxidase activity" 
+
+
 ### (S)-lactic acid `http://purl.obolibrary.org/obo/CHEBI_422`
 
 #### Added
@@ -6614,6 +7016,90 @@
 
 #### Added
 - [(S)-lipoic acid](http://purl.obolibrary.org/obo/CHEBI_43796) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### (S)-malate catabolic process `http://purl.obolibrary.org/obo/GO_0043464`
+#### Removed
+- [(S)-malate catabolic process](http://purl.obolibrary.org/obo/GO_0043464) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the breakdown of L-malate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:8808948" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10427020" 
+
+- [(S)-malate catabolic process](http://purl.obolibrary.org/obo/GO_0043464) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-malate catabolic process" 
+
+- [(S)-malate catabolic process](http://purl.obolibrary.org/obo/GO_0043464) EquivalentTo [catabolic process](http://purl.obolibrary.org/obo/GO_0009056) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [malate(2-)](http://purl.obolibrary.org/obo/CHEBI_15595)) 
+
+- [(S)-malate catabolic process](http://purl.obolibrary.org/obo/GO_0043464) SubClassOf [has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [malate(2-)](http://purl.obolibrary.org/obo/CHEBI_15595) 
+
+#### Added
+- [(S)-malate catabolic process](http://purl.obolibrary.org/obo/GO_0043464) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(S)-malate catabolic process](http://purl.obolibrary.org/obo/GO_0043464) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-malate catabolic process" 
+
+- [(S)-malate catabolic process](http://purl.obolibrary.org/obo/GO_0043464) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the breakdown of (S)-malate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:8808948" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10427020" 
+
+- [(S)-malate catabolic process](http://purl.obolibrary.org/obo/GO_0043464) [label](http://www.w3.org/2000/01/rdf-schema#label) "(S)-malate catabolic process" 
+
+- [(S)-malate catabolic process](http://purl.obolibrary.org/obo/GO_0043464) EquivalentTo [catabolic process](http://purl.obolibrary.org/obo/GO_0009056) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [(S)-malate(2-)](http://purl.obolibrary.org/obo/CHEBI_15589)) 
+
+- [(S)-malate catabolic process](http://purl.obolibrary.org/obo/GO_0043464) SubClassOf [has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [(S)-malate(2-)](http://purl.obolibrary.org/obo/CHEBI_15589) 
+
+
+### (S)-malate dehydrogenase (NAD+) activity `http://purl.obolibrary.org/obo/GO_0030060`
+#### Removed
+- [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-9856871" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "MDH1 reduces OA" 
+
+- [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-70979" 
+  - [label](http://www.w3.org/2000/01/rdf-schema#label) "MDH2 dimer dehydrogenates MAL" 
+
+- [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-malate dehydrogenase (NAD+) activity" 
+
+- [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) SubClassOf [oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor](http://purl.obolibrary.org/obo/GO_0016616) 
+
+- [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydron](http://purl.obolibrary.org/obo/CHEBI_15378) 
+
+- [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NAD(1-)](http://purl.obolibrary.org/obo/CHEBI_57540) 
+
+- [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NADH(2-)](http://purl.obolibrary.org/obo/CHEBI_57945) 
+
+#### Added
+- [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32501"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-malate dehydrogenase (NAD+) activity" 
+
+- [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) [label](http://www.w3.org/2000/01/rdf-schema#label) "(S)-malate dehydrogenase (NAD+) activity" 
+
+- [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) SubClassOf [(2S)-2-hydroxycarboxylate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0102443) 
+
+
+### (S)-malate dehydrogenase (NADP+) activity `http://purl.obolibrary.org/obo/GO_0046554`
+#### Removed
+- [(S)-malate dehydrogenase (NADP+) activity](http://purl.obolibrary.org/obo/GO_0046554) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-malate dehydrogenase (NADP+) activity" 
+
+#### Added
+- [(S)-malate dehydrogenase (NADP+) activity](http://purl.obolibrary.org/obo/GO_0046554) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(S)-malate dehydrogenase (NADP+) activity](http://purl.obolibrary.org/obo/GO_0046554) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-malate dehydrogenase (NADP+) activity" 
+
+- [(S)-malate dehydrogenase (NADP+) activity](http://purl.obolibrary.org/obo/GO_0046554) [label](http://www.w3.org/2000/01/rdf-schema#label) "(S)-malate dehydrogenase (NADP+) activity" 
+
+
+### (S)-malate dehydrogenase (quinone) activity `http://purl.obolibrary.org/obo/GO_0008924`
+#### Removed
+- [(S)-malate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0008924) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-malate dehydrogenase (quinone) activity" 
+
+#### Added
+- [(S)-malate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0008924) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [(S)-malate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0008924) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L-malate dehydrogenase (quinone) activity" 
+
+- [(S)-malate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0008924) [label](http://www.w3.org/2000/01/rdf-schema#label) "(S)-malate dehydrogenase (quinone) activity" 
 
 
 ### (S)-malic acid `http://purl.obolibrary.org/obo/CHEBI_30797`
@@ -13345,6 +13831,11 @@
 
 ### 2-acylglycerol-3-phosphate O-acyltransferase activity `http://purl.obolibrary.org/obo/GO_0047144`
 #### Removed
+- [2-acylglycerol-3-phosphate O-acyltransferase activity](http://purl.obolibrary.org/obo/GO_0047144) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: 2-acyl-sn-glycerol 3-phosphate + acyl-CoA = L-phosphatidate + CoA." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:14233" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ab" 
+
 - [2-acylglycerol-3-phosphate O-acyltransferase activity](http://purl.obolibrary.org/obo/GO_0047144) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-1482533" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "2-acyl LPC is acylated to PC by LPCAT" 
 
@@ -13363,6 +13854,13 @@
 - [2-acylglycerol-3-phosphate O-acyltransferase activity](http://purl.obolibrary.org/obo/GO_0047144) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-1482691" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "2-acyl LPS is acylated to PS by LPSAT" 
 
+#### Added
+- [2-acylglycerol-3-phosphate O-acyltransferase activity](http://purl.obolibrary.org/obo/GO_0047144) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [2-acylglycerol-3-phosphate O-acyltransferase activity](http://purl.obolibrary.org/obo/GO_0047144) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: 2-acyl-sn-glycerol 3-phosphate + acyl-CoA = a 1,2-diacyl-sn-glycerol 3-phosphate + CoA." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:14233" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ab" 
 
 
 ### 2-acylglycerophosphocholine O-acyltransferase activity `http://purl.obolibrary.org/obo/GO_0047190`
@@ -14343,6 +14841,18 @@
 
 #### Added
 - [2-hydroxy-3-oxopropanoic acid](http://purl.obolibrary.org/obo/CHEBI_16992) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### 2-hydroxy-3-oxopropionate reductase activity `http://purl.obolibrary.org/obo/GO_0008679`
+#### Removed
+- [2-hydroxy-3-oxopropionate reductase activity](http://purl.obolibrary.org/obo/GO_0008679) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: (R)-glycerate + NADP+ = 2-hydroxy-3-oxopropanoate + NADPH + H+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.1.1.60" 
+
+#### Added
+- [2-hydroxy-3-oxopropionate reductase activity](http://purl.obolibrary.org/obo/GO_0008679) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [2-hydroxy-3-oxopropionate reductase activity](http://purl.obolibrary.org/obo/GO_0008679) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: D-glycerate + NADP+ = 2-hydroxy-3-oxopropanoate + NADPH + H+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.1.1.60" 
 
 
 ### 2-hydroxy-3-oxosuccinic acid `http://purl.obolibrary.org/obo/CHEBI_17778`
@@ -20811,6 +21321,22 @@
 - [5''-phosphoribostamycin](http://purl.obolibrary.org/obo/CHEBI_65113) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
+### 5'-(N(7)-methyl 5'-triphosphoguanosine)-[mRNA] diphosphatase activity `http://purl.obolibrary.org/obo/GO_0140932`
+
+#### Added
+- [5'-(N(7)-methyl 5'-triphosphoguanosine)-[mRNA] diphosphatase activity](http://purl.obolibrary.org/obo/GO_0140932) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/24720"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [5'-(N(7)-methyl 5'-triphosphoguanosine)-[mRNA] diphosphatase activity](http://purl.obolibrary.org/obo/GO_0140932) SubClassOf [catalytic activity, acting on RNA](http://purl.obolibrary.org/obo/GO_0140098) 
+
+
+### 5'-(N(7)-methylguanosine 5'-triphospho)-[mRNA] hydrolase activity `http://purl.obolibrary.org/obo/GO_0140933`
+
+#### Added
+- [5'-(N(7)-methylguanosine 5'-triphospho)-[mRNA] hydrolase activity](http://purl.obolibrary.org/obo/GO_0140933) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/24720"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [5'-(N(7)-methylguanosine 5'-triphospho)-[mRNA] hydrolase activity](http://purl.obolibrary.org/obo/GO_0140933) SubClassOf [catalytic activity, acting on RNA](http://purl.obolibrary.org/obo/GO_0140098) 
+
+
 ### 5'-3' DNA helicase activity `http://purl.obolibrary.org/obo/GO_0043139`
 #### Removed
 - [5'-3' DNA helicase activity](http://purl.obolibrary.org/obo/GO_0043139) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-6782131" 
@@ -26213,6 +26739,37 @@
 - [Cajal-Retzius cell](http://purl.obolibrary.org/obo/CL_0000695) SubClassOf [forebrain glutamatergic neuron](http://purl.obolibrary.org/obo/CL_0020127) 
 
 
+### Cbp3-Cbp6 complex `http://purl.obolibrary.org/obo/GO_0061671`
+#### Removed
+- [Cbp3-Cbp6 complex](http://purl.obolibrary.org/obo/GO_0061671) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A protein complex located at the mitochondrial ribosome tunnel exit that is involved in efficient translation and protein complex assembly." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:rb" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21670217" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+- [Cbp3-Cbp6 complex](http://purl.obolibrary.org/obo/GO_0061671) [label](http://www.w3.org/2000/01/rdf-schema#label) "Cbp3p-Cbp6 complex" 
+
+#### Added
+- [Cbp3-Cbp6 complex](http://purl.obolibrary.org/obo/GO_0061671) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33055"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [Cbp3-Cbp6 complex](http://purl.obolibrary.org/obo/GO_0061671) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "Cbp3p-Cbp6 complex" 
+
+- [Cbp3-Cbp6 complex](http://purl.obolibrary.org/obo/GO_0061671) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A protein complex associated with the matrix side of the mitochondrial inner membrane that binds newly synthesized cytochrome b and is required for its maturation and assembly into respiratory chain complex III. In Saccharomyces cerevisiae the complex consists of Cbp3 and Cbp6, in humans UQCC1 and UQCC2." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:rb" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21670217" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24385928" 
+
+- [Cbp3-Cbp6 complex](http://purl.obolibrary.org/obo/GO_0061671) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "UQCC1-UQCC2 complex" 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24385928" 
+
+- [Cbp3-Cbp6 complex](http://purl.obolibrary.org/obo/GO_0061671) [label](http://www.w3.org/2000/01/rdf-schema#label) "Cbp3-Cbp6 complex" 
+
+
 ### CoA-disulfide `http://purl.obolibrary.org/obo/CHEBI_16161`
 
 #### Added
@@ -27673,66 +28230,6 @@
 - [D-kynurenine](http://purl.obolibrary.org/obo/CHEBI_86262) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
-### D-lactate dehydrogenase (FAD) activity `http://purl.obolibrary.org/obo/GO_0140170`
-#### Removed
-- [D-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [pyruvate](http://purl.obolibrary.org/obo/CHEBI_15361) 
-
-- [D-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydron](http://purl.obolibrary.org/obo/CHEBI_15378) 
-
-- [D-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [(R)-lactate](http://purl.obolibrary.org/obo/CHEBI_16004) 
-
-- [D-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [FAD(3-)](http://purl.obolibrary.org/obo/CHEBI_57692) 
-
-- [D-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [FADH2(2-)](http://purl.obolibrary.org/obo/CHEBI_58307) 
-
-#### Added
-- [D-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32501"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
-
-- [D-lactate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140170) SubClassOf [(2R)-2-hydroxycarboxylate dehydrogenase (FAD) activity](http://purl.obolibrary.org/obo/GO_0140174) 
-
-
-### D-lactate dehydrogenase (NAD+) activity `http://purl.obolibrary.org/obo/GO_0008720`
-#### Removed
-- [D-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [pyruvate](http://purl.obolibrary.org/obo/CHEBI_15361) 
-
-- [D-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydron](http://purl.obolibrary.org/obo/CHEBI_15378) 
-
-- [D-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [(R)-lactate](http://purl.obolibrary.org/obo/CHEBI_16004) 
-
-- [D-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NAD(1-)](http://purl.obolibrary.org/obo/CHEBI_57540) 
-
-- [D-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0008720) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NADH(2-)](http://purl.obolibrary.org/obo/CHEBI_57945) 
-
-
-
-### D-lactate dehydrogenase (cytochrome) activity `http://purl.obolibrary.org/obo/GO_0004458`
-#### Removed
-- [D-lactate dehydrogenase (cytochrome) activity](http://purl.obolibrary.org/obo/GO_0004458) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [pyruvate](http://purl.obolibrary.org/obo/CHEBI_15361) 
-
-- [D-lactate dehydrogenase (cytochrome) activity](http://purl.obolibrary.org/obo/GO_0004458) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [(R)-lactate](http://purl.obolibrary.org/obo/CHEBI_16004) 
-
-
-
-### D-lactate dehydrogenase (quinone) activity `http://purl.obolibrary.org/obo/GO_0102029`
-#### Removed
-- [D-lactate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0102029) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [1,4-benzoquinones](http://purl.obolibrary.org/obo/CHEBI_132124) 
-
-- [D-lactate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0102029) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [pyruvate](http://purl.obolibrary.org/obo/CHEBI_15361) 
-
-- [D-lactate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0102029) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [(R)-lactate](http://purl.obolibrary.org/obo/CHEBI_16004) 
-
-- [D-lactate dehydrogenase (quinone) activity](http://purl.obolibrary.org/obo/GO_0102029) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydroquinones](http://purl.obolibrary.org/obo/CHEBI_24646) 
-
-
-
-### D-lactate dehydrogenase activity `http://purl.obolibrary.org/obo/GO_0047809`
-#### Removed
-- [D-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047809) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydrogen acceptor](http://purl.obolibrary.org/obo/CHEBI_13193) 
-
-- [D-lactate dehydrogenase activity](http://purl.obolibrary.org/obo/GO_0047809) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydrogen donor](http://purl.obolibrary.org/obo/CHEBI_17499) 
-
-
-
 ### D-leucinate `http://purl.obolibrary.org/obo/CHEBI_32623`
 
 #### Added
@@ -28382,6 +28879,21 @@
 
 #### Added
 - [D-tartaric acid](http://purl.obolibrary.org/obo/CHEBI_15672) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### D-tartrate dehydratase activity `http://purl.obolibrary.org/obo/GO_0047808`
+#### Removed
+- [D-tartrate dehydratase activity](http://purl.obolibrary.org/obo/GO_0047808) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "D-tartrate dehydratase activity" 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:4.2.1.81" 
+
+- [D-tartrate dehydratase activity](http://purl.obolibrary.org/obo/GO_0047808) [label](http://www.w3.org/2000/01/rdf-schema#label) "D(-)-tartrate dehydratase activity" 
+
+#### Added
+- [D-tartrate dehydratase activity](http://purl.obolibrary.org/obo/GO_0047808) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [D-tartrate dehydratase activity](http://purl.obolibrary.org/obo/GO_0047808) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "D(-)-tartrate dehydratase activity" 
+
+- [D-tartrate dehydratase activity](http://purl.obolibrary.org/obo/GO_0047808) [label](http://www.w3.org/2000/01/rdf-schema#label) "D-tartrate dehydratase activity" 
 
 
 ### D-tartrate(1-) `http://purl.obolibrary.org/obo/CHEBI_35399`
@@ -32424,6 +32936,16 @@
   - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9335339" 
 
 
+### Golgi vesicle transport `http://purl.obolibrary.org/obo/GO_0048193`
+
+#### Added
+- [Golgi vesicle transport](http://purl.obolibrary.org/obo/GO_0048193) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33051"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [Golgi vesicle transport](http://purl.obolibrary.org/obo/GO_0048193) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+- [Golgi vesicle transport](http://purl.obolibrary.org/obo/GO_0048193) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term should not be used for direct annotation. It should be possible to make a more specific annotation to one of the children of this term." 
+
+
 ### Gp[2'-5']Ap[3'] `http://purl.obolibrary.org/obo/CHEBI_143097`
 
 #### Added
@@ -33746,67 +34268,6 @@
 - [L-canavanine zwitterion](http://purl.obolibrary.org/obo/CHEBI_405237) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
-### L-carnitine:O-acyl-L-carnitine antiporter activity `http://purl.obolibrary.org/obo/GO_0005476`
-#### Removed
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: carnitine (mitochondrial) + O-acyl-L-carnitine (cytoplasm) = carnitine (cytoplasm) + O-acyl-L-carnitine (mitochondrial)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9032458" 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-200424" 
-  - [label](http://www.w3.org/2000/01/rdf-schema#label) "Exchange of acylcarnitine and carnitine across the inner mitochondrial membrane" 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [label](http://www.w3.org/2000/01/rdf-schema#label) "carnitine:O-acyl-L-carnitine antiporter activity" 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) EquivalentTo [antiporter activity](http://purl.obolibrary.org/obo/GO_0015297) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [carnitine](http://purl.obolibrary.org/obo/CHEBI_17126)) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acyl-L-carnitine](http://purl.obolibrary.org/obo/CHEBI_75659)) 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) SubClassOf [carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015226) 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) SubClassOf [has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acyl-L-carnitine](http://purl.obolibrary.org/obo/CHEBI_75659) 
-
-#### Added
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32916"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:49908" 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:49912" 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:49916" 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:49920" 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:49924" 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "(R)-carnitine:O-acyl-(R)-carnitine antiporter activity" 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "carnitine:O-acyl-L-carnitine antiporter activity" 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [exactMatch](http://www.w3.org/2004/02/skos/core#exactMatch) [49924](http://rdf.rhea-db.org/49924) 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [49908](http://rdf.rhea-db.org/49908) 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [49912](http://rdf.rhea-db.org/49912) 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [49916](http://rdf.rhea-db.org/49916) 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [49920](http://rdf.rhea-db.org/49920) 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Enables the transfer of a solute or solutes from one side of a membrane to the other according to the reaction: O-acyl-L-carnitine(in) + L-carnitine(out) = O-acyl-L-carnitine(out) + L-carnitine(in)." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:49924" 
-
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9731180" 
-
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:9032458" 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-carnitine:O-acyl-L-carnitine antiporter activity" 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) EquivalentTo [antiporter activity](http://purl.obolibrary.org/obo/GO_0015297) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [(R)-carnitine](http://purl.obolibrary.org/obo/CHEBI_16347)) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acyl-L-carnitine](http://purl.obolibrary.org/obo/CHEBI_75659)) 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) SubClassOf [(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_1901235) 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [(R)-carnitine](http://purl.obolibrary.org/obo/CHEBI_16347) 
-
-- [L-carnitine:O-acyl-L-carnitine antiporter activity](http://purl.obolibrary.org/obo/GO_0005476) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [O-acyl-L-carnitine](http://purl.obolibrary.org/obo/CHEBI_75659) 
-
-
 ### L-citramalic acid `http://purl.obolibrary.org/obo/CHEBI_29003`
 
 #### Added
@@ -34664,39 +35125,6 @@
 
 
 
-### L-lactate dehydrogenase (NAD+) activity `http://purl.obolibrary.org/obo/GO_0004459`
-#### Removed
-- [L-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-70510" 
-  - [label](http://www.w3.org/2000/01/rdf-schema#label) "LDH tetramer oxidises LACT to PYR" 
-
-- [L-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-71849" 
-  - [label](http://www.w3.org/2000/01/rdf-schema#label) "LDH tetramer reduces PYR to LACT" 
-
-- [L-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-6807826" 
-  - [label](http://www.w3.org/2000/01/rdf-schema#label) "LDHAL6B reduces PYR to LACT" 
-
-- [L-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydron](http://purl.obolibrary.org/obo/CHEBI_15378) 
-
-- [L-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NAD(1-)](http://purl.obolibrary.org/obo/CHEBI_57540) 
-
-- [L-lactate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0004459) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NADH(2-)](http://purl.obolibrary.org/obo/CHEBI_57945) 
-
-
-
-### L-lactate dehydrogenase inhibitor activity `http://purl.obolibrary.org/obo/GO_0160193`
-
-#### Added
-- [L-lactate dehydrogenase inhibitor activity](http://purl.obolibrary.org/obo/GO_0160193) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage." 
-
-
-### L-lactate oxidase activity `http://purl.obolibrary.org/obo/GO_0120572`
-#### Removed
-- [L-lactate oxidase activity](http://purl.obolibrary.org/obo/GO_0120572) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [dioxygen](http://purl.obolibrary.org/obo/CHEBI_15379) 
-
-- [L-lactate oxidase activity](http://purl.obolibrary.org/obo/GO_0120572) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydrogen peroxide](http://purl.obolibrary.org/obo/CHEBI_16240) 
-
-
-
 ### L-lactyl-2-diphospho-5'-guanosine `http://purl.obolibrary.org/obo/CHEBI_59436`
 
 #### Added
@@ -34880,28 +35308,6 @@
 
 #### Added
 - [L-m-tyrosine](http://purl.obolibrary.org/obo/CHEBI_44303) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
-
-
-### L-malate dehydrogenase (NAD+) activity `http://purl.obolibrary.org/obo/GO_0030060`
-#### Removed
-- [L-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-9856871" 
-  - [label](http://www.w3.org/2000/01/rdf-schema#label) "MDH1 reduces OA" 
-
-- [L-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-70979" 
-  - [label](http://www.w3.org/2000/01/rdf-schema#label) "MDH2 dimer dehydrogenates MAL" 
-
-- [L-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) SubClassOf [oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor](http://purl.obolibrary.org/obo/GO_0016616) 
-
-- [L-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydron](http://purl.obolibrary.org/obo/CHEBI_15378) 
-
-- [L-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NAD(1-)](http://purl.obolibrary.org/obo/CHEBI_57540) 
-
-- [L-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NADH(2-)](http://purl.obolibrary.org/obo/CHEBI_57945) 
-
-#### Added
-- [L-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32501"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
-
-- [L-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) SubClassOf [L-2-hydroxycarboxylate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0102443) 
 
 
 ### L-mannose `http://purl.obolibrary.org/obo/CHEBI_37676`
@@ -35597,6 +36003,21 @@
 - [L-tartaric acid](http://purl.obolibrary.org/obo/CHEBI_15671) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
+### L-tartrate dehydratase activity `http://purl.obolibrary.org/obo/GO_0008730`
+#### Removed
+- [L-tartrate dehydratase activity](http://purl.obolibrary.org/obo/GO_0008730) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "L-tartrate dehydratase activity" 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:4.2.1.32" 
+
+- [L-tartrate dehydratase activity](http://purl.obolibrary.org/obo/GO_0008730) [label](http://www.w3.org/2000/01/rdf-schema#label) "L(+)-tartrate dehydratase activity" 
+
+#### Added
+- [L-tartrate dehydratase activity](http://purl.obolibrary.org/obo/GO_0008730) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [L-tartrate dehydratase activity](http://purl.obolibrary.org/obo/GO_0008730) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "L(+)-tartrate dehydratase activity" 
+
+- [L-tartrate dehydratase activity](http://purl.obolibrary.org/obo/GO_0008730) [label](http://www.w3.org/2000/01/rdf-schema#label) "L-tartrate dehydratase activity" 
+
+
 ### L-tartrate(1-) `http://purl.obolibrary.org/obo/CHEBI_35398`
 
 #### Added
@@ -35953,6 +36374,18 @@
 
 #### Added
 - [LL-2,6-diaminopimelic acid](http://purl.obolibrary.org/obo/CHEBI_16026) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### LPPG:FO (2S)-2-phospholactate transferase activity `http://purl.obolibrary.org/obo/GO_0043743`
+#### Removed
+- [LPPG:FO (2S)-2-phospholactate transferase activity](http://purl.obolibrary.org/obo/GO_0043743) [label](http://www.w3.org/2000/01/rdf-schema#label) "LPPG:FO 2-phospho-L-lactate transferase activity" 
+
+#### Added
+- [LPPG:FO (2S)-2-phospholactate transferase activity](http://purl.obolibrary.org/obo/GO_0043743) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [LPPG:FO (2S)-2-phospholactate transferase activity](http://purl.obolibrary.org/obo/GO_0043743) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "LPPG:FO 2-phospho-L-lactate transferase activity" 
+
+- [LPPG:FO (2S)-2-phospholactate transferase activity](http://purl.obolibrary.org/obo/GO_0043743) [label](http://www.w3.org/2000/01/rdf-schema#label) "LPPG:FO (2S)-2-phospholactate transferase activity" 
 
 
 ### LRH-1 agonist `http://purl.obolibrary.org/obo/CHEBI_65254`
@@ -41126,6 +41559,41 @@
 - [Ni(II)-pyridinium-3,5-bisthiocarboxylic acid mononucleotide](http://purl.obolibrary.org/obo/CHEBI_137399) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
+### Nvj1-Vac8 complex `http://purl.obolibrary.org/obo/GO_7770174`
+
+#### Added
+- Class: [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/15280"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "pg" 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-12-08T16:21:37Z" 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "Nvj1p-Vac8p complex" 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "Vac8-Nvj1 complex" 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "nucleus-vacuole junction complex" 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "cellular_component" 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) [id](http://www.geneontology.org/formats/oboInOwl#id) "GO:7770174" 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A membrane protein complex that tethers the outer nuclear membrane to the vacuole membrane at the nucleus-vacuole junction. In S. cerevisiae, it consists of the outer nuclear membrane protein Nvj1p bound to the vacuolar membrane-anchored armadillo repeat protein Vac8p." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28533415" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10888680" 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) [label](http://www.w3.org/2000/01/rdf-schema#label) "Nvj1-Vac8 complex" 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) SubClassOf [membrane protein complex](http://purl.obolibrary.org/obo/GO_0098796) 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [nucleus-vacuole junction](http://purl.obolibrary.org/obo/GO_0071561) 
+
+- [Nvj1-Vac8 complex](http://purl.obolibrary.org/obo/GO_7770174) SubClassOf [in taxon](http://purl.obolibrary.org/obo/RO_0002162) some [Eukaryota](http://purl.obolibrary.org/obo/NCBITaxon_2759) 
+
+
 ### O antigen biosynthetic process `http://purl.obolibrary.org/obo/GO_0009243`
 
 #### Added
@@ -41318,24 +41786,58 @@
 - [O-acyl carbohydrate](http://purl.obolibrary.org/obo/CHEBI_52782) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
-### O-acyl-L-carnitine transmembrane transporter activity `http://purl.obolibrary.org/obo/GO_0015227`
+### O-acyl-(R)-carnitine transmembrane transport `http://purl.obolibrary.org/obo/GO_1902616`
 #### Removed
-- [O-acyl-L-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Enables the transfer of O-acyl-L-carnitine from one side of a membrane to the other. O-acyl-L-carnitine is the condensation product of a carboxylic acid and carnitine and is the transport form for a fatty acid crossing the mitochondrial membrane." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+- [O-acyl-(R)-carnitine transmembrane transport](http://purl.obolibrary.org/obo/GO_1902616) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which O-acyl-L-carnitine is transported across a membrane." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000069" 
 
-- [O-acyl-L-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) EquivalentTo [transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0022857) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acylcarnitine](http://purl.obolibrary.org/obo/CHEBI_17387)) 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pr" 
 
-- [O-acyl-L-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) SubClassOf [has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acylcarnitine](http://purl.obolibrary.org/obo/CHEBI_17387) 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [O-acyl-(R)-carnitine transmembrane transport](http://purl.obolibrary.org/obo/GO_1902616) [label](http://www.w3.org/2000/01/rdf-schema#label) "O-acyl-L-carnitine transmembrane transport" 
 
 #### Added
-- [O-acyl-L-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32916"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+- [O-acyl-(R)-carnitine transmembrane transport](http://purl.obolibrary.org/obo/GO_1902616) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
 
-- [O-acyl-L-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Enables the transfer of O-acyl-L-carnitine from one side of a membrane to the other." 
+- [O-acyl-(R)-carnitine transmembrane transport](http://purl.obolibrary.org/obo/GO_1902616) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "O-acyl-L-carnitine transmembrane transport" 
+
+- [O-acyl-(R)-carnitine transmembrane transport](http://purl.obolibrary.org/obo/GO_1902616) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which O-acyl-(R)-carnitine is transported across a membrane." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000069" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pr" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [O-acyl-(R)-carnitine transmembrane transport](http://purl.obolibrary.org/obo/GO_1902616) [label](http://www.w3.org/2000/01/rdf-schema#label) "O-acyl-(R)-carnitine transmembrane transport" 
+
+
+### O-acyl-(R)-carnitine transmembrane transporter activity `http://purl.obolibrary.org/obo/GO_0015227`
+#### Removed
+- [O-acyl-(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Enables the transfer of O-acyl-L-carnitine from one side of a membrane to the other. O-acyl-L-carnitine is the condensation product of a carboxylic acid and carnitine and is the transport form for a fatty acid crossing the mitochondrial membrane." 
   - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
 
-- [O-acyl-L-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) EquivalentTo [transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0022857) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acyl-L-carnitine](http://purl.obolibrary.org/obo/CHEBI_75659)) 
+- [O-acyl-(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) [label](http://www.w3.org/2000/01/rdf-schema#label) "O-acyl-L-carnitine transmembrane transporter activity" 
 
-- [O-acyl-L-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) SubClassOf [has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acyl-L-carnitine](http://purl.obolibrary.org/obo/CHEBI_75659) 
+- [O-acyl-(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) EquivalentTo [transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0022857) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acylcarnitine](http://purl.obolibrary.org/obo/CHEBI_17387)) 
+
+- [O-acyl-(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) SubClassOf [has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acylcarnitine](http://purl.obolibrary.org/obo/CHEBI_17387) 
+
+#### Added
+- [O-acyl-(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32916"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [O-acyl-(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [O-acyl-(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "O-acyl-L-carnitine transmembrane transporter activity" 
+
+- [O-acyl-(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Enables the transfer of O-acyl-(R)-carnitine from one side of a membrane to the other." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [O-acyl-(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) [label](http://www.w3.org/2000/01/rdf-schema#label) "O-acyl-(R)-carnitine transmembrane transporter activity" 
+
+- [O-acyl-(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) EquivalentTo [transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0022857) and ([has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acyl-L-carnitine](http://purl.obolibrary.org/obo/CHEBI_75659)) 
+
+- [O-acyl-(R)-carnitine transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015227) SubClassOf [has primary input](http://purl.obolibrary.org/obo/RO_0004009) some [O-acyl-L-carnitine](http://purl.obolibrary.org/obo/CHEBI_75659) 
 
 
 ### O-acylglucosamine `http://purl.obolibrary.org/obo/CHEBI_37876`
@@ -46830,7 +47332,9 @@
 #### Added
 - [acylcarnitine hydrolase activity](http://purl.obolibrary.org/obo/GO_0047619) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32928"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
 
-- [acylcarnitine hydrolase activity](http://purl.obolibrary.org/obo/GO_0047619) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: an O-acyl-L-carnitine + H2O = L-carnitine + a fatty acid + H+." 
+- [acylcarnitine hydrolase activity](http://purl.obolibrary.org/obo/GO_0047619) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [acylcarnitine hydrolase activity](http://purl.obolibrary.org/obo/GO_0047619) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: an O-acyl-(R)-carnitine + H2O = (R)-carnitine + a fatty acid + H+." 
   - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:3.1.1.28" 
 
   - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:17101" 
@@ -53783,6 +54287,22 @@
 - [bacillithiol](http://purl.obolibrary.org/obo/CHEBI_61338) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
+### bacillithiol biosynthetic process `http://purl.obolibrary.org/obo/GO_0071793`
+#### Removed
+- [bacillithiol biosynthetic process](http://purl.obolibrary.org/obo/GO_0071793) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the formation of bacillithiol, the alpha-anomeric glycoside of L-cysteinyl-D-glucosamine with L-malic acid. Bacillithiol, produced widely in the Firmicutes and sporadically in other bacterial lineages, is a low-molecular-weight thiol analogous to mycothiol in the Actinomycetes and glutathione in many species." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dh" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:20308541" 
+
+#### Added
+- [bacillithiol biosynthetic process](http://purl.obolibrary.org/obo/GO_0071793) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [bacillithiol biosynthetic process](http://purl.obolibrary.org/obo/GO_0071793) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the formation of bacillithiol, the alpha-anomeric glycoside of L-cysteinyl-D-glucosamine with (S)-malic acid. Bacillithiol, produced widely in the Firmicutes and sporadically in other bacterial lineages, is a low-molecular-weight thiol analogous to mycothiol in the Actinomycetes and glutathione in many species." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dh" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:20308541" 
+
+
 ### bacillosamine `http://purl.obolibrary.org/obo/CHEBI_32538`
 
 #### Added
@@ -55849,6 +56369,26 @@
 
 #### Added
 - [bisphenol](http://purl.obolibrary.org/obo/CHEBI_22901) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### bisphosphoglycerate 3-phosphatase activity `http://purl.obolibrary.org/obo/GO_0034417`
+#### Removed
+- [bisphosphoglycerate 3-phosphatase activity](http://purl.obolibrary.org/obo/GO_0034417) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: (2R)-2,3-bisphosphoglycerate + H2O = (2R)-2-phosphoglycerate + phosphate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18413611" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:27381" 
+
+#### Added
+- [bisphosphoglycerate 3-phosphatase activity](http://purl.obolibrary.org/obo/GO_0034417) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [bisphosphoglycerate 3-phosphatase activity](http://purl.obolibrary.org/obo/GO_0034417) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: 2,3-bisphospho-D-glycerate + H2O = 2-phospho-D-glycerate + phosphate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18413611" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:27381" 
 
 
 ### bisphosphoglycerate mutase activity `http://purl.obolibrary.org/obo/GO_0004082`
@@ -58360,7 +58900,9 @@
 #### Added
 - [carnitine O-acetyltransferase activity](http://purl.obolibrary.org/obo/GO_0004092) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32928"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
 
-- [carnitine O-acetyltransferase activity](http://purl.obolibrary.org/obo/GO_0004092) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: acetyl-CoA + L-carnitine = O-acetyl-L-carnitine + CoA." 
+- [carnitine O-acetyltransferase activity](http://purl.obolibrary.org/obo/GO_0004092) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [carnitine O-acetyltransferase activity](http://purl.obolibrary.org/obo/GO_0004092) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: acetyl-CoA + (R)-carnitine = O-acetyl-(R)-carnitine + CoA." 
   - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:2.3.1.7" 
 
   - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:21136" 
@@ -58382,12 +58924,32 @@
 
 ### carnitine O-palmitoyltransferase activity `http://purl.obolibrary.org/obo/GO_0004095`
 #### Removed
+- [carnitine O-palmitoyltransferase activity](http://purl.obolibrary.org/obo/GO_0004095) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: palmitoyl-CoA + L-carnitine = CoA + L-palmitoylcarnitine." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:2.3.1.21" 
+
 - [carnitine O-palmitoyltransferase activity](http://purl.obolibrary.org/obo/GO_0004095) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-200406" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "CPT1A transfers PALM to CAR" 
 
 - [carnitine O-palmitoyltransferase activity](http://purl.obolibrary.org/obo/GO_0004095) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-9911362" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "CPT1B transfers PALM to CAR" 
 
+#### Added
+- [carnitine O-palmitoyltransferase activity](http://purl.obolibrary.org/obo/GO_0004095) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [carnitine O-palmitoyltransferase activity](http://purl.obolibrary.org/obo/GO_0004095) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: palmitoyl-CoA + (R)-carnitine = CoA + O-palmitoyl-(R)-carnitine." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:2.3.1.21" 
+
+
+### carnitine racemase activity `http://purl.obolibrary.org/obo/GO_0008809`
+#### Removed
+- [carnitine racemase activity](http://purl.obolibrary.org/obo/GO_0008809) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: D-carnitine = L-carnitine." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MetaCyc:CARNRACE-RXN" 
+
+#### Added
+- [carnitine racemase activity](http://purl.obolibrary.org/obo/GO_0008809) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [carnitine racemase activity](http://purl.obolibrary.org/obo/GO_0008809) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: (S)-carnitine = (R)-carnitine." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MetaCyc:CARNRACE-RXN" 
 
 
 ### carnitine transmembrane transporter activity `http://purl.obolibrary.org/obo/GO_0015226`
@@ -58414,10 +58976,12 @@
 #### Added
 - [carnitine-CoA ligase activity](http://purl.obolibrary.org/obo/GO_0051108) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32927"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
 
-- [carnitine-CoA ligase activity](http://purl.obolibrary.org/obo/GO_0051108) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: D-carnitine + CoA + ATP = AMP + diphosphate + D-carnitinyl-CoA." 
-  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MetaCyc:DCARNCOALIG-RXN" 
+- [carnitine-CoA ligase activity](http://purl.obolibrary.org/obo/GO_0051108) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
 
+- [carnitine-CoA ligase activity](http://purl.obolibrary.org/obo/GO_0051108) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: (S)-carnitine + CoA + ATP = AMP + diphosphate + (S)-carnitinyl-CoA." 
   - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18266698" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:30543" 
 
 
 ### carnitinium `http://purl.obolibrary.org/obo/CHEBI_3424`
@@ -61030,7 +61594,7 @@
 
 - [citrate-malate shuttle](http://purl.obolibrary.org/obo/GO_7770108) [label](http://www.w3.org/2000/01/rdf-schema#label) "citrate-malate shuttle" 
 
-- [citrate-malate shuttle](http://purl.obolibrary.org/obo/GO_7770108) EquivalentTo [metabolic process](http://purl.obolibrary.org/obo/GO_0008152) and ([has part](http://purl.obolibrary.org/obo/BFO_0000051) some [ATP citrate synthase activity](http://purl.obolibrary.org/obo/GO_0003878)) and ([has part](http://purl.obolibrary.org/obo/BFO_0000051) some [L-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060)) 
+- [citrate-malate shuttle](http://purl.obolibrary.org/obo/GO_7770108) EquivalentTo [metabolic process](http://purl.obolibrary.org/obo/GO_0008152) and ([has part](http://purl.obolibrary.org/obo/BFO_0000051) some [ATP citrate synthase activity](http://purl.obolibrary.org/obo/GO_0003878)) and ([has part](http://purl.obolibrary.org/obo/BFO_0000051) some [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060)) 
 
 - [citrate-malate shuttle](http://purl.obolibrary.org/obo/GO_7770108) SubClassOf [acetyl-CoA metabolic process](http://purl.obolibrary.org/obo/GO_0006084) 
 
@@ -61040,7 +61604,7 @@
 
 - [citrate-malate shuttle](http://purl.obolibrary.org/obo/GO_7770108) SubClassOf [has part](http://purl.obolibrary.org/obo/BFO_0000051) some [mitochondrial citrate transmembrane transport](http://purl.obolibrary.org/obo/GO_0006843) 
 
-- [citrate-malate shuttle](http://purl.obolibrary.org/obo/GO_7770108) SubClassOf [has part](http://purl.obolibrary.org/obo/BFO_0000051) some [L-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) 
+- [citrate-malate shuttle](http://purl.obolibrary.org/obo/GO_7770108) SubClassOf [has part](http://purl.obolibrary.org/obo/BFO_0000051) some [(S)-malate dehydrogenase (NAD+) activity](http://purl.obolibrary.org/obo/GO_0030060) 
 
 - [citrate-malate shuttle](http://purl.obolibrary.org/obo/GO_7770108) SubClassOf [has primary output](http://purl.obolibrary.org/obo/RO_0004008) some [acetyl-CoA(4-)](http://purl.obolibrary.org/obo/CHEBI_57288) 
 
@@ -61553,6 +62117,18 @@
 
 #### Added
 - [coenzyme B](http://purl.obolibrary.org/obo/CHEBI_28890) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### coenzyme F420-0 gamma-glutamyl ligase activity `http://purl.obolibrary.org/obo/GO_0043773`
+#### Removed
+- [coenzyme F420-0 gamma-glutamyl ligase activity](http://purl.obolibrary.org/obo/GO_0043773) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reactions: (1) GTP + F420-0 + L-glutamate = GDP + phosphate + F420-1, and (2) GTP + F420-1 + L-glutamate = GDP + phosphate + gamma-F420-2. This is the GTP-dependent successive addition of two L-glutamates to the L-lactyl phosphodiester of 7,8-didemethyl-8-hydroxy-5-deazariboflavin (F420-0) to form F420-0-glutamyl-glutamate (F420-2), with a gamma-linkage between the two glutamates." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:17669425" 
+
+#### Added
+- [coenzyme F420-0 gamma-glutamyl ligase activity](http://purl.obolibrary.org/obo/GO_0043773) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [coenzyme F420-0 gamma-glutamyl ligase activity](http://purl.obolibrary.org/obo/GO_0043773) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reactions: (1) GTP + F420-0 + L-glutamate = GDP + phosphate + F420-1, and (2) GTP + F420-1 + L-glutamate = GDP + phosphate + gamma-F420-2. This is the GTP-dependent successive addition of two L-glutamates to the (S)-lactyl phosphodiester of 7,8-didemethyl-8-hydroxy-5-deazariboflavin (F420-0) to form F420-0-glutamyl-glutamate (F420-2), with a gamma-linkage between the two glutamates." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:17669425" 
 
 
 ### coenzyme F420-1 `http://purl.obolibrary.org/obo/CHEBI_59536`
@@ -64421,6 +64997,22 @@
 - [cytochrome-c oxidase activity](http://purl.obolibrary.org/obo/GO_0004129) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-163214" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "Electron transfer from reduced cytochrome c to molecular oxygen" 
 
+
+
+### cytokine activity `http://purl.obolibrary.org/obo/GO_0005125`
+#### Removed
+- [cytokine activity](http://purl.obolibrary.org/obo/GO_0005125) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The activity of a soluble extracellular gene product that interacts with a receptor to effect a change in the activity of the receptor to control the survival, growth, differentiation and effector function of tissues and cells." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:11530802" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198599471" 
+
+#### Added
+- [cytokine activity](http://purl.obolibrary.org/obo/GO_0005125) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/14275"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [cytokine activity](http://purl.obolibrary.org/obo/GO_0005125) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The activity of a soluble extracellular gene product that interacts with a receptor to activate it, thereby controlling the survival, growth, differentiation and effector function of tissues and cells." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:11530802" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198599471" 
 
 
 ### cytokinin `http://purl.obolibrary.org/obo/CHEBI_23530`
@@ -74769,12 +75361,36 @@
 
 
 
+### glucosylglycerate hydrolase activity `http://purl.obolibrary.org/obo/GO_0102547`
+#### Removed
+- [glucosylglycerate hydrolase activity](http://purl.obolibrary.org/obo/GO_0102547) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: (2R)-2-O-(alpha-D-glucopyranosyl)-glycerate + H2O = (R)-glycerate + D-glucose." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:32059" 
+
+#### Added
+- [glucosylglycerate hydrolase activity](http://purl.obolibrary.org/obo/GO_0102547) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [glucosylglycerate hydrolase activity](http://purl.obolibrary.org/obo/GO_0102547) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: 2-O-(alpha-D-glucopyranosyl)-D-glycerate + H2O = D-glycerate + D-glucose." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:32059" 
+
+
 ### glucosylglycerate phosphorylase activity `http://purl.obolibrary.org/obo/GO_0110068`
 #### Removed
+- [glucosylglycerate phosphorylase activity](http://purl.obolibrary.org/obo/GO_0110068) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: (2R)-2-O-(alpha-D-glucopyranosyl)-glycerate + phosphate = (R)-glycerate + alpha-D-glucose 1-phosphate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28754708" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:55268" 
+
 - [glucosylglycerate phosphorylase activity](http://purl.obolibrary.org/obo/GO_0110068) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [hydrogenphosphate](http://purl.obolibrary.org/obo/CHEBI_43474) 
 
 - [glucosylglycerate phosphorylase activity](http://purl.obolibrary.org/obo/GO_0110068) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [alpha-D-glucose 1-phosphate(2-)](http://purl.obolibrary.org/obo/CHEBI_58601) 
 
+#### Added
+- [glucosylglycerate phosphorylase activity](http://purl.obolibrary.org/obo/GO_0110068) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [glucosylglycerate phosphorylase activity](http://purl.obolibrary.org/obo/GO_0110068) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: 2-O-(alpha-D-glucopyranosyl)-D-glycerate + phosphate = D-glycerate + alpha-D-glucose 1-phosphate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28754708" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:55268" 
 
 
 ### glucosylglycerol derivative `http://purl.obolibrary.org/obo/CHEBI_63426`
@@ -75580,11 +76196,23 @@
 
 
 ### glyceraldehyde oxidoreductase activity `http://purl.obolibrary.org/obo/GO_0043795`
+#### Removed
+- [glyceraldehyde oxidoreductase activity](http://purl.obolibrary.org/obo/GO_0043795) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: A + D-glyceraldehyde + H2O = (R)-glycerate + AH2 + H+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10095793" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:36047" 
 
 #### Added
+- [glyceraldehyde oxidoreductase activity](http://purl.obolibrary.org/obo/GO_0043795) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
 - [glyceraldehyde oxidoreductase activity](http://purl.obolibrary.org/obo/GO_0043795) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:30783" 
 
 - [glyceraldehyde oxidoreductase activity](http://purl.obolibrary.org/obo/GO_0043795) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [30783](http://rdf.rhea-db.org/30783) 
+
+- [glyceraldehyde oxidoreductase activity](http://purl.obolibrary.org/obo/GO_0043795) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: A + D-glyceraldehyde + H2O = D-glycerate + AH2 + H+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10095793" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:36047" 
 
 
 ### glyceraldehyde-3-phosphate dehydrogenase (NAD+) (non-phosphorylating) activity `http://purl.obolibrary.org/obo/GO_0043878`
@@ -75619,6 +76247,18 @@
 
 - [glyceraldehyde-3-phosphate dehydrogenase (NADP+) (non-phosphorylating) activity](http://purl.obolibrary.org/obo/GO_0008886) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [NADP(3-)](http://purl.obolibrary.org/obo/CHEBI_58349) 
 
+
+
+### glyceraldehyde-3-phosphate dehydrogenase (non-phosphorylating, [NAD(P)+] ) activity `http://purl.obolibrary.org/obo/GO_0120533`
+#### Removed
+- [glyceraldehyde-3-phosphate dehydrogenase (non-phosphorylating, [NAD(P)+] ) activity](http://purl.obolibrary.org/obo/GO_0120533) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: D-glyceraldehyde 3-phosphate + NAD(P)+ + H2O = (2R)-3-phosphoglycerate + NAD(P)H + 2 H+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.2.1.90" 
+
+#### Added
+- [glyceraldehyde-3-phosphate dehydrogenase (non-phosphorylating, [NAD(P)+] ) activity](http://purl.obolibrary.org/obo/GO_0120533) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [glyceraldehyde-3-phosphate dehydrogenase (non-phosphorylating, [NAD(P)+] ) activity](http://purl.obolibrary.org/obo/GO_0120533) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: D-glyceraldehyde 3-phosphate + NAD(P)+ + H2O = 3-phospho-D-glycerate + NAD(P)H + 2 H+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.2.1.90" 
 
 
 ### glycerate kinase activity `http://purl.obolibrary.org/obo/GO_0008887`
@@ -76794,13 +77434,19 @@
 
   - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mcc" 
 
+- [glyoxalase III activity](http://purl.obolibrary.org/obo/GO_0019172) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Note that this term was reinstated from obsolete. Also note that this enzymatic activity converts methylglyoxal to D-lactate in a single glutathione (GSH)-independent step. The other known route for this conversion is the two-step GSH-dependent pathway catalyzed by EC:4.4.1.5 (lactoylglutathione lyase) and EC:3.1.2.6 (hydroxyacylglutathione hydrolase)." 
+
 #### Added
-- [glyoxalase III activity](http://purl.obolibrary.org/obo/GO_0019172) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: methylglyoxal + H2O = D-lactate + H+." 
+- [glyoxalase III activity](http://purl.obolibrary.org/obo/GO_0019172) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [glyoxalase III activity](http://purl.obolibrary.org/obo/GO_0019172) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: methylglyoxal + H2O = (R)-lactate + H+." 
   - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:7848303" 
 
   - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:27754" 
 
   - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21696459" 
+
+- [glyoxalase III activity](http://purl.obolibrary.org/obo/GO_0019172) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Note that this term was reinstated from obsolete. Also note that this enzymatic activity converts methylglyoxal to (R)-lactate in a single glutathione (GSH)-independent step. The other known route for this conversion is the two-step GSH-dependent pathway catalyzed by EC:4.4.1.5 (lactoylglutathione lyase) and EC:3.1.2.6 (hydroxyacylglutathione hydrolase)." 
 
 
 ### glyoxylate oxidase activity `http://purl.obolibrary.org/obo/GO_0047969`
@@ -81622,6 +82268,42 @@
 - [hydroxypyruvaldehyde phosphate](http://purl.obolibrary.org/obo/CHEBI_51283) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
+### hydroxypyruvate reductase (NADH) activity `http://purl.obolibrary.org/obo/GO_0008465`
+#### Removed
+- [hydroxypyruvate reductase (NADH) activity](http://purl.obolibrary.org/obo/GO_0008465) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: (R)-glycerate + NAD+ = 3-hydroxypyruvate + NADH + H+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.1.1.29" 
+
+#### Added
+- [hydroxypyruvate reductase (NADH) activity](http://purl.obolibrary.org/obo/GO_0008465) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [hydroxypyruvate reductase (NADH) activity](http://purl.obolibrary.org/obo/GO_0008465) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: D-glycerate + NAD+ = 3-hydroxypyruvate + NADH + H+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.1.1.29" 
+
+
+### hydroxypyruvate reductase (NADPH) activity `http://purl.obolibrary.org/obo/GO_0120509`
+#### Removed
+- [hydroxypyruvate reductase (NADPH) activity](http://purl.obolibrary.org/obo/GO_0120509) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: (R)-glycerate + NADP+ = 3-hydroxypyruvate + NADPH + H+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:18657" 
+
+#### Added
+- [hydroxypyruvate reductase (NADPH) activity](http://purl.obolibrary.org/obo/GO_0120509) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [hydroxypyruvate reductase (NADPH) activity](http://purl.obolibrary.org/obo/GO_0120509) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: D-glycerate + NADP+ = 3-hydroxypyruvate + NADPH + H+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:18657" 
+
+
+### hydroxypyruvate reductase [NAD(P)H] activity `http://purl.obolibrary.org/obo/GO_0016618`
+#### Removed
+- [hydroxypyruvate reductase [NAD(P)H] activity](http://purl.obolibrary.org/obo/GO_0016618) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: (R)-glycerate + NAD(P)+ = 3-hydroxypyruvate + NAD(P)H + H+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.1.1.81" 
+
+#### Added
+- [hydroxypyruvate reductase [NAD(P)H] activity](http://purl.obolibrary.org/obo/GO_0016618) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [hydroxypyruvate reductase [NAD(P)H] activity](http://purl.obolibrary.org/obo/GO_0016618) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: D-glycerate + NAD(P)+ = 3-hydroxypyruvate + NAD(P)H + H+." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.1.1.81" 
+
+
 ### hydroxyquinoline `http://purl.obolibrary.org/obo/CHEBI_38774`
 
 #### Added
@@ -81724,6 +82406,22 @@
 
 #### Added
 - [hyodeoxycholic acid 6-O-(beta-D-glucuronide)](http://purl.obolibrary.org/obo/CHEBI_137822) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### hyoscyamine (6S)-dioxygenase activity `http://purl.obolibrary.org/obo/GO_0047998`
+#### Removed
+- [hyoscyamine (6S)-dioxygenase activity](http://purl.obolibrary.org/obo/GO_0047998) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: 2-oxoglutarate + L-hyoscyamine + O2 = (6S)-6-hydroxyhyoscyamine + CO2 + succinate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.14.11.11" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:12629" 
+
+#### Added
+- [hyoscyamine (6S)-dioxygenase activity](http://purl.obolibrary.org/obo/GO_0047998) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [hyoscyamine (6S)-dioxygenase activity](http://purl.obolibrary.org/obo/GO_0047998) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: 2-oxoglutarate + (S)-hyoscyamine + O2 = (6S)-6-hydroxyhyoscyamine + CO2 + succinate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:1.14.11.11" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:12629" 
 
 
 ### hyperglycemic agent `http://purl.obolibrary.org/obo/CHEBI_76916`
@@ -83256,13 +83954,13 @@
 #### Added
 - Class: [integrin antagonist activity](http://purl.obolibrary.org/obo/GO_7770164) 
 
+- [integrin antagonist activity](http://purl.obolibrary.org/obo/GO_7770164) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/14275"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
 - [integrin antagonist activity](http://purl.obolibrary.org/obo/GO_7770164) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32913"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
 
 - [integrin antagonist activity](http://purl.obolibrary.org/obo/GO_7770164) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "ai4c-agent" 
 
 - [integrin antagonist activity](http://purl.obolibrary.org/obo/GO_7770164) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-11-12T09:35:33Z" 
-
-- [integrin antagonist activity](http://purl.obolibrary.org/obo/GO_7770164) [has_broad_synonym](http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym) "integrin ligand activity" 
 
 - [integrin antagonist activity](http://purl.obolibrary.org/obo/GO_7770164) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "molecular_function" 
 
@@ -85193,6 +85891,30 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 - [ketolactone](http://purl.obolibrary.org/obo/CHEBI_50361) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
+### ketone body biosynthetic process `http://purl.obolibrary.org/obo/GO_0046951`
+#### Removed
+- [ketone body biosynthetic process](http://purl.obolibrary.org/obo/GO_0046951) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the formation of ketone bodies, any one of the three substances: acetoacetate, D-3-hydroxybutyrate (beta-hydroxybutyrate) or acetone. Biosynthesis involves the formation of hydroxymethylglutaryl-CoA, which is cleaved to acetate and acetyl-CoA." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MetaCyc:PWY66-367" 
+
+#### Added
+- [ketone body biosynthetic process](http://purl.obolibrary.org/obo/GO_0046951) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [ketone body biosynthetic process](http://purl.obolibrary.org/obo/GO_0046951) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the formation of ketone bodies, any one of the three substances: acetoacetate, (R)-3-hydroxybutyrate (beta-hydroxybutyrate) or acetone. Biosynthesis involves the formation of hydroxymethylglutaryl-CoA, which is cleaved to acetate and acetyl-CoA." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MetaCyc:PWY66-367" 
+
+
+### ketone body catabolic process `http://purl.obolibrary.org/obo/GO_0046952`
+#### Removed
+- [ketone body catabolic process](http://purl.obolibrary.org/obo/GO_0046952) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the breakdown of ketone bodies, any one of the three substances: acetoacetate, D-3-hydroxybutyrate (beta-hydroxybutyrate) or acetone. Ketone bodies can be used as an energy source as an alternative to glucose. Utilization of ketone bodies in peripheral tissues involves conversion of acetoacetate to acetoacetyl-CoA, which is then converted to two molecules of acetyl-CoA." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MetaCyc:PWY66-368" 
+
+#### Added
+- [ketone body catabolic process](http://purl.obolibrary.org/obo/GO_0046952) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [ketone body catabolic process](http://purl.obolibrary.org/obo/GO_0046952) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the breakdown of ketone bodies, any one of the three substances: acetoacetate, (R)-3-hydroxybutyrate (beta-hydroxybutyrate) or acetone. Ketone bodies can be used as an energy source as an alternative to glucose. Utilization of ketone bodies in peripheral tissues involves conversion of acetoacetate to acetoacetyl-CoA, which is then converted to two molecules of acetyl-CoA." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MetaCyc:PWY66-368" 
+
+
 ### ketonitrile `http://purl.obolibrary.org/obo/CHEBI_51851`
 
 #### Added
@@ -85459,14 +86181,58 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 
 
+### lactate transmembrane transport `http://purl.obolibrary.org/obo/GO_0035873`
+#### Removed
+- [lactate transmembrane transport](http://purl.obolibrary.org/obo/GO_0035873) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which lactate is transported across a membrane. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; L(+)-lactate is formed by anaerobic glycolysis in animal tissues, and DL-lactate is found in sour milk, molasses and certain fruit juices." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mcc" 
+
+#### Added
+- [lactate transmembrane transport](http://purl.obolibrary.org/obo/GO_0035873) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [lactate transmembrane transport](http://purl.obolibrary.org/obo/GO_0035873) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which lactate is transported across a membrane. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; (S)-lactate is formed by anaerobic glycolysis in animal tissues, and racemic (RS)-lactate is found in sour milk, molasses and certain fruit juices." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mcc" 
+
+
 ### lactate transmembrane transporter activity `http://purl.obolibrary.org/obo/GO_0015129`
 #### Removed
+- [lactate transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015129) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Enables the transfer of lactate from one side of a membrane to the other. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; L(+)-lactate is formed by anaerobic glycolysis in animal tissues, and DL-lactate is found in sour milk, molasses and certain fruit juices." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
+
 - [lactate transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015129) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-373875" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "BSG:MCTs cotransport LACT, H+ from cytosol to extracellular region" 
 
 - [lactate transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015129) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-373867" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "BSG:MCTs cotransport LACT, H+ from extracellular region to cytosol" 
 
+#### Added
+- [lactate transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015129) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [lactate transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0015129) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Enables the transfer of lactate from one side of a membrane to the other. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; (S)-lactate is formed by anaerobic glycolysis in animal tissues, and racemic (RS)-lactate is found in sour milk, molasses and certain fruit juices." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
+
+
+### lactate transport `http://purl.obolibrary.org/obo/GO_0015727`
+#### Removed
+- [lactate transport](http://purl.obolibrary.org/obo/GO_0015727) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The directed movement of lactate into, out of or within a cell, or between cells, by means of some agent such as a transporter or pore. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; L(+)-lactate is formed by anaerobic glycolysis in animal tissues, and DL-lactate is found in sour milk, molasses and certain fruit juices." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
+
+#### Added
+- [lactate transport](http://purl.obolibrary.org/obo/GO_0015727) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [lactate transport](http://purl.obolibrary.org/obo/GO_0015727) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The directed movement of lactate into, out of or within a cell, or between cells, by means of some agent such as a transporter or pore. Lactate is 2-hydroxypropanoate, CH3-CHOH-COOH; (S)-lactate is formed by anaerobic glycolysis in animal tissues, and racemic (RS)-lactate is found in sour milk, molasses and certain fruit juices." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
 
 
 ### lactol `http://purl.obolibrary.org/obo/CHEBI_38131`
@@ -87559,6 +88325,16 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 - [lysophosphatidylserine 18:1](http://purl.obolibrary.org/obo/CHEBI_183255) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
+### lysosomal transport `http://purl.obolibrary.org/obo/GO_0007041`
+
+#### Added
+- [lysosomal transport](http://purl.obolibrary.org/obo/GO_0007041) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33051"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [lysosomal transport](http://purl.obolibrary.org/obo/GO_0007041) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+- [lysosomal transport](http://purl.obolibrary.org/obo/GO_0007041) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term should not be used for direct annotation. It should be possible to make a more specific annotation to one of the children of this term." 
+
+
 ### lysozyme activity `http://purl.obolibrary.org/obo/GO_0003796`
 #### Removed
 - [lysozyme activity](http://purl.obolibrary.org/obo/GO_0003796) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-8862320" 
@@ -87594,6 +88370,38 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 #### Added
 - [lyxose](http://purl.obolibrary.org/obo/CHEBI_25097) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### m(7)GpppN-mRNA hydrolase activator activity `http://purl.obolibrary.org/obo/GO_0170008`
+#### Removed
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Binds to and increases the activity of mRNA phosphatase." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:22323607" 
+
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) [label](http://www.w3.org/2000/01/rdf-schema#label) "mRNA phosphatase activator activity" 
+
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) EquivalentTo [molecular function activator activity](http://purl.obolibrary.org/obo/GO_0140677) and ([directly positively regulates](http://purl.obolibrary.org/obo/RO_0002629) some [mRNA 5'-triphosphate monophosphatase activity](http://purl.obolibrary.org/obo/GO_0140818)) 
+
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) SubClassOf [phosphatase activator activity](http://purl.obolibrary.org/obo/GO_0019211) 
+
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) SubClassOf [directly positively regulates](http://purl.obolibrary.org/obo/RO_0002629) some [mRNA 5'-triphosphate monophosphatase activity](http://purl.obolibrary.org/obo/GO_0140818) 
+
+#### Added
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "5'-(N(7)-methylguanosine 5'-triphospho)-[mRNA] hydrolase activator activity" 
+
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "mRNA phosphatase activator activity" 
+
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Binds to and increases the activity of an m(7)GpppN-mRNA hydrolase, an enzyme that removes the 5' N7-methylguanosine cap from mRNA, releasing N7-methyl-GDP." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:22323607" 
+
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage." 
+
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) [label](http://www.w3.org/2000/01/rdf-schema#label) "m(7)GpppN-mRNA hydrolase activator activity" 
+
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) EquivalentTo [molecular function activator activity](http://purl.obolibrary.org/obo/GO_0140677) and ([directly positively regulates](http://purl.obolibrary.org/obo/RO_0002629) some [5'-(N(7)-methylguanosine 5'-triphospho)-[mRNA] hydrolase activity](http://purl.obolibrary.org/obo/GO_0140933)) 
+
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) SubClassOf [enzyme activator activity](http://purl.obolibrary.org/obo/GO_0008047) 
+
+- [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) SubClassOf [directly positively regulates](http://purl.obolibrary.org/obo/RO_0002629) some [5'-(N(7)-methylguanosine 5'-triphospho)-[mRNA] hydrolase activity](http://purl.obolibrary.org/obo/GO_0140933) 
 
 
 ### mRNA (adenine-N1-)-methyltransferase activity `http://purl.obolibrary.org/obo/GO_0061953`
@@ -87782,16 +88590,6 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 #### Added
 - [mRNA m(6)A methyltransferase activity](http://purl.obolibrary.org/obo/GO_0001734) SubClassOf [RNA (adenine-N6)-methyltransferase activity](http://purl.obolibrary.org/obo/GO_7770107) 
-
-
-### mRNA phosphatase activator activity `http://purl.obolibrary.org/obo/GO_0170008`
-#### Removed
-- [mRNA phosphatase activator activity](http://purl.obolibrary.org/obo/GO_0170008) SubClassOf [phosphatase activator activity](http://purl.obolibrary.org/obo/GO_0019211) 
-
-#### Added
-- [mRNA phosphatase activator activity](http://purl.obolibrary.org/obo/GO_0170008) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage." 
-
-- [mRNA phosphatase activator activity](http://purl.obolibrary.org/obo/GO_0170008) SubClassOf [enzyme activator activity](http://purl.obolibrary.org/obo/GO_0008047) 
 
 
 ### mRNA regulatory element binding translation repressor activity `http://purl.obolibrary.org/obo/GO_0000900`
@@ -88114,6 +88912,16 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 #### Added
 - [malic acid](http://purl.obolibrary.org/obo/CHEBI_6650) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### malolactic enzyme activity `http://purl.obolibrary.org/obo/GO_0043883`
+#### Removed
+- [malolactic enzyme activity](http://purl.obolibrary.org/obo/GO_0043883) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This function is part of the process of degradation of L-malic acid by lactic acid bacteria." 
+
+#### Added
+- [malolactic enzyme activity](http://purl.obolibrary.org/obo/GO_0043883) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [malolactic enzyme activity](http://purl.obolibrary.org/obo/GO_0043883) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This function is part of the process of degradation of (S)-malic acid by lactic acid bacteria." 
 
 
 ### malonamic acid `http://purl.obolibrary.org/obo/CHEBI_43991`
@@ -88642,6 +89450,18 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 - [mannosyl-oligosaccharide 1,3-1,6-alpha-mannosidase activity](http://purl.obolibrary.org/obo/GO_0004572) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-975814" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "Trimming of mannoses on the alpha1,6 arm by MAN2A1" 
 
+
+
+### mannosylglycerate hydrolase activity `http://purl.obolibrary.org/obo/GO_0102546`
+#### Removed
+- [mannosylglycerate hydrolase activity](http://purl.obolibrary.org/obo/GO_0102546) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: (2R)-2-O-(alpha-D-mannosyl)-glycerate + H2O = (R)-glycerate + D-mannose." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:58456" 
+
+#### Added
+- [mannosylglycerate hydrolase activity](http://purl.obolibrary.org/obo/GO_0102546) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [mannosylglycerate hydrolase activity](http://purl.obolibrary.org/obo/GO_0102546) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: 2-O-(alpha-D-mannosyl)-D-glycerate + H2O = D-glycerate + D-mannose." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:58456" 
 
 
 ### mannosylinositol phosphophytoceramide `http://purl.obolibrary.org/obo/CHEBI_65000`
@@ -90732,6 +91552,22 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 - [methylmalonyl-CoA](http://purl.obolibrary.org/obo/CHEBI_16625) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
 
 
+### methylmalonyl-CoA carboxytransferase activity `http://purl.obolibrary.org/obo/GO_0047154`
+#### Removed
+- [methylmalonyl-CoA carboxytransferase activity](http://purl.obolibrary.org/obo/GO_0047154) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: pyruvate + D-methylmalonyl-CoA = oxaloacetic acid + propionyl-CoA." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:2.1.3.1" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MetaCyc:2.1.3.1-RXN" 
+
+#### Added
+- [methylmalonyl-CoA carboxytransferase activity](http://purl.obolibrary.org/obo/GO_0047154) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [methylmalonyl-CoA carboxytransferase activity](http://purl.obolibrary.org/obo/GO_0047154) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: pyruvate + (S)-methylmalonyl-CoA = oxaloacetic acid + propionyl-CoA." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:2.1.3.1" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "MetaCyc:2.1.3.1-RXN" 
+
+
 ### methylmalonyl-CoA epimerase activity `http://purl.obolibrary.org/obo/GO_0004493`
 #### Removed
 - [methylmalonyl-CoA epimerase activity](http://purl.obolibrary.org/obo/GO_0004493) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-71020" 
@@ -92654,6 +93490,22 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 #### Added
 - [morphinone](http://purl.obolibrary.org/obo/CHEBI_16315) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### morphogen activity `http://purl.obolibrary.org/obo/GO_0016015`
+#### Removed
+- [morphogen activity](http://purl.obolibrary.org/obo/GO_0016015) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Acts as a trigger for a pattern specification process when present at a specific concentration within a gradient." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+#### Added
+- [morphogen activity](http://purl.obolibrary.org/obo/GO_0016015) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33068"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [morphogen activity](http://purl.obolibrary.org/obo/GO_0016015) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A receptor ligand activity in which the ligand, distributed as a concentration gradient across a field of cells, activates its receptor in a concentration-dependent manner, so that cells at different positions adopt distinct fates." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21801015" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:14757636" 
+
+- [morphogen activity](http://purl.obolibrary.org/obo/GO_0016015) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Secreted proteins that bind and inhibit a morphogen, such as DAN-family BMP antagonists, should be annotated to GO:0141069 receptor ligand inhibitor activity." 
 
 
 ### morpholines `http://purl.obolibrary.org/obo/CHEBI_38785`
@@ -95814,6 +96666,16 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 #### Added
 - [nuclear steroid receptor activity](http://purl.obolibrary.org/obo/GO_0003707) SubClassOf [in taxon](http://purl.obolibrary.org/obo/RO_0002162) some [Eukaryota](http://purl.obolibrary.org/obo/NCBITaxon_2759) 
+
+
+### nuclear transport `http://purl.obolibrary.org/obo/GO_0051169`
+
+#### Added
+- [nuclear transport](http://purl.obolibrary.org/obo/GO_0051169) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33051"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [nuclear transport](http://purl.obolibrary.org/obo/GO_0051169) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+- [nuclear transport](http://purl.obolibrary.org/obo/GO_0051169) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term should not be used for direct annotation. It should be possible to make a more specific annotation to one of the children of this term." 
 
 
 ### nuclease activator activity `http://purl.obolibrary.org/obo/GO_0170053`
@@ -101647,6 +102509,14 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 - [obsolete lysyl-tRNA aminoacylation](http://purl.obolibrary.org/obo/GO_0006430) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term restates an existing molecular function, GO:0004824 lysine-tRNA ligase activity, and adds nothing beyond it. Gene products should be annotated to that molecular function; the biological process is covered by GO:0006418 tRNA aminoacylation for protein translation." 
 
 - [obsolete lysyl-tRNA aminoacylation](http://purl.obolibrary.org/obo/GO_0006430) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete lysyl-tRNA aminoacylation" 
+
+
+### obsolete m7G(5')pppN diphosphatase activator activity `http://purl.obolibrary.org/obo/GO_1990521`
+
+#### Added
+- [obsolete m7G(5')pppN diphosphatase activator activity](http://purl.obolibrary.org/obo/GO_1990521) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/24720"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [obsolete m7G(5')pppN diphosphatase activator activity](http://purl.obolibrary.org/obo/GO_1990521) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [m(7)GpppN-mRNA hydrolase activator activity](http://purl.obolibrary.org/obo/GO_0170008) 
 
 
 ### obsolete macromolecule depalmitoylation `http://purl.obolibrary.org/obo/GO_0098734`
@@ -114108,12 +114978,20 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 ### phosphoglycerate mutase activity `http://purl.obolibrary.org/obo/GO_0004619`
 #### Removed
+- [phosphoglycerate mutase activity](http://purl.obolibrary.org/obo/GO_0004619) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: (2R)-2-phosphoglycerate = (2R)-3-phosphoglycerate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:15901" 
+
 - [phosphoglycerate mutase activity](http://purl.obolibrary.org/obo/GO_0004619) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-71445" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "PGAM dimers isomerise 2PG to 3PG" 
 
 - [phosphoglycerate mutase activity](http://purl.obolibrary.org/obo/GO_0004619) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-71654" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "PGAM dimers isomerise 3PG to 2PG" 
 
+#### Added
+- [phosphoglycerate mutase activity](http://purl.obolibrary.org/obo/GO_0004619) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [phosphoglycerate mutase activity](http://purl.obolibrary.org/obo/GO_0004619) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: 2-phospho-D-glycerate = 3-phospho-D-glycerate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:15901" 
 
 
 ### phosphoglyceric acid `http://purl.obolibrary.org/obo/CHEBI_24346`
@@ -114150,6 +115028,22 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 #### Added
 - [phosphoinositide](http://purl.obolibrary.org/obo/CHEBI_18179) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### phospholactate guanylyltransferase activity `http://purl.obolibrary.org/obo/GO_0043814`
+#### Removed
+- [phospholactate guanylyltransferase activity](http://purl.obolibrary.org/obo/GO_0043814) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: 2-phospho-(S)-lactate + GTP = lactyl-2-diphospho-5'-guanosine + diphosphate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18260642" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:63424" 
+
+#### Added
+- [phospholactate guanylyltransferase activity](http://purl.obolibrary.org/obo/GO_0043814) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [phospholactate guanylyltransferase activity](http://purl.obolibrary.org/obo/GO_0043814) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: (2S)-2-phospholactate + GTP = lactyl-2-diphospho-5'-guanosine + diphosphate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18260642" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:63424" 
 
 
 ### phospholactate phosphatase activity `http://purl.obolibrary.org/obo/GO_0140519`
@@ -124813,6 +125707,18 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 - [pyruvate fermentation to acetoin](http://purl.obolibrary.org/obo/GO_0170086) SubClassOf [acetoin biosynthetic process](http://purl.obolibrary.org/obo/GO_0045151) 
 
 
+### pyruvate fermentation to lactate `http://purl.obolibrary.org/obo/GO_0019244`
+#### Removed
+- [pyruvate fermentation to lactate](http://purl.obolibrary.org/obo/GO_0019244) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The anaerobic chemical reactions and pathways resulting in the breakdown of pyruvate into D-lactate or L-lactate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+#### Added
+- [pyruvate fermentation to lactate](http://purl.obolibrary.org/obo/GO_0019244) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [pyruvate fermentation to lactate](http://purl.obolibrary.org/obo/GO_0019244) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The anaerobic chemical reactions and pathways resulting in the breakdown of pyruvate into (R)-lactate or (S)-lactate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+
 ### pyruvate kinase activity `http://purl.obolibrary.org/obo/GO_0004743`
 #### Removed
 - [pyruvate kinase activity](http://purl.obolibrary.org/obo/GO_0004743) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-71670" 
@@ -125408,8 +126314,13 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 
 ### receptor antagonist activity `http://purl.obolibrary.org/obo/GO_0048019`
+#### Removed
+- [receptor antagonist activity](http://purl.obolibrary.org/obo/GO_0048019) [has_broad_synonym](http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym) "receptor ligand activity" 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mtg_signaling" 
 
 #### Added
+- [receptor antagonist activity](http://purl.obolibrary.org/obo/GO_0048019) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/14275"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
 - [receptor antagonist activity](http://purl.obolibrary.org/obo/GO_0048019) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage." 
 
 
@@ -125425,12 +126336,34 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 ### receptor ligand activity `http://purl.obolibrary.org/obo/GO_0048018`
 #### Removed
+- [receptor ligand activity](http://purl.obolibrary.org/obo/GO_0048018) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The activity of a gene product that interacts with a receptor to effect a change in the activity of the receptor. Ligands may be produced by the same cell that expresses the receptor. Ligands may also be expressed at the plasma membrane of an adjacent cell (e.g. Notch ligands) or be secreted and diffuse extracellularly from their point of origin to the receiving cell (e.g. interleukins)." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:kv" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:molecular_function_refactoring" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pdt" 
+
+- [receptor ligand activity](http://purl.obolibrary.org/obo/GO_0048018) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "receptor agonist activity" 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:molecular_function_refactoring" 
+
 - [receptor ligand activity](http://purl.obolibrary.org/obo/GO_0048018) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-8848663" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "ADIPOQ trimer binds ADIPOR dimers" 
 
 - [receptor ligand activity](http://purl.obolibrary.org/obo/GO_0048018) [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-381612" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "GLP1R binds GLP1" 
 
+#### Added
+- [receptor ligand activity](http://purl.obolibrary.org/obo/GO_0048018) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/14275"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [receptor ligand activity](http://purl.obolibrary.org/obo/GO_0048018) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The activity of a gene product that interacts with a receptor to activate it. Ligands may be produced by the same cell that expresses the receptor. Ligands may also be expressed at the plasma membrane of an adjacent cell (e.g. Notch ligands) or be secreted and diffuse extracellularly from their point of origin to the receiving cell (e.g. interleukins)." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:kv" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:molecular_function_refactoring" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pdt" 
+
+- [receptor ligand activity](http://purl.obolibrary.org/obo/GO_0048018) [has exact synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "receptor agonist activity" 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:molecular_function_refactoring" 
 
 
 ### receptor ligand inhibitor activity `http://purl.obolibrary.org/obo/GO_0141069`
@@ -127715,6 +128648,18 @@ D) 3D volume segmentations of an early differentiating and MCC apical regions sh
 - [ribulose-1,5-bisphosphate carboxylase/oxygenase activator activity](http://purl.obolibrary.org/obo/GO_0046863) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "See also the molecular function term 'ribulose-bisphosphate carboxylase activity ; GO:0016984'. This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage." 
 
 
+### ribulose-bisphosphate carboxylase activity `http://purl.obolibrary.org/obo/GO_0016984`
+#### Removed
+- [ribulose-bisphosphate carboxylase activity](http://purl.obolibrary.org/obo/GO_0016984) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: 2 (2R)-3-phosphoglycerate + 2 H+ = CO2 + D-ribulose 1,5-bisphosphate + H2O." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:23124" 
+
+#### Added
+- [ribulose-bisphosphate carboxylase activity](http://purl.obolibrary.org/obo/GO_0016984) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [ribulose-bisphosphate carboxylase activity](http://purl.obolibrary.org/obo/GO_0016984) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: 2 3-phospho-D-glycerate + 2 H+ = CO2 + D-ribulose 1,5-bisphosphate + H2O." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:23124" 
+
+
 ### ricinine nitrilase activity `http://purl.obolibrary.org/obo/GO_0047426`
 #### Removed
 - [ricinine nitrilase activity](http://purl.obolibrary.org/obo/GO_0047426) SubClassOf [has participant](http://purl.obolibrary.org/obo/RO_0000057) some [water](http://purl.obolibrary.org/obo/CHEBI_15377) 
@@ -129753,8 +130698,16 @@ D) 3D volume segmentations of an early differentiating and MCC apical regions sh
 
 
 ### signaling receptor inhibitor activity `http://purl.obolibrary.org/obo/GO_0030547`
+#### Removed
+- [signaling receptor inhibitor activity](http://purl.obolibrary.org/obo/GO_0030547) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Binds to and modulates the activity of a signaling receptor." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ceb" 
 
 #### Added
+- [signaling receptor inhibitor activity](http://purl.obolibrary.org/obo/GO_0030547) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/14275"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [signaling receptor inhibitor activity](http://purl.obolibrary.org/obo/GO_0030547) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Binds to and decreases the activity of a signaling receptor." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ceb" 
+
 - [signaling receptor inhibitor activity](http://purl.obolibrary.org/obo/GO_0030547) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage." 
 
 
@@ -134772,6 +135725,22 @@ D) 3D volume segmentations of an early differentiating and MCC apical regions sh
 
 #### Added
 - [tartrate](http://purl.obolibrary.org/obo/CHEBI_132950) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### tartrate epimerase activity `http://purl.obolibrary.org/obo/GO_0050320`
+#### Removed
+- [tartrate epimerase activity](http://purl.obolibrary.org/obo/GO_0050320) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: L-tartrate = (2R,3S)-tartrate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:22212" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:5.1.2.5" 
+
+#### Added
+- [tartrate epimerase activity](http://purl.obolibrary.org/obo/GO_0050320) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33059"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [tartrate epimerase activity](http://purl.obolibrary.org/obo/GO_0050320) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: L-tartrate = meso-tartrate." 
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:22212" 
+
+  - [has cross-reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:5.1.2.5" 
 
 
 ### taurine `http://purl.obolibrary.org/obo/CHEBI_15891`
@@ -141100,6 +142069,16 @@ TACs serve as an important element in the homeostasis and regeneration of the in
 
 #### Added
 - [vaccenic acid](http://purl.obolibrary.org/obo/CHEBI_36023) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### vacuolar transport `http://purl.obolibrary.org/obo/GO_0007034`
+
+#### Added
+- [vacuolar transport](http://purl.obolibrary.org/obo/GO_0007034) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33051"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [vacuolar transport](http://purl.obolibrary.org/obo/GO_0007034) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+- [vacuolar transport](http://purl.obolibrary.org/obo/GO_0007034) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term should not be used for direct annotation. It should be possible to make a more specific annotation to one of the children of this term." 
 
 
 ### vaginal fluid `http://purl.obolibrary.org/obo/UBERON_0036243`
