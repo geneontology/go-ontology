@@ -81504,7 +81504,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0008413
 name: 8-oxo-(d)GTP phosphatase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: 8-oxo-(d)GTP + H2O = 8-oxo-(d)GDP + phosphate + H+. 8-oxo-(d)GTP, the oxidised form of the free guanine (deoxy)ribonucleotide, can be misincorporated into RNA or DNA; removal of a single phosphate prevents this." [EC:3.6.1.69, RHEA:59980, RHEA:60032]
+def: "Catalysis of the reaction: 8-oxo-(d)GTP + H2O = 8-oxo-(d)GDP + phosphate + H+." [EC:3.6.1.69, RHEA:59980, RHEA:60032]
 comment: Note that this term describes removal of the terminal (gamma) phosphate only. For hydrolysis of 8-oxo-(d)GTP to 8-oxo-(d)GMP and diphosphate, as catalyzed by MutT and MTH1/NUDT1, consider instead annotating to 'GO:0035539 8-oxo-(d)GTP diphosphatase activity'.
 synonym: "7,8-dihydro-8-oxoguanine-triphosphatase activity" RELATED []
 synonym: "8-oxo-(d)GTPase activity" RELATED []
