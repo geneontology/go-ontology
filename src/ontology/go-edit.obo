@@ -5399,16 +5399,17 @@ name: photoreactive repair
 namespace: biological_process
 def: "The repair of UV-induced T-T, C-T and C-C dimers by directly reversing the damage to restore the original pyrimidines." [GOC:elh, PMID:10915863]
 synonym: "pyrimidine-dimer repair by photolyase" NARROW []
-is_a: GO:0006290 ! pyrimidine dimer repair
+is_a: GO:0006281 ! DNA repair
 
 [Term]
 id: GO:0000720
-name: pyrimidine dimer repair by nucleotide-excision repair
+name: obsolete pyrimidine dimer repair by nucleotide-excision repair
 namespace: biological_process
-def: "The repair of UV-induced T-T, C-T, and C-C dimers by the recognition and removal of the damaged DNA strand from the DNA helix as an oligonucleotide. The small gap left in the DNA helix is filled in by the sequential action of DNA polymerase and DNA ligase." [GOC:elh]
-comment: Note that the repair of pyrimidine dimers by nucleotide excision repair involves the same gene products that are involved in general nucleotide excision repair. Consider also annotating to other children of the biological process term 'nucleotide-excision repair ; GO:0006289'.
-is_a: GO:0006289 ! nucleotide-excision repair
-is_a: GO:0006290 ! pyrimidine dimer repair
+def: "OBSOLETE. The repair of UV-induced T-T, C-T, and C-C dimers by the recognition and removal of the damaged DNA strand from the DNA helix as an oligonucleotide. The small gap left in the DNA helix is filled in by the sequential action of DNA polymerase and DNA ligase." [GOC:elh]
+comment: The reason for obsoletion is that these terms represent lesions, not repair pathways.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32725" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0006289
 
 [Term]
 id: GO:0000721
@@ -41760,10 +41761,12 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0004408
 name: holocytochrome-c synthase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: holocytochrome c = apocytochrome c + heme." [EC:4.4.1.17]
+def: "Catalysis of the reaction: holo-[c-type cytochrome] = apo-[c-type cytochrome] + heme b. In the reverse direction, heme is covalently attached via thioether bonds to the two cysteines of a CXXCH motif in an apocytochrome, such as cytochrome c or cytochrome c1." [PMID:1499554, RHEA:22648]
 synonym: "cytochrome c heme-lyase activity" RELATED [EC:4.4.1.17]
 synonym: "cytochrome c synthase activity" RELATED [EC:4.4.1.17]
+synonym: "cytochrome c1 heme-lyase activity" NARROW [PMID:1499554]
 synonym: "holocytochrome c synthetase activity" RELATED [EC:4.4.1.17]
+synonym: "holocytochrome c-type synthase activity" EXACT []
 synonym: "holocytochrome-c apocytochrome-c-lyase (heme-forming)" RELATED [EC:4.4.1.17]
 synonym: "holocytochrome-c apocytochrome-c-lyase activity" RELATED [EC:4.4.1.17]
 xref: EC:4.4.1.17 {source="skos:exactMatch"}
@@ -41772,6 +41775,7 @@ xref: RHEA:22648 {source="skos:exactMatch"}
 is_a: GO:0016846 ! carbon-sulfur lyase activity
 is_a: GO:0140096 ! catalytic activity, acting on a protein
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32773" xsd:anyURI
 
 [Term]
 id: GO:0004409
@@ -46567,7 +46571,7 @@ def: "Catalysis of the reaction: ATP + [eukaryotic translation initiation factor
 xref: EC:2.7.11.1 {source="skos:broadMatch"}
 is_a: GO:0004674 ! protein serine/threonine kinase activity
 is_a: onlyin:2759
-relationship: part_of GO:0010998 ! regulation of translational initiation by eIF2 alpha phosphorylation
+relationship: part_of GO:0043558 ! regulation of translational initiation in response to stress
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28520" xsd:anyURI
 
 [Term]
@@ -63101,10 +63105,17 @@ is_a: GO:0006281 ! DNA repair
 
 [Term]
 id: GO:0006290
-name: pyrimidine dimer repair
+name: obsolete pyrimidine dimer repair
 namespace: biological_process
-def: "The repair of UV-induced T-T, C-T and C-C dimers." [ISBN:0815316194]
-is_a: GO:0006281 ! DNA repair
+def: "OBSOLETE. The repair of UV-induced T-T, C-T and C-C dimers." [ISBN:0815316194]
+comment: The reason for obsoletion is that these terms represent lesions, not repair pathways.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32725" xsd:anyURI
+is_obsolete: true
+consider: GO:0000719
+consider: GO:0006281
+consider: GO:0006289
+consider: GO:0019985
+consider: GO:0070914
 
 [Term]
 id: GO:0006291
@@ -81709,17 +81720,25 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0008413
-name: 8-oxo-7,8-dihydroguanosine triphosphate pyrophosphatase activity
+name: 8-oxo-(d)GTP phosphatase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: 8-oxo-7,8-dihydroguanosine triphosphate (8-oxo-GTP) + H2O = 8-oxo-7,8-dihydroguanosine diphosphate (8-oxo-GDP) + phosphate. 8-oxo-7,8-dihydroguanosine triphosphate (8-oxo-GTP) is the oxidised form of the free guanine nucleotide and can act as a potent mutagenic substrate for transcription." [PMID:15878881, RHEA:60032]
-synonym: "7,8-dihydro-8-oxoguanine-triphosphatase activity" EXACT []
-synonym: "8-oxo-7,8-dihydroguanine triphosphatase activity" EXACT []
-synonym: "8-oxo-7,8-dihydroguanosine triphosphatase activity" EXACT []
+def: "Catalysis of the reaction: 8-oxo-(d)GTP + H2O = 8-oxo-(d)GDP + phosphate + H+." [EC:3.6.1.69, RHEA:59980, RHEA:60032]
+comment: Note that this term describes removal of the terminal (gamma) phosphate only. For hydrolysis of 8-oxo-(d)GTP to 8-oxo-(d)GMP and diphosphate, as catalyzed by MutT and MTH1/NUDT1, consider instead annotating to 'GO:0035539 8-oxo-(d)GTP diphosphatase activity'.
+synonym: "7,8-dihydro-8-oxoguanine-triphosphatase activity" RELATED []
+synonym: "8-oxo-(d)GTPase activity" RELATED []
+synonym: "8-oxo-7,8-dihydro(deoxy)guanosine triphosphate phosphatase activity" EXACT []
+synonym: "8-oxo-7,8-dihydroguanine triphosphatase activity" RELATED []
+synonym: "8-oxo-7,8-dihydroguanosine triphosphatase activity" RELATED []
+synonym: "8-oxo-7,8-dihydroguanosine triphosphate pyrophosphatase activity" RELATED []
+synonym: "8-oxo-dGTP phosphatase activity" NARROW []
+synonym: "8-oxo-GTP phosphatase activity" NARROW []
 xref: EC:3.6.1.69 {source="skos:exactMatch"}
-xref: RHEA:60032 {source="skos:exactMatch"}
-is_a: GO:0047429 ! nucleoside triphosphate diphosphatase activity
+xref: RHEA:59980 {source="skos:narrowMatch"}
+xref: RHEA:60032 {source="skos:narrowMatch"}
+is_a: GO:0017111 ! ribonucleoside triphosphate phosphatase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32698" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32708" xsd:anyURI
 
 [Term]
 id: GO:0008414
@@ -110242,28 +110261,28 @@ creation_date: 2009-06-10T11:18:22Z
 
 [Term]
 id: GO:0010998
-name: regulation of translational initiation by eIF2 alpha phosphorylation
+name: obsolete regulation of translational initiation by eIF2 alpha phosphorylation
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of translation initiation in response to stress by the phosphorylation of eIF2 alpha." [GOC:BHF, GOC:dph, GOC:hjd, GOC:tb]
-comment: Consider also annotating to 'eukaryotic translation initiation factor 2alpha kinase activity ; GO:0004694'.
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of translation initiation in response to stress by the phosphorylation of eIF2 alpha." [GOC:BHF, GOC:dph, GOC:hjd, GOC:tb]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "eIF2 alpha phosphorylation in response to stress" EXACT [GOC:bf]
 synonym: "regulation of translational initiation by eIF2 alpha phosphorylation in response to stress" EXACT [GOC:bf]
-is_a: GO:0006468 ! protein phosphorylation
-is_a: GO:0043558 ! regulation of translational initiation in response to stress
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0140467
+consider: GO:0004694
 created_by: tb
 creation_date: 2009-06-10T11:27:47Z
 
 [Term]
 id: GO:0010999
-name: regulation of eIF2 alpha phosphorylation by heme
+name: obsolete regulation of eIF2 alpha phosphorylation by heme
 namespace: biological_process
-def: "Any process that modulates the rate, frequency, or extent of eIF2 alpha phosphorylation as a result of heme levels." [GOC:BHF, GOC:dph, GOC:tb]
-subset: gocheck_obsoletion_candidate
-is_a: GO:0001932 ! regulation of protein phosphorylation
-is_a: GO:0080135 ! regulation of cellular response to stress
-relationship: regulates GO:0010998 ! regulation of translational initiation by eIF2 alpha phosphorylation
+def: "OBSOLETE. Any process that modulates the rate, frequency, or extent of eIF2 alpha phosphorylation as a result of heme levels." [GOC:BHF, GOC:dph, GOC:tb]
+comment: The reason for obsoletion is that this term represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
 created_by: tb
 creation_date: 2009-06-10T11:42:10Z
 
@@ -141835,15 +141854,16 @@ is_obsolete: true
 id: GO:0018773
 name: acetylpyruvate hydrolase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: acetylpyruvate + H2O = acetate + H+ + pyruvate." [RHEA:16097]
+def: "Catalysis of the reaction: acetylpyruvate + H2O = acetate + pyruvate + H+." [RHEA:16097]
 synonym: "2,4-dioxopentanoate acetylhydrolase activity" RELATED [EC:3.7.1.6]
 xref: EC:3.7.1.6 {source="skos:exactMatch"}
 xref: KEGG_REACTION:R00324
 xref: MetaCyc:ACETYLPYRUVATE-HYDROLASE-RXN
 xref: RHEA:16097 {source="skos:exactMatch"}
 xref: UM-BBD_reactionID:r0095
-is_a: GO:0016823 ! hydrolase activity, acting on carbon-carbon bonds, in ketonic substances
+is_a: GO:0047621 ! acylpyruvate hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33066" xsd:anyURI
 
 [Term]
 id: GO:0018774
@@ -169931,7 +169951,7 @@ id: GO:0030674
 name: protein-macromolecule adaptor activity
 namespace: molecular_function
 def: "An adaptor activity that brings together two or more macromolecules in contact, permitting those molecules to function in a coordinated way. The adaptor can bring together two proteins, or a protein and another macromolecule such as a lipid or a nucleic acid." [GOC:bf, GOC:mah, GOC:vw]
-comment: Note that protein complex scaffolds should use GO:0140378 protein complex scaffold activity.
+comment: Note that protein complex scaffolds should use protein complex scaffold activity (GO:0140378). Factors that bind subunits or subcomplexes to help a complex assemble, and that are not part of the finished complex, should use protein-containing complex assembly chaperone activity (GO:7770176).
 subset: goslim_chembl
 subset: goslim_yeast
 synonym: "protein binding, bridging" EXACT []
@@ -212688,12 +212708,13 @@ is_obsolete: true
 id: GO:0034545
 name: fumarylpyruvate hydrolase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: fumarylpyruvate + H2O = fumarate + pyruvate + H+." [UM-BBD_reactionID:r0811]
+def: "Catalysis of the reaction: 3-fumarylpyruvate + H2O = fumarate + pyruvate + H+." [RHEA:26168]
 xref: EC:3.7.1.20 {source="skos:exactMatch"}
 xref: RHEA:26168 {source="skos:exactMatch"}
 xref: UM-BBD_reactionID:r0811
-is_a: GO:0016823 ! hydrolase activity, acting on carbon-carbon bonds, in ketonic substances
+is_a: GO:0047621 ! acylpyruvate hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33066" xsd:anyURI
 
 [Term]
 id: GO:0034546
@@ -222556,20 +222577,28 @@ creation_date: 2010-05-07T10:48:30Z
 
 [Term]
 id: GO:0035539
-name: 8-oxo-7,8-dihydrodeoxyguanosine triphosphate diphosphatase activity
+name: 8-oxo-(d)GTP diphosphatase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: 8-oxo-dGTP + H2O = 8-oxo-dGMP + diphosphate + H+. 8-oxo-dGTP is the oxidised form of the free guanine nucleotide and can act as a potent mutagenic substrate for DNA synthesis causing transversion mutations. 8-oxo-dGTPase hydrolyses 8-oxo-dGTP to its monophosphate form to prevent the misincorporation of 8-oxo-dGTP into cellular DNA." [PMID:17804481, PMID:7782328, PMID:7859359, RHEA:31575]
-synonym: "8-oxo-7,8-dihydro-2'-deoxyguanosine 5'-triphosphate pyrophosphohydrolase activity" EXACT [PMID:17804481]
-synonym: "8-oxo-7,8-dihydro-deoxyguanosine triphosphate pyrophosphatase activity" EXACT [PMID:17804481]
-synonym: "8-oxo-7,8-dihydrodeoxyguanosine triphosphatase activity" EXACT [PMID:7782328]
-synonym: "8-oxo-7,8-dihydrodeoxyguanosine triphosphate pyrophosphatase activity" EXACT []
-synonym: "8-oxo-dGTP pyrophosphohydrolase activity" EXACT [PMID:17804481]
-synonym: "8-oxo-dGTPase activity" EXACT [PMID:7782328]
-xref: EC:3.6.1.55 {source="skos:exactMatch"}
-xref: RHEA:31575 {source="skos:exactMatch"}
-is_a: GO:0047429 ! nucleoside triphosphate diphosphatase activity
+def: "Catalysis of the reaction: 8-oxo-(d)GTP + H2O = 8-oxo-(d)GMP + diphosphate + H+. 8-oxo-(d)GTP, the oxidised form of the free guanine (deoxy)ribonucleotide, can be misincorporated into DNA, where it causes transversion mutations, or into RNA. Hydrolysis to the monophosphate form prevents this misincorporation." [PMID:15878881, PMID:17804481, PMID:7782328, PMID:7859359, RHEA:31575, RHEA:67616]
+comment: Note that this term describes hydrolysis between the alpha and beta phosphates, releasing diphosphate. For removal of the terminal phosphate only, yielding 8-oxo-(d)GDP, consider instead annotating to 'GO:0008413 8-oxo-(d)GTP phosphatase activity'.
+synonym: "8-oxo-(d)GTP pyrophosphatase activity" EXACT []
+synonym: "8-oxo-7,8-dihydro(deoxy)guanosine triphosphate diphosphatase activity" EXACT []
+synonym: "8-oxo-7,8-dihydro-2'-deoxyguanosine 5'-triphosphate pyrophosphohydrolase activity" NARROW [PMID:17804481]
+synonym: "8-oxo-7,8-dihydro-deoxyguanosine triphosphate pyrophosphatase activity" NARROW [PMID:17804481]
+synonym: "8-oxo-7,8-dihydrodeoxyguanosine triphosphatase activity" NARROW [PMID:7782328]
+synonym: "8-oxo-7,8-dihydrodeoxyguanosine triphosphate diphosphatase activity" NARROW []
+synonym: "8-oxo-7,8-dihydrodeoxyguanosine triphosphate pyrophosphatase activity" NARROW []
+synonym: "8-oxo-dGTP diphosphatase activity" NARROW [EC:3.6.1.55]
+synonym: "8-oxo-dGTP pyrophosphohydrolase activity" NARROW [PMID:17804481]
+synonym: "8-oxo-dGTPase activity" NARROW [PMID:7782328]
+synonym: "8-oxo-GTP diphosphatase activity" NARROW []
+xref: EC:3.6.1.55 {source="skos:narrowMatch"}
+xref: RHEA:31575 {source="skos:narrowMatch"}
+xref: RHEA:67616 {source="skos:narrowMatch"}
+is_a: GO:0106379 ! 8-oxo-(d)RTP hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32698" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32708" xsd:anyURI
 created_by: bf
 creation_date: 2010-05-07T10:54:19Z
 
@@ -234255,14 +234284,16 @@ creation_date: 2015-02-05T09:52:13Z
 
 [Term]
 id: GO:0036492
-name: eiF2alpha phosphorylation in response to endoplasmic reticulum stress
+name: obsolete eiF2alpha phosphorylation in response to endoplasmic reticulum stress
 namespace: biological_process
-def: "The addition of a phosphate group on to the translation initiation factor eIF2alpha, as a result of endoplasmic reticulum stress." [GOC:bf, GOC:PARL, PMID:14676213, PMID:16835242]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The addition of a phosphate group on to the translation initiation factor eIF2alpha, as a result of endoplasmic reticulum stress." [GOC:bf, GOC:PARL, PMID:14676213, PMID:16835242]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "eiF2alpha phosphorylation in response to ER stress" EXACT [GOC:bf]
 synonym: "regulation of translation initiation by eiF2alpha phosphorylation in response to endoplasmic reticulum stress" EXACT [GOC:bf]
-is_a: GO:0010998 ! regulation of translational initiation by eIF2 alpha phosphorylation
-is_a: GO:0036491 ! regulation of translation initiation in response to endoplasmic reticulum stress
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0036499
+consider: GO:0004694
 created_by: bf
 creation_date: 2015-02-05T09:53:21Z
 
@@ -234304,27 +234335,25 @@ creation_date: 2015-02-05T10:13:38Z
 
 [Term]
 id: GO:0036496
-name: regulation of translational initiation by eIF2 alpha dephosphorylation
+name: obsolete regulation of translational initiation by eIF2 alpha dephosphorylation
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of translation initiation in response to stress by the dephosphorylation of eIF2 alpha." [GOC:bf, GOC:PARL]
-subset: gocheck_obsoletion_candidate
-is_a: GO:0006470 ! protein dephosphorylation
-is_a: GO:0008152 ! metabolic process
-is_a: GO:0032535 ! regulation of cellular component size
-is_a: GO:0043558 ! regulation of translational initiation in response to stress
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of translation initiation in response to stress by the dephosphorylation of eIF2 alpha." [GOC:bf, GOC:PARL]
+comment: The reason for obsoletion is that this term represents a molecular function.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
 created_by: bf
 creation_date: 2015-02-05T10:21:31Z
 
 [Term]
 id: GO:0036497
-name: eIF2alpha dephosphorylation in response to endoplasmic reticulum stress
+name: obsolete eIF2alpha dephosphorylation in response to endoplasmic reticulum stress
 namespace: biological_process
-def: "The removal of a phosphate group from the translation initiation factor eIF2alpha, as a result of endoplasmic reticulum stress." [GOC:bf, GOC:PARL, PMID:16835242]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The removal of a phosphate group from the translation initiation factor eIF2alpha, as a result of endoplasmic reticulum stress." [GOC:bf, GOC:PARL, PMID:16835242]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "eIF2alpha dephosphorylation in response to ER stress" EXACT [GOC:bf]
 synonym: "regulation of translation initiation by eIF2alpha dephosphorylation in response to endoplasmic reticulum stress" EXACT [GOC:bf]
-is_a: GO:0036491 ! regulation of translation initiation in response to endoplasmic reticulum stress
-is_a: GO:0036496 ! regulation of translational initiation by eIF2 alpha dephosphorylation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
 created_by: bf
 creation_date: 2015-02-05T10:24:18Z
 
@@ -234333,7 +234362,6 @@ id: GO:0036498
 name: IRE1-mediated unfolded protein response
 namespace: biological_process
 def: "The series of molecular signals mediated by the endoplasmic reticulum stress sensor IRE1 (Inositol-requiring transmembrane kinase/endonuclease). Begins with activation of IRE1 in response to endoplasmic reticulum (ER) stress, and ends with regulation of a downstream cellular process, e.g. transcription. One target of activated IRE1 is the transcription factor HAC1 in yeast, or XBP1 in mammals; IRE1 cleaves an intron of a mRNA coding for HAC1/XBP1 to generate an activated HAC1/XBP1 transcription factor, which controls the up regulation of UPR-related genes. At least in mammals, IRE1 can also signal through additional intracellular pathways including JNK and NF-kappaB." [GOC:bf, GOC:PARL, PMID:22013210]
-comment: Consider also annotating to 'eiF2alpha phosphorylation in response to endoplasmic reticulum stress ; GO:0036492' or its descendants.
 synonym: "endoplasmic reticulum unfolded protein response; IRE1 signaling" EXACT [GOC:bf]
 synonym: "ERN1-mediated unfolded protein response" RELATED [HGNC:3449]
 synonym: "inositol-requiring enzyme 1-mediated unfolded protein response" RELATED [HGNC:3449]
@@ -263484,7 +263512,7 @@ id: GO:0044183
 name: protein folding chaperone
 namespace: molecular_function
 def: "Binding to a protein or a protein-containing complex to assist the protein folding process." [GOC:mtg_cambridge_2009]
-comment: Note that a protein folding chaperone binds an unfolded protein to fold it. Do not confuse with unfolded protein holdase activity, which binds an unfolded protein and keeps it unfolded to deliver it to its final destination.
+comment: Note that a protein folding chaperone binds an unfolded protein to fold it. Do not confuse with unfolded protein holdase activity (GO:0140309), which binds an unfolded protein and keeps it unfolded to deliver it to its final destination, or with protein-containing complex assembly chaperone activity (GO:7770176), which binds a subunit or subcomplex and hands it on during complex assembly without actively folding it.
 subset: goslim_chembl
 subset: goslim_drosophila
 subset: goslim_generic
@@ -302946,7 +302974,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0047621
 name: acylpyruvate hydrolase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: a 3-acylpyruvate + H2O = a carboxylate + pyruvate." [RHEA:19009]
+def: "Catalysis of the reaction: a 3-acylpyruvate + H2O = a carboxylate + pyruvate + H+." [RHEA:19009]
 synonym: "3-acylpyruvate acylhydrolase activity" RELATED [EC:3.7.1.5]
 xref: EC:3.7.1.5 {source="skos:exactMatch"}
 xref: MetaCyc:ACYLPYRUVATE-HYDROLASE-RXN
@@ -302954,6 +302982,7 @@ xref: RHEA:19009 {source="skos:exactMatch"}
 xref: UM-BBD_reactionID:r1401
 is_a: GO:0016823 ! hydrolase activity, acting on carbon-carbon bonds, in ketonic substances
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33066" xsd:anyURI
 
 [Term]
 id: GO:0047622
@@ -309095,8 +309124,8 @@ relationship: has_part GO:0005102 ! signaling receptor binding
 relationship: part_of GO:0007165 ! signal transduction
 relationship: positively_regulates GO:0038023 ! signaling receptor activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14220" xsd:anyURI
-property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27076" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14275" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27076" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31015" xsd:anyURI
 created_by: mah
 creation_date: 2010-09-13T04:51:59Z
@@ -332754,6 +332783,7 @@ name: chaperone-mediated protein complex assembly
 namespace: biological_process
 alt_id: GO:0034619
 def: "The aggregation, arrangement and bonding together of a set of components to form a protein complex, mediated by chaperone molecules that do not form part of the finished complex." [GOC:ai]
+comment: For the molecular function of the assembly factors that carry out this process, consider protein-containing complex assembly chaperone activity (GO:7770176). Proteins that only fold subunits should be annotated to protein folding chaperone (GO:0044183).
 synonym: "cellular chaperone-mediated protein complex assembly" EXACT []
 synonym: "chaperone activity" RELATED []
 synonym: "protein complex assembly, multichaperone pathway" EXACT []
@@ -361731,34 +361761,31 @@ creation_date: 2009-06-12T01:58:23Z
 
 [Term]
 id: GO:0060734
-name: regulation of endoplasmic reticulum stress-induced eIF2 alpha phosphorylation
+name: obsolete regulation of endoplasmic reticulum stress-induced eIF2 alpha phosphorylation
 namespace: biological_process
-def: "Any process that modulates the rate, frequency, or extent of eIF2 alpha phosphorylation as a cellular response to endoplasmic reticulum stress." [GOC:dph, GOC:tb]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. Any process that modulates the rate, frequency, or extent of eIF2 alpha phosphorylation as a cellular response to endoplasmic reticulum stress." [GOC:dph, GOC:tb]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "regulation of eIF2 alpha phosphorylation by endoplasmic reticulum stress" EXACT []
 synonym: "regulation of eIF2 alpha phosphorylation by ER stress" EXACT [GOC:dph, GOC:tb]
 synonym: "regulation of ER stress-induced eIF2 alpha phosphorylation" EXACT [GOC:bf]
-is_a: GO:0001932 ! regulation of protein phosphorylation
-is_a: GO:0080135 ! regulation of cellular response to stress
-relationship: regulates GO:0034976 ! response to endoplasmic reticulum stress
-relationship: regulates GO:0036492 ! eiF2alpha phosphorylation in response to endoplasmic reticulum stress
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0036499
 created_by: dph
 creation_date: 2009-06-12T02:15:16Z
 
 [Term]
 id: GO:0060735
-name: regulation of eIF2 alpha phosphorylation by dsRNA
+name: obsolete regulation of eIF2 alpha phosphorylation by dsRNA
 namespace: biological_process
-def: "Any process that modulates the rate, frequency, or extent of eIF2 alpha phosphorylation as a cellular response to double-stranded RNA." [GOC:dph, GOC:tb]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. Any process that modulates the rate, frequency, or extent of eIF2 alpha phosphorylation as a cellular response to double-stranded RNA." [GOC:dph, GOC:tb]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "regulation of eIF2 alpha phosphorylation by double-stranded RNA" EXACT [GOC:dph]
 synonym: "regulation of eIF2 alpha phosphorylation by PKR" NARROW [GOC:dph, GOC:tb]
-is_a: GO:0001932 ! regulation of protein phosphorylation
-is_a: GO:0080135 ! regulation of cellular response to stress
-relationship: part_of GO:0071359 ! cellular response to dsRNA
-relationship: regulates GO:0010998 ! regulation of translational initiation by eIF2 alpha phosphorylation
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
 created_by: dph
 creation_date: 2009-06-12T02:27:14Z
 
@@ -443365,12 +443392,13 @@ replaced_by: GO:0080123
 id: GO:0102054
 name: maleylpyruvate hydrolase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: 3-maleylpyruvate(2-) + H2O = H+ + maleate(2-) + pyruvate." [GOC:pz, PMID:7400101, RHEA:47956]
+def: "Catalysis of the reaction: 3-maleylpyruvate + H2O = maleate + pyruvate + H+." [PMID:7400101, RHEA:47956]
 xref: EC:3.7.1.23 {source="skos:exactMatch"}
 xref: MetaCyc:RXN-10447
 xref: RHEA:47956 {source="skos:exactMatch"}
-is_a: GO:0016823 ! hydrolase activity, acting on carbon-carbon bonds, in ketonic substances
+is_a: GO:0047621 ! acylpyruvate hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33066" xsd:anyURI
 
 [Term]
 id: GO:0102055
@@ -447449,6 +447477,7 @@ def: "OBSOLETE. Catalysis of the reaction: 8-oxo-dGTP + 2 H2O = 8-oxo-dGMP + 2 h
 comment: This term has been obsoleted because it represents two molecular functions, 'nucleoside diphosphate phosphatase activity' and 'ribonucleoside triphosphate phosphatase activity'.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23454" xsd:anyURI
 is_obsolete: true
+consider: GO:0008413
 consider: GO:0017110
 consider: GO:0017111
 
@@ -468984,7 +469013,7 @@ id: GO:0140309
 name: unfolded protein holdase activity
 namespace: molecular_function
 def: "A protein carrier activity that binds to a protein in an unfolded state and escorts it to an acceptor molecule or to a specific location. The unfolded protein carrier prevents aggregation of the target protein until it is delivered to its final destination." [PMID:39488384]
-comment: Note that an holdase binds an unfolded protein and keeps it unfolded, unlike a protein folding chaperone, which binds an unfolded protein to fold it.
+comment: Note that a holdase binds an unfolded protein and keeps it unfolded, unlike a protein folding chaperone (GO:0044183), which binds an unfolded protein to fold it. For factors that bind a subunit or subcomplex and hand it on to an assembly intermediate or partner subunits during complex assembly, use protein-containing complex assembly chaperone activity (GO:7770176).
 synonym: "carbohydrate-binding holdase" NARROW []
 synonym: "holdase" EXACT []
 synonym: "holdase-carrier chaperone" EXACT []
@@ -469845,6 +469874,7 @@ id: GO:0140378
 name: protein complex scaffold activity
 namespace: molecular_function
 def: "A structural molecule activity of a protein-containing complex component that serves to hold the complex together. Protein complex scaffolds are integral members of complexes." [PMID:41298522]
+comment: Note that a protein complex scaffold is a stable component of the complex. Assembly factors that bind subunits or subcomplexes during assembly and leave before the complex is complete should use protein-containing complex assembly chaperone activity (GO:7770176).
 synonym: "protein-complex scaffolding activity" EXACT []
 synonym: "protein-containing complex scaffold activity" EXACT []
 is_a: GO:0005198 ! structural molecule activity
@@ -474761,7 +474791,7 @@ name: protein-containing complex destabilizing activity
 namespace: molecular_function
 def: "A molecular function that involves direct binding to one of the subunits of a protein-containing complex and promoting the dissociation of one or many subunits. This often happens by changing the conformation of the protein being bound, which decreases its affinity for the rest of the complex." [PMID:23727094, PMID:29779865, PMID:34836783]
 synonym: "protein unfoldase activity" BROAD []
-is_a: GO:0003674 ! molecular_function
+is_a: GO:7770177 ! protein-containing complex chaperone activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23065" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23088" xsd:anyURI
 created_by: pg
@@ -474772,7 +474802,7 @@ id: GO:0140777
 name: protein-containing complex stabilizing activity
 namespace: molecular_function
 def: "A molecular function that involves direct binding to one of the subunits of a protein-containing complex, thus preventing an interaction with a factor that would promote dissociation of the complex." [PMID:34040253]
-is_a: GO:0003674 ! molecular_function
+is_a: GO:7770177 ! protein-containing complex chaperone activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23065" xsd:anyURI
 created_by: pg
 creation_date: 2022-03-23T12:57:00Z
@@ -484681,7 +484711,7 @@ def: "Catalysis of the reaction: reduced [NADPH-hemoprotein reductase] + O2 + a 
 synonym: "aldehyde oxidative decarbonylase activity" BROAD []
 xref: RHEA:83559 {source="skos:narrowMatch"}
 xref: RHEA:83563 {source="skos:exactMatch"}
-is_a: GO:0016830 ! carbon-carbon lyase activity
+is_a: GO:0016712 ! oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28217" xsd:anyURI
 created_by: rynl
 creation_date: 2025-01-22T22:31:47Z
@@ -485801,9 +485831,9 @@ id: GO:0170008
 name: m(7)GpppN-mRNA hydrolase activator activity
 namespace: molecular_function
 def: "Binds to and increases the activity of an m(7)GpppN-mRNA hydrolase, an enzyme that removes the 5' N7-methylguanosine cap from mRNA, releasing N7-methyl-GDP." [PMID:22323607]
+comment: This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
 synonym: "5'-(N(7)-methylguanosine 5'-triphospho)-[mRNA] hydrolase activator activity" EXACT []
 synonym: "mRNA phosphatase activator activity" RELATED []
-comment: This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
 intersection_of: GO:0140677 ! molecular function activator activity
 intersection_of: directly_positively_regulates GO:0140933 ! 5'-(N(7)-methylguanosine 5'-triphospho)-[mRNA] hydrolase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24720" xsd:anyURI
@@ -556144,10 +556174,10 @@ creation_date: 2015-02-09T10:56:51Z
 
 [Term]
 id: GO:1903912
-name: negative regulation of endoplasmic reticulum stress-induced eIF2 alpha phosphorylation
+name: obsolete negative regulation of endoplasmic reticulum stress-induced eIF2 alpha phosphorylation
 namespace: biological_process
-def: "Any process that stops, prevents or reduces the frequency, rate or extent of endoplasmic reticulum stress-induced eiF2alpha phosphorylation." [GO_REF:0000058, GOC:bf, GOC:PARL, GOC:TermGenie, PMID:16835242]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. Any process that stops, prevents or reduces the frequency, rate or extent of endoplasmic reticulum stress-induced eiF2alpha phosphorylation." [GO_REF:0000058, GOC:bf, GOC:PARL, GOC:TermGenie, PMID:16835242]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "down regulation of eiF2alpha phosphorylation in response to endoplasmic reticulum stress" EXACT [GOC:TermGenie]
 synonym: "down regulation of eiF2alpha phosphorylation in response to ER stress" EXACT [GOC:TermGenie]
 synonym: "down regulation of regulation of translation initiation by eiF2alpha phosphorylation in response to endoplasmic reticulum stress" EXACT [GOC:TermGenie]
@@ -556164,9 +556194,10 @@ synonym: "negative regulation of eiF2alpha phosphorylation in response to endopl
 synonym: "negative regulation of eiF2alpha phosphorylation in response to ER stress" EXACT [GOC:TermGenie]
 synonym: "negative regulation of ER stress-induced eIF2 alpha phosphorylation" EXACT [GOC:bf]
 synonym: "negative regulation of regulation of translation initiation by eiF2alpha phosphorylation in response to endoplasmic reticulum stress" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: negatively_regulates GO:0036492 ! eiF2alpha phosphorylation in response to endoplasmic reticulum stress
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:1903898
 created_by: bf
 creation_date: 2015-02-09T10:58:55Z
 
@@ -623591,14 +623622,79 @@ id: GO:7770174
 name: Nvj1-Vac8 complex
 namespace: cellular_component
 def: "A membrane protein complex that tethers the outer nuclear membrane to the vacuole membrane at the nucleus-vacuole junction. In S. cerevisiae, it consists of the outer nuclear membrane protein Nvj1p bound to the vacuolar membrane-anchored armadillo repeat protein Vac8p." [PMID:10888680, PMID:28533415]
-synonym: "Nvj1p-Vac8p complex" EXACT []
 synonym: "nucleus-vacuole junction complex" EXACT []
+synonym: "Nvj1p-Vac8p complex" EXACT []
 synonym: "Vac8-Nvj1 complex" EXACT []
 is_a: GO:0098796 ! membrane protein complex
 relationship: part_of GO:0071561 ! nucleus-vacuole junction
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/15280" xsd:anyURI
 created_by: pg
 creation_date: 2026-12-08T16:21:37Z
+
+[Term]
+id: GO:7770175
+name: venom-mediated suppression of cell-cell adhesion
+namespace: biological_process
+def: "A process in which an organism inhibits or disrupts cell-cell adhesion in another organism via the action of a venom. A common mechanism is the binding of venom proteins, such as disintegrins, to integrins from another organism, which prevents integrin binding to their ligands." [PMID:10212222, PMID:10926928, PMID:11530017, PMID:28425175, PMID:9838213]
+synonym: "envenomation resulting in negative regulation of cell-cell adhesion" EXACT []
+intersection_of: GO:0035738 ! venom-mediated perturbation of biological process
+intersection_of: negatively_regulates_in_another_organism GO:0098609 ! cell-cell adhesion
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32985" xsd:anyURI
+created_by: pg
+creation_date: 2026-12-08T15:58:25Z
+
+[Term]
+id: GO:7770176
+name: protein-containing complex assembly chaperone activity
+namespace: molecular_function
+def: "Binding to a subunit or subcomplex of a protein-containing complex and associating with it until it is handed over to an assembly intermediate or to partner subunits for incorporation into the complex. Assembly factors dissociate during complex assembly and are not a component of the final complex." [PMID:24385928, PMID:24841564]
+comment: Note that a complex assembly chaperone binds a subunit or subcomplex and hands it on to an assembly intermediate or to partner subunits; it is not part of the finished complex. Do not confuse with protein folding chaperone (GO:0044183), which actively folds its client; with unfolded protein holdase activity (GO:0140309), which keeps its client unfolded until it is delivered; with protein complex scaffold activity (GO:0140378), which is a stable component of the complex; or with protein-macromolecule adaptor activity (GO:0030674), which brings macromolecules together so they can function in a coordinated way. For histones deposited as nucleosomes, use histone chaperone activity (GO:0140713).
+synonym: "assembly chaperone activity" EXACT []
+synonym: "protein-containing complex assembly factor activity" RELATED []
+is_a: GO:7770177 ! protein-containing complex chaperone activity
+relationship: part_of GO:0051131 ! chaperone-mediated protein complex assembly
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33071" xsd:anyURI
+created_by: pg
+creation_date: 2026-12-09T07:45:13Z
+
+[Term]
+id: GO:7770177
+name: protein-containing complex chaperone activity
+namespace: molecular_function
+def: "A molecular function that involves binding to a protein-containing complex, or to one of its subunits or subcomplexes, to promote its assembly, maintain its stability, or promote its disassembly." [GOC:curators]
+comment: Note that this term is in the subset of terms that should not be used for direct gene product annotation. Instead, select a child term or, if no appropriate child term exists, please request a new term. Direct annotations to this term may be amended during annotation QC.
+subset: gocheck_do_not_annotate
+is_a: GO:0003674 ! molecular_function
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33071" xsd:anyURI
+created_by: pg
+creation_date: 2026-12-09T14:09:11Z
+
+[Term]
+id: GO:7770178
+name: mating projection cell-cell fusion site
+namespace: cellular_component
+def: "The region of the mating projection tip where two mating partner cells make contact, and where the cell wall is locally removed and the plasma membranes fuse to form and expand a fusion pore during cytogamy." [PMID:42838050]
+comment: The adjacent cortical actin structure is represented by GO:1990819 (mating projection actin fusion focus).
+synonym: "fusion site" BROAD [PMID:42838050]
+is_a: GO:0110165 ! cellular anatomical structure
+relationship: part_of GO:0043332 ! mating projection tip
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33046" xsd:anyURI
+created_by: ai4c-agent
+creation_date: 2026-12-09T18:04:14Z
+
+[Term]
+id: GO:7770179
+name: farnesyl phosphate phosphatase activity
+namespace: molecular_function
+def: "Catalysis of the reaction: (2E,6E)-farnesyl phosphate + H2O = (2E,6E)-farnesol + phosphate." [PMID:19168029, PMID:20110354, RHEA:48132]
+synonym: "farnesyl monophosphate phosphatase activity" EXACT []
+synonym: "FMP phosphatase activity" EXACT []
+xref: MetaCyc:RXN-11777
+xref: RHEA:48132 {source="skos:exactMatch"}
+is_a: GO:0016791 ! phosphatase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33038" xsd:anyURI
+created_by: ai4c-agent
+creation_date: 2026-12-09T18:26:36Z
 
 [Typedef]
 id: acts_on_population_of
