@@ -110270,6 +110270,7 @@ synonym: "eIF2 alpha phosphorylation in response to stress" EXACT [GOC:bf]
 synonym: "regulation of translational initiation by eIF2 alpha phosphorylation in response to stress" EXACT [GOC:bf]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
 is_obsolete: true
+replaced_by: GO:0140467
 consider: GO:0004694
 created_by: tb
 creation_date: 2009-06-10T11:27:47Z
@@ -234295,6 +234296,7 @@ synonym: "eiF2alpha phosphorylation in response to ER stress" EXACT [GOC:bf]
 synonym: "regulation of translation initiation by eiF2alpha phosphorylation in response to endoplasmic reticulum stress" EXACT [GOC:bf]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
 is_obsolete: true
+replaced_by: GO:0036499
 consider: GO:0004694
 created_by: bf
 creation_date: 2015-02-05T09:53:21Z
@@ -556188,6 +556190,7 @@ synonym: "negative regulation of regulation of translation initiation by eiF2alp
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28278" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32615" xsd:anyURI
 is_obsolete: true
+replaced_by: GO:1903898
 created_by: bf
 creation_date: 2015-02-09T10:58:55Z
 
