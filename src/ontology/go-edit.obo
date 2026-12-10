@@ -166589,9 +166589,10 @@ relationship: part_of GO:0035270 ! endocrine system development
 id: GO:0030326
 name: embryonic limb morphogenesis
 namespace: biological_process
-def: "The process, occurring in the embryo, by which the anatomical structures of the limb are generated and organized. A limb is an appendage of an animal used for locomotion or grasping." [GOC:bf, GOC:jl, ISBN:0395825172]
+def: "The process, occurring in the embryo, by which the anatomical structures of a limb or paired fin are generated and organized. Limbs and paired fins are the paired appendages of jawed vertebrates that are attached to the pectoral or pelvic girdle, e.g. the arms and legs of tetrapods or the pectoral and pelvic fins of fish." [GOC:bf, GOC:jl, ISBN:0395825172]
 is_a: GO:0035108 ! limb morphogenesis
 is_a: GO:0035113 ! embryonic appendage morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18641" xsd:anyURI
 
 [Term]
 id: GO:0030327
@@ -218044,18 +218045,20 @@ id: GO:0035115
 name: embryonic forelimb morphogenesis
 namespace: biological_process
 alt_id: GO:0035117
-def: "The process, occurring in the embryo, by which the anatomical structures of the forelimb are generated and organized. The forelimbs are the front limbs of an animal, e.g. the arms of a human." [ISBN:0198612001]
+def: "The process, occurring in the embryo, by which the anatomical structures of the forelimb or pectoral fin are generated and organized. Forelimbs and pectoral fins are the anterior paired appendages, attached to the pectoral girdle, e.g. the arms of a human or the pectoral fins of a fish." [ISBN:0198612001]
 synonym: "embryonic arm morphogenesis" NARROW [GOC:bf, GOC:cjm]
 is_a: GO:0030326 ! embryonic limb morphogenesis
 is_a: GO:0035136 ! forelimb morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18641" xsd:anyURI
 
 [Term]
 id: GO:0035116
 name: embryonic hindlimb morphogenesis
 namespace: biological_process
-def: "The process, occurring in the embryo, by which the anatomical structures of the hindlimbs are generated and organized. The hindlimbs are the posterior limbs of an animal." [ISBN:0198612001]
+def: "The process, occurring in the embryo, by which the anatomical structures of the hindlimb or pelvic fin are generated and organized. Hindlimbs and pelvic fins are the posterior paired appendages, attached to the pelvic girdle, e.g. the legs of a human or the pelvic fins of a fish." [ISBN:0198612001]
 is_a: GO:0030326 ! embryonic limb morphogenesis
 is_a: GO:0035137 ! hindlimb morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18641" xsd:anyURI
 
 [Term]
 id: GO:0035118
@@ -218138,25 +218141,28 @@ is_a: GO:0035112 ! genitalia morphogenesis
 id: GO:0035127
 name: post-embryonic limb morphogenesis
 namespace: biological_process
-def: "The process, occurring after embryonic development, by which the anatomical structures of the limb are generated and organized. A limb is an appendage of an animal used for locomotion or grasping." [ISBN:0395825172]
+def: "The process, occurring after embryonic development, by which the anatomical structures of a limb or paired fin are generated and organized. Limbs and paired fins are the paired appendages of jawed vertebrates that are attached to the pectoral or pelvic girdle, e.g. the arms and legs of tetrapods or the pectoral and pelvic fins of fish." [ISBN:0395825172]
 is_a: GO:0035108 ! limb morphogenesis
 is_a: GO:0035120 ! post-embryonic appendage morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18641" xsd:anyURI
 
 [Term]
 id: GO:0035128
 name: post-embryonic forelimb morphogenesis
 namespace: biological_process
-def: "The process, occurring after embryonic development, by which the anatomical structures of the forelimb are generated and organized. The forelimbs are the front limbs of an organism." [GOC:bf]
+def: "The process, occurring after embryonic development, by which the anatomical structures of the forelimb or pectoral fin are generated and organized. Forelimbs and pectoral fins are the anterior paired appendages, attached to the pectoral girdle, e.g. the arms of a human or the pectoral fins of a fish." [GOC:bf]
 is_a: GO:0035127 ! post-embryonic limb morphogenesis
 is_a: GO:0035136 ! forelimb morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18641" xsd:anyURI
 
 [Term]
 id: GO:0035129
 name: post-embryonic hindlimb morphogenesis
 namespace: biological_process
-def: "The process, occurring after embryonic development, by which the anatomical structures of the hindlimb are generated and organized." [GOC:bf]
+def: "The process, occurring after embryonic development, by which the anatomical structures of the hindlimb or pelvic fin are generated and organized. Hindlimbs and pelvic fins are the posterior paired appendages, attached to the pelvic girdle, e.g. the legs of a human or the pelvic fins of a fish." [GOC:bf]
 is_a: GO:0035127 ! post-embryonic limb morphogenesis
 is_a: GO:0035137 ! hindlimb morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18641" xsd:anyURI
 
 [Term]
 id: GO:0035130
