@@ -255662,21 +255662,25 @@ is_obsolete: true
 
 [Term]
 id: GO:0043476
-name: pigment accumulation
+name: obsolete pigment accumulation
 namespace: biological_process
-def: "The aggregation of coloring matter in a particular location in an organism, tissue or cell, occurring in response to some external stimulus." [GOC:jl]
+def: "OBSOLETE. The aggregation of coloring matter in a particular location in an organism, tissue or cell, occurring in response to some external stimulus." [GOC:jl]
+comment: The reason for obsoletion is that this term is not clearly defined and usage has been inconsistent.
 synonym: "pigment accumulation in response to external stimulus" EXACT []
-is_a: GO:0009605 ! response to external stimulus
-is_a: GO:0043473 ! pigmentation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0043473
 
 [Term]
 id: GO:0043477
-name: pigment biosynthetic process involved in pigment accumulation
+name: obsolete pigment biosynthetic process involved in pigment accumulation
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the formation of a pigment, any general or particular coloring matter in living organisms, resulting in pigment accumulation." [GOC:dph, GOC:jl, GOC:tb]
+def: "OBSOLETE. The chemical reactions and pathways resulting in the formation of a pigment, any general or particular coloring matter in living organisms, resulting in pigment accumulation." [GOC:dph, GOC:jl, GOC:tb]
+comment: The reason for obsoletion is that this term is not clearly defined and usage has been inconsistent.
 synonym: "pigment biosynthetic process during pigment accumulation" RELATED [GOC:dph, GOC:tb]
-intersection_of: GO:0046148 ! pigment biosynthetic process
-intersection_of: part_of GO:0043476 ! pigment accumulation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0043474
 
 [Term]
 id: GO:0043478
@@ -255689,36 +255693,42 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0043479
-name: pigment accumulation in tissues in response to UV light
+name: obsolete pigment accumulation in tissues in response to UV light
 namespace: biological_process
-def: "The aggregation of coloring matter in a particular location in a tissue, occurring in response to a UV light stimulus." [GOC:jl]
-is_a: GO:0043478 ! pigment accumulation in response to UV light
-is_a: GO:0043480 ! pigment accumulation in tissues
+def: "OBSOLETE. The aggregation of coloring matter in a particular location in a tissue, occurring in response to a UV light stimulus." [GOC:jl]
+comment: The reason for obsoletion is that this term is not clearly defined and usage has been inconsistent.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0043478
 
 [Term]
 id: GO:0043480
-name: pigment accumulation in tissues
+name: obsolete pigment accumulation in tissues
 namespace: biological_process
-def: "The aggregation of coloring matter in a particular location in a tissue, occurring in response to an external stimulus." [GOC:jl]
+def: "OBSOLETE. The aggregation of coloring matter in a particular location in a tissue, occurring in response to an external stimulus." [GOC:jl]
+comment: The reason for obsoletion is that this term is not clearly defined and usage has been inconsistent.
 synonym: "organismal pigment accumulation" EXACT []
-is_a: GO:0032501 ! multicellular organismal process
-is_a: GO:0043476 ! pigment accumulation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0043473
 
 [Term]
 id: GO:0043481
 name: anthocyanin accumulation in tissues in response to UV light
 namespace: biological_process
 def: "The aggregation of the pigment anthocyanin in a particular location in a tissue, occurring in response to a UV light stimulus." [GOC:jl]
-is_a: GO:0043479 ! pigment accumulation in tissues in response to UV light
+is_a: GO:0032501 ! multicellular organismal process
+is_a: GO:0043478 ! pigment accumulation in response to UV light
 
 [Term]
 id: GO:0043482
-name: cellular pigment accumulation
+name: obsolete cellular pigment accumulation
 namespace: biological_process
-def: "The aggregation of coloring matter in a particular location in a cell, occurring in response to some external stimulus." [GOC:jl]
-is_a: GO:0033059 ! cellular pigmentation
-is_a: GO:0043476 ! pigment accumulation
-is_a: GO:0051716 ! cellular response to stimulus
+def: "OBSOLETE. The aggregation of coloring matter in a particular location in a cell, occurring in response to some external stimulus." [GOC:jl]
+comment: The reason for obsoletion is that this term is not clearly defined and usage has been inconsistent.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0033059
 
 [Term]
 id: GO:0043483
