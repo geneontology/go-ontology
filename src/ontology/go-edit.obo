@@ -309564,7 +309564,7 @@ is_a: onlyin:6656
 id: GO:0048066
 name: developmental pigmentation
 namespace: biological_process
-def: "The developmental process that results in the deposition of coloring matter in an organism, tissue or cell." [ISBN:0582227089]
+def: "The developmental process that results in the establishment of the pigmentation pattern of an organism, tissue or organ." [ISBN:0582227089]
 synonym: "pigmentation during development" RELATED []
 is_a: GO:0043473 ! pigmentation
 is_a: GO:0032502 ! developmental process
@@ -309590,10 +309590,11 @@ is_a: GO:0048066 ! developmental pigmentation
 id: GO:0048070
 name: regulation of developmental pigmentation
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of the developmental process that results in the deposition of coloring matter in an organism." [GOC:dph, GOC:jid, GOC:tb]
+def: "Any process that modulates the frequency, rate or extent of developmental pigmentation." [GOC:dph, GOC:jid, GOC:tb]
 synonym: "regulation of pigmentation during development" EXACT [GOC:dph, GOC:tb]
 intersection_of: GO:0065007 ! biological regulation
 intersection_of: regulates GO:0048066 ! developmental pigmentation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
 
 [Term]
 id: GO:0048071
@@ -309767,19 +309768,20 @@ relationship: part_of GO:0007593 ! chitin-based cuticle sclerotization
 id: GO:0048086
 name: negative regulation of developmental pigmentation
 namespace: biological_process
-def: "Any process that decreases the frequency, rate or extent of the developmental process that results in the deposition of coloring matter in an organism." [GOC:dph, GOC:jid, GOC:tb]
+def: "Any process that decreases the frequency, rate or extent of developmental pigmentation." [GOC:dph, GOC:jid, GOC:tb]
 synonym: "down regulation of developmental pigmentation" EXACT [GOC:dph, GOC:tb]
 synonym: "down-regulation of developmental pigmentation" EXACT [GOC:dph, GOC:tb]
 synonym: "downregulation of developmental pigmentation" EXACT [GOC:dph, GOC:tb]
 synonym: "inhibition of pigmentation" NARROW []
 intersection_of: GO:0065007 ! biological regulation
 intersection_of: negatively_regulates GO:0048066 ! developmental pigmentation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
 
 [Term]
 id: GO:0048087
 name: positive regulation of developmental pigmentation
 namespace: biological_process
-def: "Any process that increases the frequency, rate or extent of the developmental process that results in the deposition of coloring matter in an organism." [GOC:dph, GOC:jid, GOC:tb]
+def: "Any process that increases the frequency, rate or extent of developmental pigmentation." [GOC:dph, GOC:jid, GOC:tb]
 synonym: "activation of developmental pigmentation" NARROW [GOC:dph, GOC:tb]
 synonym: "stimulation of developmental pigmentation" NARROW [GOC:dph, GOC:tb]
 synonym: "up regulation of developmental pigmentation" EXACT [GOC:dph]
@@ -309787,6 +309789,7 @@ synonym: "up-regulation of developmental pigmentation" EXACT [GOC:dph, GOC:tb]
 synonym: "upregulation of developmental pigmentation" EXACT [GOC:dph, GOC:tb]
 intersection_of: GO:0065007 ! biological regulation
 intersection_of: positively_regulates GO:0048066 ! developmental pigmentation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20843" xsd:anyURI
 
 [Term]
 id: GO:0048088
