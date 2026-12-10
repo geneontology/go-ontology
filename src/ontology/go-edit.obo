@@ -66581,7 +66581,6 @@ synonym: "creatinine degradation" EXACT []
 xref: MetaCyc:CRNFORCAT-PWY {source="skos:narrowMatch"}
 xref: MetaCyc:PWY-4722 {source="skos:narrowMatch"}
 xref: MetaCyc:PWY-4741 {source="skos:narrowMatch"}
-is_a: GO:0072340 ! lactam catabolic process
 intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:16737 ! creatinine
 
@@ -148685,7 +148684,6 @@ synonym: "caprolactam catabolism" EXACT []
 synonym: "caprolactam degradation" EXACT []
 xref: MetaCyc:P621-PWY
 is_a: GO:0042178 ! xenobiotic catabolic process
-is_a: GO:0072340 ! lactam catabolic process
 intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:28579 ! epsilon-caprolactam
 
@@ -169755,7 +169753,6 @@ synonym: "beta-lactam antibiotic biosynthesis" EXACT []
 synonym: "beta-lactam antibiotic formation" EXACT []
 synonym: "beta-lactam antibiotic synthesis" EXACT []
 is_a: GO:0017000 ! antibiotic biosynthetic process
-is_a: GO:0072339 ! lactam biosynthetic process
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:27933 ! beta-lactam antibiotic
 
@@ -169768,7 +169765,6 @@ synonym: "beta-lactam antibiotic breakdown" EXACT []
 synonym: "beta-lactam antibiotic catabolism" EXACT []
 synonym: "beta-lactam antibiotic degradation" EXACT []
 is_a: GO:0017001 ! antibiotic catabolic process
-is_a: GO:0072340 ! lactam catabolic process
 intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:27933 ! beta-lactam antibiotic
 
@@ -287027,7 +287023,7 @@ name: creatinine metabolic process
 namespace: biological_process
 def: "The chemical reactions and pathways involving creatinine, 2-amino-1,5-dihydro-1-methyl-4H-imidazol-4-one, an end product of creatine metabolism and a normal constituent of urine." [ISBN:0198506732]
 synonym: "creatinine metabolism" EXACT []
-is_a: GO:0072338 ! lactam metabolic process
+is_a: GO:0044281 ! small molecule metabolic process
 intersection_of: GO:0008152 ! metabolic process
 intersection_of: has_primary_input_or_output CHEBI:16737 ! creatinine
 
@@ -404887,44 +404883,52 @@ creation_date: 2010-11-04T12:18:23Z
 
 [Term]
 id: GO:0072338
-name: lactam metabolic process
+name: obsolete lactam metabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways involving lactams, any cyclic amides of amino carboxylic acids, having a 1-azacycloalkan-2-one structure, or analogues having unsaturation or heteroatoms replacing one or more carbon atoms of the ring." [GOC:mah]
+def: "OBSOLETE. The chemical reactions and pathways involving lactams, any cyclic amides of amino carboxylic acids, having a 1-azacycloalkan-2-one structure, or analogues having unsaturation or heteroatoms replacing one or more carbon atoms of the ring." [GOC:mah]
+comment: The reason for obsoletion is that this term is an unnecessary grouping term. It groups processes by a chemical substructure (a cyclic amide) shared by unrelated compounds, such as creatinine, caprolactam, beta-lactam antibiotics and some fungal secondary metabolites.
 synonym: "cellular lactam metabolic process" EXACT []
 synonym: "cellular lactam metabolism" EXACT [GOC:mah]
-is_a: GO:0044281 ! small molecule metabolic process
-intersection_of: GO:0008152 ! metabolic process
-intersection_of: has_primary_input_or_output CHEBI:24995 ! lactam
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32990" xsd:anyURI
+is_obsolete: true
+consider: GO:0030654
+consider: GO:0030655
+consider: GO:0046449
 created_by: mah
 creation_date: 2010-11-04T04:31:21Z
 
 [Term]
 id: GO:0072339
-name: lactam biosynthetic process
+name: obsolete lactam biosynthetic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the formation of lactams, any cyclic amides of amino carboxylic acids, having a 1-azacycloalkan-2-one structure, or analogues having unsaturation or heteroatoms replacing one or more carbon atoms of the ring." [GOC:mah]
+def: "OBSOLETE. The chemical reactions and pathways resulting in the formation of lactams, any cyclic amides of amino carboxylic acids, having a 1-azacycloalkan-2-one structure, or analogues having unsaturation or heteroatoms replacing one or more carbon atoms of the ring." [GOC:mah]
+comment: The reason for obsoletion is that this term is an unnecessary grouping term. It groups processes by a chemical substructure (a cyclic amide) shared by unrelated compounds, such as creatinine, caprolactam, beta-lactam antibiotics and some fungal secondary metabolites.
 synonym: "cellular lactam anabolism" EXACT [GOC:mah]
 synonym: "cellular lactam biosynthesis" EXACT [GOC:mah]
 synonym: "cellular lactam biosynthetic process" EXACT []
 synonym: "cellular lactam formation" EXACT [GOC:mah]
 synonym: "cellular lactam synthesis" EXACT [GOC:mah]
-intersection_of: GO:0009058 ! biosynthetic process
-intersection_of: has_primary_output CHEBI:24995 ! lactam
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32990" xsd:anyURI
+is_obsolete: true
+consider: GO:0030654
 created_by: mah
 creation_date: 2010-11-04T04:33:01Z
 
 [Term]
 id: GO:0072340
-name: lactam catabolic process
+name: obsolete lactam catabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the breakdown of lactams, any cyclic amides of amino carboxylic acids, having a 1-azacycloalkan-2-one structure, or analogues having unsaturation or heteroatoms replacing one or more carbon atoms of the ring." [GOC:mah]
+def: "OBSOLETE. The chemical reactions and pathways resulting in the breakdown of lactams, any cyclic amides of amino carboxylic acids, having a 1-azacycloalkan-2-one structure, or analogues having unsaturation or heteroatoms replacing one or more carbon atoms of the ring." [GOC:mah]
+comment: The reason for obsoletion is that this term is an unnecessary grouping term. It groups processes by a chemical substructure (a cyclic amide) shared by unrelated compounds, such as creatinine, caprolactam, beta-lactam antibiotics and some fungal secondary metabolites.
 synonym: "cellular lactam breakdown" EXACT [GOC:mah]
 synonym: "cellular lactam catabolic process" EXACT []
 synonym: "cellular lactam catabolism" EXACT [GOC:mah]
 synonym: "cellular lactam degradation" EXACT [GOC:mah]
-is_a: GO:0072338 ! lactam metabolic process
-intersection_of: GO:0009056 ! catabolic process
-intersection_of: has_primary_input CHEBI:24995 ! lactam
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32990" xsd:anyURI
+is_obsolete: true
+consider: GO:0006602
+consider: GO:0019384
+consider: GO:0030655
 created_by: mah
 creation_date: 2010-11-04T04:33:22Z
 
@@ -502598,6 +502602,7 @@ synonym: "Pseurotin breakdown" RELATED [GOC:TermGenie]
 synonym: "Pseurotin catabolic process" RELATED [GOC:TermGenie]
 synonym: "Pseurotin catabolism" RELATED [GOC:TermGenie]
 synonym: "Pseurotin degradation" RELATED [GOC:TermGenie]
+is_a: GO:0090487 ! secondary metabolite catabolic process
 intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:64535 ! pseurotin A
 created_by: di
@@ -502617,6 +502622,7 @@ synonym: "Pseurotin biosynthesis" RELATED [GOC:TermGenie]
 synonym: "Pseurotin biosynthetic process" RELATED [GOC:TermGenie]
 synonym: "Pseurotin formation" RELATED [GOC:TermGenie]
 synonym: "Pseurotin synthesis" RELATED [GOC:TermGenie]
+is_a: GO:0044550 ! secondary metabolite biosynthetic process
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:64535 ! pseurotin A
 created_by: di
