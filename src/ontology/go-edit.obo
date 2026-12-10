@@ -185236,10 +185236,9 @@ name: SMC loading complex
 namespace: cellular_component
 def: "A protein complex required for the loading of a structural maintenance of chromosome (SMC) complex, such as cohesin, condensin or SMC5/SMC6, onto DNA. Appears to be eukaryotically conserved." [GOC:curators, GOC:vw, PMID:10882066]
 synonym: "chromatin loading complex" RELATED []
-synonym: "cohesin loading complex" NARROW []
-synonym: "SCC2/SCC4 loading complex" NARROW []
 is_a: GO:0140513 ! nuclear protein-containing complex
 relationship: capable_of GO:0003677 ! DNA binding
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32678" xsd:anyURI
 
 [Term]
 id: GO:0032117
@@ -423827,11 +423826,18 @@ creation_date: 2016-08-24T10:50:29Z
 
 [Term]
 id: GO:0090694
-name: Scc2-Scc4 cohesin loading complex
+name: cohesin loading complex
 namespace: cellular_component
-def: "A eukaryotically conserved heterodimeric protein complex (comprising adherin and the chromatid cohesion factor MAU2/Scc4/Ssl3) required for the loading of a cohesin, complex onto DNA." [GOC:vw, PMID:24291789]
+def: "A heterodimeric protein complex that loads the cohesin complex onto chromatin. It consists of a HEAT-repeat subunit (Scc2 in S. cerevisiae, Mis4 in S. pombe, NIPBL in human) that stimulates cohesin's ATPase activity and drives loading, and a TPR-repeat subunit (Scc4, Ssl3, MAU2) that binds the N-terminus of the HEAT-repeat subunit and targets the complex to loading sites such as centromeres. Conserved in fungi, animals and plants." [GOC:vw, PMID:10882066, PMID:16682347, PMID:16682348, PMID:24291789, PMID:26038942, PMID:26212329, PMID:28137757]
+comment: The HEAT-repeat subunit (Scc2/NIPBL) can load or activate cohesin without the TPR-repeat subunit (Scc4/MAU2) in some settings; such activities should be captured with molecular function and biological process annotations rather than with this cellular component term.
 synonym: "Mis4-Ssl3 cohesin loading complex" EXACT [GOC:vw]
+synonym: "Nipped-B-Mau2 complex" EXACT [PMID:16802858]
+synonym: "NIPBL-MAU2 complex" EXACT [PMID:16682347]
+synonym: "Scc2-Scc4 cohesin loading complex" EXACT [PMID:10882066]
+synonym: "SCC2-SCC4 complex" EXACT [PMID:28137757]
+synonym: "SCC2/SCC4 loading complex" EXACT []
 is_a: GO:0032116 ! SMC loading complex
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32678" xsd:anyURI
 created_by: tb
 creation_date: 2016-08-24T17:09:11Z
 
