@@ -623744,8 +623744,6 @@ namespace: molecular_function
 def: "Catalysis of the hydrolytic removal of a glutamate residue from a protein, either from a polyglutamate side chain attached to a glutamate residue or from the C-terminus of the polypeptide chain." [PMID:21074048, PMID:25103237]
 synonym: "deglutamylase activity" EXACT []
 synonym: "tubulin deglutamylase activity" NARROW [PMID:20519502]
-synonym: "tubulin-glutamate carboxypeptidase activity" NARROW [EC:3.4.17.24]
-xref: EC:3.4.17.24 {source="skos:narrowMatch"}
 is_a: GO:0004181 ! metallocarboxypeptidase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
 created_by: ai4c-agent
@@ -623768,6 +623766,8 @@ id: GO:7770182
 name: C-terminal protein deglutamylase activity
 namespace: molecular_function
 def: "Catalysis of the hydrolytic removal of a gene-encoded glutamate residue from the C-terminus of a protein." [PMID:21074048, PMID:22170066]
+synonym: "tubulin-glutamate carboxypeptidase activity" NARROW [EC:3.4.17.24]
+xref: EC:3.4.17.24 {source="skos:narrowMatch"}
 xref: RHEA:63792 {source="skos:narrowMatch"}
 xref: RHEA:63796 {source="skos:narrowMatch"}
 is_a: GO:7770180 ! protein deglutamylase activity
