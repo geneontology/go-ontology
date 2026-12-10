@@ -217969,12 +217969,14 @@ relationship: part_of GO:0048736 ! appendage development
 id: GO:0035108
 name: limb morphogenesis
 namespace: biological_process
-def: "The process in which the anatomical structures of a limb are generated and organized. A limb is a paired appendage of a tetrapod used for locomotion or grasping." [UBERON:0002101]
+def: "The process in which the anatomical structures of a limb or paired fin are generated and organized. Limbs and paired fins are the paired appendages of jawed vertebrates that are attached to the pectoral or pelvic girdle, e.g. the arms and legs of tetrapods or the pectoral and pelvic fins of fish." [UBERON:0004708]
 synonym: "limb bud morphogenesis" NARROW [GOC:dph]
+synonym: "paired limb/fin morphogenesis" EXACT []
 is_a: GO:0035107 ! appendage morphogenesis
 intersection_of: GO:0009653 ! anatomical structure morphogenesis
-intersection_of: results_in_morphogenesis_of UBERON:0002101 ! limb
+intersection_of: results_in_morphogenesis_of UBERON:0004708 ! paired limb/fin
 relationship: part_of GO:0060173 ! limb development
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18641" xsd:anyURI
 
 [Term]
 id: GO:0035109
@@ -218210,20 +218212,24 @@ id: GO:0035136
 name: forelimb morphogenesis
 namespace: biological_process
 alt_id: GO:0035140
-def: "The process in which the anatomical structures of the forelimb are generated and organized. The forelimbs are the front limbs of an animal, e.g. the arms of a human." [GOC:curators]
+def: "The process in which the anatomical structures of the forelimb or pectoral fin are generated and organized. Forelimbs and pectoral fins are the anterior paired appendages, attached to the pectoral girdle, e.g. the arms of a human or the pectoral fins of a fish." [GOC:curators, UBERON:0004710]
 synonym: "arm morphogenesis" NARROW [GOC:bf, GOC:cjm]
+synonym: "pectoral appendage morphogenesis" EXACT []
 is_a: GO:0035108 ! limb morphogenesis
 intersection_of: GO:0009653 ! anatomical structure morphogenesis
-intersection_of: results_in_morphogenesis_of UBERON:0002102 ! forelimb
+intersection_of: results_in_morphogenesis_of UBERON:0004710 ! pectoral appendage
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18641" xsd:anyURI
 
 [Term]
 id: GO:0035137
 name: hindlimb morphogenesis
 namespace: biological_process
-def: "The process in which the anatomical structures of the hindlimb are generated and organized." [GOC:curators]
+def: "The process in which the anatomical structures of the hindlimb or pelvic fin are generated and organized. Hindlimbs and pelvic fins are the posterior paired appendages, attached to the pelvic girdle, e.g. the legs of a human or the pelvic fins of a fish." [GOC:curators, UBERON:0004709]
+synonym: "pelvic appendage morphogenesis" EXACT []
 is_a: GO:0035108 ! limb morphogenesis
 intersection_of: GO:0009653 ! anatomical structure morphogenesis
-intersection_of: results_in_morphogenesis_of UBERON:0002103 ! hindlimb
+intersection_of: results_in_morphogenesis_of UBERON:0004709 ! pelvic appendage
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18641" xsd:anyURI
 
 [Term]
 id: GO:0035138
@@ -355952,14 +355958,16 @@ intersection_of: results_in_development_of UBERON:0004708 ! paired limb/fin
 id: GO:0060174
 name: limb bud formation
 namespace: biological_process
-def: "The process pertaining to the initial formation of a limb bud from unspecified parts. This process begins with the formation of a local condensation of mesenchyme cells within the prospective limb field, and ends when a limb bud is recognizable." [GOC:dgh, GOC:dph]
+def: "The process pertaining to the initial formation of a limb bud or paired fin bud from unspecified parts. This process begins with the formation of a local condensation of mesenchyme cells within the prospective limb or fin field, and ends when a limb or fin bud is recognizable." [GOC:dgh, GOC:dph]
 synonym: "limb formation" EXACT []
 synonym: "limbbud formation" EXACT []
+synonym: "paired fin bud formation" NARROW []
 is_a: GO:0032502 ! developmental process
 is_a: GO:0048646 ! anatomical structure formation involved in morphogenesis
 intersection_of: GO:0048646 ! anatomical structure formation involved in morphogenesis
-intersection_of: results_in_formation_of UBERON:0002101 ! limb
+intersection_of: results_in_formation_of UBERON:0004708 ! paired limb/fin
 relationship: part_of GO:0035108 ! limb morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/18641" xsd:anyURI
 
 [Term]
 id: GO:0060175
