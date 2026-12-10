@@ -423836,6 +423836,7 @@ synonym: "Scc2-Scc4 cohesin loading complex" EXACT [PMID:10882066]
 synonym: "SCC2-SCC4 complex" EXACT [PMID:28137757]
 synonym: "SCC2/SCC4 loading complex" EXACT []
 is_a: GO:0032116 ! SMC loading complex
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32678" xsd:anyURI
 created_by: tb
 creation_date: 2016-08-24T17:09:11Z
 
