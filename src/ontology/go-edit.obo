@@ -185238,6 +185238,7 @@ def: "A protein complex required for the loading of a structural maintenance of 
 synonym: "chromatin loading complex" RELATED []
 is_a: GO:0140513 ! nuclear protein-containing complex
 relationship: capable_of GO:0003677 ! DNA binding
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32678" xsd:anyURI
 
 [Term]
 id: GO:0032117
