@@ -623775,6 +623775,18 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 created_by: ai4c-agent
 creation_date: 2026-12-10T22:05:35Z
 
+[Term]
+id: GO:7770183
+name: tubulin polyglutamylase complex
+namespace: cellular_component
+def: "A protein complex that catalyzes the posttranslational addition of glutamate residues to the gamma-carboxyl group of glutamate residues in tubulin. In mammals, it contains the catalytic subunit TTLL1 and the non-catalytic subunits TPGS1, TPGS2, LRRC49 and NICN1." [PMID:12972506, PMID:15890843]
+synonym: "TPGC" EXACT []
+intersection_of: GO:0032991 ! protein-containing complex
+intersection_of: capable_of GO:0070740 ! tubulin-glutamic acid ligase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
+created_by: ai4c-agent
+creation_date: 2026-12-10T23:15:29Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
