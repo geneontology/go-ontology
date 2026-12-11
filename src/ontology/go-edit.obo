@@ -68610,7 +68610,7 @@ synonym: "molybdenum cofactor biosynthetic process" RELATED []
 xref: MetaCyc:PWY-6823
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:21437 ! Mo-molybdopterin cofactor
-relationship: has_part GO:0018315 ! molybdenum incorporation into molybdenum-molybdopterin complex
+relationship: has_part GO:0061599 ! molybdopterin molybdotransferase activity
 relationship: has_part GO:0061798 ! GTP 3',8'-cyclase activity
 relationship: has_part GO:0061799 ! cyclic pyranopterin monophosphate synthase activity
 
@@ -136664,23 +136664,25 @@ is_obsolete: true
 
 [Term]
 id: GO:0018282
-name: metal incorporation into metallo-sulfur cluster
+name: obsolete metal incorporation into metallo-sulfur cluster
 namespace: biological_process
-def: "The formation of a cluster of several metal atoms, including iron, nickel, molybdenum, vanadium, or copper, with one or more bridging (mu-bond) sulfur atoms; amino acids residues in proteins that may ligate the metal sulfur cluster are cysteine, histidine, aspartate, glutamate, serine and cysteine persulfide." [GOC:jsg]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The formation of a cluster of several metal atoms, including iron, nickel, molybdenum, vanadium, or copper, with one or more bridging (mu-bond) sulfur atoms; amino acids residues in proteins that may ligate the metal sulfur cluster are cysteine, histidine, aspartate, glutamate, serine and cysteine persulfide." [GOC:jsg]
+comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
 synonym: "metal incorporation into metallo-sulphur cluster" EXACT []
-is_a: GO:0036211 ! protein modification process
-relationship: part_of GO:0031163 ! metallo-sulfur cluster assembly
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
+is_obsolete: true
+consider: GO:0031163
 
 [Term]
 id: GO:0018283
-name: iron incorporation into metallo-sulfur cluster
+name: obsolete iron incorporation into metallo-sulfur cluster
 namespace: biological_process
-def: "The incorporation of iron into a metallo-sulfur cluster." [GOC:ai]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The incorporation of iron into a metallo-sulfur cluster." [GOC:ai]
+comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
 synonym: "iron incorporation into metallo-sulphur cluster" EXACT []
-is_a: GO:0016226 ! iron-sulfur cluster assembly
-is_a: GO:0018282 ! metal incorporation into metallo-sulfur cluster
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
+is_obsolete: true
+consider: GO:0016226
 
 [Term]
 id: GO:0018284
@@ -136710,7 +136712,7 @@ comment: This term was made obsolete because the three-iron three-sulfur cluster
 synonym: "iron incorporation into iron-sulfur cluster via hexakis-L-cysteinyl triiron trisulfide" EXACT []
 synonym: "iron incorporation into iron-sulphur cluster via tris-L-cysteinyl triiron trisulphide" EXACT []
 is_obsolete: true
-consider: GO:0018283
+consider: GO:0016226
 
 [Term]
 id: GO:0018287
@@ -136734,12 +136736,14 @@ is_obsolete: true
 
 [Term]
 id: GO:0018289
-name: molybdenum incorporation into metallo-sulfur cluster
+name: obsolete molybdenum incorporation into metallo-sulfur cluster
 namespace: biological_process
-def: "The incorporation of molybdenum into a metallo-sulfur cluster." [GOC:ai]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The incorporation of molybdenum into a metallo-sulfur cluster." [GOC:ai]
+comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
 synonym: "molybdenum incorporation into metallo-sulphur cluster" EXACT []
-is_a: GO:0018282 ! metal incorporation into metallo-sulfur cluster
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
+is_obsolete: true
+consider: GO:0031163
 
 [Term]
 id: GO:0018290
@@ -136753,13 +136757,15 @@ is_obsolete: true
 
 [Term]
 id: GO:0018291
-name: molybdenum incorporation into iron-sulfur cluster
+name: obsolete molybdenum incorporation into iron-sulfur cluster
 namespace: biological_process
-def: "The incorporation of molybdenum into an iron-sulfur cluster." [GOC:ai]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The incorporation of molybdenum into an iron-sulfur cluster." [GOC:ai]
+comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
 synonym: "molybdenum incorporation into iron-sulphur cluster" EXACT []
-is_a: GO:0016226 ! iron-sulfur cluster assembly
-is_a: GO:0018289 ! molybdenum incorporation into metallo-sulfur cluster
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
+is_obsolete: true
+consider: GO:0016226
+consider: GO:0044593
 
 [Term]
 id: GO:0018292
@@ -136841,7 +136847,7 @@ comment: This term was made obsolete because the prismane 6Fe-6S cluster is now 
 synonym: "iron incorporation into iron-sulfur cluster via hexakis-L-cysteinyl hexairon hexasulfide" EXACT []
 synonym: "iron incorporation into iron-sulphur cluster via hexakis-L-cysteinyl hexairon hexasulphide" EXACT []
 is_obsolete: true
-consider: GO:0018283
+consider: GO:0016226
 
 [Term]
 id: GO:0018301
@@ -136979,14 +136985,16 @@ is_obsolete: true
 
 [Term]
 id: GO:0018315
-name: molybdenum incorporation into molybdenum-molybdopterin complex
+name: obsolete molybdenum incorporation into molybdenum-molybdopterin complex
 namespace: biological_process
 alt_id: GO:0042041
-def: "The incorporation of molybdenum into a molybdenum-molybdopterin complex." [GOC:ai]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The incorporation of molybdenum into a molybdenum-molybdopterin complex." [GOC:ai]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "molybdenum incorporation into metallo-pterin complex" EXACT []
-is_a: GO:0042040 ! metal incorporation into metallo-molybdopterin complex
-relationship: has_part GO:0061599 ! molybdopterin molybdotransferase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
+is_obsolete: true
+consider: GO:0006777
+consider: GO:0061599
 
 [Term]
 id: GO:0018316
@@ -137775,12 +137783,14 @@ is_obsolete: true
 
 [Term]
 id: GO:0018414
-name: nickel incorporation into metallo-sulfur cluster
+name: obsolete nickel incorporation into metallo-sulfur cluster
 namespace: biological_process
-def: "The incorporation of nickel into a metallo-sulfur cluster." [GOC:ai]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The incorporation of nickel into a metallo-sulfur cluster." [GOC:ai]
+comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
 synonym: "nickel incorporation into metallo-sulphur cluster" EXACT []
-is_a: GO:0018282 ! metal incorporation into metallo-sulfur cluster
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
+is_obsolete: true
+consider: GO:0031163
 
 [Term]
 id: GO:0018415
@@ -137909,21 +137919,25 @@ is_obsolete: true
 
 [Term]
 id: GO:0018427
-name: copper incorporation into metallo-sulfur cluster
+name: obsolete copper incorporation into metallo-sulfur cluster
 namespace: biological_process
-def: "The incorporation of copper into a metallo-sulfur cluster." [GOC:ai]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The incorporation of copper into a metallo-sulfur cluster." [GOC:ai]
+comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
 synonym: "copper incorporation into metallo-sulphur cluster" EXACT []
-is_a: GO:0018282 ! metal incorporation into metallo-sulfur cluster
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
+is_obsolete: true
+consider: GO:0031163
 
 [Term]
 id: GO:0018428
-name: copper incorporation into copper-sulfur cluster
+name: obsolete copper incorporation into copper-sulfur cluster
 namespace: biological_process
-def: "The incorporation of copper into a copper-sulfur cluster." [GOC:ai]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The incorporation of copper into a copper-sulfur cluster." [GOC:ai]
+comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
 synonym: "copper incorporation into copper-sulphur cluster" EXACT []
-is_a: GO:0018427 ! copper incorporation into metallo-sulfur cluster
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
+is_obsolete: true
+consider: GO:0031163
 
 [Term]
 id: GO:0018429
@@ -241207,19 +241221,24 @@ is_obsolete: true
 
 [Term]
 id: GO:0042040
-name: metal incorporation into metallo-molybdopterin complex
+name: obsolete metal incorporation into metallo-molybdopterin complex
 namespace: biological_process
-def: "The incorporation of a metal into a metallo-molybdopterin complex." [GOC:ai]
-subset: gocheck_obsoletion_candidate
-is_a: GO:0036211 ! protein modification process
+def: "OBSOLETE. The incorporation of a metal into a metallo-molybdopterin complex." [GOC:ai]
+comment: The reason for obsoletion is that this term represents a molecular function.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
+is_obsolete: true
+consider: GO:0006777
+consider: GO:0042047
 
 [Term]
 id: GO:0042042
-name: tungsten incorporation into tungsten-molybdopterin complex
+name: obsolete tungsten incorporation into tungsten-molybdopterin complex
 namespace: biological_process
-def: "The incorporation of tungsten into a tungsten-molybdopterin complex." [GOC:ai]
-subset: gocheck_obsoletion_candidate
-is_a: GO:0042040 ! metal incorporation into metallo-molybdopterin complex
+def: "OBSOLETE. The incorporation of tungsten into a tungsten-molybdopterin complex." [GOC:ai]
+comment: The reason for obsoletion is that this term represents a molecular function.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
+is_obsolete: true
+consider: GO:0042047
 
 [Term]
 id: GO:0042043
@@ -241271,7 +241290,6 @@ synonym: "W-molybdopterin cofactor formation" EXACT []
 synonym: "W-molybdopterin cofactor synthesis" EXACT []
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:60215 ! W-molybdopterin cofactor
-relationship: has_part GO:0042042 ! tungsten incorporation into tungsten-molybdopterin complex
 
 [Term]
 id: GO:0042048
