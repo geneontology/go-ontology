@@ -4308,7 +4308,9 @@ def: "OBSOLETE. The modification of a histone by cis-trans isomerization of a pr
 comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone proline isomerization" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0003755
 
 [Term]
 id: GO:0000413
@@ -93556,7 +93558,9 @@ def: "OBSOLETE. The addition of biotin (vitamin B7 / vitamin H) to a protein ami
 comment: This terms was obsoleted because it represents a molecular function as a biological process.
 synonym: "protein amino acid biotinylation" EXACT [GOC:bf]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23146" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0004077
 
 [Term]
 id: GO:0009306
@@ -105238,7 +105242,9 @@ synonym: "histone H3 K36 methylation" EXACT [GOC:tb]
 synonym: "histone H3K36me" EXACT [GOC:tb]
 synonym: "histone lysine H3 K36 methylation" EXACT [GOC:tb]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0046975
 
 [Term]
 id: GO:0010453
@@ -127625,7 +127631,9 @@ def: "OBSOLETE. The covalent alteration of one or more amino acid residues withi
 comment: This term was obsoleted because it represents a molecular function.
 xref: Wikipedia:Histone#Histone_modifications_in_chromatin_regulation
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140993
 
 [Term]
 id: GO:0016571
@@ -127635,7 +127643,9 @@ def: "OBSOLETE. The modification of histones by addition of methyl groups." [GOC
 comment: This term was obsoleted because it represents a molecular function.
 xref: Wikipedia:Histone_methylation
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0042054
 
 [Term]
 id: GO:0016572
@@ -127653,7 +127663,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of a histone by the addition of an acetyl group." [GOC:ai]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0004402
 
 [Term]
 id: GO:0016574
@@ -127673,7 +127685,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histones by removal of acetyl groups." [GOC:ai]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0004407
 
 [Term]
 id: GO:0016576
@@ -127692,7 +127706,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histones by removal of methyl groups." [GOC:ai]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0032452
 
 [Term]
 id: GO:0016578
@@ -196855,7 +196871,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by the removal of a methyl group from lysine at position 9 of the histone." [GOC:mah]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0032454
 
 [Term]
 id: GO:0033171
@@ -214387,7 +214405,9 @@ def: "OBSOLETE. The modification of histone H3 by the removal of a methyl group 
 comment: This term was obsoleted because it represents a molecular function.
 synonym: "H3K4 demethylation (me1 me2 and me3)" RELATED []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0032453
 
 [Term]
 id: GO:0034721
@@ -214398,7 +214418,9 @@ comment: This term was obsoleted because it represents a molecular function.
 synonym: "H3K4 demethylation (me3)" EXACT []
 synonym: "histone H3-K4 tridemethylation" RELATED []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0034647
 
 [Term]
 id: GO:0034722
@@ -214466,7 +214488,9 @@ synonym: "histone H3 K79 methylation" EXACT []
 synonym: "histone H3K79me" EXACT []
 synonym: "histone lysine H3 K79 methylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0031151
 
 [Term]
 id: GO:0034730
@@ -214920,7 +214944,9 @@ synonym: "histone H4 K20 methylation" EXACT []
 synonym: "histone H4K20me" EXACT []
 synonym: "histone lysine H4 K20 methylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0042799
 
 [Term]
 id: GO:0034771
@@ -214943,7 +214969,10 @@ comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H4 K20 dimethylation" EXACT []
 synonym: "histone lysine H4 K20 dimethylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140941
+consider: GO:0042799
 
 [Term]
 id: GO:0034773
@@ -214954,7 +214983,9 @@ comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H4 K20 trimethylation" EXACT []
 synonym: "histone lysine H4 K20 trimethylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140943
 
 [Term]
 id: GO:0034774
@@ -216714,7 +216745,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of a histone by addition of one or more methyl groups to a lysine residue." [GOC:mah, GOC:pr]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0042054
 
 [Term]
 id: GO:0034969
@@ -216723,7 +216756,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of a histone by addition of a methyl group to an arginine residue." [GOC:mah]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0042054
 
 [Term]
 id: GO:0034970
@@ -216735,7 +216770,9 @@ synonym: "histone H3 R2 methylation" EXACT []
 synonym: "histone H3R2me" EXACT []
 synonym: "histone lysine H3 R2 methylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0070611
 
 [Term]
 id: GO:0034971
@@ -216747,7 +216784,9 @@ synonym: "histone H3 R17 methylation" EXACT []
 synonym: "histone H3R17me" EXACT []
 synonym: "histone lysine H3 R17 methylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0035642
 
 [Term]
 id: GO:0034972
@@ -216759,7 +216798,9 @@ synonym: "histone H3 R26 methylation" EXACT []
 synonym: "histone H3R26me" EXACT []
 synonym: "histone lysine H3 R26 methylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140903
 
 [Term]
 id: GO:0034973
@@ -229847,7 +229888,9 @@ comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H3 K9 dimethylation" EXACT []
 synonym: "histone lysine H3 K9 dimethylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140942
 created_by: bf
 creation_date: 2012-02-20T03:06:15Z
 
@@ -229858,7 +229901,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by addition of three methyl groups to lysine at position 9 of the histone." [GOC:vw]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140949
 created_by: bf
 creation_date: 2012-02-20T03:08:06Z
 
@@ -261251,7 +261296,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by the addition of an acetyl group." [GOC:jl]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0010484
 
 [Term]
 id: GO:0043967
@@ -261260,7 +261307,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H4 by the addition of an acetyl group." [GOC:jl]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0010485
 
 [Term]
 id: GO:0043968
@@ -261269,7 +261318,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H2A by the addition of an acetyl group." [GOC:jl]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0043998
 
 [Term]
 id: GO:0043969
@@ -261278,7 +261329,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H2B by the addition of an acetyl group." [GOC:jl]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0044013
 
 [Term]
 id: GO:0043970
@@ -261289,7 +261342,9 @@ comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H3 acetylation at K9" EXACT []
 synonym: "histone H3K9 acetylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0043992
 
 [Term]
 id: GO:0043971
@@ -261300,7 +261355,9 @@ comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H3 acetylation at K18" EXACT []
 synonym: "histone H3K18 acetylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0043993
 
 [Term]
 id: GO:0043972
@@ -261311,7 +261368,9 @@ comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H3 acetylation at K23" EXACT []
 synonym: "histone H3K23 acetylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0043994
 
 [Term]
 id: GO:0043973
@@ -261322,7 +261381,9 @@ comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H3 acetylation at K4" EXACT []
 synonym: "histone H3K4 acetylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0044016
 
 [Term]
 id: GO:0043974
@@ -261333,7 +261394,9 @@ comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H3 acetylation at K27" EXACT []
 synonym: "histone H3K27 acetylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0044017
 
 [Term]
 id: GO:0043975
@@ -261367,7 +261430,9 @@ def: "OBSOLETE. The modification of histone H2A by the addition of an acetyl gro
 comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H2A acetylation at K5" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0043999
 
 [Term]
 id: GO:0043978
@@ -261388,7 +261453,9 @@ def: "OBSOLETE. The modification of histone H2B by the addition of an acetyl gro
 comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H2B acetylation at K5" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0044014
 
 [Term]
 id: GO:0043980
@@ -261398,7 +261465,9 @@ def: "OBSOLETE. The modification of histone H2B by the addition of an acetyl gro
 comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H2B acetylation at K12" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0044015
 
 [Term]
 id: GO:0043981
@@ -261408,7 +261477,9 @@ def: "OBSOLETE. The modification of histone H4 by the addition of an acetyl grou
 comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H4 acetylation at K5" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0043995
 
 [Term]
 id: GO:0043982
@@ -261418,7 +261489,9 @@ def: "OBSOLETE. The modification of histone H4 by the addition of an acetyl grou
 comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H4 acetylation at K8" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0043996
 
 [Term]
 id: GO:0043983
@@ -261428,7 +261501,9 @@ def: "OBSOLETE. The modification of histone H4 by the addition of an acetyl grou
 comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H4 acetylation at K12" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0043997
 
 [Term]
 id: GO:0043984
@@ -261438,7 +261513,9 @@ def: "OBSOLETE. The modification of histone H4 by the addition of an acetyl grou
 comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H4 acetylation at K16" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0046972
 
 [Term]
 id: GO:0043985
@@ -261450,7 +261527,9 @@ synonym: "histone H4 methylation at R3" EXACT []
 synonym: "histone H4 R3 methylation" EXACT []
 synonym: "histone H4R3me" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0044020
 
 [Term]
 id: GO:0043987
@@ -263225,7 +263304,9 @@ comment: This term was obsoleted because it represents a molecular function.
 synonym: "histone H3 acetylation at K14" EXACT []
 synonym: "histone H3K14 acetylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0036408
 created_by: jl
 creation_date: 2009-08-11T03:40:43Z
 
@@ -268756,7 +268837,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by addition of two methyl groups to lysine at position 4 of the histone." [GOC:jl, PMID:21875999]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140946
 created_by: jl
 creation_date: 2012-07-11T01:27:33Z
 
@@ -270288,7 +270371,9 @@ namespace: biological_process
 def: "OBSOLETE. The process by which G-quadruplex (also known as G4) DNA, which is a four-stranded DNA structure held together by guanine base pairing, is unwound or 'melted'." [GOC:jl, GOC:se, PMID:23657261]
 comment: The reason for obsoletion is that the term represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29153" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0160225
 created_by: jl
 creation_date: 2013-09-10T16:16:16Z
 
@@ -337986,7 +338071,9 @@ synonym: "histone H3 K9 methylation" EXACT []
 synonym: "histone H3K9me" EXACT []
 synonym: "histone lysine H3 K9 methylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0046974
 
 [Term]
 id: GO:0051568
@@ -337998,7 +338085,9 @@ synonym: "histone H3 K4 methylation" EXACT []
 synonym: "histone H3K4me" EXACT []
 synonym: "histone lysine H3 K4 methylation" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0042800
 
 [Term]
 id: GO:0051569
@@ -373797,7 +373886,9 @@ namespace: biological_process
 def: "OBSOLETE. The protein localization to chromatin by which a cohesin ring complex is topologically linked to DNA as part of the mitotic cell cycle." [GOC:dph, GOC:vw]
 comment: The reason for obsoletion is that this term represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23400" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0061775
 created_by: dph
 creation_date: 2016-08-23T13:00:34Z
 
@@ -373808,7 +373899,9 @@ namespace: biological_process
 def: "OBSOLETE. Negative regulation of sister chromatid cohesion by the topological unlinking of a cohesin ring to DNA as part of the mitotic cell cycle." [GOC:dph, GOC:mah, GOC:vw]
 comment: The reason for obsoletion is that this term represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23400" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140670
 created_by: dph
 creation_date: 2016-08-24T09:43:07Z
 
@@ -375996,7 +376089,9 @@ namespace: biological_process
 def: "OBSOLETE. The protein localization to chromatin by which a cohesin ring complex is topologically linked to dsDNA (leading strand) as part of the mitotic cell cycle." [GOC:vw, PMID:29358048]
 comment: The reason for obsoletion is that this term represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23400" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0061775
 created_by: dph
 creation_date: 2018-04-06T13:04:41Z
 
@@ -376008,7 +376103,9 @@ def: "OBSOLETE. The ATP-dependent protein localization to chromatin by which a c
 comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "second-DNA capture" EXACT [GOC:vw]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23400" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0061775
 created_by: dph
 creation_date: 2018-04-06T13:06:36Z
 
@@ -379105,7 +379202,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of a histone by the removal of a methyl group from a lysine residue." [GOC:mah]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0032452
 
 [Term]
 id: GO:0070077
@@ -379124,7 +379223,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by the removal of a methyl group from arginine at position 2 of the histone." [GOC:BHF, GOC:vk]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0033746
 
 [Term]
 id: GO:0070079
@@ -379133,7 +379234,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H4 by the removal of a methyl group from arginine at position 3 of the histone." [GOC:BHF, GOC:vk]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0033749
 
 [Term]
 id: GO:0070080
@@ -383989,7 +384092,9 @@ def: "OBSOLETE. The modification of histone H3 by the removal of a methyl group 
 comment: This term was obsoleted because it represents a molecular function.
 synonym: "H3K36 demethylation" RELATED []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0051864
 
 [Term]
 id: GO:0070545
@@ -386248,7 +386353,9 @@ synonym: "histone H3 K27 methylation" EXACT [GOC:mah]
 synonym: "histone H3K27me" EXACT [GOC:mah]
 synonym: "histone lysine H3 K27 methylation" EXACT [GOC:mah]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0046976
 created_by: mah
 creation_date: 2009-06-19T11:44:37Z
 
@@ -388602,7 +388709,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by the removal of one or more acetyl groups." [GOC:BHF, GOC:rl]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0141050
 created_by: mah
 creation_date: 2009-09-16T04:50:55Z
 
@@ -388613,7 +388722,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H4 by the removal of one or more acetyl groups." [GOC:BHF, GOC:rl]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0141051
 created_by: mah
 creation_date: 2009-09-16T04:53:06Z
 
@@ -395802,7 +395913,9 @@ def: "OBSOLETE. The modification of histone H3 by the removal of a methyl group 
 comment: This term was obsoleted because it represents a molecular function.
 synonym: "H3K27 demethylation" RELATED [GOC:mah]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0071558
 created_by: mah
 creation_date: 2010-01-15T10:59:50Z
 
@@ -395984,7 +396097,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by the removal of an acetyl group from lysine at position 56 of the histone." [GOC:mah]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140765
 created_by: mah
 creation_date: 2010-01-20T04:50:03Z
 
@@ -399733,7 +399848,9 @@ synonym: "budding yeast H2B K123 ubiquitination" NARROW [GOC:vw]
 synonym: "fission yeast H2B K119 ubiquitination" NARROW [GOC:vw]
 synonym: "mammalian H2B K120 ubiquitination" NARROW [GOC:vw]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140850
 created_by: mah
 creation_date: 2010-09-14T03:43:46Z
 
@@ -400040,7 +400157,9 @@ synonym: "cohesin association with chromatin" EXACT [GOC:lb]
 synonym: "cohesin localisation to chromatin" EXACT [GOC:mah]
 synonym: "cohesin localization to chromatin" EXACT [GOC:vw]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23400" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0061775
 created_by: mah
 creation_date: 2010-09-28T11:07:26Z
 
@@ -414407,7 +414526,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by addition of three methyl groups to lysine at position 4 of the histone." [GOC:BHF, GOC:se, GOC:tb]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140999
 created_by: dhl
 creation_date: 2011-08-10T04:18:36Z
 
@@ -423032,7 +423153,9 @@ def: "OBSOLETE. The process of removing the PCNA complex from DNA when Okazaki f
 comment: This term was obsoleted because it represents a molecular function.
 synonym: "PCNA unloading" RELATED [GOC:rb, PMID:23499004]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23461" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0061860
 created_by: tb
 creation_date: 2014-10-29T12:57:05Z
 
@@ -424829,7 +424952,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by the addition of an acetyl group to a lysine residue at position 56 of the histone." [GOC:bf, GOC:pr]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0032931
 created_by: pr
 creation_date: 2011-04-19T05:18:29Z
 
@@ -426609,7 +426734,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by addition of three methyl groups to lysine at position 36 of the histone." [GOC:se, PMID:17948059]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140955
 created_by: pr
 creation_date: 2011-12-05T01:19:45Z
 
@@ -432067,7 +432194,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by addition of two methyl groups to lysine at position 36 of the histone." [GOC:lb, PMID:21187428]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140954
 created_by: pr
 creation_date: 2014-11-04T10:38:05Z
 
@@ -432225,7 +432354,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by addition of one methyl group to lysine at position 4 of the histone." [GOC:jh2, PMID:26320581]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140945
 created_by: pr
 creation_date: 2015-11-05T11:23:15Z
 
@@ -433725,7 +433856,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by addition of three methyl groups to lysine at position 27 of the histone." [PMID:19270745]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140951
 created_by: dos
 creation_date: 2013-10-18T14:11:17Z
 
@@ -597335,7 +597468,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of a histone by addition of a methyl group to an glutamine residue." [PMID:24352239]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:1990259
 created_by: sp
 creation_date: 2014-01-02T15:08:02Z
 
@@ -601291,7 +601426,10 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H3 by the removal of an acetyl group from lysine at position 9 of the histone." [PMID:25002536]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0032129
+consider: GO:0046969
 created_by: al
 creation_date: 2015-01-23T17:27:16Z
 
@@ -602008,7 +602146,10 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H4 by the removal of an acetyl group from lysine at position 16 of the histone." [PMID:17446861]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0034739
+consider: GO:0046970
 created_by: al
 creation_date: 2015-03-02T15:25:56Z
 
@@ -602019,7 +602160,9 @@ namespace: biological_process
 def: "OBSOLETE. The modification of histone H4 by the removal of an acetyl group from lysine at position 12 of the histone." [PMID:17446861]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24294" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0140937
 created_by: al
 creation_date: 2015-03-02T15:40:44Z
 
@@ -604483,7 +604626,9 @@ namespace: biological_process
 def: "OBSOLETE. The process by which SPO11/Rec12-oligonucleotide complexes are removed from 5' DNA double-strand breaks induced during meiosis. Proteins involved in this process include the MRX/MRN complex and Sae2/Ctp1/RBBP8(CtIP)." [PMID:26130711]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24639" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0000706
 created_by: al
 creation_date: 2015-11-10T17:12:27Z
 
@@ -604494,7 +604639,9 @@ namespace: biological_process
 def: "OBSOLETE. The process following clipping in double-strand break processing of SPO11 induced breaks, where long-tract single-stranded 3'-end DNA is generated from naked (SPO11 has been removed) 5' ends." [PMID:26130711]
 comment: This term was obsoleted because it represents a molecular function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/24639" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32672" xsd:anyURI
 is_obsolete: true
+consider: GO:0000706
 created_by: al
 creation_date: 2015-11-10T17:23:07Z
 
