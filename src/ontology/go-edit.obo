@@ -11661,8 +11661,9 @@ replaced_by: GO:0005868
 id: GO:0001691
 name: pseudophosphatase activity
 namespace: molecular_function
-def: "Maintains the phosphorylation state of certain molecules by associating with them and preventing them from associating with active phosphatases, and thus inhibiting the enzyme activity without interacting with the enzyme. Often pertains to proteins belonging to dual-specificity phosphatase family but lacking critical active site residues." [GOC:ajp]
-is_a: GO:0019212 ! phosphatase inhibitor activity
+def: "Binding to a phosphorylated molecule, usually a protein, to prevent it from interacting with phosphatases, thereby maintaining its phosphorylation state. Often performed by members of phosphatase families that lack critical active site residues." [GOC:ajp]
+is_a: GO:0140313 ! molecular sequestering activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32973" xsd:anyURI
 
 [Term]
 id: GO:0001692
@@ -166243,9 +166244,11 @@ is_a: GO:0008287 ! protein serine/threonine phosphatase complex
 id: GO:0030290
 name: sphingolipid activator protein activity
 namespace: molecular_function
-def: "Any of a group of peptide cofactors of enzymes for the lysosomal degradation of sphingolipids. They stimulate various enzymes, including glucosylceramidase, galactosylceramidase, cerebroside-sulfatase, alpha-galactosidase, beta-galactosidase, and sphingomyelin phosphodiesterase." [ISBN:0198506732]
+def: "Binding to and increasing the activity of a lysosomal sphingolipid hydrolase, such as glucosylceramidase, galactosylceramidase, cerebroside-sulfatase, alpha-galactosidase, beta-galactosidase or sphingomyelin phosphodiesterase." [ISBN:0198506732]
+comment: This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage. Activator proteins that act by extracting a lipid from a membrane and presenting it to the hydrolase should instead be annotated to GO:7770043 (lipid chaperone activity).
 synonym: "saposin" NARROW []
 is_a: GO:0008047 ! enzyme activator activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32973" xsd:anyURI
 
 [Term]
 id: GO:0030291
@@ -244167,9 +244170,10 @@ intersection_of: has_primary_input CHEBI:64962 ! glucobrassicin(1-)
 id: GO:0042349
 name: guiding stereospecific synthesis activity
 namespace: molecular_function
-def: "The orientation of free radical substrates in such a way that only a particular stereoisomer is synthesized by an enzyme. Best characterized as a function during lignan biosynthesis." [GOC:ma]
+def: "Binding to and orienting free radical intermediates so that their coupling yields a specific regio- and stereoisomer. Best characterized in lignan biosynthesis, where dirigent proteins direct the coupling of two coniferyl alcohol radicals to (+)- or (-)-pinoresinol." [GOC:ma, PMID:27756822]
 synonym: "dirigent protein" NARROW []
-is_a: GO:0030234 ! enzyme regulator activity
+is_a: GO:0003674 ! molecular_function
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32973" xsd:anyURI
 
 [Term]
 id: GO:0042350
@@ -260470,8 +260474,7 @@ synonym: "acetyl CoA synthetase acetyltransferase activity" EXACT []
 synonym: "Pat enzyme" BROAD []
 synonym: "protein acetyltransferase activity" BROAD []
 is_a: GO:0061733 ! protein-lysine-acetyltransferase activity
-intersection_of: GO:0004857 ! enzyme inhibitor activity
-intersection_of: directly_negatively_regulates GO:0003987 ! acetyl-CoA synthetase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32973" xsd:anyURI
 
 [Term]
 id: GO:0043895
@@ -436377,7 +436380,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0098772
 name: molecular function regulator activity
 namespace: molecular_function
-def: "A molecular function regulator regulates the activity of its target via non-covalent binding that does not result in covalent modification to the target. Examples of molecular function regulators include regulatory subunits of multimeric enzymes and channels. Mechanisms of regulation include allosteric changes in the target and competitive inhibition." [GOC:dos, GOC:pt]
+def: "A molecular function regulator regulates the activity of its target via direct binding, without itself catalyzing a covalent modification of the target. Examples of molecular function regulators include regulatory subunits of multimeric enzymes and channels. Mechanisms of regulation include allosteric changes in the target and competitive inhibition." [GOC:dos, GOC:pt]
 comment: This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
 subset: gocheck_do_not_annotate
 subset: goslim_euk_cellular_processes_ribbon
@@ -436392,6 +436395,7 @@ relationship: has_part GO:0005515 ! protein binding
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20854" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/20862" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25165" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32973" xsd:anyURI
 
 [Term]
 id: GO:0098773
@@ -473725,11 +473729,12 @@ creation_date: 2021-06-29T14:14:39Z
 id: GO:0140677
 name: molecular function activator activity
 namespace: molecular_function
-def: "A molecular function regulator that activates or increases the activity of its target via non-covalent binding that does not result in covalent modification to the target." [GOC:curators]
+def: "A molecular function regulator that activates or increases the activity of its target via direct binding, without itself catalyzing a covalent modification of the target." [GOC:curators]
 comment: This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
 is_a: GO:0098772 ! molecular function regulator activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21782" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25165" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32973" xsd:anyURI
 created_by: pg
 creation_date: 2021-07-07T07:24:16Z
 
@@ -473737,11 +473742,12 @@ creation_date: 2021-07-07T07:24:16Z
 id: GO:0140678
 name: molecular function inhibitor activity
 namespace: molecular_function
-def: "A molecular function regulator that inhibits or decreases the activity of its target via non-covalent binding that does not result in covalent modification to the target." [GOC:curators]
+def: "A molecular function regulator that inhibits or decreases the activity of its target via direct binding, without itself catalyzing a covalent modification of the target." [GOC:curators]
 comment: This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
 is_a: GO:0098772 ! molecular function regulator activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21782" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25165" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32973" xsd:anyURI
 created_by: pg
 creation_date: 2021-07-07T07:24:32Z
 
