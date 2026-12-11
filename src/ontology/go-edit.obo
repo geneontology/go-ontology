@@ -244171,9 +244171,13 @@ id: GO:0042349
 name: guiding stereospecific synthesis activity
 namespace: molecular_function
 def: "Binding to and orienting free radical intermediates so that their coupling yields a specific regio- and stereoisomer. Best characterized in lignan biosynthesis, where dirigent proteins direct the coupling of two coniferyl alcohol radicals to (+)- or (-)-pinoresinol." [GOC:ma, PMID:27756822]
+comment: An example of the reaction directed by this activity is 2 coniferyl alcohol radical = (+)-pinoresinol (MetaCyc:RXN-8677). The coniferyl alcohol radicals are produced by a separate oxidase; the dirigent protein binds and orients them.
 synonym: "dirigent protein" NARROW []
+synonym: "dirigent protein activity" EXACT []
+xref: MetaCyc:RXN-8677 {source="skos:narrowMatch"}
 is_a: GO:0003674 ! molecular_function
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32973" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33107" xsd:anyURI
 
 [Term]
 id: GO:0042350
@@ -451673,12 +451677,14 @@ is_obsolete: true
 
 [Term]
 id: GO:0102910
-name: dirigent protein activity
+name: obsolete dirigent protein activity
 namespace: molecular_function
-def: "Catalysis of the reaction: 2 H+ + 2 coniferol + O2 = (+)-pinoresinol + 2 H2O. The The protein encoding this activity has been termed 'dirigent protein' because it does not express any catalytic activity and serves only to bind and orientate the coniferyl alcohol-derived free radicals." [GOC:pz, MetaCyc:RXN-8677, PMID:37202648]
-xref: MetaCyc:RXN-8677
-is_a: GO:0003674 ! molecular_function
+def: "OBSOLETE. Catalysis of the reaction: 2 H+ + 2 coniferol + O2 = (+)-pinoresinol + 2 H2O. The The protein encoding this activity has been termed 'dirigent protein' because it does not express any catalytic activity and serves only to bind and orientate the coniferyl alcohol-derived free radicals." [GOC:pz, MetaCyc:RXN-8677, PMID:37202648]
+comment: The reason for obsoletion is that this term duplicates GO:0042349 (guiding stereospecific synthesis activity). Dirigent proteins do not catalyze the reaction; they bind and orient the radical intermediates.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28942" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33107" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0042349
 
 [Term]
 id: GO:0102911
