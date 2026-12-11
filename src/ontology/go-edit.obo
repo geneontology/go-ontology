@@ -486915,6 +486915,20 @@ created_by: ew
 creation_date: 2026-12-11T23:12:45Z
 
 [Term]
+id: GO:0170091
+name: nucleus-vacuole junction remodeling
+namespace: biological_process
+def: "A cellular component organization process that alters the molecular composition, size, or function of an existing nucleus-vacuole junction; includes the recruitment of additional proteins to the junction. In S. cerevisiae, the nucleus-vacuole junction expands and recruits stress-specific proteins in response to metabolic or proteostatic stress." [PMID:33053148, PMID:34124572, PMID:42227952, PMID:43059573]
+comment: Formation of the junction is captured by GO:0071562 nucleus-vacuole junction assembly; do not annotate the junction tethers here. Proteins that only localize to the junction during remodeling should be annotated to GO:0071561 nucleus-vacuole junction rather than to this process.
+synonym: "NVJ expansion" NARROW []
+synonym: "NVJ remodeling" EXACT []
+synonym: "nucleus-vacuole junction remodelling" EXACT []
+is_a: GO:0016043 ! cellular component organization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33096" xsd:anyURI
+created_by: ew
+creation_date: 2026-12-11T23:22:09Z
+
+[Term]
 id: GO:0180000
 name: histone methyltransferase inhibitor activity
 namespace: molecular_function
