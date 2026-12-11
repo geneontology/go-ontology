@@ -623911,6 +623911,7 @@ id: GO:7770180
 name: protein deglutamylase activity
 namespace: molecular_function
 def: "Catalysis of the hydrolytic removal of a glutamate residue from a protein, either from a polyglutamate side chain attached to a glutamate residue or from the C-terminus of the polypeptide chain." [PMID:21074048, PMID:25103237]
+subset: gocheck_do_not_annotate
 synonym: "deglutamylase activity" EXACT []
 synonym: "tubulin deglutamylase activity" NARROW [PMID:20519502]
 is_a: GO:0004181 ! metallocarboxypeptidase activity
