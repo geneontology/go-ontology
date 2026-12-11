@@ -126802,12 +126802,15 @@ intersection_of: negatively_regulates GO:0006383 ! transcription by RNA polymera
 
 [Term]
 id: GO:0016482
-name: cytosolic transport
+name: obsolete cytosolic transport
 namespace: biological_process
-def: "The directed movement of substances or organelles within the cytosol." [GOC:ai]
-intersection_of: GO:0006810 ! transport
-intersection_of: occurs_in GO:0005829 ! cytosol
+def: "OBSOLETE. The directed movement of substances or organelles within the cytosol." [GOC:ai]
+comment: The reason for obsoletion is that this term is an unnecessary grouping term.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26386" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32113" xsd:anyURI
+is_obsolete: true
+consider: GO:0046907
+consider: GO:0099636
 
 [Term]
 id: GO:0016483
