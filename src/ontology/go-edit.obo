@@ -291129,7 +291129,7 @@ name: chemokine receptor antagonist activity
 namespace: molecular_function
 def: "Interacts with chemokine receptors to reduce the action of a chemokine." [GOC:ai, ISBN:0781718325]
 comment: This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
-is_a: GO:0048019 ! receptor antagonist activity
+is_a: GO:7770184 ! G protein-coupled receptor antagonist activity
 relationship: part_of GO:0070100 ! negative regulation of chemokine-mediated signaling pathway
 
 [Term]
@@ -623943,6 +623943,35 @@ intersection_of: capable_of GO:0070740 ! tubulin-glutamic acid ligase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
 created_by: ai4c-agent
 creation_date: 2026-12-10T23:15:29Z
+
+[Term]
+id: GO:7770184
+name: G protein-coupled receptor antagonist activity
+namespace: molecular_function
+def: "The activity of a gene product that interacts with a G protein-coupled receptor to decrease the ability of the receptor agonist to bind and activate the receptor." [PMID:12488533, PMID:18784346, PMID:23184947]
+comment: This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
+synonym: "GPCR antagonist activity" EXACT []
+intersection_of: GO:0048019 ! receptor antagonist activity
+intersection_of: directly_negatively_regulates GO:0004930 ! G protein-coupled receptor activity
+relationship: has_part GO:0001664 ! G protein-coupled receptor binding
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33091" xsd:anyURI
+created_by: ai4c-agent
+creation_date: 2026-12-11T14:14:36Z
+
+[Term]
+id: GO:7770185
+name: adrenergic receptor antagonist activity
+namespace: molecular_function
+def: "The activity of a gene product that interacts with an adrenergic receptor to decrease the ability of the receptor agonist to bind and activate the receptor." [PMID:15680270, PMID:23935897]
+comment: This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
+synonym: "adrenergic receptor blocker activity" RELATED []
+synonym: "adrenoceptor antagonist activity" EXACT []
+intersection_of: GO:0048019 ! receptor antagonist activity
+intersection_of: directly_negatively_regulates GO:0004935 ! adrenergic receptor activity
+relationship: has_part GO:0031690 ! adrenergic receptor binding
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33091" xsd:anyURI
+created_by: ai4c-agent
+creation_date: 2026-12-11T14:14:36Z
 
 [Typedef]
 id: acts_on_population_of
