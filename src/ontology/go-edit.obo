@@ -623951,7 +623951,6 @@ namespace: molecular_function
 def: "Binds to a G protein-coupled receptor and reduces its activity." [PMID:12488533, PMID:18784346, PMID:23184947]
 comment: This term also includes antagonists acting allosterically (non-competitive antagonists); the reduction of the receptor's activity is therefore not necessarily due to a decrease in the ability of the agonist to bind to and activate the receptor, as is the case for orthosteric, competitive antagonists. This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
 synonym: "GPCR antagonist activity" EXACT []
-is_a: GO:0048019 ! receptor antagonist activity
 intersection_of: GO:0048019 ! receptor antagonist activity
 intersection_of: directly_negatively_regulates GO:0004930 ! G protein-coupled receptor activity
 relationship: has_part GO:0001664 ! G protein-coupled receptor binding
@@ -623967,7 +623966,6 @@ def: "Binds to an adrenergic receptor and reduces its activity." [PMID:15680270,
 comment: This term also includes antagonists acting allosterically (non-competitive antagonists); the reduction of the receptor's activity is therefore not necessarily due to a decrease in the ability of the agonist to bind to and activate the receptor, as is the case for orthosteric, competitive antagonists. This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
 synonym: "adrenergic receptor blocker activity" RELATED []
 synonym: "adrenoceptor antagonist activity" EXACT []
-is_a: GO:7770184 ! G protein-coupled receptor antagonist activity
 intersection_of: GO:0048019 ! receptor antagonist activity
 intersection_of: directly_negatively_regulates GO:0004935 ! adrenergic receptor activity
 relationship: has_part GO:0031690 ! adrenergic receptor binding
