@@ -474154,9 +474154,11 @@ def: "Binding to a histone or histone complex and carrying it to or from DNA or 
 synonym: "histone carrier activity" EXACT []
 synonym: "nucleosome remodeling activity" RELATED []
 is_a: GO:0140597 ! protein carrier activity
+is_a: GO:7770177 ! protein-containing complex chaperone activity
 relationship: has_part GO:0042393 ! histone binding
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22126" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22129" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33071" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33102" xsd:anyURI
 created_by: pg
 creation_date: 2021-09-10T15:22:31Z
