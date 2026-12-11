@@ -623948,8 +623948,8 @@ creation_date: 2026-12-10T23:15:29Z
 id: GO:7770184
 name: G protein-coupled receptor antagonist activity
 namespace: molecular_function
-def: "Binds to a G protein-coupled receptor and reduces its activity." [PMID:12488533, PMID:18784346, PMID:23184947]
-comment: This term also includes antagonists acting allosterically (non-competitive antagonists); the reduction of the receptor's activity is therefore not necessarily due to a decrease in the ability of the agonist to bind to and activate the receptor, as is the case for orthosteric, competitive antagonists. This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
+def: "The activity of a gene product that interacts with a G protein-coupled receptor to decrease the ability of the receptor agonist to bind and activate the receptor." [PMID:12488533, PMID:18784346, PMID:23184947]
+comment: This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
 synonym: "GPCR antagonist activity" EXACT []
 intersection_of: GO:0048019 ! receptor antagonist activity
 intersection_of: directly_negatively_regulates GO:0004930 ! G protein-coupled receptor activity
@@ -623962,8 +623962,8 @@ creation_date: 2026-12-11T14:14:36Z
 id: GO:7770185
 name: adrenergic receptor antagonist activity
 namespace: molecular_function
-def: "Binds to an adrenergic receptor and reduces its activity." [PMID:15680270, PMID:23935897]
-comment: This term also includes antagonists acting allosterically (non-competitive antagonists); the reduction of the receptor's activity is therefore not necessarily due to a decrease in the ability of the agonist to bind to and activate the receptor, as is the case for orthosteric, competitive antagonists. This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
+def: "The activity of a gene product that interacts with an adrenergic receptor to decrease the ability of the receptor agonist to bind and activate the receptor." [PMID:15680270, PMID:23935897]
+comment: This term should only be used in cases when the regulator directly interacts with its target and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
 synonym: "adrenergic receptor blocker activity" RELATED []
 synonym: "adrenoceptor antagonist activity" EXACT []
 intersection_of: GO:0048019 ! receptor antagonist activity
