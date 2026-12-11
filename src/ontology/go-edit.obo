@@ -473554,7 +473554,7 @@ creation_date: 2021-06-19T16:37:21Z
 id: GO:0140665
 name: ATP-dependent H3-H4 histone complex chaperone activity
 namespace: molecular_function
-def: "A histone chaperone that carries a H3-H4 histone complex, driven by ATP hydrolysis." [PMID:31848341, PMID:33658433]
+def: "Binding to an H3-H4 histone complex and carrying it to or from DNA or another histone chaperone, driven by ATP hydrolysis." [PMID:31848341, PMID:33658433]
 synonym: "ATP-dependent H3-H4 histone complex loader activity" NARROW []
 synonym: "H3-H4 dimer loading activity" EXACT []
 synonym: "H3-H4 histone chaperone" BROAD []
@@ -473568,6 +473568,7 @@ relationship: has_part GO:0016887 ! ATP hydrolysis activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21580" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21733" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28520" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33102" xsd:anyURI
 created_by: pg
 creation_date: 2021-06-22T13:57:16Z
 
@@ -475998,7 +475999,7 @@ creation_date: 2022-05-30T13:15:04Z
 id: GO:0140849
 name: ATP-dependent H2AZ histone chaperone activity
 namespace: molecular_function
-def: "A histone chaperone that mediates the exchange of histone H2A-H2B dimer and histone H2AZ-H2B dimers in a nucleosome, driven by ATP hydrolysis. Some chaperones insert H2AZ-H2B dimers and remove H2A-H2B, while others do the opposite." [PMID:21241891, PMID:23580526, PMID:30309918]
+def: "Binding to histone H2A-H2B and histone H2AZ-H2B dimers and exchanging one for the other in a nucleosome, driven by ATP hydrolysis. Some chaperones insert H2AZ-H2B dimers and remove H2A-H2B dimers, while others do the opposite." [PMID:21241891, PMID:23580526, PMID:30309918]
 comment: Drosophila H2AV corresponds to histone H2AZ.
 synonym: "ATP-dependent H2A.Z histone chaperone activity" EXACT []
 synonym: "H2AZ histone exchange activity" RELATED []
@@ -476006,6 +476007,7 @@ xref: RHEA:13065 {source="skos:broadMatch"}
 is_a: GO:0140674 ! ATP-dependent histone chaperone activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23463" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28520" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33102" xsd:anyURI
 created_by: pg
 creation_date: 2022-06-09T07:45:18Z
 
