@@ -136665,7 +136665,6 @@ name: obsolete metal incorporation into metallo-sulfur cluster
 namespace: biological_process
 def: "OBSOLETE. The formation of a cluster of several metal atoms, including iron, nickel, molybdenum, vanadium, or copper, with one or more bridging (mu-bond) sulfur atoms; amino acids residues in proteins that may ligate the metal sulfur cluster are cysteine, histidine, aspartate, glutamate, serine and cysteine persulfide." [GOC:jsg]
 comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
-subset: gocheck_obsoletion_candidate
 synonym: "metal incorporation into metallo-sulphur cluster" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
 is_obsolete: true
@@ -136677,7 +136676,6 @@ name: obsolete iron incorporation into metallo-sulfur cluster
 namespace: biological_process
 def: "OBSOLETE. The incorporation of iron into a metallo-sulfur cluster." [GOC:ai]
 comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
-subset: gocheck_obsoletion_candidate
 synonym: "iron incorporation into metallo-sulphur cluster" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
 is_obsolete: true
@@ -136739,7 +136737,6 @@ name: obsolete molybdenum incorporation into metallo-sulfur cluster
 namespace: biological_process
 def: "OBSOLETE. The incorporation of molybdenum into a metallo-sulfur cluster." [GOC:ai]
 comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
-subset: gocheck_obsoletion_candidate
 synonym: "molybdenum incorporation into metallo-sulphur cluster" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
 is_obsolete: true
@@ -136761,7 +136758,6 @@ name: obsolete molybdenum incorporation into iron-sulfur cluster
 namespace: biological_process
 def: "OBSOLETE. The incorporation of molybdenum into an iron-sulfur cluster." [GOC:ai]
 comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
-subset: gocheck_obsoletion_candidate
 synonym: "molybdenum incorporation into iron-sulphur cluster" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
 is_obsolete: true
@@ -136991,7 +136987,6 @@ namespace: biological_process
 alt_id: GO:0042041
 def: "OBSOLETE. The incorporation of molybdenum into a molybdenum-molybdopterin complex." [GOC:ai]
 comment: The reason for obsoletion is that this term represents a molecular function.
-subset: gocheck_obsoletion_candidate
 synonym: "molybdenum incorporation into metallo-pterin complex" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
 is_obsolete: true
@@ -137789,7 +137784,6 @@ name: obsolete nickel incorporation into metallo-sulfur cluster
 namespace: biological_process
 def: "OBSOLETE. The incorporation of nickel into a metallo-sulfur cluster." [GOC:ai]
 comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
-subset: gocheck_obsoletion_candidate
 synonym: "nickel incorporation into metallo-sulphur cluster" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
 is_obsolete: true
@@ -137926,7 +137920,6 @@ name: obsolete copper incorporation into metallo-sulfur cluster
 namespace: biological_process
 def: "OBSOLETE. The incorporation of copper into a metallo-sulfur cluster." [GOC:ai]
 comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
-subset: gocheck_obsoletion_candidate
 synonym: "copper incorporation into metallo-sulphur cluster" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
 is_obsolete: true
@@ -137938,7 +137931,6 @@ name: obsolete copper incorporation into copper-sulfur cluster
 namespace: biological_process
 def: "OBSOLETE. The incorporation of copper into a copper-sulfur cluster." [GOC:ai]
 comment: The reason for obsoletion is that this term is redundant with GO:0031163 metallo-sulfur cluster assembly and its children; the data can be accurately described using those terms.
-subset: gocheck_obsoletion_candidate
 synonym: "copper incorporation into copper-sulphur cluster" EXACT []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
 is_obsolete: true
@@ -241230,7 +241222,6 @@ name: obsolete metal incorporation into metallo-molybdopterin complex
 namespace: biological_process
 def: "OBSOLETE. The incorporation of a metal into a metallo-molybdopterin complex." [GOC:ai]
 comment: The reason for obsoletion is that this term represents a molecular function.
-subset: gocheck_obsoletion_candidate
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
 is_obsolete: true
 consider: GO:0006777
@@ -241242,7 +241233,6 @@ name: obsolete tungsten incorporation into tungsten-molybdopterin complex
 namespace: biological_process
 def: "OBSOLETE. The incorporation of tungsten into a tungsten-molybdopterin complex." [GOC:ai]
 comment: The reason for obsoletion is that this term represents a molecular function.
-subset: gocheck_obsoletion_candidate
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33031" xsd:anyURI
 is_obsolete: true
 consider: GO:0042047
