@@ -126802,12 +126802,15 @@ intersection_of: negatively_regulates GO:0006383 ! transcription by RNA polymera
 
 [Term]
 id: GO:0016482
-name: cytosolic transport
+name: obsolete cytosolic transport
 namespace: biological_process
-def: "The directed movement of substances or organelles within the cytosol." [GOC:ai]
-intersection_of: GO:0006810 ! transport
-intersection_of: occurs_in GO:0005829 ! cytosol
+def: "OBSOLETE. The directed movement of substances or organelles within the cytosol." [GOC:ai]
+comment: The reason for obsoletion is that this term is an unnecessary grouping term.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26386" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32113" xsd:anyURI
+is_obsolete: true
+consider: GO:0046907
+consider: GO:0099636
 
 [Term]
 id: GO:0016483
@@ -623929,6 +623932,7 @@ id: GO:7770180
 name: protein deglutamylase activity
 namespace: molecular_function
 def: "Catalysis of the hydrolytic removal of a glutamate residue from a protein, either from a polyglutamate side chain attached to a glutamate residue or from the C-terminus of the polypeptide chain." [PMID:21074048, PMID:25103237]
+subset: gocheck_do_not_annotate
 synonym: "deglutamylase activity" EXACT []
 synonym: "tubulin deglutamylase activity" NARROW [PMID:20519502]
 is_a: GO:0004181 ! metallocarboxypeptidase activity
