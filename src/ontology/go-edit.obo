@@ -5128,7 +5128,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0000510
 name: H3-H4 histone complex chaperone activity
 namespace: molecular_function
-def: "Binding to an H3-H4 histone complex, shielding it from non-productive interactions, and carrying it to or from DNA or another histone chaperone." [PMID:28053344]
+def: "Binding to an H3-H4 histone complex and carrying it to or from DNA or another histone chaperone. This activity may also involve shielding the histone complex from non-productive interactions." [PMID:28053344]
 comment: Mammalian cells have seven known sequence variants of histone H3. These are denoted as Histone H3.1, Histone H3.2, Histone H3.3, Histone H3.4 (H3T), Histone H3.5, Histone H3.X and Histone H3.Y (https://en.wikipedia.org/wiki/Histone_H3).
 synonym: "H3-H4 histone carrier activity" EXACT []
 synonym: "H3.1-H4 histone complex chaperone activity" NARROW []
@@ -5146,7 +5146,7 @@ creation_date: 2021-09-10T15:22:31Z
 id: GO:0000511
 name: H2A-H2B histone complex chaperone activity
 namespace: molecular_function
-def: "Binding to an H2A-H2B histone complex, shielding it from non-productive interactions, and carrying it to or from DNA or another histone chaperone." [PMID:28053344]
+def: "Binding to an H2A-H2B histone complex and carrying it to or from DNA or another histone chaperone. This activity may also involve shielding the histone complex from non-productive interactions." [PMID:28053344]
 synonym: "H2A-H2B histone carrier activity" EXACT []
 is_a: GO:0140713 ! histone chaperone activity
 relationship: has_part GO:0042393 ! histone binding
@@ -473554,7 +473554,7 @@ creation_date: 2021-06-19T16:37:21Z
 id: GO:0140665
 name: ATP-dependent H3-H4 histone complex chaperone activity
 namespace: molecular_function
-def: "Binding to an H3-H4 histone complex and carrying it to or from DNA or another histone chaperone, driven by ATP hydrolysis." [PMID:31848341, PMID:33658433]
+def: "Binding to an H3-H4 histone complex and carrying it to or from DNA or another histone chaperone, driven by ATP hydrolysis. This activity may also involve shielding the histone complex from non-productive interactions." [PMID:31848341, PMID:33658433]
 synonym: "ATP-dependent H3-H4 histone complex loader activity" NARROW []
 synonym: "H3-H4 dimer loading activity" EXACT []
 synonym: "H3-H4 histone chaperone" BROAD []
@@ -473691,7 +473691,7 @@ id: GO:0140674
 name: ATP-dependent histone chaperone activity
 namespace: molecular_function
 alt_id: GO:0140675
-def: "Binding to a histone or histone complex and carrying it to or from DNA or another histone chaperone, thereby mediating nucleosome assembly, disassembly or histone exchange, driven by ATP hydrolysis." [PMID:26459557]
+def: "Binding to a histone or histone complex and carrying it to or from DNA or another histone chaperone, thereby mediating nucleosome assembly, disassembly or histone exchange, driven by ATP hydrolysis. This activity may also involve shielding the histone from non-productive interactions." [PMID:26459557]
 synonym: "ATP-dependent histone loader activity" NARROW []
 synonym: "ATP-dependent histone unloader activity" NARROW []
 synonym: "histone loader activity" NARROW []
@@ -474150,7 +474150,7 @@ creation_date: 2021-09-08T09:18:32Z
 id: GO:0140713
 name: histone chaperone activity
 namespace: molecular_function
-def: "Binding to a histone or histone complex, shielding it from non-productive interactions, and carrying it to or from DNA or another histone chaperone, thereby mediating nucleosome assembly, disassembly or histone exchange." [PMID:26459557, PMID:28053344]
+def: "Binding to a histone or histone complex and carrying it to or from DNA or another histone chaperone, thereby mediating nucleosome assembly, disassembly or histone exchange. This activity may also involve shielding the histone from non-productive interactions." [PMID:26459557, PMID:28053344]
 synonym: "histone carrier activity" EXACT []
 synonym: "nucleosome remodeling activity" RELATED []
 is_a: GO:0140597 ! protein carrier activity
@@ -475999,7 +475999,7 @@ creation_date: 2022-05-30T13:15:04Z
 id: GO:0140849
 name: ATP-dependent H2AZ histone chaperone activity
 namespace: molecular_function
-def: "Binding to histone H2A-H2B and histone H2AZ-H2B dimers and exchanging one for the other in a nucleosome, driven by ATP hydrolysis. Some chaperones insert H2AZ-H2B dimers and remove H2A-H2B dimers, while others do the opposite." [PMID:21241891, PMID:23580526, PMID:30309918]
+def: "Binding to histone H2A-H2B and histone H2AZ-H2B dimers and exchanging one for the other in a nucleosome, driven by ATP hydrolysis. Some chaperones insert H2AZ-H2B dimers and remove H2A-H2B dimers, while others do the opposite. This activity may also involve shielding the histone dimers from non-productive interactions." [PMID:21241891, PMID:23580526, PMID:30309918]
 comment: Drosophila H2AV corresponds to histone H2AZ.
 synonym: "ATP-dependent H2A.Z histone chaperone activity" EXACT []
 synonym: "H2AZ histone exchange activity" RELATED []
@@ -476613,7 +476613,7 @@ creation_date: 2022-07-11T19:41:22Z
 id: GO:0140890
 name: H1 histone chaperone activity
 namespace: molecular_function
-def: "Binding to an H1 histone, shielding it from non-productive interactions, and carrying it to or from DNA or another histone chaperone." [PMID:12509435]
+def: "Binding to an H1 histone and carrying it to or from DNA or another histone chaperone. This activity may also involve shielding the histone from non-productive interactions." [PMID:12509435]
 synonym: "H1 histone carrier activity" EXACT []
 is_a: GO:0140713 ! histone chaperone activity
 relationship: has_part GO:0042393 ! histone binding
