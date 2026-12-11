@@ -486901,6 +486901,20 @@ created_by: ew
 creation_date: 2026-11-17T22:34:30Z
 
 [Term]
+id: GO:0170090
+name: cohibitin complex
+namespace: cellular_component
+def: "An inner mitochondrial membrane protein complex that in S. cerevisiae consists of Aim11, Iai11, Gep7 and Mtc3. The complex has been implicated in the TIM22 complex-dependent insertion of carrier proteins into the inner membrane and in the biogenesis of cytochrome c oxidase and ATP synthase." [PMID:42839116, PMID:43147151]
+synonym: "AMIGa complex" EXACT [PMID:42839116]
+synonym: "Aim11-Mtc3-Iai11-Gep7 assembly complex" EXACT [PMID:42839116]
+synonym: "comrade-of-prohibitin complex" EXACT [PMID:43147151]
+is_a: GO:0098800 ! inner mitochondrial membrane protein complex
+relationship: part_of GO:0005743 ! mitochondrial inner membrane
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33097" xsd:anyURI
+created_by: ew
+creation_date: 2026-12-11T23:12:45Z
+
+[Term]
 id: GO:0180000
 name: histone methyltransferase inhibitor activity
 namespace: molecular_function
