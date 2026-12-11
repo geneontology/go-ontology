@@ -7,7 +7,7 @@
 
 ## Right
 - Ontology IRI: `http://purl.obolibrary.org/obo/go.owl`
-- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-10/go.owl`
+- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-11/go.owl`
 - Loaded from: `file:/__w/go-ontology/go-ontology/src/ontology/go.ofn`
 
 ### Ontology imports 
@@ -19,7 +19,7 @@
 - [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-07-26" 
 
 #### Added
-- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-10" 
+- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-11" 
 
 
 ### 'de novo' NAD+ biosynthetic process from L-aspartate `http://purl.obolibrary.org/obo/GO_0034628`
@@ -3744,6 +3744,46 @@
 - [C-5 sterol desaturase activity](http://purl.obolibrary.org/obo/GO_0000248) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-6807053" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "SC5D desaturates LTHSOL to 7-dehydroCHOL" 
 
+
+
+### C-terminal protein deglutamylase activity `http://purl.obolibrary.org/obo/GO_7770182`
+
+#### Added
+- Class: [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "ai4c-agent" 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-12-10T22:05:35Z" 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:3.4.17.24" 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:63792" 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:63796" 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "molecular_function" 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [id](http://www.geneontology.org/formats/oboInOwl#id) "GO:7770182" 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [3.4.17.24](http://purl.uniprot.org/enzyme/3.4.17.24) 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [63792](http://rdf.rhea-db.org/63792) 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [63796](http://rdf.rhea-db.org/63796) 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [has_narrow_synonym](http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym) "tubulin-glutamate carboxypeptidase activity" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:3.4.17.24" 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the hydrolytic removal of a gene-encoded glutamate residue from the C-terminus of a protein." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:22170066" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21074048" 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) [label](http://www.w3.org/2000/01/rdf-schema#label) "C-terminal protein deglutamylase activity" 
+
+- [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) SubClassOf [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) 
 
 
 ### C-type glycerophospholipase activity `http://purl.obolibrary.org/obo/GO_0004629`
@@ -9229,6 +9269,16 @@
 
 
 
+### SMC loading complex `http://purl.obolibrary.org/obo/GO_0032116`
+#### Removed
+- [SMC loading complex](http://purl.obolibrary.org/obo/GO_0032116) [has_narrow_synonym](http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym) "SCC2/SCC4 loading complex" 
+
+- [SMC loading complex](http://purl.obolibrary.org/obo/GO_0032116) [has_narrow_synonym](http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym) "cohesin loading complex" 
+
+#### Added
+- [SMC loading complex](http://purl.obolibrary.org/obo/GO_0032116) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32678"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+
 ### SNAP receptor activity `http://purl.obolibrary.org/obo/GO_0005484`
 #### Removed
 - [SNAP receptor activity](http://purl.obolibrary.org/obo/GO_0005484) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "SNARE" 
@@ -9817,6 +9867,54 @@
 - [Sca1 Ras guanyl-nucleotide exchange factor complex](http://purl.obolibrary.org/obo/GO_0170078) [label](http://www.w3.org/2000/01/rdf-schema#label) "Sca1 Ras guanyl-nucleotide exchange factor complex" 
 
 - [Sca1 Ras guanyl-nucleotide exchange factor complex](http://purl.obolibrary.org/obo/GO_0170078) SubClassOf [Ras guanyl-nucleotide exchange factor complex](http://purl.obolibrary.org/obo/GO_1905742) 
+
+
+### Scc2-Scc4 cohesin loading complex `http://purl.obolibrary.org/obo/GO_0090694`
+#### Removed
+- [Scc2-Scc4 cohesin loading complex](http://purl.obolibrary.org/obo/GO_0090694) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A eukaryotically conserved heterodimeric protein complex (comprising adherin and the chromatid cohesion factor MAU2/Scc4/Ssl3) required for the loading of a cohesin, complex onto DNA." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24291789" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:vw" 
+
+- [Scc2-Scc4 cohesin loading complex](http://purl.obolibrary.org/obo/GO_0090694) [label](http://www.w3.org/2000/01/rdf-schema#label) "Scc2-Scc4 cohesin loading complex" 
+
+#### Added
+- [Scc2-Scc4 cohesin loading complex](http://purl.obolibrary.org/obo/GO_0090694) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32678"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [Scc2-Scc4 cohesin loading complex](http://purl.obolibrary.org/obo/GO_0090694) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "SCC2/SCC4 loading complex" 
+
+- [Scc2-Scc4 cohesin loading complex](http://purl.obolibrary.org/obo/GO_0090694) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A heterodimeric protein complex that loads the cohesin complex onto chromatin. It consists of a HEAT-repeat subunit (Scc2 in S. cerevisiae, Mis4 in S. pombe, NIPBL in human) that stimulates cohesin's ATPase activity and drives loading, and a TPR-repeat subunit (Scc4, Ssl3, MAU2) that binds the N-terminus of the HEAT-repeat subunit and targets the complex to loading sites such as centromeres. Conserved in fungi, animals and plants." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28137757" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24291789" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:vw" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26038942" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10882066" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16682347" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16682348" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26212329" 
+
+- [Scc2-Scc4 cohesin loading complex](http://purl.obolibrary.org/obo/GO_0090694) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "Scc2-Scc4 cohesin loading complex" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:10882066" 
+
+- [Scc2-Scc4 cohesin loading complex](http://purl.obolibrary.org/obo/GO_0090694) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "NIPBL-MAU2 complex" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16682347" 
+
+- [Scc2-Scc4 cohesin loading complex](http://purl.obolibrary.org/obo/GO_0090694) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "Nipped-B-Mau2 complex" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16802858" 
+
+- [Scc2-Scc4 cohesin loading complex](http://purl.obolibrary.org/obo/GO_0090694) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "SCC2-SCC4 complex" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28137757" 
+
+- [Scc2-Scc4 cohesin loading complex](http://purl.obolibrary.org/obo/GO_0090694) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The HEAT-repeat subunit (Scc2/NIPBL) can load or activate cohesin without the TPR-repeat subunit (Scc4/MAU2) in some settings; such activities should be captured with molecular function and biological process annotations rather than with this cellular component term." 
+
+- [Scc2-Scc4 cohesin loading complex](http://purl.obolibrary.org/obo/GO_0090694) [label](http://www.w3.org/2000/01/rdf-schema#label) "cohesin loading complex" 
 
 
 ### Sec body `http://purl.obolibrary.org/obo/GO_7770092`
@@ -19516,6 +19614,50 @@
 
 
 
+### embryonic forelimb morphogenesis `http://purl.obolibrary.org/obo/GO_0035115`
+#### Removed
+- [embryonic forelimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035115) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process, occurring in the embryo, by which the anatomical structures of the forelimb are generated and organized. The forelimbs are the front limbs of an animal, e.g. the arms of a human." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198612001" 
+
+#### Added
+- [embryonic forelimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035115) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/18641"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [embryonic forelimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035115) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process, occurring in the embryo, by which the anatomical structures of the forelimb or pectoral fin are generated and organized. Forelimbs and pectoral fins are the anterior paired appendages, attached to the pectoral girdle, e.g. the arms of a human or the pectoral fins of a fish." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198612001" 
+
+
+### embryonic hindlimb morphogenesis `http://purl.obolibrary.org/obo/GO_0035116`
+#### Removed
+- [embryonic hindlimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035116) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process, occurring in the embryo, by which the anatomical structures of the hindlimbs are generated and organized. The hindlimbs are the posterior limbs of an animal." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198612001" 
+
+#### Added
+- [embryonic hindlimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035116) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/18641"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [embryonic hindlimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035116) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process, occurring in the embryo, by which the anatomical structures of the hindlimb or pelvic fin are generated and organized. Hindlimbs and pelvic fins are the posterior paired appendages, attached to the pelvic girdle, e.g. the legs of a human or the pelvic fins of a fish." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198612001" 
+
+
+### embryonic limb morphogenesis `http://purl.obolibrary.org/obo/GO_0030326`
+#### Removed
+- [embryonic limb morphogenesis](http://purl.obolibrary.org/obo/GO_0030326) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process, occurring in the embryo, by which the anatomical structures of the limb are generated and organized. A limb is an appendage of an animal used for locomotion or grasping." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:jl" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0395825172" 
+
+#### Added
+- [embryonic limb morphogenesis](http://purl.obolibrary.org/obo/GO_0030326) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/18641"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [embryonic limb morphogenesis](http://purl.obolibrary.org/obo/GO_0030326) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process, occurring in the embryo, by which the anatomical structures of a limb or paired fin are generated and organized. Limbs and paired fins are the paired appendages of jawed vertebrates that are attached to the pectoral or pelvic girdle, e.g. the arms and legs of tetrapods or the pectoral and pelvic fins of fish." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:jl" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0395825172" 
+
+
 ### emericellamide biosynthetic process `http://purl.obolibrary.org/obo/GO_1900557`
 #### Removed
 - [emericellamide biosynthetic process](http://purl.obolibrary.org/obo/GO_1900557) SubClassOf [lactam biosynthetic process](http://purl.obolibrary.org/obo/GO_0072339) 
@@ -21482,6 +21624,22 @@
 - [folic acid:proton symporter activity](http://purl.obolibrary.org/obo/GO_0140211) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-200729" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "SLC46A1 transports FOLA from extracellular region to cytosol" 
 
+
+
+### forelimb morphogenesis `http://purl.obolibrary.org/obo/GO_0035136`
+#### Removed
+- [forelimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035136) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which the anatomical structures of the forelimb are generated and organized. The forelimbs are the front limbs of an animal, e.g. the arms of a human." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+#### Added
+- [forelimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035136) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/18641"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [forelimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035136) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "pectoral appendage morphogenesis" 
+
+- [forelimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035136) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which the anatomical structures of the forelimb or pectoral fin are generated and organized. Forelimbs and pectoral fins are the anterior paired appendages, attached to the pectoral girdle, e.g. the arms of a human or the pectoral fins of a fish." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "UBERON:0004710" 
 
 
 ### formaldehyde assimilation `http://purl.obolibrary.org/obo/GO_0019649`
@@ -24768,6 +24926,22 @@
 
 
 
+### hindlimb morphogenesis `http://purl.obolibrary.org/obo/GO_0035137`
+#### Removed
+- [hindlimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035137) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which the anatomical structures of the hindlimb are generated and organized." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+#### Added
+- [hindlimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035137) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/18641"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [hindlimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035137) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "pelvic appendage morphogenesis" 
+
+- [hindlimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035137) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which the anatomical structures of the hindlimb or pelvic fin are generated and organized. Hindlimbs and pelvic fins are the posterior paired appendages, attached to the pelvic girdle, e.g. the legs of a human or the pelvic fins of a fish." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "UBERON:0004709" 
+
+
 ### histamine N-methyltransferase activity `http://purl.obolibrary.org/obo/GO_0046539`
 #### Removed
 - [histamine N-methyltransferase activity](http://purl.obolibrary.org/obo/GO_0046539) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-175993" 
@@ -27262,6 +27436,38 @@
 
 #### Added
 - [ligase regulator activity](http://purl.obolibrary.org/obo/GO_0055103) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage." 
+
+
+### limb bud formation `http://purl.obolibrary.org/obo/GO_0060174`
+#### Removed
+- [limb bud formation](http://purl.obolibrary.org/obo/GO_0060174) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process pertaining to the initial formation of a limb bud from unspecified parts. This process begins with the formation of a local condensation of mesenchyme cells within the prospective limb field, and ends when a limb bud is recognizable." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dgh" 
+
+#### Added
+- [limb bud formation](http://purl.obolibrary.org/obo/GO_0060174) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/18641"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [limb bud formation](http://purl.obolibrary.org/obo/GO_0060174) [has_narrow_synonym](http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym) "paired fin bud formation" 
+
+- [limb bud formation](http://purl.obolibrary.org/obo/GO_0060174) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process pertaining to the initial formation of a limb bud or paired fin bud from unspecified parts. This process begins with the formation of a local condensation of mesenchyme cells within the prospective limb or fin field, and ends when a limb or fin bud is recognizable." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dgh" 
+
+
+### limb morphogenesis `http://purl.obolibrary.org/obo/GO_0035108`
+#### Removed
+- [limb morphogenesis](http://purl.obolibrary.org/obo/GO_0035108) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which the anatomical structures of a limb are generated and organized. A limb is a paired appendage of a tetrapod used for locomotion or grasping." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "UBERON:0002101" 
+
+#### Added
+- [limb morphogenesis](http://purl.obolibrary.org/obo/GO_0035108) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/18641"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [limb morphogenesis](http://purl.obolibrary.org/obo/GO_0035108) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "paired limb/fin morphogenesis" 
+
+- [limb morphogenesis](http://purl.obolibrary.org/obo/GO_0035108) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which the anatomical structures of a limb or paired fin are generated and organized. Limbs and paired fins are the paired appendages of jawed vertebrates that are attached to the pectoral or pelvic girdle, e.g. the arms and legs of tetrapods or the pectoral and pelvic fins of fish." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "UBERON:0004708" 
 
 
 ### lipase activator activity `http://purl.obolibrary.org/obo/GO_0060229`
@@ -35776,6 +35982,18 @@
 - [pectinesterase inhibitor activity](http://purl.obolibrary.org/obo/GO_0046910) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "See also the molecular function term 'pectinesterase activity ; GO:0030599'. This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage." 
 
 
+### pectoral fin morphogenesis `http://purl.obolibrary.org/obo/GO_0035138`
+
+#### Added
+- [pectoral fin morphogenesis](http://purl.obolibrary.org/obo/GO_0035138) SubClassOf [forelimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035136) 
+
+
+### pelvic fin morphogenesis `http://purl.obolibrary.org/obo/GO_0035139`
+
+#### Added
+- [pelvic fin morphogenesis](http://purl.obolibrary.org/obo/GO_0035139) SubClassOf [hindlimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035137) 
+
+
 ### penicillin metabolic process `http://purl.obolibrary.org/obo/GO_0042316`
 #### Removed
 - [penicillin metabolic process](http://purl.obolibrary.org/obo/GO_0042316) SubClassOf [lactam metabolic process](http://purl.obolibrary.org/obo/GO_0072338) 
@@ -39625,6 +39843,42 @@
 - [positive regulation of xylose catabolic process to ethanol](http://purl.obolibrary.org/obo/GO_1900517) [label](http://www.w3.org/2000/01/rdf-schema#label) "positive regulation of D-xylose fermentation" 
 
 
+### post-embryonic forelimb morphogenesis `http://purl.obolibrary.org/obo/GO_0035128`
+#### Removed
+- [post-embryonic forelimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035128) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process, occurring after embryonic development, by which the anatomical structures of the forelimb are generated and organized. The forelimbs are the front limbs of an organism." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+#### Added
+- [post-embryonic forelimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035128) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/18641"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [post-embryonic forelimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035128) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process, occurring after embryonic development, by which the anatomical structures of the forelimb or pectoral fin are generated and organized. Forelimbs and pectoral fins are the anterior paired appendages, attached to the pectoral girdle, e.g. the arms of a human or the pectoral fins of a fish." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+
+### post-embryonic hindlimb morphogenesis `http://purl.obolibrary.org/obo/GO_0035129`
+#### Removed
+- [post-embryonic hindlimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035129) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process, occurring after embryonic development, by which the anatomical structures of the hindlimb are generated and organized." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+#### Added
+- [post-embryonic hindlimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035129) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/18641"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [post-embryonic hindlimb morphogenesis](http://purl.obolibrary.org/obo/GO_0035129) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process, occurring after embryonic development, by which the anatomical structures of the hindlimb or pelvic fin are generated and organized. Hindlimbs and pelvic fins are the posterior paired appendages, attached to the pelvic girdle, e.g. the legs of a human or the pelvic fins of a fish." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+
+### post-embryonic limb morphogenesis `http://purl.obolibrary.org/obo/GO_0035127`
+#### Removed
+- [post-embryonic limb morphogenesis](http://purl.obolibrary.org/obo/GO_0035127) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process, occurring after embryonic development, by which the anatomical structures of the limb are generated and organized. A limb is an appendage of an animal used for locomotion or grasping." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0395825172" 
+
+#### Added
+- [post-embryonic limb morphogenesis](http://purl.obolibrary.org/obo/GO_0035127) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/18641"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [post-embryonic limb morphogenesis](http://purl.obolibrary.org/obo/GO_0035127) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process, occurring after embryonic development, by which the anatomical structures of a limb or paired fin are generated and organized. Limbs and paired fins are the paired appendages of jawed vertebrates that are attached to the pectoral or pelvic girdle, e.g. the arms and legs of tetrapods or the pectoral and pelvic fins of fish." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0395825172" 
+
+
 ### posterior abdomen determination `http://purl.obolibrary.org/obo/GO_0007359`
 #### Removed
 - [posterior abdomen determination](http://purl.obolibrary.org/obo/GO_0007359) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The regionalization process in which the posterior (abdominal) regions of the embryo are specified by the gap genes." 
@@ -40340,6 +40594,36 @@
 
 #### Added
 - [protein complex scaffold activity](http://purl.obolibrary.org/obo/GO_0140378) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Note that a protein complex scaffold is a stable component of the complex. Assembly factors that bind subunits or subcomplexes during assembly and leave before the complex is complete should use protein-containing complex assembly chaperone activity (GO:7770176)." 
+
+
+### protein deglutamylase activity `http://purl.obolibrary.org/obo/GO_7770180`
+
+#### Added
+- Class: [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) 
+
+- [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "ai4c-agent" 
+
+- [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-12-10T22:05:35Z" 
+
+- [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "deglutamylase activity" 
+
+- [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "molecular_function" 
+
+- [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) [id](http://www.geneontology.org/formats/oboInOwl#id) "GO:7770180" 
+
+- [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) [has_narrow_synonym](http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym) "tubulin deglutamylase activity" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:20519502" 
+
+- [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the hydrolytic removal of a glutamate residue from a protein, either from a polyglutamate side chain attached to a glutamate residue or from the C-terminus of the polypeptide chain." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:25103237" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21074048" 
+
+- [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein deglutamylase activity" 
+
+- [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) SubClassOf [metallocarboxypeptidase activity](http://purl.obolibrary.org/obo/GO_0004181) 
 
 
 ### protein depalmitoylation `http://purl.obolibrary.org/obo/GO_0002084`
@@ -42781,6 +43065,39 @@
 - [protein serine/threonine/tyrosine kinase activity](http://purl.obolibrary.org/obo/GO_0004712) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-6802924" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "RAF is phosphorylated downstream of oncogenic RAS" 
 
+
+
+### protein side chain deglutamylase activity `http://purl.obolibrary.org/obo/GO_7770181`
+
+#### Added
+- Class: [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) 
+
+- [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "ai4c-agent" 
+
+- [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-12-10T22:05:35Z" 
+
+- [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:60004" 
+
+- [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:60152" 
+
+- [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "molecular_function" 
+
+- [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) [id](http://www.geneontology.org/formats/oboInOwl#id) "GO:7770181" 
+
+- [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [60004](http://rdf.rhea-db.org/60004) 
+
+- [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [60152](http://rdf.rhea-db.org/60152) 
+
+- [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the hydrolytic removal of a glutamate residue from a polyglutamate side chain attached to the gamma-carboxyl group of a glutamate residue in a protein, either shortening the side chain or removing the branch point glutamate." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24022482" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21074048" 
+
+- [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein side chain deglutamylase activity" 
+
+- [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) SubClassOf [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) 
 
 
 ### protein transporter activity `http://purl.obolibrary.org/obo/GO_0140318`
@@ -53187,6 +53504,33 @@
 - [tubulin deacetylase activity, hydrolytic mechanism](http://purl.obolibrary.org/obo/GO_0170088) SubClassOf [hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amides](http://purl.obolibrary.org/obo/GO_0016811) 
 
 - [tubulin deacetylase activity, hydrolytic mechanism](http://purl.obolibrary.org/obo/GO_0170088) SubClassOf [tubulin deacetylase activity](http://purl.obolibrary.org/obo/GO_0042903) 
+
+
+### tubulin polyglutamylase complex `http://purl.obolibrary.org/obo/GO_7770183`
+
+#### Added
+- Class: [tubulin polyglutamylase complex](http://purl.obolibrary.org/obo/GO_7770183) 
+
+- [tubulin polyglutamylase complex](http://purl.obolibrary.org/obo/GO_7770183) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [tubulin polyglutamylase complex](http://purl.obolibrary.org/obo/GO_7770183) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "ai4c-agent" 
+
+- [tubulin polyglutamylase complex](http://purl.obolibrary.org/obo/GO_7770183) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-12-10T23:15:29Z" 
+
+- [tubulin polyglutamylase complex](http://purl.obolibrary.org/obo/GO_7770183) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "TPGC" 
+
+- [tubulin polyglutamylase complex](http://purl.obolibrary.org/obo/GO_7770183) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "cellular_component" 
+
+- [tubulin polyglutamylase complex](http://purl.obolibrary.org/obo/GO_7770183) [id](http://www.geneontology.org/formats/oboInOwl#id) "GO:7770183" 
+
+- [tubulin polyglutamylase complex](http://purl.obolibrary.org/obo/GO_7770183) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A protein complex that catalyzes the posttranslational addition of glutamate residues to the gamma-carboxyl group of glutamate residues in tubulin. In mammals, it contains the catalytic subunit TTLL1 and the non-catalytic subunits TPGS1, TPGS2, LRRC49 and NICN1." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:15890843" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:12972506" 
+
+- [tubulin polyglutamylase complex](http://purl.obolibrary.org/obo/GO_7770183) [label](http://www.w3.org/2000/01/rdf-schema#label) "tubulin polyglutamylase complex" 
+
+- [tubulin polyglutamylase complex](http://purl.obolibrary.org/obo/GO_7770183) SubClassOf [catalytic complex](http://purl.obolibrary.org/obo/GO_1902494) 
 
 
 ### tubulin-glutamic acid ligase activity `http://purl.obolibrary.org/obo/GO_0070740`
