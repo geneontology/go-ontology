@@ -89217,8 +89217,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0008963
 name: phospho-N-acetylmuramoyl-pentapeptide-transferase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: di-trans,octa-cis-undecaprenyl phosphate + UDP-N-acetyl-alpha-D-muramoyl-L-alanyl-gamma-D-glutamyl-L-lysyl-D-alanyl-D-alanine = Mur2Ac(oyl-L-Ala-gamma-D-Glu-L-Lys-D-Ala-D-Ala)-di-trans,octa-cis-undecaprenyl diphosphate + UMP." [RHEA:21920]
-comment: Note that EC classifies all three 'UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimelyl-D-alanyl-D-alanine:undecaprenyl-phosphate transferase activity ; GO:0051992' and 'phospho-N-acetylmuramoyl-pentapeptide-transferase activity ; GO:0008963' under EC:2.7.8.13.
+def: "Catalysis of the reaction: di-trans,octa-cis-undecaprenyl phosphate + UDP-N-acetyl-alpha-D-muramoyl-pentapeptide = di-trans,octa-cis-undecaprenyl diphospho-N-acetyl-alpha-D-muramoyl-pentapeptide + UMP. The third residue of the L-alanyl-gamma-D-glutamyl-X-D-alanyl-D-alanine stem peptide is L-lysine in most Gram-positive bacteria and meso-2,6-diaminopimelate in Gram-negative and some Gram-positive bacteria." [EC:2.7.8.13, PMID:15131133]
 subset: goslim_chembl
 synonym: "MraY transferase activity" NARROW [EC:2.7.8.13]
 synonym: "phospho-MurNAc-pentapeptide transferase activity" RELATED [EC:2.7.8.13]
@@ -89232,11 +89231,12 @@ synonym: "UDP-MurNAc-Ala-gammaDGlu-Lys-DAla-DAla:undecaprenylphosphate transfera
 synonym: "UDP-MurNAc-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala:C(55)-isoprenoid alcohol transferase activity" RELATED [EC:2.7.8.13]
 synonym: "UDP-MurNAc-L-Ala-D-gamma-Glu-L-Lys-D-Ala-D-Ala:C55-isoprenoid alcohol transferase activity" RELATED [EC:2.7.8.13]
 synonym: "UDP-MurNAc-pentapeptide phosphotransferase activity" RELATED [EC:2.7.8.13]
-xref: EC:2.7.8.13 {source="skos:broadMatch"}
+xref: EC:2.7.8.13 {source="skos:exactMatch"}
 xref: MetaCyc:RXN-8975
-xref: RHEA:21920 {source="skos:exactMatch"}
+xref: RHEA:21920 {source="skos:narrowMatch"}
 is_a: GO:0016780 ! phosphotransferase activity, for other substituted phosphate groups
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28070" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32882" xsd:anyURI
 
 [Term]
 id: GO:0008964
@@ -325694,17 +325694,18 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0050511
 name: undecaprenyldiphospho-muramoylpentapeptide beta-N-acetylglucosaminyltransferase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: Mur2Ac(oyl-L-Ala-gamma-D-Glu-L-Lys-D-Ala-D-Ala)-di-trans,octa-cis-undecaprenyl diphosphate + UDP-N-acetyl-alpha-D-glucosamine = beta-D-GlcNAc-(1->4)-Mur2Ac(oyl-L-Ala-gamm-D-Glu-L-Lys-D-Ala-D-Ala)-di-trans,octa-cis-undecaprenyl diphosphate + H+ + UDP." [RHEA:23192]
+def: "Catalysis of the reaction: di-trans,octa-cis-undecaprenyl diphospho-N-acetyl-alpha-D-muramoyl-pentapeptide + UDP-N-acetyl-alpha-D-glucosamine = di-trans,octa-cis-undecaprenyl diphospho-[N-acetyl-beta-D-glucosaminyl-(1->4)]-N-acetyl-alpha-D-muramoyl-pentapeptide + H+ + UDP. The third residue of the L-alanyl-gamma-D-glutamyl-X-D-alanyl-D-alanine stem peptide is L-lysine in most Gram-positive bacteria and meso-2,6-diaminopimelate in Gram-negative and some Gram-positive bacteria." [EC:2.4.1.227, PMID:1649817]
 synonym: "MurG transferase activity" RELATED [EC:2.4.1.227]
 synonym: "UDP-N-acetyl-D-glucosamine:N-acetyl-alpha-D-muramyl(oyl-L-Ala- gamma-D-Glu-L-Lys-D-Ala-D-Ala)-diphosphoundecaprenol beta-1,4-N-acetylglucosaminyltransferase activity" RELATED [EC:2.4.1.227]
 synonym: "UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase activity" RELATED [EC:2.4.1.227]
 synonym: "undecaprenyl-PP-MurNAc-pentapeptide-UDPGlcNAc GlcNAc transferase activity" RELATED [EC:2.4.1.227]
 synonym: "undecaprenyldiphospho-muramoylpentapeptide b-N-acetylglucosaminyltransferase activity" EXACT []
-xref: EC:2.4.1.227 {source="skos:broadMatch"}
+xref: EC:2.4.1.227 {source="skos:exactMatch"}
 xref: MetaCyc:RXN-8976
-xref: RHEA:23192 {source="skos:exactMatch"}
+xref: RHEA:23192 {source="skos:narrowMatch"}
 is_a: GO:0008375 ! acetylglucosaminyltransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28070" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32882" xsd:anyURI
 
 [Term]
 id: GO:0050512
@@ -342908,8 +342909,9 @@ def: "Catalysis of the reaction: di-trans-octa-cis-undecaprenyl diphospho-N-acet
 xref: EC:2.4.1.227 {source="skos:broadMatch"}
 xref: MetaCyc:NACGLCTRANS-RXN
 xref: RHEA:31227 {source="skos:exactMatch"}
-is_a: GO:0008375 ! acetylglucosaminyltransferase activity
+is_a: GO:0050511 ! undecaprenyldiphospho-muramoylpentapeptide beta-N-acetylglucosaminyltransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28070" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32882" xsd:anyURI
 created_by: ai
 creation_date: 2010-07-06T11:53:19Z
 
@@ -342918,13 +342920,13 @@ id: GO:0051992
 name: UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimelyl-D-alanyl-D-alanine:undecaprenyl-phosphate transferase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: di-trans,octa-cis-undecaprenyl phosphate + UDP-N-acetyl-alpha-D-muramoyl-L-alanyl-gamma-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine = di-trans-octa-cis-undecaprenyl diphospho-N-acetyl-alpha-D-muramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + UMP." [RHEA:28386]
-comment: Note that EC classifies 'UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimelyl-D-alanyl-D-alanine:undecaprenyl-phosphate transferase activity ; GO:0051992' and 'phospho-N-acetylmuramoyl-pentapeptide-transferase activity ; GO:0008963' under the same EC number, EC:2.7.8.13.
 subset: goslim_chembl
 xref: EC:2.7.8.13 {source="skos:broadMatch"}
 xref: MetaCyc:PHOSNACMURPENTATRANS-RXN
 xref: RHEA:28386 {source="skos:exactMatch"}
-is_a: GO:0016780 ! phosphotransferase activity, for other substituted phosphate groups
+is_a: GO:0008963 ! phospho-N-acetylmuramoyl-pentapeptide-transferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28070" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32882" xsd:anyURI
 created_by: ai
 creation_date: 2010-07-06T12:10:01Z
 
