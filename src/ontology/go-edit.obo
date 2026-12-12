@@ -89219,7 +89219,7 @@ name: phospho-N-acetylmuramoyl-pentapeptide-transferase activity
 namespace: molecular_function
 def: "Catalysis of the reaction: di-trans,octa-cis-undecaprenyl phosphate + UDP-N-acetyl-alpha-D-muramoyl-pentapeptide = di-trans,octa-cis-undecaprenyl diphospho-N-acetyl-alpha-D-muramoyl-pentapeptide + UMP. The third residue of the L-alanyl-gamma-D-glutamyl-X-D-alanyl-D-alanine stem peptide is L-lysine in most Gram-positive bacteria and meso-2,6-diaminopimelate in Gram-negative and some Gram-positive bacteria." [EC:2.7.8.13, PMID:15131133]
 subset: goslim_chembl
-synonym: "MraY transferase activity" NARROW [EC:2.7.8.13]
+synonym: "MraY transferase activity" RELATED [EC:2.7.8.13]
 synonym: "phospho-MurNAc-pentapeptide transferase activity" RELATED [EC:2.7.8.13]
 synonym: "phospho-N-acetylmuramoyl pentapeptide translocase activity" RELATED [EC:2.7.8.13]
 synonym: "phospho-NAc-muramoyl-pentapeptide translocase (UMP) activity" RELATED [EC:2.7.8.13]
@@ -342905,8 +342905,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0051991
 name: UDP-N-acetyl-D-glucosamine:N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimelyl-D-alanyl-D-alanine-diphosphoundecaprenol 4-beta-N-acetylglucosaminyltransferase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: di-trans-octa-cis-undecaprenyl diphospho-N-acetyl-alpha-D-muramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + UDP-N-acetyl-alpha-D-glucosamine = di-trans-octa-cis-undecaprenyl diphospho-[N-acetyl-alpha-D-glucosaminyl-(1->4)]-N-acetyl-alpha-D-muramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + H+ + UDP." [RHEA:31227]
-xref: EC:2.4.1.227 {source="skos:broadMatch"}
+def: "Catalysis of the reaction: di-trans-octa-cis-undecaprenyl diphospho-N-acetyl-alpha-D-muramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + UDP-N-acetyl-alpha-D-glucosamine = di-trans-octa-cis-undecaprenyl diphospho-[N-acetyl-beta-D-glucosaminyl-(1->4)]-N-acetyl-alpha-D-muramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + H+ + UDP." [RHEA:31227]
 xref: MetaCyc:NACGLCTRANS-RXN
 xref: RHEA:31227 {source="skos:exactMatch"}
 is_a: GO:0050511 ! undecaprenyldiphospho-muramoylpentapeptide beta-N-acetylglucosaminyltransferase activity
@@ -342921,7 +342920,6 @@ name: UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimelyl-D-alanyl-
 namespace: molecular_function
 def: "Catalysis of the reaction: di-trans,octa-cis-undecaprenyl phosphate + UDP-N-acetyl-alpha-D-muramoyl-L-alanyl-gamma-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine = di-trans-octa-cis-undecaprenyl diphospho-N-acetyl-alpha-D-muramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-alanyl-D-alanine + UMP." [RHEA:28386]
 subset: goslim_chembl
-xref: EC:2.7.8.13 {source="skos:broadMatch"}
 xref: MetaCyc:PHOSNACMURPENTATRANS-RXN
 xref: RHEA:28386 {source="skos:exactMatch"}
 is_a: GO:0008963 ! phospho-N-acetylmuramoyl-pentapeptide-transferase activity
