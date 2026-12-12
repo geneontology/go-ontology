@@ -89217,7 +89217,8 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0008963
 name: phospho-N-acetylmuramoyl-pentapeptide-transferase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: di-trans,octa-cis-undecaprenyl phosphate + UDP-N-acetyl-alpha-D-muramoyl-pentapeptide = di-trans,octa-cis-undecaprenyl diphospho-N-acetyl-alpha-D-muramoyl-pentapeptide + UMP. The third residue of the L-alanyl-gamma-D-glutamyl-X-D-alanyl-D-alanine stem peptide is L-lysine in most Gram-positive bacteria and meso-2,6-diaminopimelate in Gram-negative and some Gram-positive bacteria." [EC:2.7.8.13, PMID:15131133]
+def: "Catalysis of the reaction: di-trans,octa-cis-undecaprenyl phosphate + UDP-N-acetyl-alpha-D-muramoyl-pentapeptide = di-trans,octa-cis-undecaprenyl diphospho-N-acetyl-alpha-D-muramoyl-pentapeptide + UMP." [EC:2.7.8.13, PMID:15131133]
+comment: This term covers any stem peptide. The third residue of the L-alanyl-gamma-D-glutamyl-X-D-alanyl-D-alanine stem peptide is L-lysine in most Gram-positive bacteria and meso-2,6-diaminopimelate in Gram-negative and some Gram-positive bacteria. For the meso-2,6-diaminopimelate-specific activity, consider GO:0051992.
 subset: goslim_chembl
 synonym: "MraY transferase activity" RELATED [EC:2.7.8.13]
 synonym: "phospho-MurNAc-pentapeptide transferase activity" RELATED [EC:2.7.8.13]
@@ -325694,7 +325695,8 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 id: GO:0050511
 name: undecaprenyldiphospho-muramoylpentapeptide beta-N-acetylglucosaminyltransferase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: di-trans,octa-cis-undecaprenyl diphospho-N-acetyl-alpha-D-muramoyl-pentapeptide + UDP-N-acetyl-alpha-D-glucosamine = di-trans,octa-cis-undecaprenyl diphospho-[N-acetyl-beta-D-glucosaminyl-(1->4)]-N-acetyl-alpha-D-muramoyl-pentapeptide + H+ + UDP. The third residue of the L-alanyl-gamma-D-glutamyl-X-D-alanyl-D-alanine stem peptide is L-lysine in most Gram-positive bacteria and meso-2,6-diaminopimelate in Gram-negative and some Gram-positive bacteria." [EC:2.4.1.227, PMID:1649817]
+def: "Catalysis of the reaction: di-trans,octa-cis-undecaprenyl diphospho-N-acetyl-alpha-D-muramoyl-pentapeptide + UDP-N-acetyl-alpha-D-glucosamine = di-trans,octa-cis-undecaprenyl diphospho-[N-acetyl-beta-D-glucosaminyl-(1->4)]-N-acetyl-alpha-D-muramoyl-pentapeptide + H+ + UDP." [EC:2.4.1.227, PMID:1649817]
+comment: This term covers any stem peptide. The third residue of the L-alanyl-gamma-D-glutamyl-X-D-alanyl-D-alanine stem peptide is L-lysine in most Gram-positive bacteria and meso-2,6-diaminopimelate in Gram-negative and some Gram-positive bacteria. For the meso-2,6-diaminopimelate-specific activity, consider GO:0051991.
 synonym: "MurG transferase activity" RELATED [EC:2.4.1.227]
 synonym: "UDP-N-acetyl-D-glucosamine:N-acetyl-alpha-D-muramyl(oyl-L-Ala- gamma-D-Glu-L-Lys-D-Ala-D-Ala)-diphosphoundecaprenol beta-1,4-N-acetylglucosaminyltransferase activity" RELATED [EC:2.4.1.227]
 synonym: "UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase activity" RELATED [EC:2.4.1.227]
