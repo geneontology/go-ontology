@@ -391357,8 +391357,9 @@ synonym: "pre-IC complex assembly" EXACT []
 is_a: GO:0065004 ! protein-DNA complex assembly
 intersection_of: GO:0022607 ! cellular component assembly
 intersection_of: results_in_assembly_of GO:0031261 ! DNA replication preinitiation complex
-relationship: part_of GO:0033260 ! nuclear DNA replication
+relationship: part_of GO:1902315 ! nuclear cell cycle DNA replication initiation
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/10596" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32646" xsd:anyURI
 created_by: mah
 creation_date: 2009-11-19T11:13:41Z
 
