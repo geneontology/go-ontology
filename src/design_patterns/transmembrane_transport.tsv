@@ -37,7 +37,7 @@ http://purl.obolibrary.org/obo/GO_1904555	L-proline transmembrane transport	http
 http://purl.obolibrary.org/obo/GO_1904556	L-tryptophan transmembrane transport	http://purl.obolibrary.org/obo/CHEBI_57912	L-tryptophan zwitterion
 http://purl.obolibrary.org/obo/GO_1903785	L-valine transmembrane transport	http://purl.obolibrary.org/obo/CHEBI_57762	L-valine zwitterion
 http://purl.obolibrary.org/obo/GO_0035352	NAD transmembrane transport	http://purl.obolibrary.org/obo/CHEBI_13389	NAD
-http://purl.obolibrary.org/obo/GO_1902616	O-acyl-L-carnitine transmembrane transport	http://purl.obolibrary.org/obo/CHEBI_75659	O-acyl-L-carnitine
+http://purl.obolibrary.org/obo/GO_1902616	O-acyl-(R)-carnitine transmembrane transport	http://purl.obolibrary.org/obo/CHEBI_75659	O-acyl-L-carnitine
 http://purl.obolibrary.org/obo/GO_1901962	S-adenosyl-L-methionine transmembrane transport	http://purl.obolibrary.org/obo/CHEBI_59789	S-adenosyl-L-methionine zwitterion
 http://purl.obolibrary.org/obo/GO_0015789	UDP-N-acetylgalactosamine transmembrane transport	http://purl.obolibrary.org/obo/CHEBI_57847	UDP-N-acetyl-D-galactosamine(2-)
 http://purl.obolibrary.org/obo/GO_1990569	UDP-N-acetylglucosamine transmembrane transport	http://purl.obolibrary.org/obo/CHEBI_57705	UDP-N-acetyl-alpha-D-glucosamine(2-)
