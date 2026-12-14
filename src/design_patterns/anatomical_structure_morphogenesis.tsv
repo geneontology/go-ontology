@@ -102,7 +102,7 @@ http://purl.obolibrary.org/obo/GO_0033334	fin morphogenesis	http://purl.obolibra
 http://purl.obolibrary.org/obo/GO_0033505	floor plate morphogenesis	http://purl.obolibrary.org/obo/UBERON_0003079	floor plate
 http://purl.obolibrary.org/obo/GO_0048853	forebrain morphogenesis	http://purl.obolibrary.org/obo/UBERON_0001890	forebrain
 http://purl.obolibrary.org/obo/GO_0007440	foregut morphogenesis	http://purl.obolibrary.org/obo/UBERON_0001041	foregut
-http://purl.obolibrary.org/obo/GO_0035136	forelimb morphogenesis	http://purl.obolibrary.org/obo/UBERON_0002102	forelimb
+http://purl.obolibrary.org/obo/GO_0035136	forelimb morphogenesis	http://purl.obolibrary.org/obo/UBERON_0004710	pectoral appendage
 http://purl.obolibrary.org/obo/GO_0060364	frontal suture morphogenesis	http://purl.obolibrary.org/obo/UBERON_0002490	frontal suture
 http://purl.obolibrary.org/obo/GO_0097095	frontonasal suture morphogenesis	http://purl.obolibrary.org/obo/UBERON_0005404	frontonasal suture
 http://purl.obolibrary.org/obo/GO_0061197	fungiform papilla morphogenesis	http://purl.obolibrary.org/obo/UBERON_0002448	fungiform papilla
@@ -125,7 +125,7 @@ http://purl.obolibrary.org/obo/GO_0061384	heart trabecula morphogenesis	http://p
 http://purl.obolibrary.org/obo/GO_0003179	heart valve morphogenesis	http://purl.obolibrary.org/obo/UBERON_0000946	cardiac valve
 http://purl.obolibrary.org/obo/GO_0021575	hindbrain morphogenesis	http://purl.obolibrary.org/obo/UBERON_0002028	hindbrain
 http://purl.obolibrary.org/obo/GO_0007442	hindgut morphogenesis	http://purl.obolibrary.org/obo/UBERON_0001046	hindgut
-http://purl.obolibrary.org/obo/GO_0035137	hindlimb morphogenesis	http://purl.obolibrary.org/obo/UBERON_0002103	hindlimb
+http://purl.obolibrary.org/obo/GO_0035137	hindlimb morphogenesis	http://purl.obolibrary.org/obo/UBERON_0004709	pelvic appendage
 http://purl.obolibrary.org/obo/GO_0007488	histoblast morphogenesis	http://purl.obolibrary.org/obo/CL_0000373	histoblast
 http://purl.obolibrary.org/obo/GO_0021618	hypoglossal nerve morphogenesis	http://purl.obolibrary.org/obo/UBERON_0001650	hypoglossal nerve
 http://purl.obolibrary.org/obo/GO_0048850	hypophysis morphogenesis	http://purl.obolibrary.org/obo/UBERON_0000007	pituitary gland
@@ -151,7 +151,7 @@ http://purl.obolibrary.org/obo/GO_0003224	left ventricular compact myocardium mo
 http://purl.obolibrary.org/obo/GO_0003225	left ventricular trabecular myocardium morphogenesis	http://purl.obolibrary.org/obo/UBERON_0005064	left ventricular trabecular myocardium
 http://purl.obolibrary.org/obo/GO_0002089	lens morphogenesis in camera-type eye	http://purl.obolibrary.org/obo/UBERON_0000965	lens of camera-type eye
 http://purl.obolibrary.org/obo/GO_0036022	limb joint morphogenesis	http://purl.obolibrary.org/obo/UBERON_0003657	limb joint
-http://purl.obolibrary.org/obo/GO_0035108	limb morphogenesis	http://purl.obolibrary.org/obo/UBERON_0002101	limb
+http://purl.obolibrary.org/obo/GO_0035108	limb morphogenesis	http://purl.obolibrary.org/obo/UBERON_0004708	paired limb/fin
 http://purl.obolibrary.org/obo/GO_0072576	liver morphogenesis	http://purl.obolibrary.org/obo/UBERON_0002107	liver
 http://purl.obolibrary.org/obo/GO_0021704	locus ceruleus morphogenesis	http://purl.obolibrary.org/obo/UBERON_0002148	locus ceruleus
 http://purl.obolibrary.org/obo/GO_0060463	lung lobe morphogenesis	http://purl.obolibrary.org/obo/UBERON_0000101	lobe of lung
