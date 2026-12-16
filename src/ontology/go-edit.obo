@@ -234583,28 +234583,28 @@ creation_date: 2015-06-11T10:17:36Z
 
 [Term]
 id: GO:0036507
-name: protein demannosylation
+name: obsolete protein demannosylation
 namespace: biological_process
-def: "The removal of one or more mannose residues from a mannosylated protein." [GOC:bf, GOC:PARL, PMID:25092655]
-comment: Consider also annotating to the term 'mannosyl-oligosaccharide 1,2-alpha-mannosidase activity ; GO:0004571'.
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The removal of one or more mannose residues from a mannosylated protein." [GOC:bf, GOC:PARL, PMID:25092655]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "protein de-mannosylation" EXACT [GOC:bf]
-is_a: GO:0006517 ! protein deglycosylation
-relationship: has_part GO:0015923 ! mannosidase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32472" xsd:anyURI
+is_obsolete: true
+consider: GO:0015923
 created_by: bf
 creation_date: 2015-06-11T13:57:01Z
 
 [Term]
 id: GO:0036508
-name: protein alpha-1,2-demannosylation
+name: obsolete protein alpha-1,2-demannosylation
 namespace: biological_process
-def: "The removal of one or more alpha 1,2-linked mannose residues from a mannosylated protein." [GOC:bf, GOC:PARL, PMID:21062743, PMID:25092655]
-comment: Consider also annotating to 'mannosyl-oligosaccharide 1,2-alpha-mannosidase activity ; GO:0004571'.
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The removal of one or more alpha 1,2-linked mannose residues from a mannosylated protein." [GOC:bf, GOC:PARL, PMID:21062743, PMID:25092655]
+comment: The reason for obsoletion is that this term represents a molecular function.
 synonym: "glycoprotein mannose trimming" RELATED [GOC:bf]
 synonym: "mannose trimming" BROAD [PMID:21062743]
-is_a: GO:0036507 ! protein demannosylation
-relationship: has_part GO:0004571 ! mannosyl-oligosaccharide 1,2-alpha-mannosidase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32472" xsd:anyURI
+is_obsolete: true
+consider: GO:0004571
 created_by: bf
 creation_date: 2015-06-11T13:58:50Z
 
@@ -234625,15 +234625,18 @@ creation_date: 2015-06-11T14:02:44Z
 
 [Term]
 id: GO:0036510
-name: trimming of terminal mannose on C branch
+name: obsolete trimming of terminal mannose on C branch
 namespace: biological_process
-def: "The removal of an alpha-1,2-linked mannose from the C-chain of a glycoprotein oligosaccharide in the endoplasmic reticulum." [GOC:bf, GOC:PARL, PMID:20065073]
-comment: Consider also annotating to 'mannosyl-oligosaccharide 1,2-alpha-mannosidase activity ; GO:0004571'.
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The removal of an alpha-1,2-linked mannose from the C-chain of a glycoprotein oligosaccharide in the endoplasmic reticulum." [GOC:bf, GOC:PARL, PMID:20065073]
+comment: The reason for obsoletion is that the data can be accurately described using GO:0097466 ubiquitin-dependent glycoprotein ERAD pathway or GO:0006491 N-glycan processing, together with GO:0004571 mannosyl-oligosaccharide 1,2-alpha-mannosidase activity.
 synonym: "conversion of (Man)9(GlcNAc)2 to (Man)8C(GlcNAc)2" RELATED [PMID:20065073]
 synonym: "conversion of M9 to M8C" RELATED [GOC:bf]
 synonym: "glycoprotein mannose trimming on C branch" EXACT [GOC:bf]
-is_a: GO:1904380 ! endoplasmic reticulum mannose trimming
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32472" xsd:anyURI
+is_obsolete: true
+consider: GO:0004571
+consider: GO:0006491
+consider: GO:0097466
 created_by: bf
 creation_date: 2015-06-11T14:10:52Z
 
@@ -454170,8 +454173,7 @@ is_a: GO:0032991 ! protein-containing complex
 relationship: capable_of GO:0004571 ! mannosyl-oligosaccharide 1,2-alpha-mannosidase activity
 relationship: capable_of GO:0043394 ! proteoglycan binding
 relationship: capable_of_part_of GO:1900103 ! positive regulation of endoplasmic reticulum unfolded protein response
-relationship: capable_of_part_of GO:1904380 ! endoplasmic reticulum mannose trimming
-relationship: capable_of_part_of GO:1904382 ! mannose trimming involved in glycoprotein ERAD pathway
+relationship: capable_of_part_of GO:0097466 ! ubiquitin-dependent glycoprotein ERAD pathway
 relationship: part_of GO:0005788 ! endoplasmic reticulum lumen
 created_by: hjd
 creation_date: 2017-09-14T15:23:28Z
@@ -565238,9 +565240,10 @@ creation_date: 2015-06-23T09:30:07Z
 
 [Term]
 id: GO:1904380
-name: endoplasmic reticulum mannose trimming
+name: obsolete endoplasmic reticulum mannose trimming
 namespace: biological_process
-def: "Any protein alpha-1,2-demannosylation that takes place in the endoplasmic reticulum quality control compartment (ERQC)." [GO_REF:0000062, GOC:bf, GOC:PARL, GOC:TermGenie, PMID:24519966]
+def: "OBSOLETE. Any protein alpha-1,2-demannosylation that takes place in the endoplasmic reticulum quality control compartment (ERQC)." [GO_REF:0000062, GOC:bf, GOC:PARL, GOC:TermGenie, PMID:24519966]
+comment: The reason for obsoletion is that the data can be accurately described using GO:0097466 ubiquitin-dependent glycoprotein ERAD pathway or GO:0006491 N-glycan processing, together with GO:0004571 mannosyl-oligosaccharide 1,2-alpha-mannosidase activity.
 synonym: "ER mannose trimming" EXACT [GOC:bf]
 synonym: "ER protein alpha-1,2-demannosylation" EXACT [GOC:bf]
 synonym: "glycoprotein mannose trimming in endoplasmic reticulum quality control compartment" RELATED [GOC:TermGenie]
@@ -565253,8 +565256,11 @@ synonym: "protein alpha-1,2-demannosylation in ER" EXACT [GOC:bf]
 synonym: "protein alpha-1,2-demannosylation in ER quality control compartment" EXACT [GOC:TermGenie]
 synonym: "protein alpha-1,2-demannosylation in ER-derived quality control compartment" RELATED [GOC:TermGenie]
 synonym: "protein alpha-1,2-demannosylation in ERQC" EXACT [GOC:TermGenie]
-intersection_of: GO:0036508 ! protein alpha-1,2-demannosylation
-intersection_of: occurs_in GO:0044322 ! endoplasmic reticulum quality control compartment
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32472" xsd:anyURI
+is_obsolete: true
+consider: GO:0004571
+consider: GO:0006491
+consider: GO:0097466
 created_by: bf
 creation_date: 2015-06-23T09:35:41Z
 
@@ -565281,10 +565287,10 @@ creation_date: 2015-06-23T09:42:06Z
 
 [Term]
 id: GO:1904382
-name: mannose trimming involved in glycoprotein ERAD pathway
+name: obsolete mannose trimming involved in glycoprotein ERAD pathway
 namespace: biological_process
-def: "The removal of one or more alpha 1,2-linked mannose residues from a mannosylated protein that occurs as part of glycoprotein ER-associated glycoprotein degradation (gpERAD)." [GO_REF:0000060, GOC:bf, GOC:PARL, GOC:TermGenie, PMID:24519966]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The removal of one or more alpha 1,2-linked mannose residues from a mannosylated protein that occurs as part of glycoprotein ER-associated glycoprotein degradation (gpERAD)." [GO_REF:0000060, GOC:bf, GOC:PARL, GOC:TermGenie, PMID:24519966]
+comment: The reason for obsoletion is that the data can be accurately described using GO:0097466 ubiquitin-dependent glycoprotein ERAD pathway or GO:0006491 N-glycan processing, together with GO:0004571 mannosyl-oligosaccharide 1,2-alpha-mannosidase activity. This term is pre-composed and should be represented as a GO-CAM model.
 synonym: "glycoprotein mannose trimming involved in ER-associated glycoprotein degradation" RELATED [GOC:TermGenie]
 synonym: "glycoprotein mannose trimming involved in glycoprotein ERAD" RELATED [GOC:TermGenie]
 synonym: "glycoprotein mannose trimming involved in glycoprotein ERAD pathway" RELATED [GOC:TermGenie]
@@ -565294,8 +565300,11 @@ synonym: "protein alpha-1,2-demannosylation involved in ER-associated glycoprote
 synonym: "protein alpha-1,2-demannosylation involved in glycoprotein ERAD" EXACT [GOC:TermGenie]
 synonym: "protein alpha-1,2-demannosylation involved in glycoprotein ERAD pathway" EXACT [GOC:bf]
 synonym: "protein alpha-1,2-demannosylation involved in gpERAD" EXACT [GOC:TermGenie]
-intersection_of: GO:0036508 ! protein alpha-1,2-demannosylation
-intersection_of: part_of GO:0097466 ! ubiquitin-dependent glycoprotein ERAD pathway
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32472" xsd:anyURI
+is_obsolete: true
+consider: GO:0004571
+consider: GO:0006491
+consider: GO:0097466
 created_by: bf
 creation_date: 2015-06-23T09:46:55Z
 
