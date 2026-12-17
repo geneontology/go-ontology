@@ -74307,9 +74307,11 @@ def: "Any process that modulates the frequency, rate or extent of the process in
 synonym: "regulation of germ plasm oskar mRNA localisation" EXACT [GOC:mah]
 synonym: "regulation of oocyte pole plasm oskar mRNA localization" RELATED []
 synonym: "regulation of pole plasm oskar mRNA localization" RELATED []
+is_a: onlyin:50557 {source="PMID:34550378", source="PMID:23122849"}
 intersection_of: GO:0065007 ! biological regulation
 intersection_of: regulates GO:0045451 ! germ plasm oskar mRNA localization
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32233" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32991" xsd:anyURI
 
 [Term]
 id: GO:0007318
@@ -275126,7 +275128,9 @@ synonym: "germ plasm oskar mRNA localisation" EXACT [GOC:mah]
 synonym: "oocyte pole plasm oskar mRNA localization" RELATED []
 synonym: "pole plasm oskar mRNA localization" RELATED []
 is_a: GO:0019094 ! germ plasm mRNA localization
+is_a: onlyin:50557 {source="PMID:34550378", source="PMID:23122849"}
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32233" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32991" xsd:anyURI
 
 [Term]
 id: GO:0045453
@@ -282007,8 +282011,11 @@ intersection_of: positively_regulates GO:0042748 ! circadian sleep/wake cycle, n
 id: GO:0046011
 name: regulation of oskar mRNA translation
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of oskar mRNA translation. To ensure the localization of Oskar protein at the posterior pole of the oocyte, translation of oskar mRNA is repressed during its transport to the posterior pole and activated upon localization of the mRNA at the posterior cortex." [GOC:curators, PMID:12538512]
+def: "Any process that modulates the frequency, rate or extent of translation of oskar mRNA." [GOC:curators, PMID:12538512]
+comment: To ensure the localization of Oskar protein at the posterior pole of the oocyte, translation of oskar mRNA is repressed during its transport to the posterior pole and activated upon localization of the mRNA at the posterior cortex.
 is_a: GO:0006417 ! regulation of translation
+is_a: onlyin:50557 {source="PMID:34550378", source="PMID:23122849"}
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32991" xsd:anyURI
 
 [Term]
 id: GO:0046012
