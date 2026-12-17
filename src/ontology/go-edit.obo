@@ -58994,7 +58994,7 @@ synonym: "primary cilium" NARROW []
 xref: FMA:67181
 xref: NIF_Subcellular:sao787716553
 xref: Wikipedia:Cilium
-is_a: GO:0043226 ! organelle
+is_a: GO:0043227 ! membrane-bounded organelle
 is_a: GO:0120025 ! plasma membrane bounded cell projection
 is_a: neverin:3176
 is_a: neverin:3378
@@ -253087,9 +253087,9 @@ subset: gocheck_do_not_annotate
 synonym: "membrane-enclosed organelle" EXACT []
 xref: NIF_Subcellular:sao414196390
 is_a: GO:0043226 ! organelle
-intersection_of: GO:0043226 ! organelle
-intersection_of: has_part GO:0016020 ! membrane
+relationship: has_part GO:0016020 ! membrane
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28153" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33121" xsd:anyURI
 
 [Term]
 id: GO:0043228
