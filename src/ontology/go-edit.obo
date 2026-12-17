@@ -624043,6 +624043,19 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 created_by: ai4c-agent
 creation_date: 2026-12-10T23:15:29Z
 
+[Term]
+id: GO:7770186
+name: xylan beta-1,2-xylosyltransferase activity
+namespace: molecular_function
+def: "Catalysis of the transfer of a xylosyl residue from UDP-alpha-D-xylose to a backbone residue of beta-1,4-xylan polysaccharide, forming a beta-1,2 glycosidic bond." [PMID:41176780]
+synonym: "xylan beta-(1->2)-xylosyltransferase activity" EXACT []
+xref: RHEA:90923 {source="skos:narrowMatch"}
+xref: RHEA:90927 {source="skos:narrowMatch"}
+is_a: GO:0035252 ! UDP-xylosyltransferase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31896" xsd:anyURI
+created_by: ai4c-agent
+creation_date: 2026-12-17T17:44:14Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
