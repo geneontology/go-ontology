@@ -7,7 +7,7 @@
 
 ## Right
 - Ontology IRI: `http://purl.obolibrary.org/obo/go/extensions/go-plus.owl`
-- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-16/extensions/go-plus.owl`
+- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-17/extensions/go-plus.owl`
 - Loaded from: `file:/__w/go-ontology/go-ontology/src/ontology/extensions/go-plus.ofn`
 
 ### Ontology imports 
@@ -19,7 +19,7 @@
 - [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-07-26" 
 
 #### Added
-- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-16" 
+- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-17" 
 
 
 ### 'de novo' NAD+ biosynthetic process from L-aspartate `http://purl.obolibrary.org/obo/GO_0034628`
@@ -73705,6 +73705,54 @@
 - [endopeptidase regulator activity](http://purl.obolibrary.org/obo/GO_0061135) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage." 
 
 
+### endoplasmic reticulum mannose trimming `http://purl.obolibrary.org/obo/GO_1904380`
+#### Removed
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any protein alpha-1,2-demannosylation that takes place in the endoplasmic reticulum quality control compartment (ERQC)." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000062" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:PARL" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24519966" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) [label](http://www.w3.org/2000/01/rdf-schema#label) "endoplasmic reticulum mannose trimming" 
+
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) EquivalentTo [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) and ([occurs in](http://purl.obolibrary.org/obo/BFO_0000066) some [endoplasmic reticulum quality control compartment](http://purl.obolibrary.org/obo/GO_0044322)) 
+
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) SubClassOf [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) 
+
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) SubClassOf [occurs in](http://purl.obolibrary.org/obo/BFO_0000066) some [endoplasmic reticulum quality control compartment](http://purl.obolibrary.org/obo/GO_0044322) 
+
+#### Added
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32472"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [mannosyl-oligosaccharide 1,2-alpha-mannosidase activity](http://purl.obolibrary.org/obo/GO_0004571) 
+
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [N-glycan processing](http://purl.obolibrary.org/obo/GO_0006491) 
+
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [ubiquitin-dependent glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_0097466) 
+
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any protein alpha-1,2-demannosylation that takes place in the endoplasmic reticulum quality control compartment (ERQC)." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000062" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:PARL" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24519966" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that the data can be accurately described using GO:0097466 ubiquitin-dependent glycoprotein ERAD pathway or GO:0006491 N-glycan processing, together with GO:0004571 mannosyl-oligosaccharide 1,2-alpha-mannosidase activity." 
+
+- [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete endoplasmic reticulum mannose trimming" 
+
+
 ### endoplasmic reticulum protein quality control `http://purl.obolibrary.org/obo/GO_0170080`
 
 #### Added
@@ -95349,6 +95397,58 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 - [mannose to fructose-6-phosphate catabolic process](http://purl.obolibrary.org/obo/GO_0061611) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete mannose to fructose-6-phosphate catabolic process" 
 
 
+### mannose trimming involved in glycoprotein ERAD pathway `http://purl.obolibrary.org/obo/GO_1904382`
+#### Removed
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_obsoletion_candidate](http://purl.obolibrary.org/obo/go#gocheck_obsoletion_candidate) 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The removal of one or more alpha 1,2-linked mannose residues from a mannosylated protein that occurs as part of glycoprotein ER-associated glycoprotein degradation (gpERAD)." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000060" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:PARL" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24519966" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) [label](http://www.w3.org/2000/01/rdf-schema#label) "mannose trimming involved in glycoprotein ERAD pathway" 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) EquivalentTo [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [ubiquitin-dependent glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_0097466)) 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) SubClassOf [protein deglycosylation involved in glycoprotein catabolic process](http://purl.obolibrary.org/obo/GO_0035977) 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) SubClassOf [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [ubiquitin-dependent glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_0097466) 
+
+#### Added
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32472"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [mannosyl-oligosaccharide 1,2-alpha-mannosidase activity](http://purl.obolibrary.org/obo/GO_0004571) 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [N-glycan processing](http://purl.obolibrary.org/obo/GO_0006491) 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [ubiquitin-dependent glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_0097466) 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The removal of one or more alpha 1,2-linked mannose residues from a mannosylated protein that occurs as part of glycoprotein ER-associated glycoprotein degradation (gpERAD)." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000060" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:PARL" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24519966" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that the data can be accurately described using GO:0097466 ubiquitin-dependent glycoprotein ERAD pathway or GO:0006491 N-glycan processing, together with GO:0004571 mannosyl-oligosaccharide 1,2-alpha-mannosidase activity. This term is pre-composed and should be represented as a GO-CAM model." 
+
+- [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete mannose trimming involved in glycoprotein ERAD pathway" 
+
+
 ### mannose-(1D-myo-inositol 1-phosphate)2 `http://purl.obolibrary.org/obo/CHEBI_60449`
 
 #### Added
@@ -95460,11 +95560,17 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21700223" 
 
+- [mannosyl-oligosaccharide 1,2-alpha-mannosidase complex](http://purl.obolibrary.org/obo/GO_0106055) SubClassOf [capable of part of](http://purl.obolibrary.org/obo/RO_0002216) some [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) 
+
+- [mannosyl-oligosaccharide 1,2-alpha-mannosidase complex](http://purl.obolibrary.org/obo/GO_0106055) SubClassOf [capable of part of](http://purl.obolibrary.org/obo/RO_0002216) some [mannose trimming involved in glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_1904382) 
+
 #### Added
 - [mannosyl-oligosaccharide 1,2-alpha-mannosidase complex](http://purl.obolibrary.org/obo/GO_0106055) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A protein complex capable of catalyzing the hydrolysis of the terminal (1-&gt;2)-linked alpha-D-mannose residues in an oligo-mannose oligosaccharide." 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bhm" 
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21700223" 
+
+- [mannosyl-oligosaccharide 1,2-alpha-mannosidase complex](http://purl.obolibrary.org/obo/GO_0106055) SubClassOf [capable of part of](http://purl.obolibrary.org/obo/RO_0002216) some [ubiquitin-dependent glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_0097466) 
 
 
 ### mannosyl-oligosaccharide 1,3-1,6-alpha-mannosidase activity `http://purl.obolibrary.org/obo/GO_0004572`
@@ -119888,6 +119994,48 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 
 
 
+### protein alpha-1,2-demannosylation `http://purl.obolibrary.org/obo/GO_0036508`
+#### Removed
+- [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_obsoletion_candidate](http://purl.obolibrary.org/obo/go#gocheck_obsoletion_candidate) 
+
+- [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The removal of one or more alpha 1,2-linked mannose residues from a mannosylated protein." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21062743" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:PARL" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:25092655" 
+
+- [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Consider also annotating to 'mannosyl-oligosaccharide 1,2-alpha-mannosidase activity ; GO:0004571'." 
+
+- [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein alpha-1,2-demannosylation" 
+
+- [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) SubClassOf [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) 
+
+- [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) SubClassOf [has part](http://purl.obolibrary.org/obo/BFO_0000051) some [mannosyl-oligosaccharide 1,2-alpha-mannosidase activity](http://purl.obolibrary.org/obo/GO_0004571) 
+
+#### Added
+- [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32472"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [mannosyl-oligosaccharide 1,2-alpha-mannosidase activity](http://purl.obolibrary.org/obo/GO_0004571) 
+
+- [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The removal of one or more alpha 1,2-linked mannose residues from a mannosylated protein." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21062743" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:PARL" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:25092655" 
+
+- [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a molecular function." 
+
+- [protein alpha-1,2-demannosylation](http://purl.obolibrary.org/obo/GO_0036508) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein alpha-1,2-demannosylation" 
+
+
 ### protein auto-ADP-ribosylation `http://purl.obolibrary.org/obo/GO_0070213`
 #### Removed
 - [protein auto-ADP-ribosylation](http://purl.obolibrary.org/obo/GO_0070213) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The ADP-ribosylation by a protein of one or more of its own amino acid residues, or residues on an identical protein." 
@@ -119975,6 +120123,44 @@ Moreover, intestinal tuft cells are also involved in regulating intestinal epith
 - [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein deglutamylase activity" 
 
 - [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) SubClassOf [metallocarboxypeptidase activity](http://purl.obolibrary.org/obo/GO_0004181) 
+
+
+### protein demannosylation `http://purl.obolibrary.org/obo/GO_0036507`
+#### Removed
+- [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_obsoletion_candidate](http://purl.obolibrary.org/obo/go#gocheck_obsoletion_candidate) 
+
+- [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The removal of one or more mannose residues from a mannosylated protein." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:PARL" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:25092655" 
+
+- [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Consider also annotating to the term 'mannosyl-oligosaccharide 1,2-alpha-mannosidase activity ; GO:0004571'." 
+
+- [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein demannosylation" 
+
+- [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) SubClassOf [protein deglycosylation](http://purl.obolibrary.org/obo/GO_0006517) 
+
+- [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) SubClassOf [has part](http://purl.obolibrary.org/obo/BFO_0000051) some [mannosidase activity](http://purl.obolibrary.org/obo/GO_0015923) 
+
+#### Added
+- [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32472"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [mannosidase activity](http://purl.obolibrary.org/obo/GO_0015923) 
+
+- [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The removal of one or more mannose residues from a mannosylated protein." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:PARL" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:25092655" 
+
+- [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a molecular function." 
+
+- [protein demannosylation](http://purl.obolibrary.org/obo/GO_0036507) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein demannosylation" 
 
 
 ### protein depalmitoylation `http://purl.obolibrary.org/obo/GO_0002084`
@@ -142387,6 +142573,46 @@ TACs serve as an important element in the homeostasis and regeneration of the in
 
 #### Added
 - [trimethylxanthine](http://purl.obolibrary.org/obo/CHEBI_27134) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_do_not_annotate](http://purl.obolibrary.org/obo/go#gocheck_do_not_annotate) 
+
+
+### trimming of terminal mannose on C branch `http://purl.obolibrary.org/obo/GO_0036510`
+#### Removed
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_obsoletion_candidate](http://purl.obolibrary.org/obo/go#gocheck_obsoletion_candidate) 
+
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The removal of an alpha-1,2-linked mannose from the C-chain of a glycoprotein oligosaccharide in the endoplasmic reticulum." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:20065073" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:PARL" 
+
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Consider also annotating to 'mannosyl-oligosaccharide 1,2-alpha-mannosidase activity ; GO:0004571'." 
+
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) [label](http://www.w3.org/2000/01/rdf-schema#label) "trimming of terminal mannose on C branch" 
+
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) SubClassOf [endoplasmic reticulum mannose trimming](http://purl.obolibrary.org/obo/GO_1904380) 
+
+#### Added
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32472"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [mannosyl-oligosaccharide 1,2-alpha-mannosidase activity](http://purl.obolibrary.org/obo/GO_0004571) 
+
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [N-glycan processing](http://purl.obolibrary.org/obo/GO_0006491) 
+
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [ubiquitin-dependent glycoprotein ERAD pathway](http://purl.obolibrary.org/obo/GO_0097466) 
+
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The removal of an alpha-1,2-linked mannose from the C-chain of a glycoprotein oligosaccharide in the endoplasmic reticulum." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:20065073" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:PARL" 
+
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that the data can be accurately described using GO:0097466 ubiquitin-dependent glycoprotein ERAD pathway or GO:0006491 N-glycan processing, together with GO:0004571 mannosyl-oligosaccharide 1,2-alpha-mannosidase activity." 
+
+- [trimming of terminal mannose on C branch](http://purl.obolibrary.org/obo/GO_0036510) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete trimming of terminal mannose on C branch" 
 
 
 ### trinitrobenzene `http://purl.obolibrary.org/obo/CHEBI_48110`
