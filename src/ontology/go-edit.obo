@@ -1074,10 +1074,10 @@ synonym: "succinodehydrogenase activity" EXACT []
 synonym: "succinyl dehydrogenase activity" EXACT []
 xref: KEGG_REACTION:R00412
 xref: RHEA:16357 {source="skos:exactMatch"}
-xref: RHEA:51848 {source="skos:narrowMatch"}
 is_a: GO:0016627 ! oxidoreductase activity, acting on the CH-CH group of donors
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/17091" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31897" xsd:anyURI
 
 [Term]
 id: GO:0000105
@@ -79259,6 +79259,7 @@ xref: RHEA:27834 {source="skos:narrowMatch"}
 xref: RHEA:29215 {source="skos:narrowMatch"}
 xref: RHEA:33863 {source="skos:narrowMatch"}
 xref: RHEA:40523 {source="skos:exactMatch"}
+xref: RHEA:51848 {source="skos:narrowMatch"}
 xref: RHEA:75711 {source="skos:narrowMatch"}
 is_a: GO:0000104 ! succinate dehydrogenase activity
 is_a: GO:0016635 ! oxidoreductase activity, acting on the CH-CH group of donors, quinone or related compound as acceptor
@@ -79266,6 +79267,7 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27915" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30193" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30805" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31897" xsd:anyURI
 
 [Term]
 id: GO:0008179
@@ -485815,12 +485817,14 @@ creation_date: 2025-09-29T23:16:32Z
 
 [Term]
 id: GO:0160308
-name: succinate dehydrogenase (FAD) activity
+name: obsolete succinate dehydrogenase (FAD) activity
 namespace: molecular_function
-def: "Catalysis of the reaction: FAD + succinate + H+ = fumarate + FADH2." [RHEA:30343, WIKIPEDIA:SDHA]
-xref: RHEA:30343 {source="skos:exactMatch"}
-is_a: GO:0000104 ! succinate dehydrogenase activity
+def: "OBSOLETE. Catalysis of the reaction: FAD + succinate + H+ = fumarate + FADH2." [RHEA:30343, WIKIPEDIA:SDHA]
+comment: The reason for obsoletion is that this term represents a partial reaction of the succinate dehydrogenase complex; the overall reaction is captured by GO:0008177 succinate dehydrogenase (quinone) activity.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/30805" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31897" xsd:anyURI
+is_obsolete: true
+consider: GO:0008177
 created_by: rynl
 creation_date: 2025-10-20T18:32:39Z
 
