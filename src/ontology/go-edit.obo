@@ -164008,14 +164008,15 @@ relationship: part_of GO:0009535 ! chloroplast thylakoid membrane
 
 [Term]
 id: GO:0030094
-name: plasma membrane-derived photosystem I
+name: cyanobacterial thylakoid photosystem I
 namespace: cellular_component
-def: "A protein complex located in the plasma membrane-derived thylakoid. The photosystem functions as a light-dependent plastocyanin-ferredoxin oxidoreductase, transferring electrons from plastocyanin to ferredoxin. Examples of this complex are found in bacterial species." [GOC:jid, GOC:mtg_sensu]
-synonym: "plasma membrane photosystem I" EXACT []
+def: "A photosystem I complex located in the cyanobacterial thylakoid membrane. The photosystem functions as a light-dependent plastocyanin-ferredoxin oxidoreductase, transferring electrons from plastocyanin to ferredoxin." [GOC:jid, GOC:mtg_sensu, PMID:20739411]
+synonym: "bacterial thylakoid photosystem I" EXACT []
+synonym: "plasma membrane photosystem I" RELATED []
+synonym: "plasma membrane-derived photosystem I" RELATED []
 intersection_of: GO:0009522 ! photosystem I
-intersection_of: part_of GO:0005886 ! plasma membrane
-relationship: part_of GO:0005737 ! cytoplasm
-relationship: part_of GO:0030075 ! cyanobacterial thylakoid
+intersection_of: part_of GO:0031676 ! cyanobacterial thylakoid membrane
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0030095
