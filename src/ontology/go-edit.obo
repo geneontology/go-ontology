@@ -291633,6 +291633,7 @@ id: GO:0046858
 name: chlorosome
 namespace: cellular_component
 def: "A large enclosure of aggregated pigment, typically bacteriochlorophyll c (BChl c), that acts as a light-harvesting antenna structure and is characteristic of green photosynthetic bacteria (e.g. Chlorobiaceae). The BChl aggregates are organized into lamellar elements by pigment-pigment rather than pigment-protein interactions. Chlorosomes also contain BChl a, carotenoids, quinones, lipids, and proteins, and are attached to the cytoplasmic membrane via a BChl a-containing protein baseplate." [ISBN:0198506732, PMID:14729689, PMID:15298919]
+comment: Chlorosomes are classified as membraneless organelles because they are enclosed by a lipid monolayer envelope (see GO:0033105 chlorosome envelope) rather than by a lipid bilayer membrane.
 xref: Wikipedia:Chlorosome
 is_a: GO:0043232 ! intracellular membraneless organelle
 is_a: onlyin:Union_0000004
