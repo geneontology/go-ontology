@@ -163835,6 +163835,7 @@ synonym: "bacterial thylakoid" EXACT []
 synonym: "plasma membrane-derived thylakoid" RELATED []
 is_a: GO:0009579 ! thylakoid
 is_a: onlyin:1117
+relationship: part_of GO:0005737 ! cytoplasm
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
