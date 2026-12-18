@@ -163828,12 +163828,14 @@ consider: GO:0042716
 
 [Term]
 id: GO:0030075
-name: bacterial thylakoid
+name: cyanobacterial thylakoid
 namespace: cellular_component
-def: "A thylakoid that is derived from and attached to, but not necessarily continuous with, the plasma membrane, and is not enclosed in a plastid. It bears the photosynthetic pigments in photosynthetic cyanobacteria." [GOC:mah, GOC:mtg_sensu]
-synonym: "plasma membrane-derived thylakoid" EXACT []
+def: "A thylakoid found in cyanobacteria and not enclosed in a plastid. It is an intracellular system of lipid bilayer membranes that bears the photosynthetic pigments and encloses a lumen. It is not continuous with the plasma membrane, although it may be in contact with it." [GOC:mah, GOC:mtg_sensu, PMID:20739411]
+synonym: "bacterial thylakoid" EXACT []
+synonym: "plasma membrane-derived thylakoid" RELATED []
 is_a: GO:0009579 ! thylakoid
-is_a: onlyin:2
+is_a: onlyin:1117
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0030076
@@ -164013,7 +164015,7 @@ synonym: "plasma membrane photosystem I" EXACT []
 intersection_of: GO:0009522 ! photosystem I
 intersection_of: part_of GO:0005886 ! plasma membrane
 relationship: part_of GO:0005737 ! cytoplasm
-relationship: part_of GO:0030075 ! bacterial thylakoid
+relationship: part_of GO:0030075 ! cyanobacterial thylakoid
 
 [Term]
 id: GO:0030095
@@ -164031,7 +164033,7 @@ namespace: cellular_component
 def: "A protein complex, located in the membrane-derived thylakoid, containing the P680 reaction center. In the light, PSII functions as a water-plastoquinone oxidoreductase, transferring electrons from water to plastoquinone." [GOC:jid, GOC:mtg_sensu]
 synonym: "plasma membrane photosystem II" EXACT []
 intersection_of: GO:0009523 ! photosystem II
-intersection_of: part_of GO:0030075 ! bacterial thylakoid
+intersection_of: part_of GO:0030075 ! cyanobacterial thylakoid
 relationship: part_of GO:0005737 ! cytoplasm
 relationship: part_of GO:0005886 ! plasma membrane
 
@@ -180971,15 +180973,18 @@ relationship: part_of GO:0043292 ! contractile muscle fiber
 
 [Term]
 id: GO:0031676
-name: plasma membrane-derived thylakoid membrane
+name: cyanobacterial thylakoid membrane
 namespace: cellular_component
-def: "The pigmented membrane of a plasma membrane-derived thylakoid." [GOC:mah, GOC:mtg_sensu]
-synonym: "plasma membrane thylakoid membrane" EXACT []
+def: "The pigmented membrane of a cyanobacterial thylakoid." [GOC:mah, GOC:mtg_sensu]
+synonym: "bacterial thylakoid membrane" EXACT []
+synonym: "plasma membrane thylakoid membrane" RELATED []
+synonym: "plasma membrane-derived thylakoid membrane" RELATED []
 is_a: GO:0042651 ! thylakoid membrane
 is_a: GO:0042717 ! plasma membrane-derived chromatophore membrane
 relationship: part_of GO:0005886 ! plasma membrane
-relationship: part_of GO:0030075 ! bacterial thylakoid
+relationship: part_of GO:0030075 ! cyanobacterial thylakoid
 relationship: part_of GO:0043226 ! organelle
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0031679
@@ -183809,14 +183814,17 @@ relationship: part_of GO:0031976 ! plastid thylakoid
 
 [Term]
 id: GO:0031979
-name: plasma membrane-derived thylakoid lumen
+name: cyanobacterial thylakoid lumen
 namespace: cellular_component
-def: "The volume enclosed by a plasma membrane-derived thylakoid." [GOC:mah, GOC:mtg_sensu]
-synonym: "plasma membrane thylakoid lumen" EXACT []
+def: "The volume enclosed by a cyanobacterial thylakoid membrane." [GOC:mah, GOC:mtg_sensu]
+synonym: "bacterial thylakoid lumen" EXACT []
+synonym: "plasma membrane thylakoid lumen" RELATED []
+synonym: "plasma membrane-derived thylakoid lumen" RELATED []
 is_a: GO:0031977 ! thylakoid lumen
 is_a: GO:0060205 ! cytoplasmic vesicle lumen
 relationship: part_of GO:0005886 ! plasma membrane
-relationship: part_of GO:0030075 ! bacterial thylakoid
+relationship: part_of GO:0030075 ! cyanobacterial thylakoid
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0031981
@@ -313452,9 +313460,9 @@ synonym: "RubisCO complex" BROAD []
 is_a: GO:0048494 ! chromatophore ribulose bisphosphate carboxylase complex
 is_a: onlyin:1117
 intersection_of: GO:0048492 ! ribulose bisphosphate carboxylase complex
-intersection_of: part_of GO:0030075 ! bacterial thylakoid
+intersection_of: part_of GO:0030075 ! cyanobacterial thylakoid
 relationship: part_of GO:0005886 ! plasma membrane
-relationship: part_of GO:0030075 ! bacterial thylakoid
+relationship: part_of GO:0030075 ! cyanobacterial thylakoid
 
 [Term]
 id: GO:0048494
