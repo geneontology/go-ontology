@@ -396355,11 +396355,11 @@ creation_date: 2010-01-28T04:48:56Z
 id: GO:0071588
 name: hydrogen peroxide mediated signaling pathway
 namespace: biological_process
-def: "The series of molecular signals mediated by the detection of hydrogen peroxide (H2O2)." [GOC:mah, PMID:17043891]
+def: "A signal transduction process in which hydrogen peroxide (H2O2) acts as the signal. A dedicated sensor detects it, either a receptor or a protein whose thiols are oxidized by H2O2, and relays the signal to downstream effectors." [GOC:mah, PMID:12437921, PMID:17043891, PMID:32076270]
 synonym: "H2O2 mediated signaling pathway" EXACT [GOC:mah]
 synonym: "hydrogen peroxide mediated signalling pathway" EXACT [GOC:mah]
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28060" xsd:anyURI
 is_a: GO:0007165 ! signal transduction
-is_a: neverin:4751
 created_by: mah
 creation_date: 2010-01-29T11:18:58Z
 
