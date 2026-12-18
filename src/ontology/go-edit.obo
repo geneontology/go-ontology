@@ -68441,22 +68441,23 @@ is_obsolete: true
 
 [Term]
 id: GO:0006760
-name: folic acid-containing compound metabolic process
+name: folate-containing compound metabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways involving a folic acid-containing compound, i.e. any of a group of heterocyclic compounds based on the pteroic acid skeleton conjugated with one or more L-glutamic acid or L-glutamate units." [GOC:ai, GOC:mah]
+def: "The chemical reactions and pathways involving a folate-containing compound, i.e. any of a group of heterocyclic compounds based on the pteroic acid skeleton conjugated with one or more L-glutamic acid or L-glutamate units." [GOC:ai, GOC:mah]
 synonym: "folate and derivative metabolic process" EXACT []
 synonym: "folate and derivative metabolism" EXACT []
-synonym: "folate-containing compound metabolic process" EXACT []
 synonym: "folate-containing compound metabolism" EXACT []
-synonym: "folic acid and derivative metabolic process" EXACT []
-synonym: "folic acid and derivative metabolism" EXACT []
-synonym: "folic acid-containing compound metabolism" EXACT []
+synonym: "folic acid and derivative metabolic process" RELATED []
+synonym: "folic acid and derivative metabolism" RELATED []
+synonym: "folic acid-containing compound metabolic process" RELATED []
+synonym: "folic acid-containing compound metabolism" RELATED []
 synonym: "vitamin B9 and derivative metabolic process" EXACT []
 synonym: "vitamin B9 and derivative metabolism" EXACT []
 synonym: "vitamin M and derivative metabolic process" EXACT []
 synonym: "vitamin M and derivative metabolism" EXACT []
 intersection_of: GO:0008152 ! metabolic process
 intersection_of: has_primary_input_or_output CHEBI:37445 ! folic acids
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33117" xsd:anyURI
 
 [Term]
 id: GO:0006761
@@ -94439,46 +94440,48 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0009396
-name: folic acid-containing compound biosynthetic process
+name: folate-containing compound biosynthetic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the formation of folic acid and its derivatives." [GOC:ai]
+def: "The chemical reactions and pathways resulting in the formation of folate and its derivatives." [GOC:ai]
 synonym: "folate and derivative biosynthesis" EXACT []
 synonym: "folate and derivative biosynthetic process" EXACT []
 synonym: "folate-containing compound biosynthesis" EXACT []
-synonym: "folate-containing compound biosynthetic process" EXACT []
-synonym: "folic acid and derivative biosynthesis" EXACT []
-synonym: "folic acid and derivative biosynthetic process" EXACT []
-synonym: "folic acid-containing compound anabolism" EXACT []
-synonym: "folic acid-containing compound biosynthesis" EXACT []
-synonym: "folic acid-containing compound formation" EXACT []
-synonym: "folic acid-containing compound synthesis" EXACT []
+synonym: "folic acid and derivative biosynthesis" RELATED []
+synonym: "folic acid and derivative biosynthetic process" RELATED []
+synonym: "folic acid-containing compound anabolism" RELATED []
+synonym: "folic acid-containing compound biosynthesis" RELATED []
+synonym: "folic acid-containing compound biosynthetic process" RELATED []
+synonym: "folic acid-containing compound formation" RELATED []
+synonym: "folic acid-containing compound synthesis" RELATED []
 synonym: "vitamin B9 and derivative biosynthesis" EXACT []
 synonym: "vitamin B9 and derivative biosynthetic process" EXACT []
 synonym: "vitamin M and derivative biosynthesis" EXACT []
 synonym: "vitamin M and derivative biosynthetic process" EXACT []
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:37445 ! folic acids
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33117" xsd:anyURI
 
 [Term]
 id: GO:0009397
-name: folic acid-containing compound catabolic process
+name: folate-containing compound catabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the breakdown of folic acid and its derivatives." [GOC:ai]
+def: "The chemical reactions and pathways resulting in the breakdown of folate and its derivatives." [GOC:ai]
 synonym: "folate and derivative catabolic process" EXACT []
 synonym: "folate and derivative catabolism" EXACT []
-synonym: "folate-containing compound catabolic process" EXACT []
 synonym: "folate-containing compound catabolism" EXACT []
-synonym: "folic acid and derivative catabolic process" EXACT []
-synonym: "folic acid and derivative catabolism" EXACT []
-synonym: "folic acid-containing compound breakdown" EXACT []
-synonym: "folic acid-containing compound catabolism" EXACT []
-synonym: "folic acid-containing compound degradation" EXACT []
+synonym: "folic acid and derivative catabolic process" RELATED []
+synonym: "folic acid and derivative catabolism" RELATED []
+synonym: "folic acid-containing compound breakdown" RELATED []
+synonym: "folic acid-containing compound catabolic process" RELATED []
+synonym: "folic acid-containing compound catabolism" RELATED []
+synonym: "folic acid-containing compound degradation" RELATED []
 synonym: "vitamin B9 and derivative catabolic process" EXACT []
 synonym: "vitamin B9 and derivative catabolism" EXACT []
 synonym: "vitamin M and derivative catabolic process" EXACT []
 synonym: "vitamin M and derivative catabolism" EXACT []
 intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:37445 ! folic acids
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33117" xsd:anyURI
 
 [Term]
 id: GO:0009398
@@ -289663,57 +289666,61 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0046655
-name: folic acid metabolic process
+name: folate metabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways involving folic acid, pteroylglutamic acid. Folic acid is widely distributed as a member of the vitamin B complex and is essential for the synthesis of purine and pyrimidines." [ISBN:0198506732]
-synonym: "folate metabolic process" EXACT []
+def: "The chemical reactions and pathways involving folate (pteroylglutamate). Folate is widely distributed as a member of the vitamin B complex and is essential for the synthesis of purine and pyrimidines." [ISBN:0198506732]
 synonym: "folate metabolism" EXACT []
-synonym: "folic acid metabolism" EXACT []
-synonym: "vitamin B9 metabolic process" EXACT []
-synonym: "vitamin B9 metabolism" EXACT []
-synonym: "vitamin M metabolic process" EXACT []
-synonym: "vitamin M metabolism" EXACT []
+synonym: "folic acid metabolic process" RELATED []
+synonym: "folic acid metabolism" RELATED []
+synonym: "vitamin B9 metabolic process" BROAD []
+synonym: "vitamin B9 metabolism" BROAD []
+synonym: "vitamin M metabolic process" RELATED []
+synonym: "vitamin M metabolism" RELATED []
 intersection_of: GO:0008152 ! metabolic process
 intersection_of: has_primary_input_or_output CHEBI:62501 ! folate(2-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33117" xsd:anyURI
 
 [Term]
 id: GO:0046656
-name: folic acid biosynthetic process
+name: folate biosynthetic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the formation of folic acid, pteroylglutamic acid." [GOC:ai]
+def: "The chemical reactions and pathways resulting in the formation of folate (pteroylglutamate), a vitamin B9 compound composed of a pterin, 4-aminobenzoate and L-glutamate." [GOC:ai, PMID:21275646]
 synonym: "folate biosynthesis" EXACT []
-synonym: "folate biosynthetic process" EXACT []
-synonym: "folic acid anabolism" EXACT []
-synonym: "folic acid biosynthesis" EXACT []
-synonym: "folic acid formation" EXACT []
-synonym: "folic acid synthesis" EXACT []
-synonym: "vitamin B9 biosynthesis" EXACT []
-synonym: "vitamin B9 biosynthetic process" EXACT []
-synonym: "vitamin M biosynthesis" EXACT []
-synonym: "vitamin M biosynthetic process" EXACT []
-xref: Wikipedia:Folic_acid
+synonym: "folic acid anabolism" RELATED []
+synonym: "folic acid biosynthesis" RELATED []
+synonym: "folic acid biosynthetic process" RELATED []
+synonym: "folic acid formation" RELATED []
+synonym: "folic acid synthesis" RELATED []
+synonym: "vitamin B9 biosynthesis" BROAD []
+synonym: "vitamin B9 biosynthetic process" BROAD []
+synonym: "vitamin M biosynthesis" RELATED []
+synonym: "vitamin M biosynthetic process" RELATED []
+xref: Wikipedia:Folate
 is_a: GO:0042364 ! water-soluble vitamin biosynthetic process
+is_a: neverin:33208 {source="PMID:21275646"}
 intersection_of: GO:0009058 ! biosynthetic process
 intersection_of: has_primary_output CHEBI:62501 ! folate(2-)
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/28388" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33117" xsd:anyURI
 
 [Term]
 id: GO:0046657
-name: folic acid catabolic process
+name: folate catabolic process
 namespace: biological_process
-def: "The chemical reactions and pathways resulting in the breakdown of folic acid, pteroylglutamic acid." [GOC:ai]
-synonym: "folate catabolic process" EXACT []
+def: "The chemical reactions and pathways resulting in the breakdown of folate (pteroylglutamate)." [GOC:ai]
 synonym: "folate catabolism" EXACT []
-synonym: "folic acid breakdown" EXACT []
-synonym: "folic acid catabolism" EXACT []
-synonym: "folic acid degradation" EXACT []
-synonym: "vitamin B9 catabolic process" EXACT []
-synonym: "vitamin B9 catabolism" EXACT []
-synonym: "vitamin M catabolic process" EXACT []
-synonym: "vitamin M catabolism" EXACT []
+synonym: "folic acid breakdown" RELATED []
+synonym: "folic acid catabolic process" RELATED []
+synonym: "folic acid catabolism" RELATED []
+synonym: "folic acid degradation" RELATED []
+synonym: "vitamin B9 catabolic process" BROAD []
+synonym: "vitamin B9 catabolism" BROAD []
+synonym: "vitamin M catabolic process" RELATED []
+synonym: "vitamin M catabolism" RELATED []
 is_a: GO:0042365 ! water-soluble vitamin catabolic process
 intersection_of: GO:0009056 ! catabolic process
 intersection_of: has_primary_input CHEBI:62501 ! folate(2-)
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33117" xsd:anyURI
 
 [Term]
 id: GO:0046658
