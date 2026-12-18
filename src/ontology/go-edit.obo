@@ -313452,18 +313452,17 @@ relationship: part_of GO:0005737 ! cytoplasm
 
 [Term]
 id: GO:0048493
-name: plasma membrane-derived thylakoid ribulose bisphosphate carboxylase complex
+name: obsolete plasma membrane-derived thylakoid ribulose bisphosphate carboxylase complex
 namespace: cellular_component
-def: "A complex, located in the plasma membrane-derived thylakoid, containing either both large and small subunits or just small subunits. It carries out the activity of producing 3-phosphoglycerate from carbon dioxide and ribulose-1,5-bisphosphate." [GOC:mlg, GOC:mtg_sensu]
+def: "OBSOLETE. A complex, located in the plasma membrane-derived thylakoid, containing either both large and small subunits or just small subunits. It carries out the activity of producing 3-phosphoglycerate from carbon dioxide and ribulose-1,5-bisphosphate." [GOC:mlg, GOC:mtg_sensu]
+comment: The reason for obsoletion is that ribulose bisphosphate carboxylase is not located in the thylakoid; in cyanobacteria it is found in the cytoplasm and in carboxysomes.
 synonym: "plasma membrane ribulose bisphosphate carboxylase complex" EXACT []
 synonym: "ribulose bisphosphate carboxylase complex" BROAD []
 synonym: "RubisCO complex" BROAD []
-is_a: GO:0048494 ! chromatophore ribulose bisphosphate carboxylase complex
-is_a: onlyin:1117
-intersection_of: GO:0048492 ! ribulose bisphosphate carboxylase complex
-intersection_of: part_of GO:0030075 ! cyanobacterial thylakoid
-relationship: part_of GO:0005886 ! plasma membrane
-relationship: part_of GO:0030075 ! cyanobacterial thylakoid
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
+is_obsolete: true
+consider: GO:0031470
+consider: GO:0048492
 
 [Term]
 id: GO:0048494
