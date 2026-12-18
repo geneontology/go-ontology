@@ -164029,14 +164029,15 @@ relationship: part_of GO:0009535 ! chloroplast thylakoid membrane
 
 [Term]
 id: GO:0030096
-name: plasma membrane-derived thylakoid photosystem II
+name: cyanobacterial thylakoid photosystem II
 namespace: cellular_component
-def: "A protein complex, located in the membrane-derived thylakoid, containing the P680 reaction center. In the light, PSII functions as a water-plastoquinone oxidoreductase, transferring electrons from water to plastoquinone." [GOC:jid, GOC:mtg_sensu]
-synonym: "plasma membrane photosystem II" EXACT []
+def: "A photosystem II complex located in the cyanobacterial thylakoid membrane, containing the P680 reaction center. In the light, PSII functions as a water-plastoquinone oxidoreductase, transferring electrons from water to plastoquinone." [GOC:jid, GOC:mtg_sensu, PMID:20739411]
+synonym: "bacterial thylakoid photosystem II" EXACT []
+synonym: "plasma membrane photosystem II" RELATED []
+synonym: "plasma membrane-derived thylakoid photosystem II" RELATED []
 intersection_of: GO:0009523 ! photosystem II
-intersection_of: part_of GO:0030075 ! cyanobacterial thylakoid
-relationship: part_of GO:0005737 ! cytoplasm
-relationship: part_of GO:0005886 ! plasma membrane
+intersection_of: part_of GO:0031676 ! cyanobacterial thylakoid membrane
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0030097
