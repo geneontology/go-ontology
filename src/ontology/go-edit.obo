@@ -180980,10 +180980,7 @@ synonym: "bacterial thylakoid membrane" EXACT []
 synonym: "plasma membrane thylakoid membrane" RELATED []
 synonym: "plasma membrane-derived thylakoid membrane" RELATED []
 is_a: GO:0042651 ! thylakoid membrane
-is_a: GO:0042717 ! plasma membrane-derived chromatophore membrane
-relationship: part_of GO:0005886 ! plasma membrane
 relationship: part_of GO:0030075 ! cyanobacterial thylakoid
-relationship: part_of GO:0043226 ! organelle
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
@@ -183821,8 +183818,6 @@ synonym: "bacterial thylakoid lumen" EXACT []
 synonym: "plasma membrane thylakoid lumen" RELATED []
 synonym: "plasma membrane-derived thylakoid lumen" RELATED []
 is_a: GO:0031977 ! thylakoid lumen
-is_a: GO:0060205 ! cytoplasmic vesicle lumen
-relationship: part_of GO:0005886 ! plasma membrane
 relationship: part_of GO:0030075 ! cyanobacterial thylakoid
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
