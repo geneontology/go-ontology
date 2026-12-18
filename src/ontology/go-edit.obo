@@ -247829,12 +247829,13 @@ is_obsolete: true
 id: GO:0042716
 name: plasma membrane-derived chromatophore
 namespace: cellular_component
-def: "A pigment-bearing structure that is derived from the cytoplasmic membrane, sometimes consisting of simple invaginations and sometimes a complete vesicle. This component is found in certain photosynthetic bacteria and cyanobacteria." [GOC:jl, ISBN:0395825172, PMID:11867431]
+def: "A pigment-bearing structure that is derived from the cytoplasmic membrane, sometimes consisting of simple invaginations and sometimes a complete vesicle. This component is found in purple bacteria and certain other anoxygenic photosynthetic bacteria; it is distinct from the thylakoids of cyanobacteria, which are not continuous with the plasma membrane." [GOC:jl, ISBN:0395825172, PMID:11867431, PMID:20739411]
 comment: Note that this structure is distinct from the chromoplast of plants, which is also sometimes called a chromatophore; it also should not be confused with the specialized pigment-producing cells known as chromatophores, found in fish and amphibian skin.
 synonym: "chromatophore vesicle" RELATED []
 is_a: GO:0110165 ! cellular anatomical structure
 is_a: onlyin:2
 relationship: part_of GO:0005737 ! cytoplasm
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0042717
