@@ -379691,8 +379691,8 @@ namespace: cellular_component
 def: "The lipid bilayer membrane of any thylakoid within an organellar chromatophore." [GOC:mah]
 synonym: "Paulinella-type chromatophore thylakoid membrane" EXACT [GOC:mah]
 is_a: GO:0042651 ! thylakoid membrane
-relationship: part_of GO:0031410 ! cytoplasmic vesicle
 relationship: part_of GO:0070116 ! organellar chromatophore thylakoid
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0070119
