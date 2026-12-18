@@ -210863,7 +210863,7 @@ is_a: GO:0016020 ! membrane
 is_a: neverin:33208
 is_a: neverin:4751
 relationship: capable_of_part_of GO:0015979 ! photosynthesis
-relationship: part_of GO:0009579 ! thylakoid
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0034358
@@ -247220,6 +247220,7 @@ name: thylakoid membrane
 namespace: cellular_component
 def: "The pigmented membrane of any thylakoid." [GOC:jl, GOC:pr]
 is_a: GO:0034357 ! photosynthetic membrane
+relationship: part_of GO:0009579 ! thylakoid
 
 [Term]
 id: GO:0042652
