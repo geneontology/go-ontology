@@ -96370,8 +96370,7 @@ relationship: part_of GO:0009513 ! etioplast
 id: GO:0009579
 name: thylakoid
 namespace: cellular_component
-def: "A membranous cellular structure that bears the photosynthetic pigments in plants, algae, and cyanobacteria. In cyanobacteria thylakoids are of various shapes and are attached to, or continuous with, the plasma membrane. In eukaryotes they are flattened, membrane-bounded disk-like structures located in the chloroplasts; in the chloroplasts of higher plants the thylakoids form dense stacks called grana. Isolated thylakoid preparations can carry out photosynthetic electron transport and the associated phosphorylation." [GOC:ds, GOC:mtg_sensu, ISBN:0198506732]
-comment: A thylakoid is not considered an organelle, but some thylakoids are part of organelles.
+def: "A membranous cellular structure that bears the photosynthetic pigments in plants, algae, and cyanobacteria. In cyanobacteria thylakoids form an internal membrane system of various shapes that is distinct from, though it may contact, the plasma membrane. In eukaryotes they are flattened, membrane-bounded disk-like structures located in the chloroplasts; in the chloroplasts of higher plants the thylakoids form dense stacks called grana. Isolated thylakoid preparations can carry out photosynthetic electron transport and the associated phosphorylation." [GOC:ds, GOC:mtg_sensu, ISBN:0198506732, PMID:20739411]
 subset: goslim_chembl
 subset: goslim_generic
 subset: goslim_metagenomics
@@ -96382,9 +96381,10 @@ subset: goslim_prokaryote
 subset: goslim_prokaryote_ribbon
 synonym: "photosynthetic membrane" RELATED []
 xref: Wikipedia:Thylakoid
-is_a: GO:0043232 ! intracellular membraneless organelle
+is_a: GO:0043231 ! intracellular membrane-bounded organelle
 is_a: neverin:33208
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/13958" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0009580
