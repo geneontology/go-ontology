@@ -7,7 +7,7 @@
 
 ## Right
 - Ontology IRI: `http://purl.obolibrary.org/obo/go.owl`
-- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-18/go.owl`
+- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-19/go.owl`
 - Loaded from: `file:/__w/go-ontology/go-ontology/src/ontology/go.ofn`
 
 ### Ontology imports 
@@ -19,7 +19,7 @@
 - [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-07-26" 
 
 #### Added
-- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-18" 
+- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-19" 
 
 
 ### 'de novo' NAD+ biosynthetic process from L-aspartate `http://purl.obolibrary.org/obo/GO_0034628`
@@ -22034,6 +22034,152 @@
 
 
 
+### folic acid biosynthetic process `http://purl.obolibrary.org/obo/GO_0046656`
+#### Removed
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Wikipedia:Folic_acid" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folate biosynthetic process" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid anabolism" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid biosynthesis" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid formation" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid synthesis" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "vitamin B9 biosynthesis" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "vitamin B9 biosynthetic process" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "vitamin M biosynthesis" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "vitamin M biosynthetic process" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the formation of folic acid, pteroylglutamic acid." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [label](http://www.w3.org/2000/01/rdf-schema#label) "folic acid biosynthetic process" 
+
+#### Added
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33117"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_broad_synonym](http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym) "vitamin B9 biosynthesis" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_broad_synonym](http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym) "vitamin B9 biosynthetic process" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Wikipedia:Folate" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid anabolism" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid biosynthesis" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid biosynthetic process" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid formation" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid synthesis" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "vitamin M biosynthesis" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "vitamin M biosynthetic process" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the formation of folate (pteroylglutamate), a vitamin B9 compound composed of a pterin, 4-aminobenzoate and L-glutamate." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21275646" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [folic acid biosynthetic process](http://purl.obolibrary.org/obo/GO_0046656) [label](http://www.w3.org/2000/01/rdf-schema#label) "folate biosynthetic process" 
+
+
+### folic acid catabolic process `http://purl.obolibrary.org/obo/GO_0046657`
+#### Removed
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folate catabolic process" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid breakdown" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid catabolism" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid degradation" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "vitamin B9 catabolic process" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "vitamin B9 catabolism" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "vitamin M catabolic process" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "vitamin M catabolism" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the breakdown of folic acid, pteroylglutamic acid." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [label](http://www.w3.org/2000/01/rdf-schema#label) "folic acid catabolic process" 
+
+#### Added
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33117"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_broad_synonym](http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym) "vitamin B9 catabolic process" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_broad_synonym](http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym) "vitamin B9 catabolism" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid breakdown" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid catabolic process" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid catabolism" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid degradation" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "vitamin M catabolic process" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "vitamin M catabolism" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the breakdown of folate (pteroylglutamate)." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [folic acid catabolic process](http://purl.obolibrary.org/obo/GO_0046657) [label](http://www.w3.org/2000/01/rdf-schema#label) "folate catabolic process" 
+
+
+### folic acid metabolic process `http://purl.obolibrary.org/obo/GO_0046655`
+#### Removed
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folate metabolic process" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid metabolism" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "vitamin B9 metabolic process" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "vitamin B9 metabolism" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "vitamin M metabolic process" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "vitamin M metabolism" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways involving folic acid, pteroylglutamic acid. Folic acid is widely distributed as a member of the vitamin B complex and is essential for the synthesis of purine and pyrimidines." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [label](http://www.w3.org/2000/01/rdf-schema#label) "folic acid metabolic process" 
+
+#### Added
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33117"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [has_broad_synonym](http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym) "vitamin B9 metabolic process" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [has_broad_synonym](http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym) "vitamin B9 metabolism" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid metabolic process" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid metabolism" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "vitamin M metabolic process" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "vitamin M metabolism" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways involving folate (pteroylglutamate). Folate is widely distributed as a member of the vitamin B complex and is essential for the synthesis of purine and pyrimidines." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
+
+- [folic acid metabolic process](http://purl.obolibrary.org/obo/GO_0046655) [label](http://www.w3.org/2000/01/rdf-schema#label) "folate metabolic process" 
+
+
 ### folic acid receptor activity `http://purl.obolibrary.org/obo/GO_0061714`
 #### Removed
 - [folic acid receptor activity](http://purl.obolibrary.org/obo/GO_0061714) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-8940134" 
@@ -22052,6 +22198,126 @@
 - [folic acid transmembrane transporter activity](http://purl.obolibrary.org/obo/GO_0008517) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-200720" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "SLC25A32 transports THF from mitochondrial matrix to cytosol" 
 
+
+
+### folic acid-containing compound biosynthetic process `http://purl.obolibrary.org/obo/GO_0009396`
+#### Removed
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folate-containing compound biosynthetic process" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid and derivative biosynthesis" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid and derivative biosynthetic process" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid-containing compound anabolism" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid-containing compound biosynthesis" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid-containing compound formation" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid-containing compound synthesis" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the formation of folic acid and its derivatives." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [label](http://www.w3.org/2000/01/rdf-schema#label) "folic acid-containing compound biosynthetic process" 
+
+#### Added
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33117"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid and derivative biosynthesis" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid and derivative biosynthetic process" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid-containing compound anabolism" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid-containing compound biosynthesis" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid-containing compound biosynthetic process" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid-containing compound formation" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid-containing compound synthesis" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the formation of folate and its derivatives." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [folic acid-containing compound biosynthetic process](http://purl.obolibrary.org/obo/GO_0009396) [label](http://www.w3.org/2000/01/rdf-schema#label) "folate-containing compound biosynthetic process" 
+
+
+### folic acid-containing compound catabolic process `http://purl.obolibrary.org/obo/GO_0009397`
+#### Removed
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folate-containing compound catabolic process" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid and derivative catabolic process" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid and derivative catabolism" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid-containing compound breakdown" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid-containing compound catabolism" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid-containing compound degradation" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the breakdown of folic acid and its derivatives." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [label](http://www.w3.org/2000/01/rdf-schema#label) "folic acid-containing compound catabolic process" 
+
+#### Added
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33117"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid and derivative catabolic process" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid and derivative catabolism" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid-containing compound breakdown" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid-containing compound catabolic process" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid-containing compound catabolism" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid-containing compound degradation" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the breakdown of folate and its derivatives." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [folic acid-containing compound catabolic process](http://purl.obolibrary.org/obo/GO_0009397) [label](http://www.w3.org/2000/01/rdf-schema#label) "folate-containing compound catabolic process" 
+
+
+### folic acid-containing compound metabolic process `http://purl.obolibrary.org/obo/GO_0006760`
+#### Removed
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folate-containing compound metabolic process" 
+
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid and derivative metabolic process" 
+
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid and derivative metabolism" 
+
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "folic acid-containing compound metabolism" 
+
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways involving a folic acid-containing compound, i.e. any of a group of heterocyclic compounds based on the pteroic acid skeleton conjugated with one or more L-glutamic acid or L-glutamate units." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [label](http://www.w3.org/2000/01/rdf-schema#label) "folic acid-containing compound metabolic process" 
+
+#### Added
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33117"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid and derivative metabolic process" 
+
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid and derivative metabolism" 
+
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid-containing compound metabolic process" 
+
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "folic acid-containing compound metabolism" 
+
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways involving a folate-containing compound, i.e. any of a group of heterocyclic compounds based on the pteroic acid skeleton conjugated with one or more L-glutamic acid or L-glutamate units." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [folic acid-containing compound metabolic process](http://purl.obolibrary.org/obo/GO_0006760) [label](http://www.w3.org/2000/01/rdf-schema#label) "folate-containing compound metabolic process" 
 
 
 ### folic acid:proton symporter activity `http://purl.obolibrary.org/obo/GO_0140211`
@@ -26109,6 +26375,26 @@
 - [hydro-lyase activity](http://purl.obolibrary.org/obo/GO_0016836) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-2161659" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "PGE2 is dehydrated to PGA2" 
 
+
+
+### hydrogen peroxide mediated signaling pathway `http://purl.obolibrary.org/obo/GO_0071588`
+#### Removed
+- [hydrogen peroxide mediated signaling pathway](http://purl.obolibrary.org/obo/GO_0071588) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The series of molecular signals mediated by the detection of hydrogen peroxide (H2O2)." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:17043891" 
+
+#### Added
+- [hydrogen peroxide mediated signaling pathway](http://purl.obolibrary.org/obo/GO_0071588) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/28060"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [hydrogen peroxide mediated signaling pathway](http://purl.obolibrary.org/obo/GO_0071588) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A signal transduction process in which hydrogen peroxide (H2O2) acts as the signal. A dedicated sensor detects it, either a receptor or a protein whose thiols are oxidized by H2O2, and relays the signal to downstream effectors." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32076270" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:12437921" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:17043891" 
 
 
 ### hydrogen selenide methyltransferase activity `http://purl.obolibrary.org/obo/GO_0098614`
