@@ -366300,7 +366300,7 @@ def: "OBSOLETE. Any process that decreases the rate, frequency, or extent of bud
 comment: This term was obsoleted because it is a pre-composed term that should be captured as a GO-CAM model.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0060441
+consider: GO:0061048
 created_by: dph
 creation_date: 2010-05-05T11:20:42Z
 
@@ -402303,7 +402303,7 @@ def: "OBSOLETE. Any process that reduces the frequency, rate or extent of branch
 comment: This term was obsoleted because it is a pre-composed term that should be captured as a GO-CAM model.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0060602
+consider: GO:0090191
 created_by: mah
 creation_date: 2010-02-10T01:52:09Z
 
