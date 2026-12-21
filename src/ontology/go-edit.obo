@@ -29981,7 +29981,7 @@ namespace: biological_process
 def: "The orderly movement of a chondrocyte from one site to another that contributes to the shaping of growth plate cartilage in an endochondral bone." [GOC:ascb_2009, GOC:dph, GOC:tb]
 is_a: GO:0016477 ! cell migration
 relationship: part_of GO:0003422 ! growth plate cartilage morphogenesis
-relationship: part_of GO:0060029 ! convergent extension involved in organogenesis
+relationship: part_of GO:0060026 ! convergent extension
 created_by: dph
 creation_date: 2009-12-22T11:52:32Z
 
@@ -160945,14 +160945,14 @@ relationship: part_of GO:0021903 ! rostrocaudal neural tube patterning
 
 [Term]
 id: GO:0022007
-name: convergent extension involved in neural plate elongation
+name: obsolete convergent extension involved in neural plate elongation
 namespace: biological_process
-def: "The process of directed cell movement in the neural plate resulting in tissue elongation via intercalation of adjacent cells in an epithelial sheet at the midline, leading to narrowing and lengthening of the neural plate." [GO_REF:0000021, GOC:cls, GOC:dgh, GOC:dph, GOC:jid, PMID:13679871, PMID:15806586]
-is_a: GO:0048598 ! embryonic morphogenesis
-is_a: GO:0060027 ! convergent extension involved in gastrulation
-is_a: GO:0060029 ! convergent extension involved in organogenesis
-intersection_of: GO:0060026 ! convergent extension
-intersection_of: part_of GO:0014022 ! neural plate elongation
+def: "OBSOLETE. The process of directed cell movement in the neural plate resulting in tissue elongation via intercalation of adjacent cells in an epithelial sheet at the midline, leading to narrowing and lengthening of the neural plate." [GO_REF:0000021, GOC:cls, GOC:dgh, GOC:dph, GOC:jid, PMID:13679871, PMID:15806586]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060026
+consider: GO:0014022
 
 [Term]
 id: GO:0022008
@@ -354589,30 +354589,38 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0060027
-name: convergent extension involved in gastrulation
+name: obsolete convergent extension involved in gastrulation
 namespace: biological_process
-def: "The morphogenetic process in which a tissue narrows along one axis and lengthens along the perpendicular axis, contributing to the shaping of the germ layers and the elongation of the embryo during gastrulation." [GOC:dph, PMID:12062082]
-is_a: GO:0048598 ! embryonic morphogenesis
-intersection_of: GO:0060026 ! convergent extension
-intersection_of: part_of GO:0007369 ! gastrulation
+def: "OBSOLETE. The morphogenetic process in which a tissue narrows along one axis and lengthens along the perpendicular axis, contributing to the shaping of the germ layers and the elongation of the embryo during gastrulation." [GOC:dph, PMID:12062082]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33044" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060026
+consider: GO:0007369
 
 [Term]
 id: GO:0060028
-name: convergent extension involved in axis elongation
+name: obsolete convergent extension involved in axis elongation
 namespace: biological_process
-def: "The morphogenetic process in which an epithelium narrows along one axis and lengthens in a perpendicular axis contributing to the lengthening of the axis of an organism." [GOC:dph, PMID:12062082]
-intersection_of: GO:0060026 ! convergent extension
-intersection_of: part_of GO:0003401 ! body axis elongation
+def: "OBSOLETE. The morphogenetic process in which an epithelium narrows along one axis and lengthens in a perpendicular axis contributing to the lengthening of the axis of an organism." [GOC:dph, PMID:12062082]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060026
+consider: GO:0003401
 
 [Term]
 id: GO:0060029
-name: convergent extension involved in organogenesis
+name: obsolete convergent extension involved in organogenesis
 namespace: biological_process
-def: "The morphogenetic process in which a tissue narrows along one axis and lengthens along the perpendicular axis, contributing to the shaping of an organ." [GOC:dph, PMID:12062082]
-intersection_of: GO:0060026 ! convergent extension
-intersection_of: part_of GO:0048513 ! animal organ development
+def: "OBSOLETE. The morphogenetic process in which a tissue narrows along one axis and lengthens along the perpendicular axis, contributing to the shaping of an organ." [GOC:dph, PMID:12062082]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33044" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060026
+consider: GO:0048513
 
 [Term]
 id: GO:0060030
@@ -354620,7 +354628,7 @@ name: dorsal convergence
 namespace: biological_process
 def: "The directed migration of individual cells and small groups of cells toward the dorsal midline during gastrulation. This process does not require cell rearrangement." [GOC:dgf, GOC:dph, PMID:12062082]
 is_a: GO:0042074 ! cell migration involved in gastrulation
-relationship: part_of GO:0060027 ! convergent extension involved in gastrulation
+relationship: part_of GO:0060026 ! convergent extension
 
 [Term]
 id: GO:0060031
@@ -354628,7 +354636,7 @@ name: mediolateral intercalation
 namespace: biological_process
 def: "The interdigitation of cells along the mediolateral axis during gastrulation." [GOC:dgf, GOC:dph, PMID:12062082]
 is_a: GO:0042074 ! cell migration involved in gastrulation
-relationship: part_of GO:0060027 ! convergent extension involved in gastrulation
+relationship: part_of GO:0060026 ! convergent extension
 
 [Term]
 id: GO:0060032
@@ -358795,12 +358803,14 @@ intersection_of: part_of GO:0007424 ! open tracheal system development
 
 [Term]
 id: GO:0060447
-name: bud outgrowth involved in lung branching
+name: obsolete bud outgrowth involved in lung branching
 namespace: biological_process
-def: "The process in which a region of the lung epithelium initiates an outgrowth." [GOC:dph, GOC:mtg_lung]
+def: "OBSOLETE. The process in which a region of the lung epithelium initiates an outgrowth." [GOC:dph, GOC:mtg_lung]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
 synonym: "bud formation involved in lung branching" EXACT [GOC:dph, GOC:mtg_lung]
-is_a: GO:0060602 ! branch elongation of an epithelium
-relationship: part_of GO:0060441 ! epithelial tube branching involved in lung morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060441
 
 [Term]
 id: GO:0060448
@@ -358813,11 +358823,14 @@ intersection_of: part_of GO:0060441 ! epithelial tube branching involved in lung
 
 [Term]
 id: GO:0060449
-name: bud elongation involved in lung branching
+name: obsolete bud elongation involved in lung branching
 namespace: biological_process
-def: "The process in which a bud in the lung grows out from the point where it is formed." [GOC:dph, GOC:mtg_lung]
-is_a: GO:0060602 ! branch elongation of an epithelium
-relationship: part_of GO:0060441 ! epithelial tube branching involved in lung morphogenesis
+def: "OBSOLETE. The process in which a bud in the lung grows out from the point where it is formed." [GOC:dph, GOC:mtg_lung]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060602
+consider: GO:0060441
 
 [Term]
 id: GO:0060450
@@ -359353,13 +359366,15 @@ relationship: part_of GO:0060428 ! lung epithelium development
 
 [Term]
 id: GO:0060503
-name: bud dilation involved in lung branching
+name: obsolete bud dilation involved in lung branching
 namespace: biological_process
-def: "The process in which a bud in the lung increases radially." [GOC:dph]
+def: "OBSOLETE. The process in which a bud in the lung increases radially." [GOC:dph]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
 synonym: "bud expansion" EXACT [GOC:dph]
-is_a: GO:0060560 ! developmental growth involved in morphogenesis
-relationship: part_of GO:0060441 ! epithelial tube branching involved in lung morphogenesis
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060560
+consider: GO:0060441
 
 [Term]
 id: GO:0060504
@@ -359510,11 +359525,14 @@ is_a: GO:0060740 ! prostate gland epithelium morphogenesis
 
 [Term]
 id: GO:0060517
-name: epithelial cell proliferation involved in prostatic bud elongation
+name: obsolete epithelial cell proliferation involved in prostatic bud elongation
 namespace: biological_process
-def: "The multiplication of epithelial cells, contributing to the expansion of the primary prostatic bud." [GOC:dph, PMID:18977204]
-intersection_of: GO:0050673 ! epithelial cell proliferation
-intersection_of: part_of GO:0060516 ! primary prostatic bud elongation
+def: "OBSOLETE. The multiplication of epithelial cells, contributing to the expansion of the primary prostatic bud." [GOC:dph, PMID:18977204]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0050673
+consider: GO:0060516
 
 [Term]
 id: GO:0060518
@@ -360406,13 +360424,15 @@ creation_date: 2009-05-13T12:04:53Z
 
 [Term]
 id: GO:0060598
-name: dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis
+name: obsolete dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis
 namespace: biological_process
-def: "The process in which the terminal end of a mammary duct bifurcates." [GOC:dph, PMID:17120154]
+def: "OBSOLETE. The process in which the terminal end of a mammary duct bifurcates." [GOC:dph, PMID:17120154]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
 synonym: "primary mammary duct branching" EXACT [GOC:dph]
-intersection_of: GO:0060600 ! dichotomous subdivision of an epithelial terminal unit
-intersection_of: part_of GO:0060751 ! branch elongation involved in mammary gland duct branching
-relationship: part_of GO:0060444 ! branching involved in mammary gland duct morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060600
+consider: GO:0060444
 created_by: dph
 creation_date: 2009-05-13T12:16:29Z
 
@@ -361045,7 +361065,7 @@ id: GO:0060654
 name: mammary gland cord elongation
 namespace: biological_process
 def: "The process in which the mammary gland sprout grows along its axis." [GOC:dph, PMID:12558599]
-is_a: GO:0060751 ! branch elongation involved in mammary gland duct branching
+is_a: GO:0060602 ! branch elongation of an epithelium
 relationship: part_of GO:0060652 ! mammary gland cord morphogenesis
 created_by: dph
 creation_date: 2009-05-29T09:26:15Z
@@ -361075,12 +361095,14 @@ creation_date: 2009-05-29T09:34:31Z
 
 [Term]
 id: GO:0060657
-name: regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling
+name: obsolete regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling
 namespace: biological_process
-def: "Any process that modulates the rate, frequency, or extent of mammary gland cord elongation as a result of a signal being created by a mesenchymal cell that is a precursor to the mammary fat and its subsequent reception and interpretation by an mammary cord epithelial cell." [GOC:dph, PMID:12558599]
+def: "OBSOLETE. Any process that modulates the rate, frequency, or extent of mammary gland cord elongation as a result of a signal being created by a mesenchymal cell that is a precursor to the mammary fat and its subsequent reception and interpretation by an mammary cord epithelial cell." [GOC:dph, PMID:12558599]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
 synonym: "regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signalling" EXACT [GOC:mah]
-is_a: GO:0007267 ! cell-cell signaling
-relationship: regulates GO:0060654 ! mammary gland cord elongation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060654
 created_by: dph
 creation_date: 2009-05-29T09:43:08Z
 
@@ -361196,12 +361218,14 @@ creation_date: 2009-06-01T09:38:40Z
 
 [Term]
 id: GO:0060667
-name: branch elongation involved in salivary gland morphogenesis
+name: obsolete branch elongation involved in salivary gland morphogenesis
 namespace: biological_process
-def: "The differential growth of the salivary branches along their axis, resulting in the growth of a branch." [GOC:dph]
-intersection_of: GO:0060602 ! branch elongation of an epithelium
-intersection_of: part_of GO:0007435 ! salivary gland morphogenesis
-relationship: part_of GO:0060445 ! branching involved in salivary gland morphogenesis
+def: "OBSOLETE. The differential growth of the salivary branches along their axis, resulting in the growth of a branch." [GOC:dph]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060602
+consider: GO:0007435
 created_by: dph
 creation_date: 2009-06-01T09:42:13Z
 
@@ -361357,12 +361381,14 @@ creation_date: 2009-06-02T02:44:27Z
 
 [Term]
 id: GO:0060681
-name: branch elongation involved in ureteric bud branching
+name: obsolete branch elongation involved in ureteric bud branching
 namespace: biological_process
-def: "The growth of a branch of the ureteric bud along its axis." [GOC:dph, PMID:16916378]
-intersection_of: GO:0060602 ! branch elongation of an epithelium
-intersection_of: part_of GO:0001658 ! branching involved in ureteric bud morphogenesis
-relationship: part_of GO:0060677 ! ureteric bud elongation
+def: "OBSOLETE. The growth of a branch of the ureteric bud along its axis." [GOC:dph, PMID:16916378]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060602
+consider: GO:0001658
 created_by: dph
 creation_date: 2009-06-02T02:52:55Z
 
@@ -362139,23 +362165,28 @@ creation_date: 2009-06-22T10:52:12Z
 
 [Term]
 id: GO:0060750
-name: epithelial cell proliferation involved in mammary gland duct elongation
+name: obsolete epithelial cell proliferation involved in mammary gland duct elongation
 namespace: biological_process
-def: "The multiplication or reproduction of mammary gland branch epithelial cells, resulting in the elongation of the branch. The mammary gland branch differs from the bud in that it is not the initial curved portion of the outgrowth." [GOC:dph]
-intersection_of: GO:0033598 ! mammary gland epithelial cell proliferation
-intersection_of: part_of GO:0060751 ! branch elongation involved in mammary gland duct branching
+def: "OBSOLETE. The multiplication or reproduction of mammary gland branch epithelial cells, resulting in the elongation of the branch. The mammary gland branch differs from the bud in that it is not the initial curved portion of the outgrowth." [GOC:dph]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0033598
+consider: GO:0060603
 created_by: dph
 creation_date: 2009-06-22T10:58:12Z
 
 [Term]
 id: GO:0060751
-name: branch elongation involved in mammary gland duct branching
+name: obsolete branch elongation involved in mammary gland duct branching
 namespace: biological_process
-def: "The developmental growth process in which a branch of a mammary gland duct elongates." [GOC:dph]
+def: "OBSOLETE. The developmental growth process in which a branch of a mammary gland duct elongates." [GOC:dph]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
 synonym: "mammary gland duct branch elongation" EXACT [GOC:dph]
-intersection_of: GO:0060602 ! branch elongation of an epithelium
-intersection_of: part_of GO:0060603 ! mammary gland duct morphogenesis
-relationship: part_of GO:0060444 ! branching involved in mammary gland duct morphogenesis
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060602
+consider: GO:0060603
 created_by: dph
 creation_date: 2009-06-22T11:02:44Z
 
@@ -364743,7 +364774,7 @@ synonym: "cardiac progenitor cell midline migration" EXACT [GOC:mtg_heart]
 synonym: "cardioblast midline convergence" EXACT [GOC:mtg_heart]
 is_a: GO:0003260 ! cardioblast migration
 is_a: GO:0003318 ! cell migration to the midline involved in heart development
-relationship: part_of GO:0060029 ! convergent extension involved in organogenesis
+relationship: part_of GO:0060026 ! convergent extension
 created_by: dph
 creation_date: 2009-10-06T10:59:36Z
 
@@ -366269,7 +366300,7 @@ def: "OBSOLETE. Any process that decreases the rate, frequency, or extent of bud
 comment: This term was obsoleted because it is a pre-composed term that should be captured as a GO-CAM model.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0060447
+consider: GO:0061048
 created_by: dph
 creation_date: 2010-05-05T11:20:42Z
 
@@ -401652,11 +401683,14 @@ creation_date: 2010-01-25T03:18:06Z
 
 [Term]
 id: GO:0072045
-name: convergent extension involved in nephron morphogenesis
+name: obsolete convergent extension involved in nephron morphogenesis
 namespace: biological_process
-def: "The morphogenetic process in which the renal epithelium narrows along one axis and lengthens in a perpendicular axis that contributes to the shaping of a nephron." [GOC:mtg_kidney_jan10]
-intersection_of: GO:0060026 ! convergent extension
-intersection_of: part_of GO:0072028 ! nephron morphogenesis
+def: "OBSOLETE. The morphogenetic process in which the renal epithelium narrows along one axis and lengthens in a perpendicular axis that contributes to the shaping of a nephron." [GOC:mtg_kidney_jan10]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060026
+consider: GO:0072028
 created_by: mah
 creation_date: 2010-01-25T03:22:47Z
 
@@ -402251,11 +402285,13 @@ creation_date: 2010-02-10T01:23:20Z
 
 [Term]
 id: GO:0072095
-name: regulation of branch elongation involved in ureteric bud branching
+name: obsolete regulation of branch elongation involved in ureteric bud branching
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of branch elongation involved in ureteric bud branching, the growth of a branch of the ureteric bud along its axis." [GOC:mtg_kidney_jan10]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0060681 ! branch elongation involved in ureteric bud branching
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of branch elongation involved in ureteric bud branching, the growth of a branch of the ureteric bud along its axis." [GOC:mtg_kidney_jan10]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0090189
 created_by: mah
 creation_date: 2010-02-10T01:41:18Z
 
@@ -402267,7 +402303,7 @@ def: "OBSOLETE. Any process that reduces the frequency, rate or extent of branch
 comment: This term was obsoleted because it is a pre-composed term that should be captured as a GO-CAM model.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0060681
+consider: GO:0090191
 created_by: mah
 creation_date: 2010-02-10T01:52:09Z
 
@@ -419221,49 +419257,57 @@ creation_date: 2010-01-22T10:47:59Z
 
 [Term]
 id: GO:0090245
-name: axis elongation involved in somitogenesis
+name: obsolete axis elongation involved in somitogenesis
 namespace: biological_process
-def: "The developmental growth that results in the elongation of the rostral-caudal axis that contributes to somitogenesis." [GOC:ascb_2009, GOC:dph, GOC:tb]
-intersection_of: GO:0003401 ! body axis elongation
-intersection_of: part_of GO:0001756 ! somitogenesis
+def: "OBSOLETE. The developmental growth that results in the elongation of the rostral-caudal axis that contributes to somitogenesis." [GOC:ascb_2009, GOC:dph, GOC:tb]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0003401
+consider: GO:0001756
 created_by: tb
 creation_date: 2010-01-22T10:54:29Z
 
 [Term]
 id: GO:0090246
-name: convergent extension involved in somitogenesis
+name: obsolete convergent extension involved in somitogenesis
 namespace: biological_process
-def: "The morphogenetic process in which a presomitic mesoderm narrows along the left-right axis and lengthens in the rostral-caudal axis contributing to somitogenesis." [GOC:ascb_2009, GOC:dph, GOC:tb]
-is_a: GO:0048598 ! embryonic morphogenesis
-is_a: GO:0060027 ! convergent extension involved in gastrulation
-intersection_of: GO:0060026 ! convergent extension
-intersection_of: part_of GO:0001756 ! somitogenesis
-relationship: part_of GO:0090245 ! axis elongation involved in somitogenesis
+def: "OBSOLETE. The morphogenetic process in which a presomitic mesoderm narrows along the left-right axis and lengthens in the rostral-caudal axis contributing to somitogenesis." [GOC:ascb_2009, GOC:dph, GOC:tb]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060026
+consider: GO:0001756
 created_by: tb
 creation_date: 2010-01-22T10:59:06Z
 
 [Term]
 id: GO:0090248
-name: cell migration involved in somitogenic axis elongation
+name: obsolete cell migration involved in somitogenic axis elongation
 namespace: biological_process
 alt_id: GO:0090247
-def: "Any process involved in the controlled self-propelled movement of a cell that contributes to somitogenic axis elongation." [GOC:ascb_2009, GOC:dph, GOC:tb]
+def: "OBSOLETE. Any process involved in the controlled self-propelled movement of a cell that contributes to somitogenic axis elongation." [GOC:ascb_2009, GOC:dph, GOC:tb]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
 synonym: "cell motility involved in somitogenic axis elongation" BROAD []
-intersection_of: GO:0016477 ! cell migration
-intersection_of: part_of GO:0090245 ! axis elongation involved in somitogenesis
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/15967" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0016477
+consider: GO:0003401
 created_by: tb
 creation_date: 2010-01-22T11:13:59Z
 
 [Term]
 id: GO:0090249
-name: regulation of cell migration involved in somitogenic axis elongation
+name: obsolete regulation of cell migration involved in somitogenic axis elongation
 namespace: biological_process
-def: "Any process that modulates the frequency, rate, or extent of the controlled self-propelled movement of a cell that contributes to somitogenic axis elongation." [GOC:ascb_2009, GOC:dph, GOC:tb]
+def: "OBSOLETE. Any process that modulates the frequency, rate, or extent of the controlled self-propelled movement of a cell that contributes to somitogenic axis elongation." [GOC:ascb_2009, GOC:dph, GOC:tb]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
 synonym: "regulation of cell motility involved in somitogenic axis elongation" BROAD []
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0090248 ! cell migration involved in somitogenic axis elongation
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/15967" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0030334
 created_by: tb
 creation_date: 2010-01-22T11:20:05Z
 
@@ -510700,12 +510744,13 @@ creation_date: 2012-08-07T14:14:48Z
 
 [Term]
 id: GO:1901232
-name: regulation of convergent extension involved in axis elongation
+name: obsolete regulation of convergent extension involved in axis elongation
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of convergent extension involved in axis elongation." [GOC:BHF, GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0060028 ! convergent extension involved in axis elongation
-relationship: regulates GO:0048589 {IAO:0000233="https://github.com/geneontology/go-ontology/issues/13926"} ! developmental growth
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of convergent extension involved in axis elongation." [GOC:BHF, GOC:TermGenie]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060026
 created_by: vk
 creation_date: 2012-08-07T14:21:46Z
 
@@ -559927,11 +559972,13 @@ creation_date: 2015-03-30T22:36:32Z
 
 [Term]
 id: GO:1904103
-name: regulation of convergent extension involved in gastrulation
+name: obsolete regulation of convergent extension involved in gastrulation
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of convergent extension involved in gastrulation." [GO_REF:0000058, GOC:dph, GOC:TermGenie, PMID:24892953]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0060027 ! convergent extension involved in gastrulation
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of convergent extension involved in gastrulation." [GO_REF:0000058, GOC:dph, GOC:TermGenie, PMID:24892953]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060026
 created_by: dph
 creation_date: 2015-04-01T11:17:05Z
 
@@ -559952,15 +559999,17 @@ creation_date: 2015-04-01T11:17:12Z
 
 [Term]
 id: GO:1904105
-name: positive regulation of convergent extension involved in gastrulation
+name: obsolete positive regulation of convergent extension involved in gastrulation
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of convergent extension involved in gastrulation." [GO_REF:0000058, GOC:dph, GOC:TermGenie, PMID:24892953]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of convergent extension involved in gastrulation." [GO_REF:0000058, GOC:dph, GOC:TermGenie, PMID:24892953]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
 synonym: "activation of convergent extension involved in gastrulation" NARROW [GOC:TermGenie]
 synonym: "up regulation of convergent extension involved in gastrulation" EXACT [GOC:TermGenie]
 synonym: "up-regulation of convergent extension involved in gastrulation" EXACT [GOC:TermGenie]
 synonym: "upregulation of convergent extension involved in gastrulation" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0060027 ! convergent extension involved in gastrulation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060026
 created_by: dph
 creation_date: 2015-04-01T11:17:18Z
 
@@ -560258,12 +560307,14 @@ creation_date: 2015-04-10T21:12:50Z
 
 [Term]
 id: GO:1904126
-name: convergent extension involved in notochord morphogenesis
+name: obsolete convergent extension involved in notochord morphogenesis
 namespace: biological_process
-def: "Any convergent extension that is involved in notochord morphogenesis." [GO_REF:0000060, GOC:dph, GOC:TermGenie, PMID:24892953]
-is_a: GO:0060027 ! convergent extension involved in gastrulation
-intersection_of: GO:0060026 ! convergent extension
-intersection_of: part_of GO:0048570 ! notochord morphogenesis
+def: "OBSOLETE. Any convergent extension that is involved in notochord morphogenesis." [GO_REF:0000060, GOC:dph, GOC:TermGenie, PMID:24892953]
+comment: The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32986" xsd:anyURI
+is_obsolete: true
+consider: GO:0060026
+consider: GO:0048570
 created_by: dph
 creation_date: 2015-04-10T21:12:57Z
 
@@ -560275,7 +560326,7 @@ def: "OBSOLETE. Any process that modulates the frequency, rate or extent of conv
 comment: This term was obsoleted because it is a pre-composed term that should be captured as a GO-CAM model.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0090246
+consider: GO:0060026
 created_by: dph
 creation_date: 2015-04-10T21:13:04Z
 
@@ -560291,7 +560342,7 @@ synonym: "downregulation of convergent extension involved in somitogenesis" EXAC
 synonym: "inhibition of convergent extension involved in somitogenesis" NARROW [GOC:TermGenie]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0090246
+consider: GO:0060026
 created_by: dph
 creation_date: 2015-04-10T21:13:10Z
 
@@ -560307,7 +560358,7 @@ synonym: "up-regulation of convergent extension involved in somitogenesis" EXACT
 synonym: "upregulation of convergent extension involved in somitogenesis" EXACT [GOC:TermGenie]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0090246
+consider: GO:0060026
 created_by: dph
 creation_date: 2015-04-10T21:13:15Z
 
@@ -560319,7 +560370,7 @@ def: "OBSOLETE. Any process that modulates the frequency, rate or extent of conv
 comment: This term was obsoleted because it is a pre-composed term that should be captured as a GO-CAM model.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0022007
+consider: GO:0060026
 created_by: dph
 creation_date: 2015-04-10T21:13:21Z
 
@@ -560335,7 +560386,7 @@ synonym: "downregulation of convergent extension involved in neural plate elonga
 synonym: "inhibition of convergent extension involved in neural plate elongation" NARROW [GOC:TermGenie]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0022007
+consider: GO:0060026
 created_by: dph
 creation_date: 2015-04-10T21:13:27Z
 
@@ -560351,7 +560402,7 @@ synonym: "up-regulation of convergent extension involved in neural plate elongat
 synonym: "upregulation of convergent extension involved in neural plate elongation" EXACT [GOC:TermGenie]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0022007
+consider: GO:0060026
 created_by: dph
 creation_date: 2015-04-10T21:13:33Z
 
@@ -560407,7 +560458,7 @@ def: "OBSOLETE. Any process that modulates the frequency, rate or extent of conv
 comment: This term was obsoleted because it is a pre-composed term that should be captured as a GO-CAM model.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:1904126
+consider: GO:0060026
 created_by: dph
 creation_date: 2015-04-10T21:21:30Z
 
@@ -560423,7 +560474,7 @@ synonym: "downregulation of convergent extension involved in notochord morphogen
 synonym: "inhibition of convergent extension involved in notochord morphogenesis" NARROW [GOC:TermGenie]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:1904126
+consider: GO:0060026
 created_by: dph
 creation_date: 2015-04-10T21:21:36Z
 
@@ -560439,7 +560490,7 @@ synonym: "up-regulation of convergent extension involved in notochord morphogene
 synonym: "upregulation of convergent extension involved in notochord morphogenesis" EXACT [GOC:TermGenie]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:1904126
+consider: GO:0060026
 created_by: dph
 creation_date: 2015-04-10T21:21:41Z
 
