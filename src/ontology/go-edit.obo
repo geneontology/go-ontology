@@ -624129,6 +624129,23 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 created_by: ai4c-agent
 creation_date: 2026-12-21T16:52:20Z
 
+[Term]
+id: GO:7770190
+name: mRNA cytidine deaminase activity
+namespace: molecular_function
+def: "Catalysis of the reaction: a cytidine in mRNA + H2O + H+ = a uridine in mRNA + NH4+." [PMID:31996373, PMID:8407891, RHEA:74355]
+synonym: "mRNA C-to-U deaminase activity" EXACT []
+synonym: "mRNA cytidine to uridine editing activity" RELATED []
+xref: EC:3.5.4.36 {source="skos:narrowMatch"}
+xref: RHEA:21772 {source="skos:narrowMatch"}
+xref: RHEA:74355 {source="skos:exactMatch"}
+is_a: GO:0016814 ! hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in cyclic amidines
+is_a: GO:0019239 ! deaminase activity
+is_a: GO:0140098 ! catalytic activity, acting on RNA
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32199" xsd:anyURI
+created_by: ai4c-agent
+creation_date: 2026-12-21T21:59:43Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
