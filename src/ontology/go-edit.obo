@@ -233930,11 +233930,14 @@ creation_date: 2013-11-07T11:27:16Z
 
 [Term]
 id: GO:0036455
-name: iron-sulfur transferase activity
+name: obsolete iron-sulfur transferase activity
 namespace: molecular_function
-def: "Catalysis of the transfer of a iron-sulfur cluster from one compound (donor) to another (acceptor)." [GOC:bhm]
+def: "OBSOLETE. Catalysis of the transfer of a iron-sulfur cluster from one compound (donor) to another (acceptor)." [GOC:bhm]
+comment: The reason for obsoletion is that this term represents the same activity as GO:0140132 iron-sulfur cluster chaperone activity; delivering a preformed iron-sulfur cluster from a carrier to an acceptor is not the catalysis of a chemical reaction.
 synonym: "Fe-S transferase activity" EXACT [GOC:bf]
-is_a: GO:0016782 ! transferase activity, transferring sulphur-containing groups
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33138" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0140132
 created_by: bf
 creation_date: 2013-11-14T11:17:37Z
 
@@ -466984,12 +466987,15 @@ id: GO:0140132
 name: iron-sulfur cluster chaperone activity
 namespace: molecular_function
 def: "Binding to an iron-sulfur cluster and delivering it to an acceptor molecule." [PMID:22966982, PMID:29051382]
+synonym: "Fe-S transferase activity" RELATED [GOC:bf]
 synonym: "iron-sulfur cluster carrier activity" EXACT []
+synonym: "iron-sulfur transferase activity" RELATED []
 is_a: GO:0016530 ! metallochaperone activity
 intersection_of: GO:0140104 ! molecular carrier activity
 intersection_of: has_primary_input CHEBI:30408 ! iron-sulfur cluster
 relationship: has_part GO:0051536 ! iron-sulfur cluster binding
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/14539" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33138" xsd:anyURI
 created_by: pg
 creation_date: 2017-11-10T08:55:38Z
 
@@ -597257,14 +597263,15 @@ creation_date: 2013-11-12T09:15:03Z
 id: GO:1990230
 name: iron-sulfur cluster transfer complex
 namespace: cellular_component
-def: "A protein complex capable of catalyzing the transfer of an iron-sulfur (Fe-S) cluster from one compound (donor) to another (acceptor), which may be a target protein or another Fe-S assembly complex. In humans, it consists of HSPA9, HSCB, GLRX5, ABCB7 and GFER." [GOC:bhm, PMID:19810706, PMID:34660592]
+def: "A protein complex capable of binding an iron-sulfur (Fe-S) cluster and delivering it to an acceptor, which may be a target protein or another Fe-S assembly complex. In humans, it consists of HSPA9, HSCB, GLRX5, ABCB7 and GFER." [GOC:bhm, PMID:19810706, PMID:34660592]
 synonym: "Fe-S cluster transfer complex" EXACT [GOC:bhm]
 synonym: "IscA complex" NARROW [GOC:bhm]
 synonym: "SufA complex" NARROW [GOC:bhm]
 synonym: "SufA dimer" NARROW [GOC:bhm]
 intersection_of: GO:0032991 ! protein-containing complex
-intersection_of: capable_of GO:0036455 ! iron-sulfur transferase activity
+intersection_of: capable_of GO:0140132 ! iron-sulfur cluster chaperone activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/27652" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33138" xsd:anyURI
 created_by: bhm
 creation_date: 2013-11-12T09:17:40Z
 
@@ -624075,6 +624082,52 @@ is_a: GO:0035252 ! UDP-xylosyltransferase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31896" xsd:anyURI
 created_by: ai4c-agent
 creation_date: 2026-12-17T17:44:14Z
+
+[Term]
+id: GO:7770187
+name: [2Fe-2S] cluster chaperone activity
+namespace: molecular_function
+def: "Binding to a [2Fe-2S] cluster and delivering it to an acceptor molecule." [PMID:18354500, PMID:26302480]
+comment: Annotate based on the cluster species shown experimentally to be delivered to the acceptor, not on protein family. Some carriers can deliver either cluster type (e.g. E. coli SufA, PMID:19366265; A. vinelandii (Nif)IscA, PMID:23003323; A. thaliana chloroplast NFU2, PMID:24032747). Conversion of two [2Fe-2S] clusters into a [4Fe-4S] cluster on a carrier (e.g. ISCA1-ISCA2, NFU1) is part of GO:0044572 [4Fe-4S] cluster assembly.
+synonym: "[2Fe-2S] cluster carrier activity" EXACT []
+synonym: "2 iron, 2 sulfur cluster chaperone activity" EXACT []
+intersection_of: GO:0140104 ! molecular carrier activity
+intersection_of: has_primary_input CHEBI:49601 ! Fe2S2 iron-sulfur cluster
+relationship: has_part GO:0051537 ! 2 iron, 2 sulfur cluster binding
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33138" xsd:anyURI
+created_by: ai4c-agent
+creation_date: 2026-12-21T16:52:20Z
+
+[Term]
+id: GO:7770188
+name: [4Fe-4S] cluster chaperone activity
+namespace: molecular_function
+def: "Binding to a [4Fe-4S] cluster and delivering it to an acceptor molecule." [PMID:29842905, PMID:36281303]
+comment: Annotate based on the cluster species shown experimentally to be delivered to the acceptor, not on protein family. Some carriers can deliver either cluster type (e.g. E. coli SufA, PMID:19366265; A. vinelandii (Nif)IscA, PMID:23003323; A. thaliana chloroplast NFU2, PMID:24032747). Conversion of two [2Fe-2S] clusters into a [4Fe-4S] cluster on a carrier (e.g. ISCA1-ISCA2, NFU1) is part of GO:0044572 [4Fe-4S] cluster assembly.
+synonym: "[4Fe-4S] cluster carrier activity" EXACT []
+synonym: "4 iron, 4 sulfur cluster chaperone activity" EXACT []
+intersection_of: GO:0140104 ! molecular carrier activity
+intersection_of: has_primary_input CHEBI:64607 ! Fe4S4 iron-sulfur cluster
+relationship: has_part GO:0051539 ! 4 iron, 4 sulfur cluster binding
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33138" xsd:anyURI
+created_by: ai4c-agent
+creation_date: 2026-12-21T16:52:20Z
+
+[Term]
+id: GO:7770189
+name: iron-sulfur-molybdenum cofactor chaperone activity
+namespace: molecular_function
+def: "Binding to an iron-sulfur-molybdenum cofactor (FeMoco) and delivering it to an acceptor protein, typically apo-dinitrogenase." [PMID:11823455, PMID:14996831]
+synonym: "FeMo-co carrier activity" EXACT []
+synonym: "FeMo-co insertase activity" RELATED []
+synonym: "FeMoco chaperone activity" EXACT []
+is_a: GO:0140132 ! iron-sulfur cluster chaperone activity
+intersection_of: GO:0140104 ! molecular carrier activity
+intersection_of: has_primary_input CHEBI:30409 ! iron-sulfur-molybdenum cofactor
+relationship: has_part GO:0044590 ! iron-sulfur-molybdenum cofactor binding
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33138" xsd:anyURI
+created_by: ai4c-agent
+creation_date: 2026-12-21T16:52:20Z
 
 [Typedef]
 id: acts_on_population_of
