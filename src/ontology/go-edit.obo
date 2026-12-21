@@ -484910,14 +484910,15 @@ creation_date: 2025-01-07T21:54:49Z
 
 [Term]
 id: GO:0160233
-name: valine sensor activity
+name: obsolete valine sensor activity
 namespace: molecular_function
-def: "Binding to and responding, e.g. by conformational change, to changes in the cellular level of valine." [PMID:39567688]
-intersection_of: GO:0140299 ! molecular sensor activity
-intersection_of: has_primary_input CHEBI:27266 ! valine
+def: "OBSOLETE. Binding to and responding, e.g. by conformational change, to changes in the cellular level of valine." [PMID:39567688]
+comment: The reason for obsoletion is that the only reference for this term, PMID:39567688, has been retracted, and there is no other evidence for this function.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/29534" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33136" xsd:anyURI
 created_by: rynl
 creation_date: 2025-01-15T01:23:40Z
+is_obsolete: true
 
 [Term]
 id: GO:0160234
@@ -526732,21 +526733,23 @@ creation_date: 2013-06-11T14:20:30Z
 
 [Term]
 id: GO:1902211
-name: regulation of prolactin signaling pathway
+name: obsolete regulation of prolactin signaling pathway
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of prolactin signaling pathway." [GOC:TermGenie, PMID:11773439]
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of prolactin signaling pathway." [GOC:TermGenie, PMID:11773439]
+comment: The reason for obsoletion is that these terms have never been used for annotation, and their only literature reference, PMID:11773439, has been retracted.
 synonym: "regulation of PRL signaling pathway" EXACT [GOC:TermGenie]
 synonym: "regulation of prolactin-mediated signaling pathway" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0038161 ! prolactin signaling pathway
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33136" xsd:anyURI
 created_by: lb
 creation_date: 2013-06-12T10:10:07Z
+is_obsolete: true
 
 [Term]
 id: GO:1902212
-name: negative regulation of prolactin signaling pathway
+name: obsolete negative regulation of prolactin signaling pathway
 namespace: biological_process
-def: "Any process that stops, prevents or reduces the frequency, rate or extent of prolactin signaling pathway." [GOC:TermGenie, PMID:11773439]
+def: "OBSOLETE. Any process that stops, prevents or reduces the frequency, rate or extent of prolactin signaling pathway." [GOC:TermGenie, PMID:11773439]
+comment: The reason for obsoletion is that these terms have never been used for annotation, and their only literature reference, PMID:11773439, has been retracted.
 synonym: "down regulation of PRL signaling pathway" EXACT [GOC:TermGenie]
 synonym: "down regulation of prolactin signaling pathway" EXACT [GOC:TermGenie]
 synonym: "down regulation of prolactin-mediated signaling pathway" EXACT [GOC:TermGenie]
@@ -526761,10 +526764,10 @@ synonym: "inhibition of prolactin signaling pathway" NARROW [GOC:TermGenie]
 synonym: "inhibition of prolactin-mediated signaling pathway" NARROW [GOC:TermGenie]
 synonym: "negative regulation of PRL signaling pathway" EXACT [GOC:TermGenie]
 synonym: "negative regulation of prolactin-mediated signaling pathway" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: negatively_regulates GO:0038161 ! prolactin signaling pathway
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33136" xsd:anyURI
 created_by: lb
 creation_date: 2013-06-12T10:10:12Z
+is_obsolete: true
 
 [Term]
 id: GO:1902213
