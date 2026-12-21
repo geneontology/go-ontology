@@ -624082,7 +624082,7 @@ id: GO:7770187
 name: [2Fe-2S] cluster chaperone activity
 namespace: molecular_function
 def: "Binding to a [2Fe-2S] cluster and delivering it to an acceptor molecule." [PMID:18354500, PMID:26302480]
-comment: Annotate based on the cluster species shown experimentally to be delivered to the acceptor, not on protein family: some carriers, such as A-type carriers and plant chloroplast NFU2, can deliver either a [2Fe-2S] or a [4Fe-4S] cluster. The conversion of two [2Fe-2S] clusters into a [4Fe-4S] cluster on a carrier is part of GO:0044572 [4Fe-4S] cluster assembly.
+comment: Annotate based on the cluster species shown experimentally to be delivered to the acceptor, not on protein family. Some carriers can deliver either cluster type (e.g. E. coli SufA, PMID:19366265; A. vinelandii (Nif)IscA, PMID:23003323; A. thaliana chloroplast NFU2, PMID:24032747). Conversion of two [2Fe-2S] clusters into a [4Fe-4S] cluster on a carrier (e.g. ISCA1-ISCA2, NFU1) is part of GO:0044572 [4Fe-4S] cluster assembly.
 synonym: "[2Fe-2S] cluster carrier activity" EXACT []
 synonym: "2 iron, 2 sulfur cluster chaperone activity" EXACT []
 intersection_of: GO:0140104 ! molecular carrier activity
@@ -624097,7 +624097,7 @@ id: GO:7770188
 name: [4Fe-4S] cluster chaperone activity
 namespace: molecular_function
 def: "Binding to a [4Fe-4S] cluster and delivering it to an acceptor molecule." [PMID:29842905, PMID:36281303]
-comment: Annotate based on the cluster species shown experimentally to be delivered to the acceptor, not on protein family: some carriers, such as A-type carriers and plant chloroplast NFU2, can deliver either a [2Fe-2S] or a [4Fe-4S] cluster. The conversion of two [2Fe-2S] clusters into a [4Fe-4S] cluster on a carrier is part of GO:0044572 [4Fe-4S] cluster assembly.
+comment: Annotate based on the cluster species shown experimentally to be delivered to the acceptor, not on protein family. Some carriers can deliver either cluster type (e.g. E. coli SufA, PMID:19366265; A. vinelandii (Nif)IscA, PMID:23003323; A. thaliana chloroplast NFU2, PMID:24032747). Conversion of two [2Fe-2S] clusters into a [4Fe-4S] cluster on a carrier (e.g. ISCA1-ISCA2, NFU1) is part of GO:0044572 [4Fe-4S] cluster assembly.
 synonym: "[4Fe-4S] cluster carrier activity" EXACT []
 synonym: "4 iron, 4 sulfur cluster chaperone activity" EXACT []
 intersection_of: GO:0140104 ! molecular carrier activity
