@@ -71961,7 +71961,7 @@ id: GO:0007105
 name: cytokinesis, division site positioning
 namespace: biological_process
 alt_id: GO:0010687
-def: "The process in which a contractile ring is positioned in a specific location. This process is critical for both for both symmetric and asymmetric cell divisions." [PMID:26553932, PMID:28162898]
+def: "The process in which a contractile ring is positioned in a specific location. This process is critical for both symmetric and asymmetric cell divisions." [PMID:28162898]
 synonym: "contractile ring localization" RELATED []
 synonym: "cytokinesis, site selection" EXACT []
 synonym: "division plane positioning" EXACT []
@@ -71970,6 +71970,7 @@ synonym: "site selection involved in cytokinesis" EXACT [GOC:dph, GOC:tb]
 is_a: GO:0032506 ! cytokinetic process
 relationship: part_of GO:0000910 ! cytokinesis
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25071" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33136" xsd:anyURI
 
 [Term]
 id: GO:0007106
@@ -269872,10 +269873,11 @@ creation_date: 2012-11-20T15:15:59Z
 id: GO:0044751
 name: cellular response to human chorionic gonadotropin stimulus
 namespace: biological_process
-def: "Any process that results in a change in state or activity of a cell (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a human chorionic gonadotropin stimulus." [PMID:21325635]
+def: "Any process that results in a change in state or activity of a cell (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a human chorionic gonadotropin stimulus." [PMID:28937611]
 synonym: "cellular response to human chorionic gonadotrophin stimulus" EXACT [GOC:dph]
 is_a: GO:0044752 ! response to human chorionic gonadotropin
 is_a: GO:0071371 ! cellular response to gonadotropin stimulus
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33136" xsd:anyURI
 created_by: jl
 creation_date: 2012-11-20T16:19:45Z
 
@@ -269883,9 +269885,10 @@ creation_date: 2012-11-20T16:19:45Z
 id: GO:0044752
 name: response to human chorionic gonadotropin
 namespace: biological_process
-def: "Any process that results in a change in state or activity of a cell or organism (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a human chorionic gonadotropin stimulus." [PMID:21325635]
+def: "Any process that results in a change in state or activity of a cell or organism (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a human chorionic gonadotropin stimulus." [PMID:28937611]
 synonym: "response to human chorionic gonadotropin stimulus" EXACT [GOC:dos]
 is_a: GO:0034698 ! response to gonadotropin
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33136" xsd:anyURI
 created_by: jl
 creation_date: 2012-11-20T16:21:08Z
 
@@ -415102,7 +415105,7 @@ creation_date: 2010-07-27T02:47:01Z
 id: GO:0085034
 name: symbiont-mediated suppression of host NF-kappaB cascade
 namespace: biological_process
-def: "A process in which a symbiont interferes with, inhibits or disrupts an NF-kappaB-mediated signaling cascade in its host organism. The host is defined as the larger of the organisms involved in a symbiotic interaction." [PMID:18250452, PMID:22442494, PMID:24648522, PMID:33567255]
+def: "A process in which a symbiont interferes with, inhibits or disrupts an NF-kappaB-mediated signaling cascade in its host organism. The host is defined as the larger of the organisms involved in a symbiotic interaction." [PMID:18250452, PMID:22442494, PMID:33567255]
 synonym: "disruption of host canonical NF-kappaB cascade" RELATED []
 synonym: "disruption of host I-kappaB kinase/NF-kappaB cascade" EXACT []
 synonym: "negative regulation by symbiont of host I-kappaB kinase/NF-kappaB cascade" EXACT []
@@ -415114,6 +415117,7 @@ intersection_of: negatively_regulates_in_another_organism GO:0007249 ! canonical
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25571" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25581" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26686" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33136" xsd:anyURI
 created_by: jl
 creation_date: 2010-07-27T03:32:44Z
 
@@ -526760,7 +526764,7 @@ creation_date: 2013-06-12T10:10:12Z
 id: GO:1902213
 name: positive regulation of prolactin signaling pathway
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of prolactin signaling pathway." [GOC:TermGenie, PMID:11773439]
+def: "Any process that activates or increases the frequency, rate or extent of prolactin signaling pathway." [GOC:TermGenie]
 synonym: "activation of PRL signaling pathway" NARROW [GOC:TermGenie]
 synonym: "activation of prolactin signaling pathway" NARROW [GOC:TermGenie]
 synonym: "activation of prolactin-mediated signaling pathway" NARROW [GOC:TermGenie]
@@ -526777,6 +526781,7 @@ synonym: "upregulation of prolactin signaling pathway" EXACT [GOC:TermGenie]
 synonym: "upregulation of prolactin-mediated signaling pathway" EXACT [GOC:TermGenie]
 intersection_of: GO:0065007 ! biological regulation
 intersection_of: positively_regulates GO:0038161 ! prolactin signaling pathway
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33136" xsd:anyURI
 created_by: lb
 creation_date: 2013-06-12T10:10:18Z
 
@@ -529836,13 +529841,14 @@ creation_date: 2013-09-12T12:28:22Z
 id: GO:1902408
 name: mitotic cytokinesis, division site positioning
 namespace: biological_process
-def: "The process in which a contractile ring is positioned in a specific location during the mitotic cell cycle. This process is critical for both for both symmetric and asymmetric cell divisions." [PMID:26553932, PMID:28162898]
+def: "The process in which a contractile ring is positioned in a specific location during the mitotic cell cycle. This process is critical for both symmetric and asymmetric cell divisions." [PMID:28162898]
 synonym: "mitotic cytokinesis, site selection" EXACT []
 is_a: GO:1902410 ! mitotic cytokinetic process
 intersection_of: GO:0007105 ! cytokinesis, division site positioning
 intersection_of: part_of GO:0000278 ! mitotic cell cycle
 relationship: part_of GO:0000281 ! mitotic cytokinesis
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/25071" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33136" xsd:anyURI
 created_by: jl
 creation_date: 2013-09-12T12:29:13Z
 
