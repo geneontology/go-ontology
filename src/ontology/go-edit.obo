@@ -624133,7 +624133,7 @@ creation_date: 2026-12-21T16:52:20Z
 id: GO:7770190
 name: mRNA cytidine deaminase activity
 namespace: molecular_function
-def: "Catalysis of the reaction: a cytidine in mRNA + H2O + H+ = a uridine in mRNA + NH4+." [RHEA:74355]
+def: "Catalysis of the reaction: a cytidine in mRNA + H2O + H+ = a uridine in mRNA + NH4+." [PMID:31996373, PMID:8407891, RHEA:74355]
 synonym: "mRNA C-to-U deaminase activity" EXACT []
 synonym: "mRNA cytidine to uridine editing activity" RELATED []
 xref: EC:3.5.4.36 {source="skos:narrowMatch"}
