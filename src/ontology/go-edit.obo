@@ -4632,8 +4632,8 @@ synonym: "MIND complex" EXACT []
 synonym: "Mis12 complex" NARROW []
 synonym: "Mtw1p Including Nnf1p-Nsl1p-Dsn1p complex" RELATED []
 synonym: "nuclear MIS12/MIND complex" RELATED []
-is_a: GO:0000940 ! outer kinetochore
 is_a: GO:0032991 ! protein-containing complex
+relationship: part_of GO:0000940 ! outer kinetochore
 relationship: part_of GO:0005694 ! chromosome
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23604" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23605" xsd:anyURI
@@ -7046,10 +7046,11 @@ synonym: "inner centromere core complex" RELATED []
 synonym: "inner kinetochore of condensed chromosome" EXACT []
 synonym: "inner kinetochore of condensed nuclear chromosome" EXACT []
 synonym: "inner kinetochore plate" NARROW []
-is_a: GO:0032991 ! protein-containing complex
+is_a: GO:0110165 ! cellular anatomical structure
 relationship: part_of GO:0000776 ! kinetochore
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21126" xsd:anyURI
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/23900" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31718" xsd:anyURI
 
 [Term]
 id: GO:0000940
@@ -7062,9 +7063,10 @@ synonym: "condensed nuclear chromosome outer kinetochore" EXACT []
 synonym: "outer kinetochore of condensed chromosome" EXACT []
 synonym: "outer kinetochore of condensed nuclear chromosome" EXACT []
 synonym: "outer kinetochore plate" NARROW []
-is_a: GO:0032991 ! protein-containing complex
+is_a: GO:0110165 ! cellular anatomical structure
 relationship: part_of GO:0000776 ! kinetochore
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/21126" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31718" xsd:anyURI
 
 [Term]
 id: GO:0000943
