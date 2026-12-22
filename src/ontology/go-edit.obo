@@ -188753,71 +188753,83 @@ is_a: GO:0032456 ! endosome to plasma membrane transport
 
 [Term]
 id: GO:0032459
-name: regulation of protein oligomerization
+name: obsolete regulation of protein oligomerization
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of protein oligomerization." [GOC:mah]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0051259 ! protein complex oligomerization
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of protein oligomerization." [GOC:mah]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0043254
 
 [Term]
 id: GO:0032460
-name: negative regulation of protein oligomerization
+name: obsolete negative regulation of protein oligomerization
 namespace: biological_process
-def: "Any process that stops, prevents, or reduces the frequency, rate or extent of protein oligomerization." [GOC:mah]
+def: "OBSOLETE. Any process that stops, prevents, or reduces the frequency, rate or extent of protein oligomerization." [GOC:mah]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "down regulation of protein oligomerization" EXACT []
 synonym: "down-regulation of protein oligomerization" EXACT []
 synonym: "downregulation of protein oligomerization" EXACT []
 synonym: "inhibition of protein oligomerization" NARROW []
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: negatively_regulates GO:0051259 ! protein complex oligomerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0031333
 
 [Term]
 id: GO:0032461
-name: positive regulation of protein oligomerization
+name: obsolete positive regulation of protein oligomerization
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of protein oligomerization." [GOC:mah]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of protein oligomerization." [GOC:mah]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "activation of protein oligomerization" NARROW []
 synonym: "induction of protein oligomerization" RELATED []
 synonym: "stimulation of protein oligomerization" NARROW []
 synonym: "up regulation of protein oligomerization" EXACT []
 synonym: "up-regulation of protein oligomerization" EXACT []
 synonym: "upregulation of protein oligomerization" EXACT []
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0051259 ! protein complex oligomerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0031334
 
 [Term]
 id: GO:0032462
-name: regulation of protein homooligomerization
+name: obsolete regulation of protein homooligomerization
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of protein homooligomerization." [GOC:mah]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0051260 ! protein homooligomerization
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of protein homooligomerization." [GOC:mah]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0043254
 
 [Term]
 id: GO:0032463
-name: negative regulation of protein homooligomerization
+name: obsolete negative regulation of protein homooligomerization
 namespace: biological_process
-def: "Any process that stops, prevents, or reduces the frequency, rate or extent of protein homooligomerization." [GOC:mah]
+def: "OBSOLETE. Any process that stops, prevents, or reduces the frequency, rate or extent of protein homooligomerization." [GOC:mah]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "down regulation of protein homooligomerization" EXACT []
 synonym: "down-regulation of protein homooligomerization" EXACT []
 synonym: "downregulation of protein homooligomerization" EXACT []
 synonym: "inhibition of protein homooligomerization" NARROW []
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: negatively_regulates GO:0051260 ! protein homooligomerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0031333
 
 [Term]
 id: GO:0032464
-name: positive regulation of protein homooligomerization
+name: obsolete positive regulation of protein homooligomerization
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of protein homooligomerization." [GOC:mah]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of protein homooligomerization." [GOC:mah]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "activation of protein homooligomerization" NARROW []
 synonym: "induction of protein homooligomerization" RELATED []
 synonym: "stimulation of protein homooligomerization" NARROW []
 synonym: "up regulation of protein homooligomerization" EXACT []
 synonym: "up-regulation of protein homooligomerization" EXACT []
 synonym: "upregulation of protein homooligomerization" EXACT []
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0051260 ! protein homooligomerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0031334
 
 [Term]
 id: GO:0032465
@@ -209324,14 +209336,18 @@ intersection_of: has_primary_input CHEBI:29959 ! quinolinate(2-)
 
 [Term]
 id: GO:0034214
-name: protein hexamerization
+name: obsolete protein hexamerization
 namespace: biological_process
-def: "The formation of a protein hexamer, a macromolecular structure consisting of six noncovalently associated identical or nonidentical subunits." [GOC:ecd]
+def: "OBSOLETE. The formation of a protein hexamer, a macromolecular structure consisting of six noncovalently associated identical or nonidentical subunits." [GOC:ecd]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "protein hexamer assembly" EXACT []
 synonym: "protein hexamer biosynthesis" EXACT []
 synonym: "protein hexamer biosynthetic process" EXACT []
 synonym: "protein hexamer formation" EXACT []
-is_a: GO:0051259 ! protein complex oligomerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0065003
+consider: GO:0032991
 
 [Term]
 id: GO:0034215
@@ -248867,7 +248883,7 @@ comment: This term was made obsolete because it represents a biological process.
 synonym: "oligomerization activity" BROAD []
 synonym: "protein homooligomerization activity" EXACT []
 is_obsolete: true
-replaced_by: GO:0051260
+consider: GO:0042802
 
 [Term]
 id: GO:0042805
@@ -332305,7 +332321,7 @@ def: "OBSOLETE. The formation of a protein tetramer, a macromolecular structure 
 comment: This term was made obsolete because it represents a process.
 synonym: "protein tetramerization activity" EXACT []
 is_obsolete: true
-replaced_by: GO:0051262
+consider: GO:0005515
 
 [Term]
 id: GO:0051075
@@ -334554,31 +334570,39 @@ is_a: GO:0065003 ! protein-containing complex assembly
 
 [Term]
 id: GO:0051259
-name: protein complex oligomerization
+name: obsolete protein complex oligomerization
 namespace: biological_process
 alt_id: GO:0035786
-def: "The process of creating protein oligomers, compounds composed of a small number, usually between three and ten, of component monomers; protein oligomers may be composed of different or identical monomers. Oligomers may be formed by the polymerization of a number of monomers or the depolymerization of a large protein polymer." [GOC:ai, PMID:18293929]
+def: "OBSOLETE. The process of creating protein oligomers, compounds composed of a small number, usually between three and ten, of component monomers; protein oligomers may be composed of different or identical monomers. Oligomers may be formed by the polymerization of a number of monomers or the depolymerization of a large protein polymer." [GOC:ai, PMID:18293929]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "protein multimerization" RELATED [GOC:bf]
 synonym: "protein oligomer assembly" EXACT []
 synonym: "protein oligomer biosynthesis" BROAD []
 synonym: "protein oligomer biosynthetic process" BROAD []
 synonym: "protein oligomer formation" EXACT []
 synonym: "protein oligomerization" EXACT []
-is_a: GO:0065003 ! protein-containing complex assembly
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
 created_by: bf
 creation_date: 2011-04-05T09:57:49Z
+is_obsolete: true
+consider: GO:0065003
+consider: GO:0032991
 
 [Term]
 id: GO:0051260
-name: protein homooligomerization
+name: obsolete protein homooligomerization
 namespace: biological_process
-def: "The process of creating protein oligomers, compounds composed of a small number, usually between three and ten, of identical component monomers. Oligomers may be formed by the polymerization of a number of monomers or the depolymerization of a large protein polymer." [GOC:ai]
+def: "OBSOLETE. The process of creating protein oligomers, compounds composed of a small number, usually between three and ten, of identical component monomers. Oligomers may be formed by the polymerization of a number of monomers or the depolymerization of a large protein polymer." [GOC:ai]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "protein homooligomer assembly" EXACT []
 synonym: "protein homooligomer biosynthesis" EXACT []
 synonym: "protein homooligomer biosynthetic process" EXACT []
 synonym: "protein homooligomer formation" EXACT []
 synonym: "protein homooligomerization activity" RELATED []
-is_a: GO:0051259 ! protein complex oligomerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0065003
+consider: GO:0032991
 
 [Term]
 id: GO:0051261
@@ -334594,14 +334618,18 @@ is_a: GO:0032984 ! protein-containing complex disassembly
 
 [Term]
 id: GO:0051262
-name: protein tetramerization
+name: obsolete protein tetramerization
 namespace: biological_process
-def: "The formation of a protein tetramer, a macromolecular structure consisting of four noncovalently associated identical or nonidentical subunits." [GOC:ecd]
+def: "OBSOLETE. The formation of a protein tetramer, a macromolecular structure consisting of four noncovalently associated identical or nonidentical subunits." [GOC:ecd]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "protein tetramer assembly" EXACT []
 synonym: "protein tetramer biosynthesis" EXACT []
 synonym: "protein tetramer biosynthetic process" EXACT []
 synonym: "protein tetramer formation" EXACT []
-is_a: GO:0051259 ! protein complex oligomerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0065003
+consider: GO:0032991
 
 [Term]
 id: GO:0051263
@@ -334950,38 +334978,48 @@ intersection_of: has_primary_input CHEBI:13389 ! NAD
 
 [Term]
 id: GO:0051289
-name: protein homotetramerization
+name: obsolete protein homotetramerization
 namespace: biological_process
-def: "The formation of a protein homotetramer, a macromolecular structure consisting of four noncovalently associated identical subunits." [GOC:curators]
+def: "OBSOLETE. The formation of a protein homotetramer, a macromolecular structure consisting of four noncovalently associated identical subunits." [GOC:curators]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "protein homotetramer assembly" EXACT []
 synonym: "protein homotetramer biosynthesis" EXACT []
 synonym: "protein homotetramer biosynthetic process" EXACT []
 synonym: "protein homotetramer formation" EXACT []
-is_a: GO:0051260 ! protein homooligomerization
-is_a: GO:0051262 ! protein tetramerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0065003
+consider: GO:0032991
 
 [Term]
 id: GO:0051290
-name: protein heterotetramerization
+name: obsolete protein heterotetramerization
 namespace: biological_process
-def: "The formation of a protein heterotetramer, a macromolecular structure consisting of four noncovalently associated subunits, of which not all are identical." [GOC:curators]
+def: "OBSOLETE. The formation of a protein heterotetramer, a macromolecular structure consisting of four noncovalently associated subunits, of which not all are identical." [GOC:curators]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "protein heterotetramer assembly" EXACT []
 synonym: "protein heterotetramer biosynthesis" EXACT []
 synonym: "protein heterotetramer biosynthetic process" EXACT []
 synonym: "protein heterotetramer formation" EXACT []
-is_a: GO:0051262 ! protein tetramerization
-is_a: GO:0051291 ! protein heterooligomerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0065003
+consider: GO:0032991
 
 [Term]
 id: GO:0051291
-name: protein heterooligomerization
+name: obsolete protein heterooligomerization
 namespace: biological_process
-def: "The process of creating protein oligomers, compounds composed of a small number, usually between three and ten, of component monomers that are not all identical. Oligomers may be formed by the polymerization of a number of monomers or the depolymerization of a large protein polymer." [GOC:ai]
+def: "OBSOLETE. The process of creating protein oligomers, compounds composed of a small number, usually between three and ten, of component monomers that are not all identical. Oligomers may be formed by the polymerization of a number of monomers or the depolymerization of a large protein polymer." [GOC:ai]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "protein heterooligomer assembly" EXACT []
 synonym: "protein heterooligomer biosynthesis" EXACT []
 synonym: "protein heterooligomer biosynthetic process" EXACT []
 synonym: "protein heterooligomer formation" EXACT []
-is_a: GO:0051259 ! protein complex oligomerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0065003
+consider: GO:0032991
 
 [Term]
 id: GO:0051292
@@ -380597,38 +380635,48 @@ property_value: term_tracker_item "https://github.com/geneontology/go-ontology/i
 
 [Term]
 id: GO:0070206
-name: protein trimerization
+name: obsolete protein trimerization
 namespace: biological_process
-def: "The formation of a protein trimer, a macromolecular structure consisting of three noncovalently associated identical or nonidentical subunits." [GOC:hjd]
+def: "OBSOLETE. The formation of a protein trimer, a macromolecular structure consisting of three noncovalently associated identical or nonidentical subunits." [GOC:hjd]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "protein trimer assembly" EXACT [GOC:hjd]
 synonym: "protein trimer biosynthesis" EXACT [GOC:hjd]
 synonym: "protein trimer biosynthetic process" EXACT [GOC:hjd]
 synonym: "protein trimer formation" EXACT [GOC:hjd]
-is_a: GO:0051259 ! protein complex oligomerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0065003
+consider: GO:0032991
 
 [Term]
 id: GO:0070207
-name: protein homotrimerization
+name: obsolete protein homotrimerization
 namespace: biological_process
-def: "The formation of a protein homotrimer, a macromolecular structure consisting of three noncovalently associated identical subunits." [GOC:hjd]
+def: "OBSOLETE. The formation of a protein homotrimer, a macromolecular structure consisting of three noncovalently associated identical subunits." [GOC:hjd]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "protein homotrimer assembly" EXACT [GOC:hjd]
 synonym: "protein homotrimer biosynthesis" EXACT [GOC:hjd]
 synonym: "protein homotrimer biosynthetic process" EXACT [GOC:hjd]
 synonym: "protein homotrimer formation" EXACT [GOC:hjd]
-is_a: GO:0051260 ! protein homooligomerization
-is_a: GO:0070206 ! protein trimerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0065003
+consider: GO:0032991
 
 [Term]
 id: GO:0070208
-name: protein heterotrimerization
+name: obsolete protein heterotrimerization
 namespace: biological_process
-def: "The formation of a protein heterotrimer, a macromolecular structure consisting of three noncovalently associated subunits, of which not all are identical." [GOC:hjd]
+def: "OBSOLETE. The formation of a protein heterotrimer, a macromolecular structure consisting of three noncovalently associated subunits, of which not all are identical." [GOC:hjd]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "protein heterotrimer assembly" EXACT [GOC:hjd]
 synonym: "protein heterotrimer biosynthesis" EXACT [GOC:hjd]
 synonym: "protein heterotrimer biosynthetic process" EXACT [GOC:hjd]
 synonym: "protein heterotrimer formation" EXACT [GOC:hjd]
-is_a: GO:0051291 ! protein heterooligomerization
-is_a: GO:0070206 ! protein trimerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
+is_obsolete: true
+consider: GO:0065003
+consider: GO:0032991
 
 [Term]
 id: GO:0070209
@@ -508181,23 +508229,26 @@ creation_date: 2012-07-05T11:47:17Z
 
 [Term]
 id: GO:1901090
-name: regulation of protein tetramerization
+name: obsolete regulation of protein tetramerization
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of protein tetramerization." [GOC:pm, GOC:TermGenie]
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of protein tetramerization." [GOC:pm, GOC:TermGenie]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "regulation of protein tetramer assembly" EXACT [GOC:TermGenie]
 synonym: "regulation of protein tetramer biosynthesis" EXACT [GOC:TermGenie]
 synonym: "regulation of protein tetramer biosynthetic process" EXACT [GOC:TermGenie]
 synonym: "regulation of protein tetramer formation" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0051262 ! protein tetramerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
 created_by: pm
 creation_date: 2012-07-06T12:51:00Z
+is_obsolete: true
+consider: GO:0043254
 
 [Term]
 id: GO:1901091
-name: negative regulation of protein tetramerization
+name: obsolete negative regulation of protein tetramerization
 namespace: biological_process
-def: "Any process that stops, prevents or reduces the frequency, rate or extent of protein tetramerization." [GOC:pm, GOC:TermGenie]
+def: "OBSOLETE. Any process that stops, prevents or reduces the frequency, rate or extent of protein tetramerization." [GOC:pm, GOC:TermGenie]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "down regulation of protein tetramer assembly" EXACT [GOC:TermGenie]
 synonym: "down regulation of protein tetramer biosynthesis" EXACT [GOC:TermGenie]
 synonym: "down regulation of protein tetramer biosynthetic process" EXACT [GOC:TermGenie]
@@ -508222,16 +508273,18 @@ synonym: "negative regulation of protein tetramer assembly" EXACT [GOC:TermGenie
 synonym: "negative regulation of protein tetramer biosynthesis" EXACT [GOC:TermGenie]
 synonym: "negative regulation of protein tetramer biosynthetic process" EXACT [GOC:TermGenie]
 synonym: "negative regulation of protein tetramer formation" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: negatively_regulates GO:0051262 ! protein tetramerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
 created_by: pm
 creation_date: 2012-07-06T12:51:24Z
+is_obsolete: true
+consider: GO:0031333
 
 [Term]
 id: GO:1901092
-name: positive regulation of protein tetramerization
+name: obsolete positive regulation of protein tetramerization
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of protein tetramerization." [GOC:pm, GOC:TermGenie]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of protein tetramerization." [GOC:pm, GOC:TermGenie]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "activation of protein tetramer assembly" NARROW [GOC:TermGenie]
 synonym: "activation of protein tetramer biosynthesis" NARROW [GOC:TermGenie]
 synonym: "activation of protein tetramer biosynthetic process" NARROW [GOC:TermGenie]
@@ -508256,30 +508309,34 @@ synonym: "upregulation of protein tetramer biosynthesis" EXACT [GOC:TermGenie]
 synonym: "upregulation of protein tetramer biosynthetic process" EXACT [GOC:TermGenie]
 synonym: "upregulation of protein tetramer formation" EXACT [GOC:TermGenie]
 synonym: "upregulation of protein tetramerization" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0051262 ! protein tetramerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
 created_by: pm
 creation_date: 2012-07-06T12:51:32Z
+is_obsolete: true
+consider: GO:0031334
 
 [Term]
 id: GO:1901093
-name: regulation of protein homotetramerization
+name: obsolete regulation of protein homotetramerization
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of protein homotetramerization." [GOC:pm, GOC:TermGenie]
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of protein homotetramerization." [GOC:pm, GOC:TermGenie]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "regulation of protein homotetramer assembly" EXACT [GOC:TermGenie]
 synonym: "regulation of protein homotetramer biosynthesis" EXACT [GOC:TermGenie]
 synonym: "regulation of protein homotetramer biosynthetic process" EXACT [GOC:TermGenie]
 synonym: "regulation of protein homotetramer formation" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0051289 ! protein homotetramerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
 created_by: pm
 creation_date: 2012-07-06T12:57:33Z
+is_obsolete: true
+consider: GO:0043254
 
 [Term]
 id: GO:1901094
-name: negative regulation of protein homotetramerization
+name: obsolete negative regulation of protein homotetramerization
 namespace: biological_process
-def: "Any process that stops, prevents or reduces the frequency, rate or extent of protein homotetramerization." [GOC:pm, GOC:TermGenie]
+def: "OBSOLETE. Any process that stops, prevents or reduces the frequency, rate or extent of protein homotetramerization." [GOC:pm, GOC:TermGenie]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "down regulation of protein homotetramer assembly" EXACT [GOC:TermGenie]
 synonym: "down regulation of protein homotetramer biosynthesis" EXACT [GOC:TermGenie]
 synonym: "down regulation of protein homotetramer biosynthetic process" EXACT [GOC:TermGenie]
@@ -508304,16 +508361,18 @@ synonym: "negative regulation of protein homotetramer assembly" EXACT [GOC:TermG
 synonym: "negative regulation of protein homotetramer biosynthesis" EXACT [GOC:TermGenie]
 synonym: "negative regulation of protein homotetramer biosynthetic process" EXACT [GOC:TermGenie]
 synonym: "negative regulation of protein homotetramer formation" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: negatively_regulates GO:0051289 ! protein homotetramerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
 created_by: pm
 creation_date: 2012-07-06T12:57:58Z
+is_obsolete: true
+consider: GO:0031333
 
 [Term]
 id: GO:1901095
-name: positive regulation of protein homotetramerization
+name: obsolete positive regulation of protein homotetramerization
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of protein homotetramerization." [GOC:pm, GOC:TermGenie]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of protein homotetramerization." [GOC:pm, GOC:TermGenie]
+comment: The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO.
 synonym: "activation of protein homotetramer assembly" NARROW [GOC:TermGenie]
 synonym: "activation of protein homotetramer biosynthesis" NARROW [GOC:TermGenie]
 synonym: "activation of protein homotetramer biosynthetic process" NARROW [GOC:TermGenie]
@@ -508338,10 +508397,11 @@ synonym: "upregulation of protein homotetramer biosynthesis" EXACT [GOC:TermGeni
 synonym: "upregulation of protein homotetramer biosynthetic process" EXACT [GOC:TermGenie]
 synonym: "upregulation of protein homotetramer formation" EXACT [GOC:TermGenie]
 synonym: "upregulation of protein homotetramerization" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0051289 ! protein homotetramerization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33004" xsd:anyURI
 created_by: pm
 creation_date: 2012-07-06T12:58:06Z
+is_obsolete: true
+consider: GO:0031334
 
 [Term]
 id: GO:1901096
