@@ -525719,9 +525719,10 @@ creation_date: 2013-05-21T13:42:15Z
 
 [Term]
 id: GO:1902145
-name: regulation of response to cell cycle checkpoint signaling
+name: obsolete regulation of response to cell cycle checkpoint signaling
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of response to cell cycle checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of response to cell cycle checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+comment: The reason for obsoletion is that this term was added in error: regulation of the response to checkpoint signaling is not distinct from regulation of the checkpoint itself or of the downstream processes (e.g. DNA repair).
 synonym: "regulation of cell cycle checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "regulation of G1/S transition checkpoint effector process" RELATED [GOC:TermGenie]
 synonym: "regulation of G2/M transition checkpoint effector process" RELATED [GOC:TermGenie]
@@ -525730,16 +525731,17 @@ synonym: "regulation of response to G2/M transition checkpoint signaling" RELATE
 synonym: "regulation of response to signal involved in cell cycle checkpoint" EXACT [GOC:TermGenie]
 synonym: "regulation of response to signal involved in G1/S transition checkpoint" RELATED [GOC:TermGenie]
 synonym: "regulation of response to signal involved in G2/M transition checkpoint" RELATED [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0072396 ! response to cell cycle checkpoint signaling
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31909" xsd:anyURI
+is_obsolete: true
 created_by: jl
 creation_date: 2013-05-21T15:43:40Z
 
 [Term]
 id: GO:1902146
-name: positive regulation of response to cell cycle checkpoint signaling
+name: obsolete positive regulation of response to cell cycle checkpoint signaling
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of response to cell cycle checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of response to cell cycle checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+comment: The reason for obsoletion is that this term was added in error: regulation of the response to checkpoint signaling is not distinct from regulation of the checkpoint itself or of the downstream processes (e.g. DNA repair).
 synonym: "activation of cell cycle checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "activation of G1/S transition checkpoint effector process" RELATED [GOC:TermGenie]
 synonym: "activation of G2/M transition checkpoint effector process" RELATED [GOC:TermGenie]
@@ -525784,30 +525786,32 @@ synonym: "upregulation of response to G2/M transition checkpoint signaling" RELA
 synonym: "upregulation of response to signal involved in cell cycle checkpoint" EXACT [GOC:TermGenie]
 synonym: "upregulation of response to signal involved in G1/S transition checkpoint" RELATED [GOC:TermGenie]
 synonym: "upregulation of response to signal involved in G2/M transition checkpoint" RELATED [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0072396 ! response to cell cycle checkpoint signaling
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31909" xsd:anyURI
+is_obsolete: true
 created_by: jl
 creation_date: 2013-05-21T15:43:45Z
 
 [Term]
 id: GO:1902147
-name: regulation of response to cytokinesis checkpoint signaling
+name: obsolete regulation of response to cytokinesis checkpoint signaling
 namespace: biological_process
 alt_id: GO:1902149
-def: "Any process that modulates the frequency, rate or extent of response to cytokinesis checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of response to cytokinesis checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+comment: The reason for obsoletion is that this term was added in error: regulation of the response to checkpoint signaling is not distinct from regulation of the checkpoint itself or of the downstream processes (e.g. DNA repair).
 synonym: "regulation of cytokinesis checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "regulation of response to signal involved in cytokinesis checkpoint" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0072399 ! response to cytokinesis checkpoint signaling
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31909" xsd:anyURI
+is_obsolete: true
 created_by: jl
 creation_date: 2013-05-21T15:43:53Z
 
 [Term]
 id: GO:1902148
-name: positive regulation of response to cytokinesis checkpoint signaling
+name: obsolete positive regulation of response to cytokinesis checkpoint signaling
 namespace: biological_process
 alt_id: GO:1902150
-def: "Any process that activates or increases the frequency, rate or extent of response to cytokinesis checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of response to cytokinesis checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+comment: The reason for obsoletion is that this term was added in error: regulation of the response to checkpoint signaling is not distinct from regulation of the checkpoint itself or of the downstream processes (e.g. DNA repair).
 synonym: "activation of cytokinesis checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "activation of response to cytokinesis checkpoint signaling" NARROW [GOC:TermGenie]
 synonym: "activation of response to signal involved in cytokinesis checkpoint" EXACT [GOC:TermGenie]
@@ -525822,28 +525826,32 @@ synonym: "up-regulation of response to signal involved in cytokinesis checkpoint
 synonym: "upregulation of cytokinesis checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "upregulation of response to cytokinesis checkpoint signaling" EXACT [GOC:TermGenie]
 synonym: "upregulation of response to signal involved in cytokinesis checkpoint" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0072399 ! response to cytokinesis checkpoint signaling
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31909" xsd:anyURI
+is_obsolete: true
 created_by: jl
 creation_date: 2013-05-21T15:43:58Z
 
 [Term]
 id: GO:1902151
-name: regulation of response to DNA integrity checkpoint signaling
+name: obsolete regulation of response to DNA integrity checkpoint signaling
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of response to DNA integrity checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of response to DNA integrity checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+comment: The reason for obsoletion is that this term was added in error: regulation of the response to checkpoint signaling is not distinct from regulation of the checkpoint itself or of the downstream processes (e.g. DNA repair).
 synonym: "regulation of DNA integrity checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "regulation of response to signal involved in DNA integrity checkpoint" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0072402 ! response to DNA integrity checkpoint signaling
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31909" xsd:anyURI
+is_obsolete: true
+consider: GO:2000001
+consider: GO:0006282
 created_by: jl
 creation_date: 2013-05-21T15:44:26Z
 
 [Term]
 id: GO:1902152
-name: positive regulation of response to DNA integrity checkpoint signaling
+name: obsolete positive regulation of response to DNA integrity checkpoint signaling
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of response to DNA integrity checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of response to DNA integrity checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+comment: The reason for obsoletion is that this term was added in error: regulation of the response to checkpoint signaling is not distinct from regulation of the checkpoint itself or of the downstream processes (e.g. DNA repair).
 synonym: "activation of DNA integrity checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "activation of response to DNA integrity checkpoint signaling" NARROW [GOC:TermGenie]
 synonym: "activation of response to signal involved in DNA integrity checkpoint" EXACT [GOC:TermGenie]
@@ -525858,28 +525866,34 @@ synonym: "up-regulation of response to signal involved in DNA integrity checkpoi
 synonym: "upregulation of DNA integrity checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "upregulation of response to DNA integrity checkpoint signaling" EXACT [GOC:TermGenie]
 synonym: "upregulation of response to signal involved in DNA integrity checkpoint" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0072402 ! response to DNA integrity checkpoint signaling
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31909" xsd:anyURI
+is_obsolete: true
+consider: GO:2000003
+consider: GO:0045739
 created_by: jl
 creation_date: 2013-05-21T15:44:31Z
 
 [Term]
 id: GO:1902153
-name: regulation of response to DNA damage checkpoint signaling
+name: obsolete regulation of response to DNA damage checkpoint signaling
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of response to DNA damage checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of response to DNA damage checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+comment: The reason for obsoletion is that this term was added in error: regulation of the response to checkpoint signaling is not distinct from regulation of the checkpoint itself or of the downstream processes (e.g. DNA repair).
 synonym: "regulation of DNA damage checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "regulation of response to signal involved in DNA damage checkpoint" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0072423 ! response to DNA damage checkpoint signaling
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31909" xsd:anyURI
+is_obsolete: true
+consider: GO:2000001
+consider: GO:0006282
 created_by: jl
 creation_date: 2013-05-21T15:44:39Z
 
 [Term]
 id: GO:1902154
-name: positive regulation of response to DNA damage checkpoint signaling
+name: obsolete positive regulation of response to DNA damage checkpoint signaling
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of response to DNA damage checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of response to DNA damage checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+comment: The reason for obsoletion is that this term was added in error: regulation of the response to checkpoint signaling is not distinct from regulation of the checkpoint itself or of the downstream processes (e.g. DNA repair).
 synonym: "activation of DNA damage checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "activation of response to DNA damage checkpoint signaling" NARROW [GOC:TermGenie]
 synonym: "activation of response to signal involved in DNA damage checkpoint" EXACT [GOC:TermGenie]
@@ -525894,29 +525908,35 @@ synonym: "up-regulation of response to signal involved in DNA damage checkpoint"
 synonym: "upregulation of DNA damage checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "upregulation of response to DNA damage checkpoint signaling" EXACT [GOC:TermGenie]
 synonym: "upregulation of response to signal involved in DNA damage checkpoint" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0072423 ! response to DNA damage checkpoint signaling
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31909" xsd:anyURI
+is_obsolete: true
+consider: GO:2000003
+consider: GO:0045739
 created_by: jl
 creation_date: 2013-05-21T15:44:44Z
 
 [Term]
 id: GO:1902155
-name: regulation of response to G1 DNA damage checkpoint signaling
+name: obsolete regulation of response to G1 DNA damage checkpoint signaling
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of response to G1 DNA damage checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of response to G1 DNA damage checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+comment: The reason for obsoletion is that this term was added in error: regulation of the response to checkpoint signaling is not distinct from regulation of the checkpoint itself or of the downstream processes (e.g. DNA repair).
 synonym: "regulation of mitotic cell cycle G1/S transition DNA damage checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "regulation of response to mitotic cell cycle G1/S transition DNA damage checkpoint signaling" EXACT [GOC:TermGenie]
 synonym: "regulation of response to signal involved in mitotic cell cycle G1/S transition DNA damage checkpoint" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0072432 ! response to G1 DNA damage checkpoint signaling
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31909" xsd:anyURI
+is_obsolete: true
+consider: GO:2000001
+consider: GO:0006282
 created_by: jl
 creation_date: 2013-05-21T15:44:53Z
 
 [Term]
 id: GO:1902156
-name: positive regulation of response to G1 DNA damage checkpoint signaling
+name: obsolete positive regulation of response to G1 DNA damage checkpoint signaling
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of response to G1 DNA damage checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of response to G1 DNA damage checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+comment: The reason for obsoletion is that this term was added in error: regulation of the response to checkpoint signaling is not distinct from regulation of the checkpoint itself or of the downstream processes (e.g. DNA repair).
 synonym: "activation of mitotic cell cycle G1/S transition DNA damage checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "activation of response to G1 DNA damage checkpoint signaling" NARROW [GOC:TermGenie]
 synonym: "activation of response to mitotic cell cycle G1/S transition DNA damage checkpoint signaling" EXACT [GOC:TermGenie]
@@ -525936,28 +525956,34 @@ synonym: "upregulation of mitotic cell cycle G1/S transition DNA damage checkpoi
 synonym: "upregulation of response to G1 DNA damage checkpoint signaling" EXACT [GOC:TermGenie]
 synonym: "upregulation of response to mitotic cell cycle G1/S transition DNA damage checkpoint signaling" EXACT [GOC:TermGenie]
 synonym: "upregulation of response to signal involved in mitotic cell cycle G1/S transition DNA damage checkpoint" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0072432 ! response to G1 DNA damage checkpoint signaling
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31909" xsd:anyURI
+is_obsolete: true
+consider: GO:2000003
+consider: GO:0045739
 created_by: jl
 creation_date: 2013-05-21T15:44:58Z
 
 [Term]
 id: GO:1902157
-name: regulation of response to G2 DNA damage checkpoint signaling
+name: obsolete regulation of response to G2 DNA damage checkpoint signaling
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of response to G2 DNA damage checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of response to G2 DNA damage checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+comment: The reason for obsoletion is that this term was added in error: regulation of the response to checkpoint signaling is not distinct from regulation of the checkpoint itself or of the downstream processes (e.g. DNA repair).
 synonym: "regulation of G2/M transition DNA damage checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "regulation of response to signal involved in G2/M transition DNA damage checkpoint" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0072426 ! response to G2 DNA damage checkpoint signaling
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31909" xsd:anyURI
+is_obsolete: true
+consider: GO:2000001
+consider: GO:0006282
 created_by: jl
 creation_date: 2013-05-21T15:45:06Z
 
 [Term]
 id: GO:1902158
-name: positive regulation of response to G2 DNA damage checkpoint signaling
+name: obsolete positive regulation of response to G2 DNA damage checkpoint signaling
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of response to G2 DNA damage checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of response to G2 DNA damage checkpoint signaling." [GOC:mtg_cell_cycle, GOC:TermGenie]
+comment: The reason for obsoletion is that this term was added in error: regulation of the response to checkpoint signaling is not distinct from regulation of the checkpoint itself or of the downstream processes (e.g. DNA repair).
 synonym: "activation of G2/M transition DNA damage checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "activation of response to G2 DNA damage checkpoint signaling" NARROW [GOC:TermGenie]
 synonym: "activation of response to signal involved in G2/M transition DNA damage checkpoint" EXACT [GOC:TermGenie]
@@ -525972,8 +525998,10 @@ synonym: "up-regulation of response to signal involved in G2/M transition DNA da
 synonym: "upregulation of G2/M transition DNA damage checkpoint effector process" EXACT [GOC:TermGenie]
 synonym: "upregulation of response to G2 DNA damage checkpoint signaling" EXACT [GOC:TermGenie]
 synonym: "upregulation of response to signal involved in G2/M transition DNA damage checkpoint" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0072426 ! response to G2 DNA damage checkpoint signaling
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31909" xsd:anyURI
+is_obsolete: true
+consider: GO:2000003
+consider: GO:0045739
 created_by: jl
 creation_date: 2013-05-21T15:45:10Z
 
