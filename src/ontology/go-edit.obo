@@ -84544,13 +84544,14 @@ intersection_of: has_primary_output CHEBI:39447 ! pyrimidines
 
 [Term]
 id: GO:0008656
-name: cysteine-type endopeptidase activator activity involved in apoptotic process
+name: obsolete cysteine-type endopeptidase activator activity involved in apoptotic process
 namespace: molecular_function
-def: "Binds to and increases the rate of proteolysis catalyzed by a cysteine-type endopeptidase involved in the apoptotic process." [GOC:mah, GOC:mtg_apoptosis]
-comment: Examples of this are 1) granzymes that may bind to initiator caspases and cleave them, and 2) already active caspases, e.g. caspase 9, that cleave effector caspases.
+def: "OBSOLETE. Binds to and increases the rate of proteolysis catalyzed by a cysteine-type endopeptidase involved in the apoptotic process." [GOC:mah, GOC:mtg_apoptosis]
+comment: The reason for obsoletion is that this term is pre-composed and should be represented as a GO-CAM model.
 synonym: "caspase activator activity" BROAD []
-is_a: GO:0016505 ! peptidase activator activity involved in apoptotic process
-is_a: GO:0043028 ! cysteine-type endopeptidase regulator activity involved in apoptotic process
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33099" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0140608
 
 [Term]
 id: GO:0008657
@@ -127041,13 +127042,14 @@ intersection_of: directly_positively_regulates GO:0008233 ! peptidase activity
 
 [Term]
 id: GO:0016505
-name: peptidase activator activity involved in apoptotic process
+name: obsolete peptidase activator activity involved in apoptotic process
 namespace: molecular_function
-def: "Binds to and increases the activity of a peptidase that is involved in the apoptotic process." [GOC:BHF, GOC:mah, GOC:mtg_apoptosis, GOC:rl]
-comment: This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
+def: "OBSOLETE. Binds to and increases the activity of a peptidase that is involved in the apoptotic process." [GOC:BHF, GOC:mah, GOC:mtg_apoptosis, GOC:rl]
+comment: The reason for obsoletion is that this term is pre-composed and should be represented as a GO-CAM model.
 synonym: "apoptotic protease activator activity" NARROW []
-intersection_of: GO:0016504 ! peptidase activator activity
-intersection_of: part_of GO:0006915 ! apoptotic process
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33099" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0016504
 
 [Term]
 id: GO:0016506
@@ -251170,21 +251172,25 @@ relationship: part_of GO:0036477 ! somatodendritic compartment
 
 [Term]
 id: GO:0043027
-name: cysteine-type endopeptidase inhibitor activity involved in apoptotic process
+name: obsolete cysteine-type endopeptidase inhibitor activity involved in apoptotic process
 namespace: molecular_function
-def: "Binds to and stops, prevents or reduces the activity of a cysteine-type endopeptidase involved in the apoptotic process." [GOC:jl, GOC:mtg_apoptosis, PMID:14744432, Wikipedia:Caspase]
-comment: This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
+def: "OBSOLETE. Binds to and stops, prevents or reduces the activity of a cysteine-type endopeptidase involved in the apoptotic process." [GOC:jl, GOC:mtg_apoptosis, PMID:14744432, Wikipedia:Caspase]
+comment: The reason for obsoletion is that this term is pre-composed and should be represented as a GO-CAM model.
 synonym: "caspase inhibitor activity" BROAD []
-is_a: GO:0043028 ! cysteine-type endopeptidase regulator activity involved in apoptotic process
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33099" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0004869
 
 [Term]
 id: GO:0043028
-name: cysteine-type endopeptidase regulator activity involved in apoptotic process
+name: obsolete cysteine-type endopeptidase regulator activity involved in apoptotic process
 namespace: molecular_function
-def: "Binds to and modulates the activity of a cysteine-type endopeptidase involved in the apoptotic process." [GOC:jl, GOC:mtg_apoptosis, PMID:14744432, Wikipedia:Caspase]
-comment: This term should only be used in cases when the regulator directly interacts with the enzyme and does not itself catalyze a covalent modification of it, such as phosphorylation or proteolytic cleavage.
+def: "OBSOLETE. Binds to and modulates the activity of a cysteine-type endopeptidase involved in the apoptotic process." [GOC:jl, GOC:mtg_apoptosis, PMID:14744432, Wikipedia:Caspase]
+comment: The reason for obsoletion is that this term is pre-composed and should be represented as a GO-CAM model.
 synonym: "caspase regulator activity" BROAD []
-is_a: GO:0030234 ! enzyme regulator activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33099" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0061135
 
 [Term]
 id: GO:0043029
@@ -428065,7 +428071,7 @@ comment: This term was obsoleted because it represents a molecular function.
 synonym: "activation of effector caspase activity" NARROW []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22455" xsd:anyURI
 is_obsolete: true
-consider: GO:0016505
+consider: GO:0140608
 created_by: pr
 creation_date: 2012-05-02T03:23:01Z
 
