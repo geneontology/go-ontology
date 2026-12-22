@@ -133901,14 +133901,13 @@ replaced_by: GO:0051604
 
 [Term]
 id: GO:0017187
-name: peptidyl-glutamic acid carboxylation
+name: obsolete peptidyl-glutamic acid carboxylation
 namespace: biological_process
-def: "The gamma-carboxylation of peptidyl-glutamic acid; catalyzed by the vitamin K dependent gamma-glutamyl carboxylase." [RESID:AA0032]
-comment: See also the molecular function term 'gamma-glutamyl carboxylase activity ; GO:0008488'.
-subset: gocheck_obsoletion_candidate
-xref: RESID:AA0032
-is_a: GO:0018200 ! peptidyl-glutamic acid modification
-is_a: GO:0018214 ! protein carboxylation
+def: "OBSOLETE. The gamma-carboxylation of peptidyl-glutamic acid; catalyzed by the vitamin K dependent gamma-glutamyl carboxylase." [RESID:AA0032]
+comment: The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
+is_obsolete: true
+consider: GO:0008488
 
 [Term]
 id: GO:0017188
@@ -134036,14 +134035,13 @@ is_obsolete: true
 
 [Term]
 id: GO:0018002
-name: N-terminal peptidyl-glutamic acid acetylation
+name: obsolete N-terminal peptidyl-glutamic acid acetylation
 namespace: biological_process
-def: "The acetylation of the N-terminal glutamic acid of proteins to form the derivate acetyl-glutamic acid." [RESID:AA0044]
-comment: See also the molecular function term 'aspartate N-acetyltransferase activity ; GO:0017188'.
-subset: gocheck_obsoletion_candidate
-xref: RESID:AA0044
-is_a: GO:0006474 ! N-terminal protein amino acid acetylation
-is_a: GO:0018200 ! peptidyl-glutamic acid modification
+def: "OBSOLETE. The acetylation of the N-terminal glutamic acid of proteins to form the derivate acetyl-glutamic acid." [RESID:AA0044]
+comment: The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
+is_obsolete: true
+consider: GO:1990190
 
 [Term]
 id: GO:0018003
@@ -134867,21 +134865,28 @@ is_obsolete: true
 
 [Term]
 id: GO:0018094
-name: protein polyglycylation
+name: obsolete protein polyglycylation
 namespace: biological_process
-def: "The addition of glycyl units covalently bound to the gamma carboxyl group peptidyl-glutamic acid." [RESID:AA0201]
-subset: gocheck_obsoletion_candidate
-xref: RESID:AA0201
-is_a: GO:0018200 ! peptidyl-glutamic acid modification
+def: "OBSOLETE. The addition of glycyl units covalently bound to the gamma carboxyl group peptidyl-glutamic acid." [RESID:AA0201]
+comment: The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
+is_obsolete: true
+consider: GO:0070735
+consider: GO:0070738
 
 [Term]
 id: GO:0018095
-name: protein polyglutamylation
+name: obsolete protein polyglutamylation
 namespace: biological_process
-def: "The addition of one or more alpha-linked glutamyl units to the gamma carboxyl group of peptidyl-glutamic acid." [RESID:AA0202]
-subset: gocheck_obsoletion_candidate
-xref: RESID:AA0202
-is_a: GO:0018200 ! peptidyl-glutamic acid modification
+def: "OBSOLETE. The addition of one or more alpha-linked glutamyl units to the gamma carboxyl group of peptidyl-glutamic acid." [RESID:AA0202]
+comment: The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
+is_obsolete: true
+consider: GO:0070739
+consider: GO:0070740
+consider: GO:0106437
+consider: GO:0106438
+consider: GO:7770183
 
 [Term]
 id: GO:0018096
@@ -135908,11 +135913,12 @@ is_obsolete: true
 
 [Term]
 id: GO:0018200
-name: peptidyl-glutamic acid modification
+name: obsolete peptidyl-glutamic acid modification
 namespace: biological_process
-def: "The modification of peptidyl-glutamic acid." [GOC:curators]
-subset: gocheck_obsoletion_candidate
-is_a: GO:0036211 ! protein modification process
+def: "OBSOLETE. The modification of peptidyl-glutamic acid." [GOC:curators]
+comment: The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
+is_obsolete: true
 
 [Term]
 id: GO:0018201
@@ -223511,36 +223517,42 @@ creation_date: 2010-11-16T11:30:19Z
 
 [Term]
 id: GO:0035608
-name: protein deglutamylation
+name: obsolete protein deglutamylation
 namespace: biological_process
-def: "The removal of a glutamate residue from a protein. Glutamate residues in proteins can be gene-encoded, or added as side chains during the protein modification process of polyglutamylation." [GOC:sp, PMID:21074048]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The removal of a glutamate residue from a protein. Glutamate residues in proteins can be gene-encoded, or added as side chains during the protein modification process of polyglutamylation." [GOC:sp, PMID:21074048]
+comment: The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process.
 synonym: "protein amino acid deglutamylation" EXACT [GOC:bf]
-is_a: GO:0018200 ! peptidyl-glutamic acid modification
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
+is_obsolete: true
+consider: GO:7770181
+consider: GO:7770182
 created_by: bf
 creation_date: 2010-11-18T01:04:38Z
 
 [Term]
 id: GO:0035609
-name: C-terminal protein deglutamylation
+name: obsolete C-terminal protein deglutamylation
 namespace: biological_process
-def: "The removal of a C-terminal, gene-encoded glutamate residue from a protein." [GOC:sp, PMID:21074048]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The removal of a C-terminal, gene-encoded glutamate residue from a protein." [GOC:sp, PMID:21074048]
+comment: The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process.
 synonym: "protein primary sequence deglutamylation" EXACT [PMID:21074048]
-is_a: GO:0018410 ! C-terminal protein amino acid modification
-is_a: GO:0035608 ! protein deglutamylation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
+is_obsolete: true
+consider: GO:7770182
 created_by: bf
 creation_date: 2010-11-18T01:06:00Z
 
 [Term]
 id: GO:0035610
-name: protein side chain deglutamylation
+name: obsolete protein side chain deglutamylation
 namespace: biological_process
-def: "The removal of a glutamate residue from the side chain of a protein. Glutamate side chains are added to glutamic acid residues within the primary protein sequence during polyglutamylation." [GOC:sp, PMID:21074048]
-subset: gocheck_obsoletion_candidate
+def: "OBSOLETE. The removal of a glutamate residue from the side chain of a protein. Glutamate side chains are added to glutamic acid residues within the primary protein sequence during polyglutamylation." [GOC:sp, PMID:21074048]
+comment: The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process.
 synonym: "removal of posttranslational polyglutamylation" EXACT [PMID:21074048]
 synonym: "shortening of glutamate side chain" RELATED [PMID:21074048]
-is_a: GO:0035608 ! protein deglutamylation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
+is_obsolete: true
+consider: GO:7770181
 created_by: bf
 creation_date: 2010-11-18T01:09:03Z
 
@@ -546245,39 +546257,43 @@ creation_date: 2014-08-18T21:32:11Z
 
 [Term]
 id: GO:1903344
-name: regulation of protein polyglycylation
+name: obsolete regulation of protein polyglycylation
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of protein polyglycylation." [GO_REF:0000058, GOC:sart, GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0018094 ! protein polyglycylation
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of protein polyglycylation." [GO_REF:0000058, GOC:sart, GOC:TermGenie]
+comment: The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
+is_obsolete: true
 created_by: sart
 creation_date: 2014-08-19T09:32:08Z
 
 [Term]
 id: GO:1903345
-name: negative regulation of protein polyglycylation
+name: obsolete negative regulation of protein polyglycylation
 namespace: biological_process
-def: "Any process that stops, prevents or reduces the frequency, rate or extent of protein polyglycylation." [GO_REF:0000058, GOC:sart, GOC:TermGenie]
+def: "OBSOLETE. Any process that stops, prevents or reduces the frequency, rate or extent of protein polyglycylation." [GO_REF:0000058, GOC:sart, GOC:TermGenie]
+comment: The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process.
 synonym: "down regulation of protein polyglycylation" EXACT [GOC:TermGenie]
 synonym: "down-regulation of protein polyglycylation" EXACT [GOC:TermGenie]
 synonym: "downregulation of protein polyglycylation" EXACT [GOC:TermGenie]
 synonym: "inhibition of protein polyglycylation" NARROW [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: negatively_regulates GO:0018094 ! protein polyglycylation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
+is_obsolete: true
 created_by: sart
 creation_date: 2014-08-19T09:32:16Z
 
 [Term]
 id: GO:1903346
-name: positive regulation of protein polyglycylation
+name: obsolete positive regulation of protein polyglycylation
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of protein polyglycylation." [GO_REF:0000058, GOC:sart, GOC:TermGenie, PMID:21298005]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of protein polyglycylation." [GO_REF:0000058, GOC:sart, GOC:TermGenie, PMID:21298005]
+comment: The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process.
 synonym: "activation of protein polyglycylation" NARROW [GOC:TermGenie]
 synonym: "up regulation of protein polyglycylation" EXACT [GOC:TermGenie]
 synonym: "up-regulation of protein polyglycylation" EXACT [GOC:TermGenie]
 synonym: "upregulation of protein polyglycylation" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0018094 ! protein polyglycylation
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33078" xsd:anyURI
+is_obsolete: true
+consider: GO:0070735
 created_by: sart
 creation_date: 2014-08-19T09:32:24Z
 
