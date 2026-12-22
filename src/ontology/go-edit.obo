@@ -428071,7 +428071,7 @@ comment: This term was obsoleted because it represents a molecular function.
 synonym: "activation of effector caspase activity" NARROW []
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/22455" xsd:anyURI
 is_obsolete: true
-consider: GO:0016504
+consider: GO:0140608
 created_by: pr
 creation_date: 2012-05-02T03:23:01Z
 
