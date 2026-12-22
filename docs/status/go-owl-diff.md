@@ -7,7 +7,7 @@
 
 ## Right
 - Ontology IRI: `http://purl.obolibrary.org/obo/go.owl`
-- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-21/go.owl`
+- Version IRI: `http://purl.obolibrary.org/obo/go/releases/2026-12-22/go.owl`
 - Loaded from: `file:/__w/go-ontology/go-ontology/src/ontology/go.ofn`
 
 ### Ontology imports 
@@ -19,7 +19,7 @@
 - [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-07-26" 
 
 #### Added
-- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-21" 
+- [versionInfo](http://www.w3.org/2002/07/owl#versionInfo) "2026-12-22" 
 
 
 ### 'de novo' NAD+ biosynthetic process from L-aspartate `http://purl.obolibrary.org/obo/GO_0034628`
@@ -3894,6 +3894,38 @@
 - [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) SubClassOf [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) 
 
 
+### C-terminal protein deglutamylation `http://purl.obolibrary.org/obo/GO_0035609`
+#### Removed
+- [C-terminal protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035609) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_obsoletion_candidate](http://purl.obolibrary.org/obo/go#gocheck_obsoletion_candidate) 
+
+- [C-terminal protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035609) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The removal of a C-terminal, gene-encoded glutamate residue from a protein." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21074048" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:sp" 
+
+- [C-terminal protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035609) [label](http://www.w3.org/2000/01/rdf-schema#label) "C-terminal protein deglutamylation" 
+
+- [C-terminal protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035609) SubClassOf [C-terminal protein amino acid modification](http://purl.obolibrary.org/obo/GO_0018410) 
+
+- [C-terminal protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035609) SubClassOf [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) 
+
+#### Added
+- [C-terminal protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035609) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [C-terminal protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035609) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) 
+
+- [C-terminal protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035609) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The removal of a C-terminal, gene-encoded glutamate residue from a protein." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21074048" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:sp" 
+
+- [C-terminal protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035609) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [C-terminal protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035609) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process." 
+
+- [C-terminal protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035609) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete C-terminal protein deglutamylation" 
+
+
 ### C-type glycerophospholipase activity `http://purl.obolibrary.org/obo/GO_0004629`
 #### Removed
 - [C-type glycerophospholipase activity](http://purl.obolibrary.org/obo/GO_0004629) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-399998" 
@@ -7755,6 +7787,16 @@
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:add" 
 
 
+### MIS12/MIND type complex `http://purl.obolibrary.org/obo/GO_0000444`
+#### Removed
+- [MIS12/MIND type complex](http://purl.obolibrary.org/obo/GO_0000444) SubClassOf [outer kinetochore](http://purl.obolibrary.org/obo/GO_0000940) 
+
+#### Added
+- [MIS12/MIND type complex](http://purl.obolibrary.org/obo/GO_0000444) SubClassOf [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+- [MIS12/MIND type complex](http://purl.obolibrary.org/obo/GO_0000444) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [outer kinetochore](http://purl.obolibrary.org/obo/GO_0000940) 
+
+
 ### Met1-linked polyubiquitin deubiquitinase activity `http://purl.obolibrary.org/obo/GO_0061815`
 #### Removed
 - [Met1-linked polyubiquitin deubiquitinase activity](http://purl.obolibrary.org/obo/GO_0061815) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-9818975" 
@@ -8207,6 +8249,38 @@
 - [N-sulfoglucosamine sulfohydrolase activity](http://purl.obolibrary.org/obo/GO_0016250) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-2090043" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "SGSH hydrolyses Heparan sulfate chain(7)" 
 
+
+
+### N-terminal peptidyl-glutamic acid acetylation `http://purl.obolibrary.org/obo/GO_0018002`
+#### Removed
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RESID:AA0044" 
+
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_obsoletion_candidate](http://purl.obolibrary.org/obo/go#gocheck_obsoletion_candidate) 
+
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The acetylation of the N-terminal glutamic acid of proteins to form the derivate acetyl-glutamic acid." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RESID:AA0044" 
+
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "See also the molecular function term 'aspartate N-acetyltransferase activity ; GO:0017188'." 
+
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) [label](http://www.w3.org/2000/01/rdf-schema#label) "N-terminal peptidyl-glutamic acid acetylation" 
+
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) SubClassOf [N-terminal protein amino acid acetylation](http://purl.obolibrary.org/obo/GO_0006474) 
+
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) SubClassOf [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) 
+
+#### Added
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-N-terminal-glutamate acetyltransferase activity](http://purl.obolibrary.org/obo/GO_1990190) 
+
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The acetylation of the N-terminal glutamic acid of proteins to form the derivate acetyl-glutamic acid." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RESID:AA0044" 
+
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process." 
+
+- [N-terminal peptidyl-glutamic acid acetylation](http://purl.obolibrary.org/obo/GO_0018002) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete N-terminal peptidyl-glutamic acid acetylation" 
 
 
 ### N6-methyl-AMP deaminase activity `http://purl.obolibrary.org/obo/GO_0062154`
@@ -10738,6 +10812,39 @@
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mengo_curators" 
 
 
+### [2Fe-2S] cluster chaperone activity `http://purl.obolibrary.org/obo/GO_7770187`
+
+#### Added
+- Class: [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) 
+
+- [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33138"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "ai4c-agent" 
+
+- [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-12-21T16:52:20Z" 
+
+- [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "2 iron, 2 sulfur cluster chaperone activity" 
+
+- [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "[2Fe-2S] cluster carrier activity" 
+
+- [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "molecular_function" 
+
+- [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) [id](http://www.geneontology.org/formats/oboInOwl#id) "GO:7770187" 
+
+- [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Binding to a [2Fe-2S] cluster and delivering it to an acceptor molecule." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18354500" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26302480" 
+
+- [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Annotate based on the cluster species shown experimentally to be delivered to the acceptor, not on protein family. Some carriers can deliver either cluster type (e.g. E. coli SufA, PMID:19366265; A. vinelandii (Nif)IscA, PMID:23003323; A. thaliana chloroplast NFU2, PMID:24032747). Conversion of two [2Fe-2S] clusters into a [4Fe-4S] cluster on a carrier (e.g. ISCA1-ISCA2, NFU1) is part of GO:0044572 [4Fe-4S] cluster assembly." 
+
+- [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) [label](http://www.w3.org/2000/01/rdf-schema#label) "[2Fe-2S] cluster chaperone activity" 
+
+- [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) SubClassOf [iron-sulfur cluster chaperone activity](http://purl.obolibrary.org/obo/GO_0140132) 
+
+- [[2Fe-2S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770187) SubClassOf [has part](http://purl.obolibrary.org/obo/BFO_0000051) some [2 iron, 2 sulfur cluster binding](http://purl.obolibrary.org/obo/GO_0051537) 
+
+
 ### [3-methyl-2-oxobutanoate dehydrogenase (acetyl-transferring)] kinase activity `http://purl.obolibrary.org/obo/GO_0047323`
 #### Removed
 - [[3-methyl-2-oxobutanoate dehydrogenase (acetyl-transferring)] kinase activity](http://purl.obolibrary.org/obo/GO_0047323) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-9912480" 
@@ -10782,6 +10889,39 @@
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:vw" 
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mengo_curators" 
+
+
+### [4Fe-4S] cluster chaperone activity `http://purl.obolibrary.org/obo/GO_7770188`
+
+#### Added
+- Class: [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) 
+
+- [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33138"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "ai4c-agent" 
+
+- [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-12-21T16:52:20Z" 
+
+- [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "4 iron, 4 sulfur cluster chaperone activity" 
+
+- [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "[4Fe-4S] cluster carrier activity" 
+
+- [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "molecular_function" 
+
+- [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) [id](http://www.geneontology.org/formats/oboInOwl#id) "GO:7770188" 
+
+- [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Binding to a [4Fe-4S] cluster and delivering it to an acceptor molecule." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:29842905" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:36281303" 
+
+- [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "Annotate based on the cluster species shown experimentally to be delivered to the acceptor, not on protein family. Some carriers can deliver either cluster type (e.g. E. coli SufA, PMID:19366265; A. vinelandii (Nif)IscA, PMID:23003323; A. thaliana chloroplast NFU2, PMID:24032747). Conversion of two [2Fe-2S] clusters into a [4Fe-4S] cluster on a carrier (e.g. ISCA1-ISCA2, NFU1) is part of GO:0044572 [4Fe-4S] cluster assembly." 
+
+- [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) [label](http://www.w3.org/2000/01/rdf-schema#label) "[4Fe-4S] cluster chaperone activity" 
+
+- [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) SubClassOf [iron-sulfur cluster chaperone activity](http://purl.obolibrary.org/obo/GO_0140132) 
+
+- [[4Fe-4S] cluster chaperone activity](http://purl.obolibrary.org/obo/GO_7770188) SubClassOf [has part](http://purl.obolibrary.org/obo/BFO_0000051) some [4 iron, 4 sulfur cluster binding](http://purl.obolibrary.org/obo/GO_0051539) 
 
 
 ### [acyl-carrier-protein] S-malonyltransferase activity `http://purl.obolibrary.org/obo/GO_0004314`
@@ -13999,6 +14139,44 @@
 - [axis elongation](http://purl.obolibrary.org/obo/GO_0003401) SubClassOf [body morphogenesis](http://purl.obolibrary.org/obo/GO_0010171) 
 
 
+### axis elongation involved in somitogenesis `http://purl.obolibrary.org/obo/GO_0090245`
+#### Removed
+- [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The developmental growth that results in the elongation of the rostral-caudal axis that contributes to somitogenesis." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ascb_2009" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tb" 
+
+- [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) [label](http://www.w3.org/2000/01/rdf-schema#label) "axis elongation involved in somitogenesis" 
+
+- [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) EquivalentTo [axis elongation](http://purl.obolibrary.org/obo/GO_0003401) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [somitogenesis](http://purl.obolibrary.org/obo/GO_0001756)) 
+
+- [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) SubClassOf [axis elongation](http://purl.obolibrary.org/obo/GO_0003401) 
+
+- [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [somitogenesis](http://purl.obolibrary.org/obo/GO_0001756) 
+
+#### Added
+- [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [somitogenesis](http://purl.obolibrary.org/obo/GO_0001756) 
+
+- [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [axis elongation](http://purl.obolibrary.org/obo/GO_0003401) 
+
+- [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The developmental growth that results in the elongation of the rostral-caudal axis that contributes to somitogenesis." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ascb_2009" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tb" 
+
+- [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete axis elongation involved in somitogenesis" 
+
+
 ### axonemal microtubule doublet inner sheath `http://purl.obolibrary.org/obo/GO_0160110`
 #### Removed
 - [axonemal microtubule doublet inner sheath](http://purl.obolibrary.org/obo/GO_0160110) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A structural network of microtubule inner proteins (MIPs) located inside the lumens of the A and B tubules of the axonemal microtuble doublet that helps stabilize the doublet microtubule." 
@@ -14776,6 +14954,102 @@
 
 
 
+### branch elongation involved in mammary gland duct branching `http://purl.obolibrary.org/obo/GO_0060751`
+#### Removed
+- [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The developmental growth process in which a branch of a mammary gland duct elongates." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+- [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) [label](http://www.w3.org/2000/01/rdf-schema#label) "branch elongation involved in mammary gland duct branching" 
+
+- [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) EquivalentTo [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060603)) 
+
+- [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) SubClassOf [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) 
+
+- [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [branching involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060444) 
+
+#### Added
+- [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) 
+
+- [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060603) 
+
+- [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The developmental growth process in which a branch of a mammary gland duct elongates." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+- [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete branch elongation involved in mammary gland duct branching" 
+
+
+### branch elongation involved in salivary gland morphogenesis `http://purl.obolibrary.org/obo/GO_0060667`
+#### Removed
+- [branch elongation involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060667) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The differential growth of the salivary branches along their axis, resulting in the growth of a branch." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+- [branch elongation involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060667) [label](http://www.w3.org/2000/01/rdf-schema#label) "branch elongation involved in salivary gland morphogenesis" 
+
+- [branch elongation involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060667) EquivalentTo [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0007435)) 
+
+- [branch elongation involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060667) SubClassOf [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) 
+
+- [branch elongation involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060667) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [branching involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060445) 
+
+#### Added
+- [branch elongation involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060667) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [branch elongation involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060667) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0007435) 
+
+- [branch elongation involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060667) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) 
+
+- [branch elongation involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060667) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The differential growth of the salivary branches along their axis, resulting in the growth of a branch." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+- [branch elongation involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060667) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [branch elongation involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060667) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [branch elongation involved in salivary gland morphogenesis](http://purl.obolibrary.org/obo/GO_0060667) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete branch elongation involved in salivary gland morphogenesis" 
+
+
+### branch elongation involved in ureteric bud branching `http://purl.obolibrary.org/obo/GO_0060681`
+#### Removed
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The growth of a branch of the ureteric bud along its axis." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16916378" 
+
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) [label](http://www.w3.org/2000/01/rdf-schema#label) "branch elongation involved in ureteric bud branching" 
+
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) EquivalentTo [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [branching involved in ureteric bud morphogenesis](http://purl.obolibrary.org/obo/GO_0001658)) 
+
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) SubClassOf [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) 
+
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [branching involved in ureteric bud morphogenesis](http://purl.obolibrary.org/obo/GO_0001658) 
+
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [ureteric bud elongation](http://purl.obolibrary.org/obo/GO_0060677) 
+
+#### Added
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [branching involved in ureteric bud morphogenesis](http://purl.obolibrary.org/obo/GO_0001658) 
+
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) 
+
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The growth of a branch of the ureteric bud along its axis." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:16916378" 
+
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete branch elongation involved in ureteric bud branching" 
+
+
 ### branch elongation of an epithelium `http://purl.obolibrary.org/obo/GO_0060602`
 #### Removed
 - [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) SubClassOf [axis elongation](http://purl.obolibrary.org/obo/GO_0003401) 
@@ -14821,12 +15095,92 @@
 
 ### bud dilation involved in lung branching `http://purl.obolibrary.org/obo/GO_0060503`
 #### Removed
+- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which a bud in the lung increases radially." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) [label](http://www.w3.org/2000/01/rdf-schema#label) "bud dilation involved in lung branching" 
+
 - [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) SubClassOf [axis elongation](http://purl.obolibrary.org/obo/GO_0003401) 
+
+- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [epithelial tube branching involved in lung morphogenesis](http://purl.obolibrary.org/obo/GO_0060441) 
 
 #### Added
 - [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
 
-- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) SubClassOf [developmental growth involved in morphogenesis](http://purl.obolibrary.org/obo/GO_0060560) 
+- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [epithelial tube branching involved in lung morphogenesis](http://purl.obolibrary.org/obo/GO_0060441) 
+
+- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [developmental growth involved in morphogenesis](http://purl.obolibrary.org/obo/GO_0060560) 
+
+- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The process in which a bud in the lung increases radially." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [bud dilation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060503) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete bud dilation involved in lung branching" 
+
+
+### bud elongation involved in lung branching `http://purl.obolibrary.org/obo/GO_0060449`
+#### Removed
+- [bud elongation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060449) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which a bud in the lung grows out from the point where it is formed." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mtg_lung" 
+
+- [bud elongation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060449) [label](http://www.w3.org/2000/01/rdf-schema#label) "bud elongation involved in lung branching" 
+
+- [bud elongation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060449) SubClassOf [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) 
+
+- [bud elongation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060449) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [epithelial tube branching involved in lung morphogenesis](http://purl.obolibrary.org/obo/GO_0060441) 
+
+#### Added
+- [bud elongation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060449) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [bud elongation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060449) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [epithelial tube branching involved in lung morphogenesis](http://purl.obolibrary.org/obo/GO_0060441) 
+
+- [bud elongation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060449) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) 
+
+- [bud elongation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060449) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The process in which a bud in the lung grows out from the point where it is formed." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mtg_lung" 
+
+- [bud elongation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060449) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [bud elongation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060449) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [bud elongation involved in lung branching](http://purl.obolibrary.org/obo/GO_0060449) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete bud elongation involved in lung branching" 
+
+
+### bud outgrowth involved in lung branching `http://purl.obolibrary.org/obo/GO_0060447`
+#### Removed
+- [bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0060447) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which a region of the lung epithelium initiates an outgrowth." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mtg_lung" 
+
+- [bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0060447) [label](http://www.w3.org/2000/01/rdf-schema#label) "bud outgrowth involved in lung branching" 
+
+- [bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0060447) SubClassOf [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) 
+
+- [bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0060447) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [epithelial tube branching involved in lung morphogenesis](http://purl.obolibrary.org/obo/GO_0060441) 
+
+#### Added
+- [bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0060447) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0060447) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [epithelial tube branching involved in lung morphogenesis](http://purl.obolibrary.org/obo/GO_0060441) 
+
+- [bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0060447) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The process in which a region of the lung epithelium initiates an outgrowth." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mtg_lung" 
+
+- [bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0060447) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0060447) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0060447) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete bud outgrowth involved in lung branching" 
 
 
 ### butanediol biosynthetic process `http://purl.obolibrary.org/obo/GO_0034079`
@@ -15649,6 +16003,14 @@
 
 
 
+### cardioblast migration to the midline involved in heart field formation `http://purl.obolibrary.org/obo/GO_0060975`
+#### Removed
+- [cardioblast migration to the midline involved in heart field formation](http://purl.obolibrary.org/obo/GO_0060975) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) 
+
+#### Added
+- [cardioblast migration to the midline involved in heart field formation](http://purl.obolibrary.org/obo/GO_0060975) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+
 ### cardiolipin phospholipase D activity `http://purl.obolibrary.org/obo/GO_0035755`
 #### Removed
 - [cardiolipin phospholipase D activity](http://purl.obolibrary.org/obo/GO_0035755) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-8954398" 
@@ -16071,6 +16433,44 @@
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "ISBN:0198506732" 
 
 
+### cell migration involved in somitogenic axis elongation `http://purl.obolibrary.org/obo/GO_0090248`
+#### Removed
+- [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process involved in the controlled self-propelled movement of a cell that contributes to somitogenic axis elongation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ascb_2009" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tb" 
+
+- [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) [label](http://www.w3.org/2000/01/rdf-schema#label) "cell migration involved in somitogenic axis elongation" 
+
+- [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) EquivalentTo [cell migration](http://purl.obolibrary.org/obo/GO_0016477) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245)) 
+
+- [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) SubClassOf [cell migration](http://purl.obolibrary.org/obo/GO_0016477) 
+
+- [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) 
+
+#### Added
+- [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [axis elongation](http://purl.obolibrary.org/obo/GO_0003401) 
+
+- [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [cell migration](http://purl.obolibrary.org/obo/GO_0016477) 
+
+- [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process involved in the controlled self-propelled movement of a cell that contributes to somitogenic axis elongation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ascb_2009" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tb" 
+
+- [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete cell migration involved in somitogenic axis elongation" 
+
+
 ### cell surface receptor signaling pathway via JAK-STAT `http://purl.obolibrary.org/obo/GO_0007259`
 
 #### Added
@@ -16267,6 +16667,18 @@
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:32898924" 
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mtg_MIT_16mar07" 
+
+
+### cellular response to human chorionic gonadotropin stimulus `http://purl.obolibrary.org/obo/GO_0044751`
+#### Removed
+- [cellular response to human chorionic gonadotropin stimulus](http://purl.obolibrary.org/obo/GO_0044751) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that results in a change in state or activity of a cell (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a human chorionic gonadotropin stimulus." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21325635" 
+
+#### Added
+- [cellular response to human chorionic gonadotropin stimulus](http://purl.obolibrary.org/obo/GO_0044751) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33136"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [cellular response to human chorionic gonadotropin stimulus](http://purl.obolibrary.org/obo/GO_0044751) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that results in a change in state or activity of a cell (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a human chorionic gonadotropin stimulus." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28937611" 
 
 
 ### cellular response to interleukin-5 `http://purl.obolibrary.org/obo/GO_7770103`
@@ -16680,6 +17092,14 @@
 - [choline-phosphate cytidylyltransferase activity](http://purl.obolibrary.org/obo/GO_0004105) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-1483081" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "PCho and CTP are condensed to CDP-Cho by PCYT1 dimer" 
 
+
+
+### chondrocyte intercalation involved in growth plate cartilage morphogenesis `http://purl.obolibrary.org/obo/GO_0003428`
+#### Removed
+- [chondrocyte intercalation involved in growth plate cartilage morphogenesis](http://purl.obolibrary.org/obo/GO_0003428) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) 
+
+#### Added
+- [chondrocyte intercalation involved in growth plate cartilage morphogenesis](http://purl.obolibrary.org/obo/GO_0003428) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
 
 
 ### chondroitin 2-sulfotransferase activity `http://purl.obolibrary.org/obo/GO_0034482`
@@ -17224,6 +17644,40 @@
 - [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) SubClassOf [tissue morphogenesis](http://purl.obolibrary.org/obo/GO_0048729) 
 
 
+### convergent extension involved in axis elongation `http://purl.obolibrary.org/obo/GO_0060028`
+#### Removed
+- [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The morphogenetic process in which an epithelium narrows along one axis and lengthens in a perpendicular axis contributing to the lengthening of the axis of an organism." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:12062082" 
+
+- [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) [label](http://www.w3.org/2000/01/rdf-schema#label) "convergent extension involved in axis elongation" 
+
+- [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) EquivalentTo [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [axis elongation](http://purl.obolibrary.org/obo/GO_0003401)) 
+
+- [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) SubClassOf [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [axis elongation](http://purl.obolibrary.org/obo/GO_0003401) 
+
+#### Added
+- [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [axis elongation](http://purl.obolibrary.org/obo/GO_0003401) 
+
+- [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The morphogenetic process in which an epithelium narrows along one axis and lengthens in a perpendicular axis contributing to the lengthening of the axis of an organism." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:12062082" 
+
+- [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete convergent extension involved in axis elongation" 
+
+
 ### convergent extension involved in gastrulation `http://purl.obolibrary.org/obo/GO_0060027`
 #### Removed
 - [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The morphogenetic process in which an epithelium narrows along one axis and lengthens in a perpendicular axis usually resulting in the formation of the three primary germ layers, ectoderm, mesoderm and endoderm." 
@@ -17231,13 +17685,165 @@
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:12062082" 
 
+- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) [label](http://www.w3.org/2000/01/rdf-schema#label) "convergent extension involved in gastrulation" 
+
+- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) EquivalentTo [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [gastrulation](http://purl.obolibrary.org/obo/GO_0007369)) 
+
+- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) SubClassOf [embryonic morphogenesis](http://purl.obolibrary.org/obo/GO_0048598) 
+
+- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) SubClassOf [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [gastrulation](http://purl.obolibrary.org/obo/GO_0007369) 
+
 #### Added
+- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
 - [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33044"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
 
-- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The morphogenetic process in which a tissue narrows along one axis and lengthens along the perpendicular axis, contributing to the shaping of the germ layers and the elongation of the embryo during gastrulation." 
+- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [gastrulation](http://purl.obolibrary.org/obo/GO_0007369) 
+
+- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The morphogenetic process in which a tissue narrows along one axis and lengthens along the perpendicular axis, contributing to the shaping of the germ layers and the elongation of the embryo during gastrulation." 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:12062082" 
+
+- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete convergent extension involved in gastrulation" 
+
+
+### convergent extension involved in nephron morphogenesis `http://purl.obolibrary.org/obo/GO_0072045`
+#### Removed
+- [convergent extension involved in nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072045) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The morphogenetic process in which the renal epithelium narrows along one axis and lengthens in a perpendicular axis that contributes to the shaping of a nephron." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mtg_kidney_jan10" 
+
+- [convergent extension involved in nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072045) [label](http://www.w3.org/2000/01/rdf-schema#label) "convergent extension involved in nephron morphogenesis" 
+
+- [convergent extension involved in nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072045) EquivalentTo [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072028)) 
+
+- [convergent extension involved in nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072045) SubClassOf [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) 
+
+- [convergent extension involved in nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072045) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072028) 
+
+#### Added
+- [convergent extension involved in nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072045) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [convergent extension involved in nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072045) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [convergent extension involved in nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072045) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072028) 
+
+- [convergent extension involved in nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072045) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The morphogenetic process in which the renal epithelium narrows along one axis and lengthens in a perpendicular axis that contributes to the shaping of a nephron." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mtg_kidney_jan10" 
+
+- [convergent extension involved in nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072045) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [convergent extension involved in nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072045) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [convergent extension involved in nephron morphogenesis](http://purl.obolibrary.org/obo/GO_0072045) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete convergent extension involved in nephron morphogenesis" 
+
+
+### convergent extension involved in neural plate elongation `http://purl.obolibrary.org/obo/GO_0022007`
+#### Removed
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process of directed cell movement in the neural plate resulting in tissue elongation via intercalation of adjacent cells in an epithelial sheet at the midline, leading to narrowing and lengthening of the neural plate." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:jid" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000021" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dgh" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:cls" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:13679871" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:15806586" 
+
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) [label](http://www.w3.org/2000/01/rdf-schema#label) "convergent extension involved in neural plate elongation" 
+
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) EquivalentTo [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [neural plate elongation](http://purl.obolibrary.org/obo/GO_0014022)) 
+
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) SubClassOf [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) 
+
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) SubClassOf [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) 
+
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [neural plate elongation](http://purl.obolibrary.org/obo/GO_0014022) 
+
+#### Added
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [neural plate elongation](http://purl.obolibrary.org/obo/GO_0014022) 
+
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The process of directed cell movement in the neural plate resulting in tissue elongation via intercalation of adjacent cells in an epithelial sheet at the midline, leading to narrowing and lengthening of the neural plate." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:jid" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000021" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dgh" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:cls" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:13679871" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:15806586" 
+
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete convergent extension involved in neural plate elongation" 
+
+
+### convergent extension involved in notochord morphogenesis `http://purl.obolibrary.org/obo/GO_1904126`
+#### Removed
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any convergent extension that is involved in notochord morphogenesis." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000060" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24892953" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) [label](http://www.w3.org/2000/01/rdf-schema#label) "convergent extension involved in notochord morphogenesis" 
+
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) EquivalentTo [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [notochord morphogenesis](http://purl.obolibrary.org/obo/GO_0048570)) 
+
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) SubClassOf [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) 
+
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) SubClassOf [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) 
+
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [notochord morphogenesis](http://purl.obolibrary.org/obo/GO_0048570) 
+
+#### Added
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [notochord morphogenesis](http://purl.obolibrary.org/obo/GO_0048570) 
+
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any convergent extension that is involved in notochord morphogenesis." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000060" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24892953" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete convergent extension involved in notochord morphogenesis" 
 
 
 ### convergent extension involved in organogenesis `http://purl.obolibrary.org/obo/GO_0060029`
@@ -17247,13 +17853,73 @@
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:12062082" 
 
+- [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) [label](http://www.w3.org/2000/01/rdf-schema#label) "convergent extension involved in organogenesis" 
+
+- [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) EquivalentTo [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [animal organ development](http://purl.obolibrary.org/obo/GO_0048513)) 
+
+- [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) SubClassOf [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [animal organ development](http://purl.obolibrary.org/obo/GO_0048513) 
+
 #### Added
+- [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
 - [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33044"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
 
-- [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The morphogenetic process in which a tissue narrows along one axis and lengthens along the perpendicular axis, contributing to the shaping of an organ." 
+- [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [animal organ development](http://purl.obolibrary.org/obo/GO_0048513) 
+
+- [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The morphogenetic process in which a tissue narrows along one axis and lengthens along the perpendicular axis, contributing to the shaping of an organ." 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
 
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:12062082" 
+
+- [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [convergent extension involved in organogenesis](http://purl.obolibrary.org/obo/GO_0060029) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete convergent extension involved in organogenesis" 
+
+
+### convergent extension involved in somitogenesis `http://purl.obolibrary.org/obo/GO_0090246`
+#### Removed
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The morphogenetic process in which a presomitic mesoderm narrows along the left-right axis and lengthens in the rostral-caudal axis contributing to somitogenesis." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ascb_2009" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tb" 
+
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) [label](http://www.w3.org/2000/01/rdf-schema#label) "convergent extension involved in somitogenesis" 
+
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) EquivalentTo [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [somitogenesis](http://purl.obolibrary.org/obo/GO_0001756)) 
+
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) SubClassOf [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) 
+
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) SubClassOf [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) 
+
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [axis elongation involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090245) 
+
+#### Added
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [somitogenesis](http://purl.obolibrary.org/obo/GO_0001756) 
+
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The morphogenetic process in which a presomitic mesoderm narrows along the left-right axis and lengthens in the rostral-caudal axis contributing to somitogenesis." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ascb_2009" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tb" 
+
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete convergent extension involved in somitogenesis" 
 
 
 ### copper chaperone activity `http://purl.obolibrary.org/obo/GO_0016531`
@@ -18430,6 +19096,20 @@
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:11530802" 
 
 
+### cytokinesis, division site positioning `http://purl.obolibrary.org/obo/GO_0007105`
+#### Removed
+- [cytokinesis, division site positioning](http://purl.obolibrary.org/obo/GO_0007105) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which a contractile ring is positioned in a specific location. This process is critical for both for both symmetric and asymmetric cell divisions." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28162898" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26553932" 
+
+#### Added
+- [cytokinesis, division site positioning](http://purl.obolibrary.org/obo/GO_0007105) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33136"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [cytokinesis, division site positioning](http://purl.obolibrary.org/obo/GO_0007105) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which a contractile ring is positioned in a specific location. This process is critical for both symmetric and asymmetric cell divisions." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28162898" 
+
+
 ### cytoplasm protein quality control `http://purl.obolibrary.org/obo/GO_0140455`
 #### Removed
 - [cytoplasm protein quality control](http://purl.obolibrary.org/obo/GO_0140455) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways resulting in the breakdown of misfolded proteins in the cytoplasm, which are either targeted to cytoplasmic proteasomes for degradation or protected by chaperones to shield thermosensitive proteins from degradation until conditions allow disaggregation and refolding." 
@@ -19318,6 +19998,40 @@
 
 
 
+### dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis `http://purl.obolibrary.org/obo/GO_0060598`
+#### Removed
+- [dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060598) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which the terminal end of a mammary duct bifurcates." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:17120154" 
+
+- [dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060598) [label](http://www.w3.org/2000/01/rdf-schema#label) "dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis" 
+
+- [dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060598) EquivalentTo [dichotomous subdivision of an epithelial terminal unit](http://purl.obolibrary.org/obo/GO_0060600) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751)) 
+
+- [dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060598) SubClassOf [dichotomous subdivision of an epithelial terminal unit](http://purl.obolibrary.org/obo/GO_0060600) 
+
+- [dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060598) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) 
+
+#### Added
+- [dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060598) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060598) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [branching involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060444) 
+
+- [dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060598) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [dichotomous subdivision of an epithelial terminal unit](http://purl.obolibrary.org/obo/GO_0060600) 
+
+- [dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060598) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The process in which the terminal end of a mammary duct bifurcates." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:17120154" 
+
+- [dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060598) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060598) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060598) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete dichotomous subdivision of terminal units involved in mammary gland duct morphogenesis" 
+
+
 ### dihydrobiopterin metabolic process `http://purl.obolibrary.org/obo/GO_0051066`
 #### Removed
 - [dihydrobiopterin metabolic process](http://purl.obolibrary.org/obo/GO_0051066) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The chemical reactions and pathways involving a dihydrobiopterin, a reduced pteridine derivative related to folic acid; it acts as an electron carrier in tyrosine biosynthesis and its quinoid form is produced by oxidation of tetrahydrobiopterin in several biological hydroxylation reactions." 
@@ -19857,6 +20571,14 @@
 - [dopamine beta-monooxygenase activity](http://purl.obolibrary.org/obo/GO_0004500) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-209891" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "Dopamine is oxidised to noradrenaline" 
 
+
+
+### dorsal convergence `http://purl.obolibrary.org/obo/GO_0060030`
+#### Removed
+- [dorsal convergence](http://purl.obolibrary.org/obo/GO_0060030) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) 
+
+#### Added
+- [dorsal convergence](http://purl.obolibrary.org/obo/GO_0060030) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
 
 
 ### double-stranded RNA adenosine deaminase activity `http://purl.obolibrary.org/obo/GO_0003726`
@@ -20830,6 +21552,70 @@
 - [eoxin E4 synthase activity](http://purl.obolibrary.org/obo/GO_0097263) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-2161868" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "EXD4 is converted to EXE4 by DPEP" 
 
+
+
+### epithelial cell proliferation involved in mammary gland duct elongation `http://purl.obolibrary.org/obo/GO_0060750`
+#### Removed
+- [epithelial cell proliferation involved in mammary gland duct elongation](http://purl.obolibrary.org/obo/GO_0060750) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The multiplication or reproduction of mammary gland branch epithelial cells, resulting in the elongation of the branch. The mammary gland branch differs from the bud in that it is not the initial curved portion of the outgrowth." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+- [epithelial cell proliferation involved in mammary gland duct elongation](http://purl.obolibrary.org/obo/GO_0060750) [label](http://www.w3.org/2000/01/rdf-schema#label) "epithelial cell proliferation involved in mammary gland duct elongation" 
+
+- [epithelial cell proliferation involved in mammary gland duct elongation](http://purl.obolibrary.org/obo/GO_0060750) EquivalentTo [mammary gland epithelial cell proliferation](http://purl.obolibrary.org/obo/GO_0033598) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751)) 
+
+- [epithelial cell proliferation involved in mammary gland duct elongation](http://purl.obolibrary.org/obo/GO_0060750) SubClassOf [mammary gland epithelial cell proliferation](http://purl.obolibrary.org/obo/GO_0033598) 
+
+- [epithelial cell proliferation involved in mammary gland duct elongation](http://purl.obolibrary.org/obo/GO_0060750) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) 
+
+#### Added
+- [epithelial cell proliferation involved in mammary gland duct elongation](http://purl.obolibrary.org/obo/GO_0060750) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [epithelial cell proliferation involved in mammary gland duct elongation](http://purl.obolibrary.org/obo/GO_0060750) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [mammary gland epithelial cell proliferation](http://purl.obolibrary.org/obo/GO_0033598) 
+
+- [epithelial cell proliferation involved in mammary gland duct elongation](http://purl.obolibrary.org/obo/GO_0060750) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [mammary gland duct morphogenesis](http://purl.obolibrary.org/obo/GO_0060603) 
+
+- [epithelial cell proliferation involved in mammary gland duct elongation](http://purl.obolibrary.org/obo/GO_0060750) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The multiplication or reproduction of mammary gland branch epithelial cells, resulting in the elongation of the branch. The mammary gland branch differs from the bud in that it is not the initial curved portion of the outgrowth." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+- [epithelial cell proliferation involved in mammary gland duct elongation](http://purl.obolibrary.org/obo/GO_0060750) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [epithelial cell proliferation involved in mammary gland duct elongation](http://purl.obolibrary.org/obo/GO_0060750) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [epithelial cell proliferation involved in mammary gland duct elongation](http://purl.obolibrary.org/obo/GO_0060750) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete epithelial cell proliferation involved in mammary gland duct elongation" 
+
+
+### epithelial cell proliferation involved in prostatic bud elongation `http://purl.obolibrary.org/obo/GO_0060517`
+#### Removed
+- [epithelial cell proliferation involved in prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060517) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The multiplication of epithelial cells, contributing to the expansion of the primary prostatic bud." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18977204" 
+
+- [epithelial cell proliferation involved in prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060517) [label](http://www.w3.org/2000/01/rdf-schema#label) "epithelial cell proliferation involved in prostatic bud elongation" 
+
+- [epithelial cell proliferation involved in prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060517) EquivalentTo [epithelial cell proliferation](http://purl.obolibrary.org/obo/GO_0050673) and ([part of](http://purl.obolibrary.org/obo/BFO_0000050) some [primary prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060516)) 
+
+- [epithelial cell proliferation involved in prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060517) SubClassOf [epithelial cell proliferation involved in prostate gland development](http://purl.obolibrary.org/obo/GO_0060767) 
+
+- [epithelial cell proliferation involved in prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060517) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [primary prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060516) 
+
+#### Added
+- [epithelial cell proliferation involved in prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060517) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [epithelial cell proliferation involved in prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060517) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [epithelial cell proliferation](http://purl.obolibrary.org/obo/GO_0050673) 
+
+- [epithelial cell proliferation involved in prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060517) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [primary prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060516) 
+
+- [epithelial cell proliferation involved in prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060517) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The multiplication of epithelial cells, contributing to the expansion of the primary prostatic bud." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18977204" 
+
+- [epithelial cell proliferation involved in prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060517) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [epithelial cell proliferation involved in prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060517) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [epithelial cell proliferation involved in prostatic bud elongation](http://purl.obolibrary.org/obo/GO_0060517) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete epithelial cell proliferation involved in prostatic bud elongation" 
 
 
 ### epoxide hydrolase activity `http://purl.obolibrary.org/obo/GO_0004301`
@@ -26802,6 +27588,16 @@
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "Inflammasomes" 
 
 
+### inner kinetochore `http://purl.obolibrary.org/obo/GO_0000939`
+#### Removed
+- [inner kinetochore](http://purl.obolibrary.org/obo/GO_0000939) SubClassOf [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+#### Added
+- [inner kinetochore](http://purl.obolibrary.org/obo/GO_0000939) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/31718"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [inner kinetochore](http://purl.obolibrary.org/obo/GO_0000939) SubClassOf [cellular anatomical structure](http://purl.obolibrary.org/obo/GO_0110165) 
+
+
 ### inorganic diphosphate phosphatase activity `http://purl.obolibrary.org/obo/GO_0004427`
 #### Removed
 - [inorganic diphosphate phosphatase activity](http://purl.obolibrary.org/obo/GO_0004427) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-6788912" 
@@ -27636,14 +28432,102 @@
 
 
 
+### iron-sulfur cluster chaperone activity `http://purl.obolibrary.org/obo/GO_0140132`
+
+#### Added
+- [iron-sulfur cluster chaperone activity](http://purl.obolibrary.org/obo/GO_0140132) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33138"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [iron-sulfur cluster chaperone activity](http://purl.obolibrary.org/obo/GO_0140132) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "iron-sulfur transferase activity" 
+
+- [iron-sulfur cluster chaperone activity](http://purl.obolibrary.org/obo/GO_0140132) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "Fe-S transferase activity" 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bf" 
+
+
+### iron-sulfur cluster transfer complex `http://purl.obolibrary.org/obo/GO_1990230`
+#### Removed
+- [iron-sulfur cluster transfer complex](http://purl.obolibrary.org/obo/GO_1990230) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A protein complex capable of catalyzing the transfer of an iron-sulfur (Fe-S) cluster from one compound (donor) to another (acceptor), which may be a target protein or another Fe-S assembly complex. In humans, it consists of HSPA9, HSCB, GLRX5, ABCB7 and GFER." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34660592" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bhm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:19810706" 
+
+- [iron-sulfur cluster transfer complex](http://purl.obolibrary.org/obo/GO_1990230) SubClassOf [transferase complex](http://purl.obolibrary.org/obo/GO_1990234) 
+
+#### Added
+- [iron-sulfur cluster transfer complex](http://purl.obolibrary.org/obo/GO_1990230) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33138"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [iron-sulfur cluster transfer complex](http://purl.obolibrary.org/obo/GO_1990230) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A protein complex capable of binding an iron-sulfur (Fe-S) cluster and delivering it to an acceptor, which may be a target protein or another Fe-S assembly complex. In humans, it consists of HSPA9, HSCB, GLRX5, ABCB7 and GFER." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:34660592" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bhm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:19810706" 
+
+- [iron-sulfur cluster transfer complex](http://purl.obolibrary.org/obo/GO_1990230) SubClassOf [metallochaperone complex](http://purl.obolibrary.org/obo/GO_1902695) 
+
+
 ### iron-sulfur transferase activity `http://purl.obolibrary.org/obo/GO_0036455`
 #### Removed
+- [iron-sulfur transferase activity](http://purl.obolibrary.org/obo/GO_0036455) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the transfer of a iron-sulfur cluster from one compound (donor) to another (acceptor)." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bhm" 
+
 - [iron-sulfur transferase activity](http://purl.obolibrary.org/obo/GO_0036455) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-2564828" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "CIA Targeting Complex transfers 4Fe-4S cluster to apoproteins" 
 
 - [iron-sulfur transferase activity](http://purl.obolibrary.org/obo/GO_0036455) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-8878815" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "Formation of 4Fe-4S cluster on ISCA1:ISCA2" 
 
+- [iron-sulfur transferase activity](http://purl.obolibrary.org/obo/GO_0036455) [label](http://www.w3.org/2000/01/rdf-schema#label) "iron-sulfur transferase activity" 
+
+- [iron-sulfur transferase activity](http://purl.obolibrary.org/obo/GO_0036455) SubClassOf [transferase activity, transferring sulphur-containing groups](http://purl.obolibrary.org/obo/GO_0016782) 
+
+#### Added
+- [iron-sulfur transferase activity](http://purl.obolibrary.org/obo/GO_0036455) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33138"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [iron-sulfur transferase activity](http://purl.obolibrary.org/obo/GO_0036455) [term replaced by](http://purl.obolibrary.org/obo/IAO_0100001) [iron-sulfur cluster chaperone activity](http://purl.obolibrary.org/obo/GO_0140132) 
+
+- [iron-sulfur transferase activity](http://purl.obolibrary.org/obo/GO_0036455) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Catalysis of the transfer of a iron-sulfur cluster from one compound (donor) to another (acceptor)." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:bhm" 
+
+- [iron-sulfur transferase activity](http://purl.obolibrary.org/obo/GO_0036455) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [iron-sulfur transferase activity](http://purl.obolibrary.org/obo/GO_0036455) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents the same activity as GO:0140132 iron-sulfur cluster chaperone activity; delivering a preformed iron-sulfur cluster from a carrier to an acceptor is not the catalysis of a chemical reaction." 
+
+- [iron-sulfur transferase activity](http://purl.obolibrary.org/obo/GO_0036455) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete iron-sulfur transferase activity" 
+
+
+### iron-sulfur-molybdenum cofactor chaperone activity `http://purl.obolibrary.org/obo/GO_7770189`
+
+#### Added
+- Class: [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) 
+
+- [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33138"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "ai4c-agent" 
+
+- [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-12-21T16:52:20Z" 
+
+- [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "FeMo-co carrier activity" 
+
+- [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "FeMoco chaperone activity" 
+
+- [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "molecular_function" 
+
+- [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "FeMo-co insertase activity" 
+
+- [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) [id](http://www.geneontology.org/formats/oboInOwl#id) "GO:7770189" 
+
+- [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Binding to an iron-sulfur-molybdenum cofactor (FeMoco) and delivering it to an acceptor protein, typically apo-dinitrogenase." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:11823455" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:14996831" 
+
+- [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) [label](http://www.w3.org/2000/01/rdf-schema#label) "iron-sulfur-molybdenum cofactor chaperone activity" 
+
+- [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) SubClassOf [iron-sulfur cluster chaperone activity](http://purl.obolibrary.org/obo/GO_0140132) 
+
+- [iron-sulfur-molybdenum cofactor chaperone activity](http://purl.obolibrary.org/obo/GO_7770189) SubClassOf [has part](http://purl.obolibrary.org/obo/BFO_0000051) some [iron-sulfur-molybdenum cofactor binding](http://purl.obolibrary.org/obo/GO_0044590) 
 
 
 ### isocitrate dehydrogenase (NAD+) activity `http://purl.obolibrary.org/obo/GO_0004449`
@@ -29111,6 +29995,53 @@
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:67004" 
 
 
+### mRNA cytidine deaminase activity `http://purl.obolibrary.org/obo/GO_7770190`
+
+#### Added
+- Class: [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32199"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [created by](http://www.geneontology.org/formats/oboInOwl#created_by) "ai4c-agent" 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [creation date](http://www.geneontology.org/formats/oboInOwl#creation_date) "2026-12-21T21:59:43Z" 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "EC:3.5.4.36" 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:21772" 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:74355" 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [has_exact_synonym](http://www.geneontology.org/formats/oboInOwl#hasExactSynonym) "mRNA C-to-U deaminase activity" 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [has_obo_namespace](http://www.geneontology.org/formats/oboInOwl#hasOBONamespace) "molecular_function" 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [has_related_synonym](http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym) "mRNA cytidine to uridine editing activity" 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [id](http://www.geneontology.org/formats/oboInOwl#id) "GO:7770190" 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [exactMatch](http://www.w3.org/2004/02/skos/core#exactMatch) [74355](http://rdf.rhea-db.org/74355) 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [3.5.4.36](http://purl.uniprot.org/enzyme/3.5.4.36) 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [narrowMatch](http://www.w3.org/2004/02/skos/core#narrowMatch) [21772](http://rdf.rhea-db.org/21772) 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Catalysis of the reaction: a cytidine in mRNA + H2O + H+ = a uridine in mRNA + NH4+." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RHEA:74355" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:31996373" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:8407891" 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) [label](http://www.w3.org/2000/01/rdf-schema#label) "mRNA cytidine deaminase activity" 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) SubClassOf [hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in cyclic amidines](http://purl.obolibrary.org/obo/GO_0016814) 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) SubClassOf [deaminase activity](http://purl.obolibrary.org/obo/GO_0019239) 
+
+- [mRNA cytidine deaminase activity](http://purl.obolibrary.org/obo/GO_7770190) SubClassOf [catalytic activity, acting on RNA](http://purl.obolibrary.org/obo/GO_0140098) 
+
+
 ### mRNA export from nucleus `http://purl.obolibrary.org/obo/GO_0006406`
 #### Removed
 - [mRNA export from nucleus](http://purl.obolibrary.org/obo/GO_0006406) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The directed movement of mRNA from the nucleus to the cytoplasm." 
@@ -29388,6 +30319,14 @@
 - [malonyl-CoA decarboxylase activity](http://purl.obolibrary.org/obo/GO_0050080) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-977317" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "malonyl-CoA is decarboxylated to acetyl-CoA in peroxisome" 
 
+
+
+### mammary gland cord elongation `http://purl.obolibrary.org/obo/GO_0060654`
+#### Removed
+- [mammary gland cord elongation](http://purl.obolibrary.org/obo/GO_0060654) SubClassOf [branch elongation involved in mammary gland duct branching](http://purl.obolibrary.org/obo/GO_0060751) 
+
+#### Added
+- [mammary gland cord elongation](http://purl.obolibrary.org/obo/GO_0060654) SubClassOf [branch elongation of an epithelium](http://purl.obolibrary.org/obo/GO_0060602) 
 
 
 ### manganese ion transmembrane transporter activity `http://purl.obolibrary.org/obo/GO_0005384`
@@ -29741,6 +30680,14 @@
 - [mechanosensitive monoatomic cation channel activity](http://purl.obolibrary.org/obo/GO_0140135) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-9855089" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "PIEZO1 trimer passively transports cations across the plasma membrane according to their electrochemical gradients" 
 
+
+
+### mediolateral intercalation `http://purl.obolibrary.org/obo/GO_0060031`
+#### Removed
+- [mediolateral intercalation](http://purl.obolibrary.org/obo/GO_0060031) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) 
+
+#### Added
+- [mediolateral intercalation](http://purl.obolibrary.org/obo/GO_0060031) SubClassOf [part of](http://purl.obolibrary.org/obo/BFO_0000050) some [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
 
 
 ### medium-chain fatty acid-CoA ligase activity `http://purl.obolibrary.org/obo/GO_0031956`
@@ -32010,6 +32957,20 @@
 - [mitochondrial valyl-tRNA aminoacylation](http://purl.obolibrary.org/obo/GO_0070185) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete mitochondrial valyl-tRNA aminoacylation" 
 
 
+### mitotic cytokinesis, division site positioning `http://purl.obolibrary.org/obo/GO_1902408`
+#### Removed
+- [mitotic cytokinesis, division site positioning](http://purl.obolibrary.org/obo/GO_1902408) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which a contractile ring is positioned in a specific location during the mitotic cell cycle. This process is critical for both for both symmetric and asymmetric cell divisions." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28162898" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:26553932" 
+
+#### Added
+- [mitotic cytokinesis, division site positioning](http://purl.obolibrary.org/obo/GO_1902408) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33136"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [mitotic cytokinesis, division site positioning](http://purl.obolibrary.org/obo/GO_1902408) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process in which a contractile ring is positioned in a specific location during the mitotic cell cycle. This process is critical for both symmetric and asymmetric cell divisions." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28162898" 
+
+
 ### molecular adaptor activity `http://purl.obolibrary.org/obo/GO_0060090`
 #### Removed
 - [molecular adaptor activity](http://purl.obolibrary.org/obo/GO_0060090) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-2564826" 
@@ -34105,6 +35066,72 @@
 - [negative regulation of pentose-phosphate shunt](http://purl.obolibrary.org/obo/GO_1905856) SubClassOf [negative regulation of small molecule metabolic process](http://purl.obolibrary.org/obo/GO_0062014) 
 
 
+### negative regulation of protein homooligomerization `http://purl.obolibrary.org/obo/GO_0032463`
+#### Removed
+- [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that stops, prevents, or reduces the frequency, rate or extent of protein homooligomerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+- [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) [label](http://www.w3.org/2000/01/rdf-schema#label) "negative regulation of protein homooligomerization" 
+
+- [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([negatively regulates](http://purl.obolibrary.org/obo/RO_0002212) some [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260)) 
+
+- [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) SubClassOf [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) 
+
+- [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) SubClassOf [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) 
+
+- [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) SubClassOf [negatively regulates](http://purl.obolibrary.org/obo/RO_0002212) some [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) 
+
+#### Added
+- [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [negative regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0031333) 
+
+- [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that stops, prevents, or reduces the frequency, rate or extent of protein homooligomerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+- [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete negative regulation of protein homooligomerization" 
+
+
+### negative regulation of protein homotetramerization `http://purl.obolibrary.org/obo/GO_1901094`
+#### Removed
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that stops, prevents or reduces the frequency, rate or extent of protein homotetramerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) [label](http://www.w3.org/2000/01/rdf-schema#label) "negative regulation of protein homotetramerization" 
+
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([negatively regulates](http://purl.obolibrary.org/obo/RO_0002212) some [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289)) 
+
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) SubClassOf [negative regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032463) 
+
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) SubClassOf [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) 
+
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) SubClassOf [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) 
+
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) SubClassOf [negatively regulates](http://purl.obolibrary.org/obo/RO_0002212) some [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) 
+
+#### Added
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [negative regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0031333) 
+
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that stops, prevents or reduces the frequency, rate or extent of protein homotetramerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [negative regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901094) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete negative regulation of protein homotetramerization" 
+
+
 ### negative regulation of protein localization to mitochondrion `http://purl.obolibrary.org/obo/GO_1903748`
 #### Removed
 - [negative regulation of protein localization to mitochondrion](http://purl.obolibrary.org/obo/GO_1903748) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/30349"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
@@ -34141,6 +35168,106 @@
 - [negative regulation of protein localization to mitochondrion](http://purl.obolibrary.org/obo/GO_1903748) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a phenotype and was added in error. Consider annotating to negative regulation of the specific process being regulated (e.g. negative regulation of mitophagy) or to a specific mitochondrial protein import pathway; if the underlying evidence is a readout or a phenotype, or the mechanism is unclear, consider removal rather than re-annotation." 
 
 - [negative regulation of protein localization to mitochondrion](http://purl.obolibrary.org/obo/GO_1903748) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete negative regulation of protein localization to mitochondrion" 
+
+
+### negative regulation of protein oligomerization `http://purl.obolibrary.org/obo/GO_0032460`
+#### Removed
+- [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that stops, prevents, or reduces the frequency, rate or extent of protein oligomerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+- [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) [label](http://www.w3.org/2000/01/rdf-schema#label) "negative regulation of protein oligomerization" 
+
+- [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([negatively regulates](http://purl.obolibrary.org/obo/RO_0002212) some [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259)) 
+
+- [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) SubClassOf [negative regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0031333) 
+
+- [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) SubClassOf [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) 
+
+- [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) SubClassOf [negatively regulates](http://purl.obolibrary.org/obo/RO_0002212) some [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) 
+
+#### Added
+- [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [negative regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0031333) 
+
+- [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that stops, prevents, or reduces the frequency, rate or extent of protein oligomerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+- [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete negative regulation of protein oligomerization" 
+
+
+### negative regulation of protein polyglycylation `http://purl.obolibrary.org/obo/GO_1903345`
+#### Removed
+- [negative regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903345) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that stops, prevents or reduces the frequency, rate or extent of protein polyglycylation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:sart" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000058" 
+
+- [negative regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903345) [label](http://www.w3.org/2000/01/rdf-schema#label) "negative regulation of protein polyglycylation" 
+
+- [negative regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903345) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([negatively regulates](http://purl.obolibrary.org/obo/RO_0002212) some [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094)) 
+
+- [negative regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903345) SubClassOf [negative regulation of protein modification process](http://purl.obolibrary.org/obo/GO_0031400) 
+
+- [negative regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903345) SubClassOf [regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903344) 
+
+- [negative regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903345) SubClassOf [negatively regulates](http://purl.obolibrary.org/obo/RO_0002212) some [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) 
+
+#### Added
+- [negative regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903345) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [negative regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903345) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that stops, prevents or reduces the frequency, rate or extent of protein polyglycylation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:sart" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000058" 
+
+- [negative regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903345) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [negative regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903345) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process." 
+
+- [negative regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903345) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete negative regulation of protein polyglycylation" 
+
+
+### negative regulation of protein tetramerization `http://purl.obolibrary.org/obo/GO_1901091`
+#### Removed
+- [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that stops, prevents or reduces the frequency, rate or extent of protein tetramerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) [label](http://www.w3.org/2000/01/rdf-schema#label) "negative regulation of protein tetramerization" 
+
+- [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([negatively regulates](http://purl.obolibrary.org/obo/RO_0002212) some [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262)) 
+
+- [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) SubClassOf [negative regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032460) 
+
+- [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) SubClassOf [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) 
+
+- [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) SubClassOf [negatively regulates](http://purl.obolibrary.org/obo/RO_0002212) some [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) 
+
+#### Added
+- [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [negative regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0031333) 
+
+- [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that stops, prevents or reduces the frequency, rate or extent of protein tetramerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [negative regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901091) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete negative regulation of protein tetramerization" 
 
 
 ### negative regulation of proteolysis `http://purl.obolibrary.org/obo/GO_0045861`
@@ -36638,6 +37765,46 @@
 - [obsolete mitotic cohesin unloading](http://purl.obolibrary.org/obo/GO_0061781) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [cohesin unloader activity](http://purl.obolibrary.org/obo/GO_0140670) 
 
 
+### obsolete negative regulation of branch elongation involved in ureteric bud branching `http://purl.obolibrary.org/obo/GO_0072096`
+#### Removed
+- [obsolete negative regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072096) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) 
+
+#### Added
+- [obsolete negative regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072096) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [negative regulation of branching involved in ureteric bud morphogenesis](http://purl.obolibrary.org/obo/GO_0090191) 
+
+
+### obsolete negative regulation of bud outgrowth involved in lung branching `http://purl.obolibrary.org/obo/GO_0061112`
+#### Removed
+- [obsolete negative regulation of bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0061112) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0060447) 
+
+#### Added
+- [obsolete negative regulation of bud outgrowth involved in lung branching](http://purl.obolibrary.org/obo/GO_0061112) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [negative regulation of branching involved in lung morphogenesis](http://purl.obolibrary.org/obo/GO_0061048) 
+
+
+### obsolete negative regulation of convergent extension involved in neural plate elongation `http://purl.obolibrary.org/obo/GO_1904131`
+#### Removed
+- [obsolete negative regulation of convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_1904131) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) 
+
+#### Added
+- [obsolete negative regulation of convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_1904131) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+
+### obsolete negative regulation of convergent extension involved in notochord morphogenesis `http://purl.obolibrary.org/obo/GO_1904137`
+#### Removed
+- [obsolete negative regulation of convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904137) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) 
+
+#### Added
+- [obsolete negative regulation of convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904137) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+
+### obsolete negative regulation of convergent extension involved in somitogenesis `http://purl.obolibrary.org/obo/GO_1904128`
+#### Removed
+- [obsolete negative regulation of convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_1904128) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) 
+
+#### Added
+- [obsolete negative regulation of convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_1904128) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+
 ### obsolete negative regulation of planar cell polarity pathway involved in cardiac right atrium morphogenesis `http://purl.obolibrary.org/obo/GO_2000162`
 #### Removed
 - [obsolete negative regulation of planar cell polarity pathway involved in cardiac right atrium morphogenesis](http://purl.obolibrary.org/obo/GO_2000162) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [negative regulation of Wnt signaling pathway, planar cell polarity pathway](http://purl.obolibrary.org/obo/GO_0141113) 
@@ -36736,6 +37903,30 @@
 
 
 
+### obsolete positive regulation of convergent extension involved in neural plate elongation `http://purl.obolibrary.org/obo/GO_1904132`
+#### Removed
+- [obsolete positive regulation of convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_1904132) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) 
+
+#### Added
+- [obsolete positive regulation of convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_1904132) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+
+### obsolete positive regulation of convergent extension involved in notochord morphogenesis `http://purl.obolibrary.org/obo/GO_1904138`
+#### Removed
+- [obsolete positive regulation of convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904138) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) 
+
+#### Added
+- [obsolete positive regulation of convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904138) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+
+### obsolete positive regulation of convergent extension involved in somitogenesis `http://purl.obolibrary.org/obo/GO_1904129`
+#### Removed
+- [obsolete positive regulation of convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_1904129) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) 
+
+#### Added
+- [obsolete positive regulation of convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_1904129) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+
 ### obsolete positive regulation of protein insertion into mitochondrial membrane involved in apoptotic signaling pathway `http://purl.obolibrary.org/obo/GO_1900740`
 #### Removed
 - [obsolete positive regulation of protein insertion into mitochondrial membrane involved in apoptotic signaling pathway](http://purl.obolibrary.org/obo/GO_1900740) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [positive regulation of protein localization to mitochondrion](http://purl.obolibrary.org/obo/GO_1903749) 
@@ -36754,6 +37945,14 @@
 - [obsolete protein biotinylation](http://purl.obolibrary.org/obo/GO_0009305) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32672"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
 
 - [obsolete protein biotinylation](http://purl.obolibrary.org/obo/GO_0009305) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [biotin--[biotin carboxyl-carrier protein] ligase activity](http://purl.obolibrary.org/obo/GO_0004077) 
+
+
+### obsolete protein homooligomerization activity `http://purl.obolibrary.org/obo/GO_0042804`
+#### Removed
+- [obsolete protein homooligomerization activity](http://purl.obolibrary.org/obo/GO_0042804) [term replaced by](http://purl.obolibrary.org/obo/IAO_0100001) [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) 
+
+#### Added
+- [obsolete protein homooligomerization activity](http://purl.obolibrary.org/obo/GO_0042804) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [identical protein binding](http://purl.obolibrary.org/obo/GO_0042802) 
 
 
 ### obsolete protein insertion into mitochondrial membrane involved in apoptotic signaling pathway `http://purl.obolibrary.org/obo/GO_0001844`
@@ -36801,6 +38000,14 @@
 - [obsolete protein targeting to mitochondrion](http://purl.obolibrary.org/obo/GO_0006626) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [mitochondrial protein import pathway](http://purl.obolibrary.org/obo/GO_7770058) 
 
 
+### obsolete protein tetramerization activity `http://purl.obolibrary.org/obo/GO_0051074`
+#### Removed
+- [obsolete protein tetramerization activity](http://purl.obolibrary.org/obo/GO_0051074) [term replaced by](http://purl.obolibrary.org/obo/IAO_0100001) [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) 
+
+#### Added
+- [obsolete protein tetramerization activity](http://purl.obolibrary.org/obo/GO_0051074) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein binding](http://purl.obolibrary.org/obo/GO_0005515) 
+
+
 ### obsolete regulation of cell wall chitin metabolic process `http://purl.obolibrary.org/obo/GO_0034222`
 #### Removed
 - [obsolete regulation of cell wall chitin metabolic process](http://purl.obolibrary.org/obo/GO_0034222) [term replaced by](http://purl.obolibrary.org/obo/IAO_0100001) [regulation of chitin metabolic process](http://purl.obolibrary.org/obo/GO_0032882) 
@@ -36813,6 +38020,30 @@
 - [obsolete regulation of cell wall chitin metabolic process](http://purl.obolibrary.org/obo/GO_0034222) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [regulation of chitin biosynthetic process](http://purl.obolibrary.org/obo/GO_0032883) 
 
 - [obsolete regulation of cell wall chitin metabolic process](http://purl.obolibrary.org/obo/GO_0034222) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term is mixing biological process and cellular component." 
+
+
+### obsolete regulation of convergent extension involved in neural plate elongation `http://purl.obolibrary.org/obo/GO_1904130`
+#### Removed
+- [obsolete regulation of convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_1904130) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_0022007) 
+
+#### Added
+- [obsolete regulation of convergent extension involved in neural plate elongation](http://purl.obolibrary.org/obo/GO_1904130) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+
+### obsolete regulation of convergent extension involved in notochord morphogenesis `http://purl.obolibrary.org/obo/GO_1904136`
+#### Removed
+- [obsolete regulation of convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904136) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904126) 
+
+#### Added
+- [obsolete regulation of convergent extension involved in notochord morphogenesis](http://purl.obolibrary.org/obo/GO_1904136) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+
+### obsolete regulation of convergent extension involved in somitogenesis `http://purl.obolibrary.org/obo/GO_1904127`
+#### Removed
+- [obsolete regulation of convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_1904127) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_0090246) 
+
+#### Added
+- [obsolete regulation of convergent extension involved in somitogenesis](http://purl.obolibrary.org/obo/GO_1904127) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
 
 
 ### obsolete regulation of glycolytic process through fructose-6-phosphate `http://purl.obolibrary.org/obo/GO_1904538`
@@ -37187,6 +38418,16 @@
 - [orotidine-5'-phosphate decarboxylase activity](http://purl.obolibrary.org/obo/GO_0004590) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-73564" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "UMPS dimer decarboxylates OMP to UMP" 
 
+
+
+### outer kinetochore `http://purl.obolibrary.org/obo/GO_0000940`
+#### Removed
+- [outer kinetochore](http://purl.obolibrary.org/obo/GO_0000940) SubClassOf [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+#### Added
+- [outer kinetochore](http://purl.obolibrary.org/obo/GO_0000940) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/31718"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [outer kinetochore](http://purl.obolibrary.org/obo/GO_0000940) SubClassOf [cellular anatomical structure](http://purl.obolibrary.org/obo/GO_0110165) 
 
 
 ### outward rectifier potassium channel inhibitor activity `http://purl.obolibrary.org/obo/GO_0140628`
@@ -37984,6 +39225,62 @@
 - [peptidyl-glutamate ADP-deribosylation](http://purl.obolibrary.org/obo/GO_0140291) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term was obsoleted because it represents a molecular function." 
 
 - [peptidyl-glutamate ADP-deribosylation](http://purl.obolibrary.org/obo/GO_0140291) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete peptidyl-glutamate ADP-deribosylation" 
+
+
+### peptidyl-glutamic acid carboxylation `http://purl.obolibrary.org/obo/GO_0017187`
+#### Removed
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RESID:AA0032" 
+
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_obsoletion_candidate](http://purl.obolibrary.org/obo/go#gocheck_obsoletion_candidate) 
+
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The gamma-carboxylation of peptidyl-glutamic acid; catalyzed by the vitamin K dependent gamma-glutamyl carboxylase." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RESID:AA0032" 
+
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "See also the molecular function term 'gamma-glutamyl carboxylase activity ; GO:0008488'." 
+
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) [label](http://www.w3.org/2000/01/rdf-schema#label) "peptidyl-glutamic acid carboxylation" 
+
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) SubClassOf [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) 
+
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) SubClassOf [protein carboxylation](http://purl.obolibrary.org/obo/GO_0018214) 
+
+#### Added
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [gamma-glutamyl carboxylase activity](http://purl.obolibrary.org/obo/GO_0008488) 
+
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The gamma-carboxylation of peptidyl-glutamic acid; catalyzed by the vitamin K dependent gamma-glutamyl carboxylase." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RESID:AA0032" 
+
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process." 
+
+- [peptidyl-glutamic acid carboxylation](http://purl.obolibrary.org/obo/GO_0017187) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete peptidyl-glutamic acid carboxylation" 
+
+
+### peptidyl-glutamic acid modification `http://purl.obolibrary.org/obo/GO_0018200`
+#### Removed
+- [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_obsoletion_candidate](http://purl.obolibrary.org/obo/go#gocheck_obsoletion_candidate) 
+
+- [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The modification of peptidyl-glutamic acid." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+- [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) [label](http://www.w3.org/2000/01/rdf-schema#label) "peptidyl-glutamic acid modification" 
+
+- [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) SubClassOf [protein modification process](http://purl.obolibrary.org/obo/GO_0036211) 
+
+#### Added
+- [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The modification of peptidyl-glutamic acid." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+- [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process." 
+
+- [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete peptidyl-glutamic acid modification" 
 
 
 ### peptidyl-histidine dioxygenase activity `http://purl.obolibrary.org/obo/GO_0036139`
@@ -40522,10 +41819,44 @@
 
 ### positive regulation of convergent extension involved in gastrulation `http://purl.obolibrary.org/obo/GO_1904105`
 #### Removed
+- [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that activates or increases the frequency, rate or extent of convergent extension involved in gastrulation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24892953" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000058" 
+
+- [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) [label](http://www.w3.org/2000/01/rdf-schema#label) "positive regulation of convergent extension involved in gastrulation" 
+
+- [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([positively regulates](http://purl.obolibrary.org/obo/RO_0002213) some [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027)) 
+
+- [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) SubClassOf [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) 
+
 - [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) SubClassOf [positive regulation of morphogenesis of an epithelium](http://purl.obolibrary.org/obo/GO_1905332) 
 
+- [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) SubClassOf [positively regulates](http://purl.obolibrary.org/obo/RO_0002213) some [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) 
+
 #### Added
-- [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) SubClassOf [positive regulation of developmental process](http://purl.obolibrary.org/obo/GO_0051094) 
+- [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that activates or increases the frequency, rate or extent of convergent extension involved in gastrulation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24892953" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000058" 
+
+- [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [positive regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904105) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete positive regulation of convergent extension involved in gastrulation" 
 
 
 ### positive regulation of cristae formation `http://purl.obolibrary.org/obo/GO_1903852`
@@ -41304,6 +42635,86 @@
 - [positive regulation of pentose-phosphate shunt](http://purl.obolibrary.org/obo/GO_1905857) SubClassOf [positive regulation of small molecule metabolic process](http://purl.obolibrary.org/obo/GO_0062013) 
 
 
+### positive regulation of prolactin signaling pathway `http://purl.obolibrary.org/obo/GO_1902213`
+#### Removed
+- [positive regulation of prolactin signaling pathway](http://purl.obolibrary.org/obo/GO_1902213) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that activates or increases the frequency, rate or extent of prolactin signaling pathway." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:11773439" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+#### Added
+- [positive regulation of prolactin signaling pathway](http://purl.obolibrary.org/obo/GO_1902213) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33136"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [positive regulation of prolactin signaling pathway](http://purl.obolibrary.org/obo/GO_1902213) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that activates or increases the frequency, rate or extent of prolactin signaling pathway." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+
+### positive regulation of protein homooligomerization `http://purl.obolibrary.org/obo/GO_0032464`
+#### Removed
+- [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that activates or increases the frequency, rate or extent of protein homooligomerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+- [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) [label](http://www.w3.org/2000/01/rdf-schema#label) "positive regulation of protein homooligomerization" 
+
+- [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([positively regulates](http://purl.obolibrary.org/obo/RO_0002213) some [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260)) 
+
+- [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) SubClassOf [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) 
+
+- [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) SubClassOf [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) 
+
+- [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) SubClassOf [positively regulates](http://purl.obolibrary.org/obo/RO_0002213) some [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) 
+
+#### Added
+- [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [positive regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0031334) 
+
+- [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that activates or increases the frequency, rate or extent of protein homooligomerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+- [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete positive regulation of protein homooligomerization" 
+
+
+### positive regulation of protein homotetramerization `http://purl.obolibrary.org/obo/GO_1901095`
+#### Removed
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that activates or increases the frequency, rate or extent of protein homotetramerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) [label](http://www.w3.org/2000/01/rdf-schema#label) "positive regulation of protein homotetramerization" 
+
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([positively regulates](http://purl.obolibrary.org/obo/RO_0002213) some [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289)) 
+
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) SubClassOf [positive regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032464) 
+
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) SubClassOf [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) 
+
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) SubClassOf [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) 
+
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) SubClassOf [positively regulates](http://purl.obolibrary.org/obo/RO_0002213) some [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) 
+
+#### Added
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [positive regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0031334) 
+
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that activates or increases the frequency, rate or extent of protein homotetramerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [positive regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901095) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete positive regulation of protein homotetramerization" 
+
+
 ### positive regulation of protein localization to mitochondrion `http://purl.obolibrary.org/obo/GO_1903749`
 #### Removed
 - [positive regulation of protein localization to mitochondrion](http://purl.obolibrary.org/obo/GO_1903749) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/30349"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
@@ -41340,6 +42751,112 @@
 - [positive regulation of protein localization to mitochondrion](http://purl.obolibrary.org/obo/GO_1903749) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a phenotype and was added in error. Consider annotating to positive regulation of the specific process being regulated (e.g. positive regulation of mitophagy) or to a specific mitochondrial protein import pathway; if the underlying evidence is a readout or a phenotype, or the mechanism is unclear, consider removal rather than re-annotation." 
 
 - [positive regulation of protein localization to mitochondrion](http://purl.obolibrary.org/obo/GO_1903749) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete positive regulation of protein localization to mitochondrion" 
+
+
+### positive regulation of protein oligomerization `http://purl.obolibrary.org/obo/GO_0032461`
+#### Removed
+- [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that activates or increases the frequency, rate or extent of protein oligomerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+- [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) [label](http://www.w3.org/2000/01/rdf-schema#label) "positive regulation of protein oligomerization" 
+
+- [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([positively regulates](http://purl.obolibrary.org/obo/RO_0002213) some [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259)) 
+
+- [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) SubClassOf [positive regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0031334) 
+
+- [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) SubClassOf [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) 
+
+- [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) SubClassOf [positively regulates](http://purl.obolibrary.org/obo/RO_0002213) some [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) 
+
+#### Added
+- [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [positive regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0031334) 
+
+- [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that activates or increases the frequency, rate or extent of protein oligomerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+- [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete positive regulation of protein oligomerization" 
+
+
+### positive regulation of protein polyglycylation `http://purl.obolibrary.org/obo/GO_1903346`
+#### Removed
+- [positive regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903346) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that activates or increases the frequency, rate or extent of protein polyglycylation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21298005" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:sart" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000058" 
+
+- [positive regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903346) [label](http://www.w3.org/2000/01/rdf-schema#label) "positive regulation of protein polyglycylation" 
+
+- [positive regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903346) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([positively regulates](http://purl.obolibrary.org/obo/RO_0002213) some [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094)) 
+
+- [positive regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903346) SubClassOf [positive regulation of protein modification process](http://purl.obolibrary.org/obo/GO_0031401) 
+
+- [positive regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903346) SubClassOf [regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903344) 
+
+- [positive regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903346) SubClassOf [positively regulates](http://purl.obolibrary.org/obo/RO_0002213) some [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) 
+
+#### Added
+- [positive regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903346) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [positive regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903346) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-glycine ligase activity](http://purl.obolibrary.org/obo/GO_0070735) 
+
+- [positive regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903346) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that activates or increases the frequency, rate or extent of protein polyglycylation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21298005" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:sart" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000058" 
+
+- [positive regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903346) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [positive regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903346) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process." 
+
+- [positive regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903346) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete positive regulation of protein polyglycylation" 
+
+
+### positive regulation of protein tetramerization `http://purl.obolibrary.org/obo/GO_1901092`
+#### Removed
+- [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that activates or increases the frequency, rate or extent of protein tetramerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) [label](http://www.w3.org/2000/01/rdf-schema#label) "positive regulation of protein tetramerization" 
+
+- [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([positively regulates](http://purl.obolibrary.org/obo/RO_0002213) some [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262)) 
+
+- [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) SubClassOf [positive regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032461) 
+
+- [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) SubClassOf [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) 
+
+- [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) SubClassOf [positively regulates](http://purl.obolibrary.org/obo/RO_0002213) some [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) 
+
+#### Added
+- [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [positive regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0031334) 
+
+- [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that activates or increases the frequency, rate or extent of protein tetramerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [positive regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901092) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete positive regulation of protein tetramerization" 
 
 
 ### positive regulation of proteolysis `http://purl.obolibrary.org/obo/GO_0045862`
@@ -42465,6 +43982,36 @@
 - [protein binding involved in heterotypic cell-cell adhesion](http://purl.obolibrary.org/obo/GO_0086080) SubClassOf [protein binding](http://purl.obolibrary.org/obo/GO_0005515) 
 
 
+### protein complex oligomerization `http://purl.obolibrary.org/obo/GO_0051259`
+#### Removed
+- [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process of creating protein oligomers, compounds composed of a small number, usually between three and ten, of component monomers; protein oligomers may be composed of different or identical monomers. Oligomers may be formed by the polymerization of a number of monomers or the depolymerization of a large protein polymer." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18293929" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein complex oligomerization" 
+
+- [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) SubClassOf [protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0065003) 
+
+#### Added
+- [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+- [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0065003) 
+
+- [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The process of creating protein oligomers, compounds composed of a small number, usually between three and ten, of component monomers; protein oligomers may be composed of different or identical monomers. Oligomers may be formed by the polymerization of a number of monomers or the depolymerization of a large protein polymer." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18293929" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein complex oligomerization" 
+
+
 ### protein complex scaffold activity `http://purl.obolibrary.org/obo/GO_0140378`
 
 #### Added
@@ -42501,6 +44048,38 @@
 - [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein deglutamylase activity" 
 
 - [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) SubClassOf [metallocarboxypeptidase activity](http://purl.obolibrary.org/obo/GO_0004181) 
+
+
+### protein deglutamylation `http://purl.obolibrary.org/obo/GO_0035608`
+#### Removed
+- [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_obsoletion_candidate](http://purl.obolibrary.org/obo/go#gocheck_obsoletion_candidate) 
+
+- [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The removal of a glutamate residue from a protein. Glutamate residues in proteins can be gene-encoded, or added as side chains during the protein modification process of polyglutamylation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21074048" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:sp" 
+
+- [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein deglutamylation" 
+
+- [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) SubClassOf [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) 
+
+#### Added
+- [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) 
+
+- [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [C-terminal protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770182) 
+
+- [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The removal of a glutamate residue from a protein. Glutamate residues in proteins can be gene-encoded, or added as side chains during the protein modification process of polyglutamylation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21074048" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:sp" 
+
+- [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process." 
+
+- [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein deglutamylation" 
 
 
 ### protein demannosylation `http://purl.obolibrary.org/obo/GO_0036507`
@@ -42625,6 +44204,196 @@
 - [protein guanylyltransferase activity](http://purl.obolibrary.org/obo/GO_0044600) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-9765952" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "nsp12 guanylates nsp7" 
 
+
+
+### protein heterooligomerization `http://purl.obolibrary.org/obo/GO_0051291`
+#### Removed
+- [protein heterooligomerization](http://purl.obolibrary.org/obo/GO_0051291) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process of creating protein oligomers, compounds composed of a small number, usually between three and ten, of component monomers that are not all identical. Oligomers may be formed by the polymerization of a number of monomers or the depolymerization of a large protein polymer." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [protein heterooligomerization](http://purl.obolibrary.org/obo/GO_0051291) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein heterooligomerization" 
+
+- [protein heterooligomerization](http://purl.obolibrary.org/obo/GO_0051291) SubClassOf [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) 
+
+#### Added
+- [protein heterooligomerization](http://purl.obolibrary.org/obo/GO_0051291) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein heterooligomerization](http://purl.obolibrary.org/obo/GO_0051291) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+- [protein heterooligomerization](http://purl.obolibrary.org/obo/GO_0051291) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0065003) 
+
+- [protein heterooligomerization](http://purl.obolibrary.org/obo/GO_0051291) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The process of creating protein oligomers, compounds composed of a small number, usually between three and ten, of component monomers that are not all identical. Oligomers may be formed by the polymerization of a number of monomers or the depolymerization of a large protein polymer." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [protein heterooligomerization](http://purl.obolibrary.org/obo/GO_0051291) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein heterooligomerization](http://purl.obolibrary.org/obo/GO_0051291) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [protein heterooligomerization](http://purl.obolibrary.org/obo/GO_0051291) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein heterooligomerization" 
+
+
+### protein heterotetramerization `http://purl.obolibrary.org/obo/GO_0051290`
+#### Removed
+- [protein heterotetramerization](http://purl.obolibrary.org/obo/GO_0051290) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The formation of a protein heterotetramer, a macromolecular structure consisting of four noncovalently associated subunits, of which not all are identical." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+- [protein heterotetramerization](http://purl.obolibrary.org/obo/GO_0051290) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein heterotetramerization" 
+
+- [protein heterotetramerization](http://purl.obolibrary.org/obo/GO_0051290) SubClassOf [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) 
+
+- [protein heterotetramerization](http://purl.obolibrary.org/obo/GO_0051290) SubClassOf [protein heterooligomerization](http://purl.obolibrary.org/obo/GO_0051291) 
+
+#### Added
+- [protein heterotetramerization](http://purl.obolibrary.org/obo/GO_0051290) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein heterotetramerization](http://purl.obolibrary.org/obo/GO_0051290) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+- [protein heterotetramerization](http://purl.obolibrary.org/obo/GO_0051290) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0065003) 
+
+- [protein heterotetramerization](http://purl.obolibrary.org/obo/GO_0051290) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The formation of a protein heterotetramer, a macromolecular structure consisting of four noncovalently associated subunits, of which not all are identical." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+- [protein heterotetramerization](http://purl.obolibrary.org/obo/GO_0051290) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein heterotetramerization](http://purl.obolibrary.org/obo/GO_0051290) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [protein heterotetramerization](http://purl.obolibrary.org/obo/GO_0051290) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein heterotetramerization" 
+
+
+### protein heterotrimerization `http://purl.obolibrary.org/obo/GO_0070208`
+#### Removed
+- [protein heterotrimerization](http://purl.obolibrary.org/obo/GO_0070208) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The formation of a protein heterotrimer, a macromolecular structure consisting of three noncovalently associated subunits, of which not all are identical." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:hjd" 
+
+- [protein heterotrimerization](http://purl.obolibrary.org/obo/GO_0070208) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein heterotrimerization" 
+
+- [protein heterotrimerization](http://purl.obolibrary.org/obo/GO_0070208) SubClassOf [protein heterooligomerization](http://purl.obolibrary.org/obo/GO_0051291) 
+
+- [protein heterotrimerization](http://purl.obolibrary.org/obo/GO_0070208) SubClassOf [protein trimerization](http://purl.obolibrary.org/obo/GO_0070206) 
+
+#### Added
+- [protein heterotrimerization](http://purl.obolibrary.org/obo/GO_0070208) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein heterotrimerization](http://purl.obolibrary.org/obo/GO_0070208) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+- [protein heterotrimerization](http://purl.obolibrary.org/obo/GO_0070208) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0065003) 
+
+- [protein heterotrimerization](http://purl.obolibrary.org/obo/GO_0070208) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The formation of a protein heterotrimer, a macromolecular structure consisting of three noncovalently associated subunits, of which not all are identical." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:hjd" 
+
+- [protein heterotrimerization](http://purl.obolibrary.org/obo/GO_0070208) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein heterotrimerization](http://purl.obolibrary.org/obo/GO_0070208) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [protein heterotrimerization](http://purl.obolibrary.org/obo/GO_0070208) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein heterotrimerization" 
+
+
+### protein hexamerization `http://purl.obolibrary.org/obo/GO_0034214`
+#### Removed
+- [protein hexamerization](http://purl.obolibrary.org/obo/GO_0034214) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The formation of a protein hexamer, a macromolecular structure consisting of six noncovalently associated identical or nonidentical subunits." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ecd" 
+
+- [protein hexamerization](http://purl.obolibrary.org/obo/GO_0034214) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein hexamerization" 
+
+- [protein hexamerization](http://purl.obolibrary.org/obo/GO_0034214) SubClassOf [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) 
+
+#### Added
+- [protein hexamerization](http://purl.obolibrary.org/obo/GO_0034214) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein hexamerization](http://purl.obolibrary.org/obo/GO_0034214) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+- [protein hexamerization](http://purl.obolibrary.org/obo/GO_0034214) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0065003) 
+
+- [protein hexamerization](http://purl.obolibrary.org/obo/GO_0034214) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The formation of a protein hexamer, a macromolecular structure consisting of six noncovalently associated identical or nonidentical subunits." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ecd" 
+
+- [protein hexamerization](http://purl.obolibrary.org/obo/GO_0034214) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein hexamerization](http://purl.obolibrary.org/obo/GO_0034214) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [protein hexamerization](http://purl.obolibrary.org/obo/GO_0034214) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein hexamerization" 
+
+
+### protein homooligomerization `http://purl.obolibrary.org/obo/GO_0051260`
+#### Removed
+- [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The process of creating protein oligomers, compounds composed of a small number, usually between three and ten, of identical component monomers. Oligomers may be formed by the polymerization of a number of monomers or the depolymerization of a large protein polymer." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein homooligomerization" 
+
+- [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) SubClassOf [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) 
+
+#### Added
+- [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+- [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0065003) 
+
+- [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The process of creating protein oligomers, compounds composed of a small number, usually between three and ten, of identical component monomers. Oligomers may be formed by the polymerization of a number of monomers or the depolymerization of a large protein polymer." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ai" 
+
+- [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein homooligomerization" 
+
+
+### protein homotetramerization `http://purl.obolibrary.org/obo/GO_0051289`
+#### Removed
+- [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The formation of a protein homotetramer, a macromolecular structure consisting of four noncovalently associated identical subunits." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+- [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein homotetramerization" 
+
+- [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) SubClassOf [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) 
+
+- [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) SubClassOf [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) 
+
+#### Added
+- [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+- [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0065003) 
+
+- [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The formation of a protein homotetramer, a macromolecular structure consisting of four noncovalently associated identical subunits." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:curators" 
+
+- [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein homotetramerization" 
+
+
+### protein homotrimerization `http://purl.obolibrary.org/obo/GO_0070207`
+#### Removed
+- [protein homotrimerization](http://purl.obolibrary.org/obo/GO_0070207) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The formation of a protein homotrimer, a macromolecular structure consisting of three noncovalently associated identical subunits." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:hjd" 
+
+- [protein homotrimerization](http://purl.obolibrary.org/obo/GO_0070207) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein homotrimerization" 
+
+- [protein homotrimerization](http://purl.obolibrary.org/obo/GO_0070207) SubClassOf [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) 
+
+- [protein homotrimerization](http://purl.obolibrary.org/obo/GO_0070207) SubClassOf [protein trimerization](http://purl.obolibrary.org/obo/GO_0070206) 
+
+#### Added
+- [protein homotrimerization](http://purl.obolibrary.org/obo/GO_0070207) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein homotrimerization](http://purl.obolibrary.org/obo/GO_0070207) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+- [protein homotrimerization](http://purl.obolibrary.org/obo/GO_0070207) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0065003) 
+
+- [protein homotrimerization](http://purl.obolibrary.org/obo/GO_0070207) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The formation of a protein homotrimer, a macromolecular structure consisting of three noncovalently associated identical subunits." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:hjd" 
+
+- [protein homotrimerization](http://purl.obolibrary.org/obo/GO_0070207) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein homotrimerization](http://purl.obolibrary.org/obo/GO_0070207) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [protein homotrimerization](http://purl.obolibrary.org/obo/GO_0070207) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein homotrimerization" 
 
 
 ### protein import into mitochondrial matrix `http://purl.obolibrary.org/obo/GO_0030150`
@@ -43077,6 +44846,72 @@
 - [protein poly-ADP-ribosylation](http://purl.obolibrary.org/obo/GO_0070212) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "This term was obsoleted because it represents a molecular function." 
 
 - [protein poly-ADP-ribosylation](http://purl.obolibrary.org/obo/GO_0070212) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein poly-ADP-ribosylation" 
+
+
+### protein polyglutamylation `http://purl.obolibrary.org/obo/GO_0018095`
+#### Removed
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RESID:AA0202" 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_obsoletion_candidate](http://purl.obolibrary.org/obo/go#gocheck_obsoletion_candidate) 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The addition of one or more alpha-linked glutamyl units to the gamma carboxyl group of peptidyl-glutamic acid." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RESID:AA0202" 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein polyglutamylation" 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) SubClassOf [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) 
+
+#### Added
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-glutamic acid ligase activity](http://purl.obolibrary.org/obo/GO_0070739) 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [tubulin-glutamic acid ligase activity](http://purl.obolibrary.org/obo/GO_0070740) 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-glutamic acid ligase activity, initiating](http://purl.obolibrary.org/obo/GO_0106437) 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-glutamic acid ligase activity, elongating](http://purl.obolibrary.org/obo/GO_0106438) 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [tubulin polyglutamylase complex](http://purl.obolibrary.org/obo/GO_7770183) 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The addition of one or more alpha-linked glutamyl units to the gamma carboxyl group of peptidyl-glutamic acid." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RESID:AA0202" 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process." 
+
+- [protein polyglutamylation](http://purl.obolibrary.org/obo/GO_0018095) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein polyglutamylation" 
+
+
+### protein polyglycylation `http://purl.obolibrary.org/obo/GO_0018094`
+#### Removed
+- [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RESID:AA0201" 
+
+- [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_obsoletion_candidate](http://purl.obolibrary.org/obo/go#gocheck_obsoletion_candidate) 
+
+- [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The addition of glycyl units covalently bound to the gamma carboxyl group peptidyl-glutamic acid." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RESID:AA0201" 
+
+- [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein polyglycylation" 
+
+- [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) SubClassOf [peptidyl-glutamic acid modification](http://purl.obolibrary.org/obo/GO_0018200) 
+
+#### Added
+- [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-glycine ligase activity](http://purl.obolibrary.org/obo/GO_0070735) 
+
+- [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [tubulin-glycine ligase activity](http://purl.obolibrary.org/obo/GO_0070738) 
+
+- [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The addition of glycyl units covalently bound to the gamma carboxyl group peptidyl-glutamic acid." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "RESID:AA0201" 
+
+- [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process." 
+
+- [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein polyglycylation" 
 
 
 ### protein processing in phagocytic vesicle `http://purl.obolibrary.org/obo/GO_1900756`
@@ -45015,6 +46850,62 @@
 - [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) SubClassOf [protein deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770180) 
 
 
+### protein side chain deglutamylation `http://purl.obolibrary.org/obo/GO_0035610`
+#### Removed
+- [protein side chain deglutamylation](http://purl.obolibrary.org/obo/GO_0035610) [in_subset](http://www.geneontology.org/formats/oboInOwl#inSubset) [gocheck_obsoletion_candidate](http://purl.obolibrary.org/obo/go#gocheck_obsoletion_candidate) 
+
+- [protein side chain deglutamylation](http://purl.obolibrary.org/obo/GO_0035610) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The removal of a glutamate residue from the side chain of a protein. Glutamate side chains are added to glutamic acid residues within the primary protein sequence during polyglutamylation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21074048" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:sp" 
+
+- [protein side chain deglutamylation](http://purl.obolibrary.org/obo/GO_0035610) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein side chain deglutamylation" 
+
+- [protein side chain deglutamylation](http://purl.obolibrary.org/obo/GO_0035610) SubClassOf [protein deglutamylation](http://purl.obolibrary.org/obo/GO_0035608) 
+
+#### Added
+- [protein side chain deglutamylation](http://purl.obolibrary.org/obo/GO_0035610) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein side chain deglutamylation](http://purl.obolibrary.org/obo/GO_0035610) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein side chain deglutamylase activity](http://purl.obolibrary.org/obo/GO_7770181) 
+
+- [protein side chain deglutamylation](http://purl.obolibrary.org/obo/GO_0035610) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The removal of a glutamate residue from the side chain of a protein. Glutamate side chains are added to glutamic acid residues within the primary protein sequence during polyglutamylation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21074048" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:sp" 
+
+- [protein side chain deglutamylation](http://purl.obolibrary.org/obo/GO_0035610) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein side chain deglutamylation](http://purl.obolibrary.org/obo/GO_0035610) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process." 
+
+- [protein side chain deglutamylation](http://purl.obolibrary.org/obo/GO_0035610) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein side chain deglutamylation" 
+
+
+### protein tetramerization `http://purl.obolibrary.org/obo/GO_0051262`
+#### Removed
+- [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The formation of a protein tetramer, a macromolecular structure consisting of four noncovalently associated identical or nonidentical subunits." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ecd" 
+
+- [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein tetramerization" 
+
+- [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) SubClassOf [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) 
+
+#### Added
+- [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+- [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0065003) 
+
+- [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The formation of a protein tetramer, a macromolecular structure consisting of four noncovalently associated identical or nonidentical subunits." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ecd" 
+
+- [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein tetramerization" 
+
+
 ### protein transporter activity `http://purl.obolibrary.org/obo/GO_0140318`
 #### Removed
 - [protein transporter activity](http://purl.obolibrary.org/obo/GO_0140318) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-2248891" 
@@ -45026,6 +46917,32 @@
 - [protein transporter activity](http://purl.obolibrary.org/obo/GO_0140318) [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "Reactome:R-HSA-9662818" 
   - [label](http://www.w3.org/2000/01/rdf-schema#label) "iRHOM2 transports ADAM17:Zn2+ from Golgi to the plasma membrane" 
 
+
+
+### protein trimerization `http://purl.obolibrary.org/obo/GO_0070206`
+#### Removed
+- [protein trimerization](http://purl.obolibrary.org/obo/GO_0070206) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "The formation of a protein trimer, a macromolecular structure consisting of three noncovalently associated identical or nonidentical subunits." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:hjd" 
+
+- [protein trimerization](http://purl.obolibrary.org/obo/GO_0070206) [label](http://www.w3.org/2000/01/rdf-schema#label) "protein trimerization" 
+
+- [protein trimerization](http://purl.obolibrary.org/obo/GO_0070206) SubClassOf [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) 
+
+#### Added
+- [protein trimerization](http://purl.obolibrary.org/obo/GO_0070206) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [protein trimerization](http://purl.obolibrary.org/obo/GO_0070206) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex](http://purl.obolibrary.org/obo/GO_0032991) 
+
+- [protein trimerization](http://purl.obolibrary.org/obo/GO_0070206) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0065003) 
+
+- [protein trimerization](http://purl.obolibrary.org/obo/GO_0070206) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. The formation of a protein trimer, a macromolecular structure consisting of three noncovalently associated identical or nonidentical subunits." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:hjd" 
+
+- [protein trimerization](http://purl.obolibrary.org/obo/GO_0070206) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [protein trimerization](http://purl.obolibrary.org/obo/GO_0070206) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [protein trimerization](http://purl.obolibrary.org/obo/GO_0070206) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete protein trimerization" 
 
 
 ### protein tyrosine kinase activator activity `http://purl.obolibrary.org/obo/GO_0030296`
@@ -48327,6 +50244,34 @@
 - [regulation of axon extension](http://purl.obolibrary.org/obo/GO_0030516) SubClassOf [regulation of cell growth](http://purl.obolibrary.org/obo/GO_0001558) 
 
 
+### regulation of branch elongation involved in ureteric bud branching `http://purl.obolibrary.org/obo/GO_0072095`
+#### Removed
+- [regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072095) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that modulates the frequency, rate or extent of branch elongation involved in ureteric bud branching, the growth of a branch of the ureteric bud along its axis." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mtg_kidney_jan10" 
+
+- [regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072095) [label](http://www.w3.org/2000/01/rdf-schema#label) "regulation of branch elongation involved in ureteric bud branching" 
+
+- [regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072095) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([regulates](http://purl.obolibrary.org/obo/RO_0002211) some [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681)) 
+
+- [regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072095) SubClassOf [regulation of developmental growth](http://purl.obolibrary.org/obo/GO_0048638) 
+
+- [regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072095) SubClassOf [regulates](http://purl.obolibrary.org/obo/RO_0002211) some [branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0060681) 
+
+#### Added
+- [regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072095) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072095) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [regulation of branching involved in ureteric bud morphogenesis](http://purl.obolibrary.org/obo/GO_0090189) 
+
+- [regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072095) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that modulates the frequency, rate or extent of branch elongation involved in ureteric bud branching, the growth of a branch of the ureteric bud along its axis." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mtg_kidney_jan10" 
+
+- [regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072095) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072095) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [regulation of branch elongation involved in ureteric bud branching](http://purl.obolibrary.org/obo/GO_0072095) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete regulation of branch elongation involved in ureteric bud branching" 
+
+
 ### regulation of cargo loading into COPII-coated vesicle `http://purl.obolibrary.org/obo/GO_1901301`
 #### Removed
 - [regulation of cargo loading into COPII-coated vesicle](http://purl.obolibrary.org/obo/GO_1901301) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that modulates the frequency, rate or extent of cargo loading into COPII-coated vesicle." 
@@ -48395,6 +50340,42 @@
 - [regulation of cell adhesion mediated by integrin](http://purl.obolibrary.org/obo/GO_0033628) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term classifies adhesion by the molecule that mediates it. The role of the adhesion molecule is captured by its molecular function (for example integrin binding or cadherin binding) together with the adhesion process." 
 
 - [regulation of cell adhesion mediated by integrin](http://purl.obolibrary.org/obo/GO_0033628) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete regulation of cell adhesion mediated by integrin" 
+
+
+### regulation of cell migration involved in somitogenic axis elongation `http://purl.obolibrary.org/obo/GO_0090249`
+#### Removed
+- [regulation of cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090249) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that modulates the frequency, rate, or extent of the controlled self-propelled movement of a cell that contributes to somitogenic axis elongation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ascb_2009" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tb" 
+
+- [regulation of cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090249) [label](http://www.w3.org/2000/01/rdf-schema#label) "regulation of cell migration involved in somitogenic axis elongation" 
+
+- [regulation of cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090249) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([regulates](http://purl.obolibrary.org/obo/RO_0002211) some [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248)) 
+
+- [regulation of cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090249) SubClassOf [regulation of cell migration](http://purl.obolibrary.org/obo/GO_0030334) 
+
+- [regulation of cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090249) SubClassOf [regulates](http://purl.obolibrary.org/obo/RO_0002211) some [cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090248) 
+
+#### Added
+- [regulation of cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090249) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [regulation of cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090249) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [regulation of cell migration](http://purl.obolibrary.org/obo/GO_0030334) 
+
+- [regulation of cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090249) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that modulates the frequency, rate, or extent of the controlled self-propelled movement of a cell that contributes to somitogenic axis elongation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:ascb_2009" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:tb" 
+
+- [regulation of cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090249) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [regulation of cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090249) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [regulation of cell migration involved in somitogenic axis elongation](http://purl.obolibrary.org/obo/GO_0090249) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete regulation of cell migration involved in somitogenic axis elongation" 
 
 
 ### regulation of cell wall pectin metabolic process `http://purl.obolibrary.org/obo/GO_1902066`
@@ -48562,18 +50543,76 @@
 
 ### regulation of convergent extension involved in axis elongation `http://purl.obolibrary.org/obo/GO_1901232`
 #### Removed
+- [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that modulates the frequency, rate or extent of convergent extension involved in axis elongation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:BHF" 
+
+- [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) [label](http://www.w3.org/2000/01/rdf-schema#label) "regulation of convergent extension involved in axis elongation" 
+
+- [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([regulates](http://purl.obolibrary.org/obo/RO_0002211) some [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028)) 
+
+- [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) SubClassOf [regulation of developmental growth](http://purl.obolibrary.org/obo/GO_0048638) 
+
 - [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) SubClassOf [regulation of morphogenesis of an epithelium](http://purl.obolibrary.org/obo/GO_1905330) 
 
+- [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) SubClassOf [regulates](http://purl.obolibrary.org/obo/RO_0002211) some [convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_0060028) 
+
 #### Added
-- [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) SubClassOf [regulation of anatomical structure morphogenesis](http://purl.obolibrary.org/obo/GO_0022603) 
+- [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that modulates the frequency, rate or extent of convergent extension involved in axis elongation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:BHF" 
+
+- [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [regulation of convergent extension involved in axis elongation](http://purl.obolibrary.org/obo/GO_1901232) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete regulation of convergent extension involved in axis elongation" 
 
 
 ### regulation of convergent extension involved in gastrulation `http://purl.obolibrary.org/obo/GO_1904103`
 #### Removed
+- [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that modulates the frequency, rate or extent of convergent extension involved in gastrulation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24892953" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000058" 
+
+- [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) [label](http://www.w3.org/2000/01/rdf-schema#label) "regulation of convergent extension involved in gastrulation" 
+
+- [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([regulates](http://purl.obolibrary.org/obo/RO_0002211) some [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027)) 
+
 - [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) SubClassOf [regulation of morphogenesis of an epithelium](http://purl.obolibrary.org/obo/GO_1905330) 
 
+- [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) SubClassOf [regulates](http://purl.obolibrary.org/obo/RO_0002211) some [convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_0060027) 
+
 #### Added
-- [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) SubClassOf [regulation of anatomical structure morphogenesis](http://purl.obolibrary.org/obo/GO_0022603) 
+- [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [convergent extension](http://purl.obolibrary.org/obo/GO_0060026) 
+
+- [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that modulates the frequency, rate or extent of convergent extension involved in gastrulation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24892953" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000058" 
+
+- [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [regulation of convergent extension involved in gastrulation](http://purl.obolibrary.org/obo/GO_1904103) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete regulation of convergent extension involved in gastrulation" 
 
 
 ### regulation of cristae formation `http://purl.obolibrary.org/obo/GO_1903850`
@@ -49293,6 +51332,38 @@
 
 
 
+### regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling `http://purl.obolibrary.org/obo/GO_0060657`
+#### Removed
+- [regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling](http://purl.obolibrary.org/obo/GO_0060657) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that modulates the rate, frequency, or extent of mammary gland cord elongation as a result of a signal being created by a mesenchymal cell that is a precursor to the mammary fat and its subsequent reception and interpretation by an mammary cord epithelial cell." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:12558599" 
+
+- [regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling](http://purl.obolibrary.org/obo/GO_0060657) [label](http://www.w3.org/2000/01/rdf-schema#label) "regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling" 
+
+- [regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling](http://purl.obolibrary.org/obo/GO_0060657) SubClassOf [cell-cell signaling](http://purl.obolibrary.org/obo/GO_0007267) 
+
+- [regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling](http://purl.obolibrary.org/obo/GO_0060657) SubClassOf [regulation of developmental growth](http://purl.obolibrary.org/obo/GO_0048638) 
+
+- [regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling](http://purl.obolibrary.org/obo/GO_0060657) SubClassOf [regulates](http://purl.obolibrary.org/obo/RO_0002211) some [mammary gland cord elongation](http://purl.obolibrary.org/obo/GO_0060654) 
+
+#### Added
+- [regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling](http://purl.obolibrary.org/obo/GO_0060657) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32986"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling](http://purl.obolibrary.org/obo/GO_0060657) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [mammary gland cord elongation](http://purl.obolibrary.org/obo/GO_0060654) 
+
+- [regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling](http://purl.obolibrary.org/obo/GO_0060657) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that modulates the rate, frequency, or extent of mammary gland cord elongation as a result of a signal being created by a mesenchymal cell that is a precursor to the mammary fat and its subsequent reception and interpretation by an mammary cord epithelial cell." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:dph" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:12558599" 
+
+- [regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling](http://purl.obolibrary.org/obo/GO_0060657) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling](http://purl.obolibrary.org/obo/GO_0060657) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that these terms are pre-composed and should be captured using GO-CAM or annotation extensions." 
+
+- [regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling](http://purl.obolibrary.org/obo/GO_0060657) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete regulation of mammary gland cord elongation by mammary fat precursor cell-epithelial cell signaling" 
+
+
 ### regulation of membrane protein ectodomain proteolysis `http://purl.obolibrary.org/obo/GO_0051043`
 
 #### Added
@@ -49484,6 +51555,68 @@
   - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:krc" 
 
 
+### regulation of protein homooligomerization `http://purl.obolibrary.org/obo/GO_0032462`
+#### Removed
+- [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that modulates the frequency, rate or extent of protein homooligomerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+- [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) [label](http://www.w3.org/2000/01/rdf-schema#label) "regulation of protein homooligomerization" 
+
+- [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([regulates](http://purl.obolibrary.org/obo/RO_0002211) some [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260)) 
+
+- [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) SubClassOf [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) 
+
+- [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) SubClassOf [regulates](http://purl.obolibrary.org/obo/RO_0002211) some [protein homooligomerization](http://purl.obolibrary.org/obo/GO_0051260) 
+
+#### Added
+- [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0043254) 
+
+- [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that modulates the frequency, rate or extent of protein homooligomerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+- [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete regulation of protein homooligomerization" 
+
+
+### regulation of protein homotetramerization `http://purl.obolibrary.org/obo/GO_1901093`
+#### Removed
+- [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that modulates the frequency, rate or extent of protein homotetramerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) [label](http://www.w3.org/2000/01/rdf-schema#label) "regulation of protein homotetramerization" 
+
+- [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([regulates](http://purl.obolibrary.org/obo/RO_0002211) some [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289)) 
+
+- [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) SubClassOf [regulation of protein homooligomerization](http://purl.obolibrary.org/obo/GO_0032462) 
+
+- [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) SubClassOf [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) 
+
+- [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) SubClassOf [regulates](http://purl.obolibrary.org/obo/RO_0002211) some [protein homotetramerization](http://purl.obolibrary.org/obo/GO_0051289) 
+
+#### Added
+- [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0043254) 
+
+- [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that modulates the frequency, rate or extent of protein homotetramerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [regulation of protein homotetramerization](http://purl.obolibrary.org/obo/GO_1901093) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete regulation of protein homotetramerization" 
+
+
 ### regulation of protein localization to mitochondrion `http://purl.obolibrary.org/obo/GO_1903747`
 #### Removed
 - [regulation of protein localization to mitochondrion](http://purl.obolibrary.org/obo/GO_1903747) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/30349"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
@@ -49518,6 +51651,100 @@
 - [regulation of protein localization to mitochondrion](http://purl.obolibrary.org/obo/GO_1903747) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a phenotype and was added in error. Consider annotating to regulation of the specific process being regulated (e.g. regulation of mitophagy) or to a specific mitochondrial protein import pathway; if the underlying evidence is a readout or a phenotype, or the mechanism is unclear, consider removal rather than re-annotation." 
 
 - [regulation of protein localization to mitochondrion](http://purl.obolibrary.org/obo/GO_1903747) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete regulation of protein localization to mitochondrion" 
+
+
+### regulation of protein oligomerization `http://purl.obolibrary.org/obo/GO_0032459`
+#### Removed
+- [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that modulates the frequency, rate or extent of protein oligomerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+- [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) [label](http://www.w3.org/2000/01/rdf-schema#label) "regulation of protein oligomerization" 
+
+- [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([regulates](http://purl.obolibrary.org/obo/RO_0002211) some [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259)) 
+
+- [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) SubClassOf [regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0043254) 
+
+- [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) SubClassOf [regulates](http://purl.obolibrary.org/obo/RO_0002211) some [protein complex oligomerization](http://purl.obolibrary.org/obo/GO_0051259) 
+
+#### Added
+- [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0043254) 
+
+- [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that modulates the frequency, rate or extent of protein oligomerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:mah" 
+
+- [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete regulation of protein oligomerization" 
+
+
+### regulation of protein polyglycylation `http://purl.obolibrary.org/obo/GO_1903344`
+#### Removed
+- [regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903344) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that modulates the frequency, rate or extent of protein polyglycylation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:sart" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000058" 
+
+- [regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903344) [label](http://www.w3.org/2000/01/rdf-schema#label) "regulation of protein polyglycylation" 
+
+- [regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903344) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([regulates](http://purl.obolibrary.org/obo/RO_0002211) some [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094)) 
+
+- [regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903344) SubClassOf [regulation of protein modification process](http://purl.obolibrary.org/obo/GO_0031399) 
+
+- [regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903344) SubClassOf [regulates](http://purl.obolibrary.org/obo/RO_0002211) some [protein polyglycylation](http://purl.obolibrary.org/obo/GO_0018094) 
+
+#### Added
+- [regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903344) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33078"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903344) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that modulates the frequency, rate or extent of protein polyglycylation." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:sart" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GO_REF:0000058" 
+
+- [regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903344) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903344) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that this term represents a single-step reaction, which is a molecular function rather than a biological process." 
+
+- [regulation of protein polyglycylation](http://purl.obolibrary.org/obo/GO_1903344) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete regulation of protein polyglycylation" 
+
+
+### regulation of protein tetramerization `http://purl.obolibrary.org/obo/GO_1901090`
+#### Removed
+- [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that modulates the frequency, rate or extent of protein tetramerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) [label](http://www.w3.org/2000/01/rdf-schema#label) "regulation of protein tetramerization" 
+
+- [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) EquivalentTo [biological regulation](http://purl.obolibrary.org/obo/GO_0065007) and ([regulates](http://purl.obolibrary.org/obo/RO_0002211) some [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262)) 
+
+- [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) SubClassOf [regulation of protein oligomerization](http://purl.obolibrary.org/obo/GO_0032459) 
+
+- [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) SubClassOf [regulates](http://purl.obolibrary.org/obo/RO_0002211) some [protein tetramerization](http://purl.obolibrary.org/obo/GO_0051262) 
+
+#### Added
+- [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33004"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) [consider](http://www.geneontology.org/formats/oboInOwl#consider) [regulation of protein-containing complex assembly](http://purl.obolibrary.org/obo/GO_0043254) 
+
+- [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "OBSOLETE. Any process that modulates the frequency, rate or extent of protein tetramerization." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:pm" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "GOC:TermGenie" 
+
+- [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) [deprecated](http://www.w3.org/2002/07/owl#deprecated) true 
+
+- [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) [comment](http://www.w3.org/2000/01/rdf-schema#comment) "The reason for obsoletion is that capturing the stoichiometry of protein interactions is not within the scope of GO." 
+
+- [regulation of protein tetramerization](http://purl.obolibrary.org/obo/GO_1901090) [label](http://www.w3.org/2000/01/rdf-schema#label) "obsolete regulation of protein tetramerization" 
 
 
 ### regulation of proteolysis `http://purl.obolibrary.org/obo/GO_0030162`
@@ -50069,6 +52296,18 @@
 
 #### Added
 - [respiratory burst after phagocytosis](http://purl.obolibrary.org/obo/GO_0045728) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/32152"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+
+### response to human chorionic gonadotropin `http://purl.obolibrary.org/obo/GO_0044752`
+#### Removed
+- [response to human chorionic gonadotropin](http://purl.obolibrary.org/obo/GO_0044752) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that results in a change in state or activity of a cell or organism (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a human chorionic gonadotropin stimulus." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:21325635" 
+
+#### Added
+- [response to human chorionic gonadotropin](http://purl.obolibrary.org/obo/GO_0044752) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33136"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [response to human chorionic gonadotropin](http://purl.obolibrary.org/obo/GO_0044752) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "Any process that results in a change in state or activity of a cell or organism (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a human chorionic gonadotropin stimulus." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:28937611" 
 
 
 ### response to interleukin-5 `http://purl.obolibrary.org/obo/GO_7770102`
@@ -53474,6 +55713,28 @@
 - [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) [label](http://www.w3.org/2000/01/rdf-schema#label) "symbiont-mediated suppression of host CBASS system" 
 
 - [symbiont-mediated suppression of host CBASS system](http://purl.obolibrary.org/obo/GO_7770170) SubClassOf [symbiont-mediated perturbation of host defense response](http://purl.obolibrary.org/obo/GO_0052031) 
+
+
+### symbiont-mediated suppression of host NF-kappaB cascade `http://purl.obolibrary.org/obo/GO_0085034`
+#### Removed
+- [symbiont-mediated suppression of host NF-kappaB cascade](http://purl.obolibrary.org/obo/GO_0085034) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A process in which a symbiont interferes with, inhibits or disrupts an NF-kappaB-mediated signaling cascade in its host organism. The host is defined as the larger of the organisms involved in a symbiotic interaction." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:22442494" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18250452" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:24648522" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33567255" 
+
+#### Added
+- [symbiont-mediated suppression of host NF-kappaB cascade](http://purl.obolibrary.org/obo/GO_0085034) [term tracker item](http://purl.obolibrary.org/obo/IAO_0000233) "https://github.com/geneontology/go-ontology/issues/33136"^^[anyURI](http://www.w3.org/2001/XMLSchema#anyURI) 
+
+- [symbiont-mediated suppression of host NF-kappaB cascade](http://purl.obolibrary.org/obo/GO_0085034) [definition](http://purl.obolibrary.org/obo/IAO_0000115) "A process in which a symbiont interferes with, inhibits or disrupts an NF-kappaB-mediated signaling cascade in its host organism. The host is defined as the larger of the organisms involved in a symbiotic interaction." 
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:22442494" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:18250452" 
+
+  - [database_cross_reference](http://www.geneontology.org/formats/oboInOwl#hasDbXref) "PMID:33567255" 
 
 
 ### symmetric synapse `http://purl.obolibrary.org/obo/GO_0032280`
