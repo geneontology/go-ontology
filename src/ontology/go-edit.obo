@@ -589386,14 +589386,15 @@ creation_date: 2016-11-01T16:33:52Z
 
 [Term]
 id: GO:1905635
-name: FACT complex assembly
+name: obsolete FACT complex assembly
 namespace: biological_process
-def: "The aggregation, arrangement and bonding together of a set of components to form a FACT complex." [GO_REF:0000079, GOC:TermGenie, PMID:20889714]
+def: "OBSOLETE. The aggregation, arrangement and bonding together of a set of components to form a FACT complex." [GO_REF:0000079, GOC:TermGenie, PMID:20889714]
+comment: The reason for obsoletion is that there is no evidence that this process exists.
 synonym: "Facilitates chromatin transcription complex assembly" EXACT [GOC:TermGenie]
 synonym: "Facilitates chromatin transcription complex formation" EXACT [GOC:TermGenie]
 synonym: "FACT complex formation" EXACT [GOC:TermGenie]
-intersection_of: GO:0022607 ! cellular component assembly
-intersection_of: results_in_assembly_of GO:0035101 ! FACT complex
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31630" xsd:anyURI
+is_obsolete: true
 created_by: pga
 creation_date: 2016-11-02T15:06:03Z
 
@@ -589506,22 +589507,24 @@ creation_date: 2016-11-04T16:43:22Z
 
 [Term]
 id: GO:1905644
-name: regulation of FACT complex assembly
+name: obsolete regulation of FACT complex assembly
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of FACT complex assembly." [GO_REF:0000058, GOC:TermGenie, PMID:20889714]
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of FACT complex assembly." [GO_REF:0000058, GOC:TermGenie, PMID:20889714]
+comment: The reason for obsoletion is that there is no evidence that this process exists.
 synonym: "regulation of Facilitates chromatin transcription complex assembly" EXACT [GOC:TermGenie]
 synonym: "regulation of Facilitates chromatin transcription complex formation" EXACT [GOC:TermGenie]
 synonym: "regulation of FACT complex formation" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:1905635 ! FACT complex assembly
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31630" xsd:anyURI
+is_obsolete: true
 created_by: pga
 creation_date: 2016-11-07T09:14:06Z
 
 [Term]
 id: GO:1905645
-name: negative regulation of FACT complex assembly
+name: obsolete negative regulation of FACT complex assembly
 namespace: biological_process
-def: "Any process that stops, prevents or reduces the frequency, rate or extent of FACT complex assembly." [GO_REF:0000058, GOC:TermGenie, PMID:20889714]
+def: "OBSOLETE. Any process that stops, prevents or reduces the frequency, rate or extent of FACT complex assembly." [GO_REF:0000058, GOC:TermGenie, PMID:20889714]
+comment: The reason for obsoletion is that there is no evidence that this process exists.
 synonym: "down regulation of Facilitates chromatin transcription complex assembly" EXACT [GOC:TermGenie]
 synonym: "down regulation of Facilitates chromatin transcription complex formation" EXACT [GOC:TermGenie]
 synonym: "down regulation of FACT complex assembly" EXACT [GOC:TermGenie]
@@ -589541,16 +589544,17 @@ synonym: "inhibition of FACT complex formation" NARROW [GOC:TermGenie]
 synonym: "negative regulation of Facilitates chromatin transcription complex assembly" EXACT [GOC:TermGenie]
 synonym: "negative regulation of Facilitates chromatin transcription complex formation" EXACT [GOC:TermGenie]
 synonym: "negative regulation of FACT complex formation" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: negatively_regulates GO:1905635 ! FACT complex assembly
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31630" xsd:anyURI
+is_obsolete: true
 created_by: pga
 creation_date: 2016-11-07T09:14:13Z
 
 [Term]
 id: GO:1905646
-name: positive regulation of FACT complex assembly
+name: obsolete positive regulation of FACT complex assembly
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of FACT complex assembly." [GO_REF:0000058, GOC:TermGenie, PMID:20889714]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of FACT complex assembly." [GO_REF:0000058, GOC:TermGenie, PMID:20889714]
+comment: The reason for obsoletion is that there is no evidence that this process exists.
 synonym: "activation of Facilitates chromatin transcription complex assembly" NARROW [GOC:TermGenie]
 synonym: "activation of Facilitates chromatin transcription complex formation" NARROW [GOC:TermGenie]
 synonym: "activation of FACT complex assembly" NARROW [GOC:TermGenie]
@@ -589570,8 +589574,8 @@ synonym: "upregulation of Facilitates chromatin transcription complex assembly" 
 synonym: "upregulation of Facilitates chromatin transcription complex formation" EXACT [GOC:TermGenie]
 synonym: "upregulation of FACT complex assembly" EXACT [GOC:TermGenie]
 synonym: "upregulation of FACT complex formation" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:1905635 ! FACT complex assembly
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31630" xsd:anyURI
+is_obsolete: true
 created_by: pga
 creation_date: 2016-11-07T09:14:21Z
 
