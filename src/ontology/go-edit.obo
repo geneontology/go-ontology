@@ -467,7 +467,9 @@ synonym: "PAS formation" NARROW []
 is_a: GO:0070925 ! organelle assembly
 intersection_of: GO:0022607 ! cellular component assembly
 intersection_of: results_in_assembly_of GO:0005776 ! autophagosome
+relationship: has_part GO:0019776 ! Atg8-family ligase activity
 relationship: has_part GO:0019778 ! Atg12 activating enzyme activity
+relationship: has_part GO:0019779 ! Atg8 activating enzyme activity
 relationship: has_part GO:0019786 ! protein-phosphatidylethanolamine deconjugating activity
 relationship: has_part GO:0061651 ! Atg12 conjugating enzyme activity
 relationship: has_part GO:0061660 ! Atg12 ligase activity
@@ -373525,12 +373527,14 @@ creation_date: 2015-09-14T14:00:43Z
 
 [Term]
 id: GO:0061736
-name: engulfment of target by autophagosome
+name: obsolete engulfment of target by autophagosome
 namespace: biological_process
-def: "The membrane invagination process by which an autophagosomal membrane surrounds an object that will be degraded by macroautophagy." [GOC:autophagy, GOC:dph, GOC:pad, GOC:PARL]
-is_a: GO:0010324 ! membrane invagination
-intersection_of: GO:0010324 ! membrane invagination
-intersection_of: part_of GO:0000045 ! autophagosome assembly
+def: "OBSOLETE. The membrane invagination process by which an autophagosomal membrane surrounds an object that will be degraded by macroautophagy." [GOC:autophagy, GOC:dph, GOC:pad, GOC:PARL]
+comment: The reason for obsoletion is that this term is a pre-composed "X involved in autophagy" term that adds no specificity over the autophagy process it is part of; the individual steps are better represented by molecular functions in GO-CAM models.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32783" xsd:anyURI
+is_obsolete: true
+consider: GO:0000045
+consider: GO:0016237
 created_by: dph
 creation_date: 2015-09-14T14:10:24Z
 
@@ -373556,30 +373560,25 @@ creation_date: 2015-09-24T14:40:02Z
 
 [Term]
 id: GO:0061739
-name: protein lipidation involved in autophagosome assembly
+name: obsolete protein lipidation involved in autophagosome assembly
 namespace: biological_process
-def: "The protein lipidation process by which phosphatidylethanolamine is conjugated to a protein of the ATG8 family, leading to membrane insertion of the protein as a step in autophagosome assembly." [GOC:autophagy, GOC:dph, PMID:11096062, PMID:11100732, PMID:15277523]
-subset: gocheck_obsoletion_candidate
-is_a: GO:0006501 ! C-terminal protein lipidation
-intersection_of: GO:0006501 ! C-terminal protein lipidation
-intersection_of: part_of GO:0000045 ! autophagosome assembly
-relationship: has_part GO:0019779 ! Atg8 activating enzyme activity
-relationship: part_of GO:0000045 ! autophagosome assembly
-relationship: starts_with GO:0019776 ! Atg8-family ligase activity
+def: "OBSOLETE. The protein lipidation process by which phosphatidylethanolamine is conjugated to a protein of the ATG8 family, leading to membrane insertion of the protein as a step in autophagosome assembly." [GOC:autophagy, GOC:dph, PMID:11096062, PMID:11100732, PMID:15277523]
+comment: The reason for obsoletion is that this term is a pre-composed "X involved in autophagy" term that adds no specificity over the autophagy process it is part of; the individual steps are better represented by molecular functions in GO-CAM models.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32783" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0000045
 created_by: dph
 creation_date: 2015-10-14T12:02:01Z
 
 [Term]
 id: GO:0061740
-name: protein targeting to lysosome involved in chaperone-mediated autophagy
+name: obsolete protein targeting to lysosome involved in chaperone-mediated autophagy
 namespace: biological_process
-def: "The targeting of a protein to the lysosome process in which an input protein binds to a chaperone and subsequently to a lysosomal receptor." [GOC:dph, GOC:pad, GOC:PARL, PMID:22748206]
-is_a: GO:0006622 ! protein targeting to lysosome
-intersection_of: GO:0006622 ! protein targeting to lysosome
-intersection_of: part_of GO:0061684 ! chaperone-mediated autophagy
-relationship: has_part GO:0005102 ! signaling receptor binding
-relationship: has_part GO:0051087 ! protein-folding chaperone binding
-relationship: part_of GO:0061684 ! chaperone-mediated autophagy
+def: "OBSOLETE. The targeting of a protein to the lysosome process in which an input protein binds to a chaperone and subsequently to a lysosomal receptor." [GOC:dph, GOC:pad, GOC:PARL, PMID:22748206]
+comment: The reason for obsoletion is that this term is a pre-composed "X involved in autophagy" term that adds no specificity over the autophagy process it is part of; the individual steps are better represented by molecular functions in GO-CAM models.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32783" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0061684
 created_by: dph
 creation_date: 2015-10-21T08:41:29Z
 
@@ -392018,12 +392017,14 @@ creation_date: 2009-11-25T02:11:46Z
 
 [Term]
 id: GO:0071211
-name: protein targeting to vacuole involved in autophagy
+name: obsolete protein targeting to vacuole involved in autophagy
 namespace: biological_process
-def: "The process of directing proteins towards the vacuole using signals contained within the protein, occurring as part of autophagy, the process in which cells digest parts of their own cytoplasm." [GOC:mah]
+def: "OBSOLETE. The process of directing proteins towards the vacuole using signals contained within the protein, occurring as part of autophagy, the process in which cells digest parts of their own cytoplasm." [GOC:mah]
+comment: The reason for obsoletion is that this term is a pre-composed "X involved in autophagy" term that adds no specificity over the autophagy process it is part of; the individual steps are better represented by molecular functions in GO-CAM models.
 synonym: "protein targeting to autophagosome" RELATED [GOC:pad]
-intersection_of: GO:0006623 ! protein targeting to vacuole
-intersection_of: part_of GO:0006914 ! autophagy
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32783" xsd:anyURI
+is_obsolete: true
+consider: GO:0006914
 created_by: mah
 creation_date: 2009-11-25T02:25:27Z
 
@@ -559041,7 +559042,7 @@ def: "OBSOLETE. Any process that modulates the frequency, rate or extent of prot
 comment: This term was obsoleted because it is a pre-composed term that should be captured as a GO-CAM model.
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0071211
+consider: GO:0006914
 created_by: pad
 creation_date: 2015-03-17T13:54:16Z
 
@@ -559057,7 +559058,7 @@ synonym: "downregulation of protein targeting to vacuole involved in autophagy" 
 synonym: "inhibition of protein targeting to vacuole involved in autophagy" NARROW [GOC:TermGenie]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0071211
+consider: GO:0006914
 created_by: pad
 creation_date: 2015-03-17T13:54:22Z
 
@@ -559073,7 +559074,7 @@ synonym: "up-regulation of protein targeting to vacuole involved in autophagy" E
 synonym: "upregulation of protein targeting to vacuole involved in autophagy" EXACT [GOC:TermGenie]
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31254" xsd:anyURI
 is_obsolete: true
-consider: GO:0071211
+consider: GO:0006914
 created_by: pad
 creation_date: 2015-03-17T13:54:27Z
 
