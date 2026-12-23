@@ -96379,8 +96379,7 @@ relationship: part_of GO:0009513 ! etioplast
 id: GO:0009579
 name: thylakoid
 namespace: cellular_component
-def: "A membranous cellular structure that bears the photosynthetic pigments in plants, algae, and cyanobacteria. In cyanobacteria thylakoids are of various shapes and are attached to, or continuous with, the plasma membrane. In eukaryotes they are flattened, membrane-bounded disk-like structures located in the chloroplasts; in the chloroplasts of higher plants the thylakoids form dense stacks called grana. Isolated thylakoid preparations can carry out photosynthetic electron transport and the associated phosphorylation." [GOC:ds, GOC:mtg_sensu, ISBN:0198506732]
-comment: A thylakoid is not considered an organelle, but some thylakoids are part of organelles.
+def: "A membranous cellular structure that bears the photosynthetic pigments in plants, algae, and cyanobacteria. In cyanobacteria thylakoids form an internal membrane system of various shapes that is distinct from, though it may contact, the plasma membrane. In eukaryotes they are flattened, membrane-bounded disk-like structures located in the chloroplasts; in the chloroplasts of higher plants the thylakoids form dense stacks called grana. Isolated thylakoid preparations can carry out photosynthetic electron transport and the associated phosphorylation." [GOC:ds, GOC:mtg_sensu, ISBN:0198506732, PMID:20739411]
 subset: goslim_chembl
 subset: goslim_generic
 subset: goslim_metagenomics
@@ -96391,9 +96390,10 @@ subset: goslim_prokaryote
 subset: goslim_prokaryote_ribbon
 synonym: "photosynthetic membrane" RELATED []
 xref: Wikipedia:Thylakoid
-is_a: GO:0043232 ! intracellular membraneless organelle
+is_a: GO:0043231 ! intracellular membrane-bounded organelle
 is_a: neverin:33208
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/13958" xsd:anyURI
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0009580
@@ -163844,12 +163844,15 @@ consider: GO:0042716
 
 [Term]
 id: GO:0030075
-name: bacterial thylakoid
+name: cyanobacterial thylakoid
 namespace: cellular_component
-def: "A thylakoid that is derived from and attached to, but not necessarily continuous with, the plasma membrane, and is not enclosed in a plastid. It bears the photosynthetic pigments in photosynthetic cyanobacteria." [GOC:mah, GOC:mtg_sensu]
-synonym: "plasma membrane-derived thylakoid" EXACT []
+def: "A thylakoid found in cyanobacteria and not enclosed in a plastid. It is an intracellular system of lipid bilayer membranes that bears the photosynthetic pigments and encloses a lumen. It is not continuous with the plasma membrane, although it may be in contact with it." [GOC:mah, GOC:mtg_sensu, PMID:20739411]
+synonym: "bacterial thylakoid" EXACT []
+synonym: "plasma membrane-derived thylakoid" RELATED []
 is_a: GO:0009579 ! thylakoid
-is_a: onlyin:2
+is_a: onlyin:1117
+relationship: part_of GO:0005737 ! cytoplasm
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0030076
@@ -164022,14 +164025,15 @@ relationship: part_of GO:0009535 ! chloroplast thylakoid membrane
 
 [Term]
 id: GO:0030094
-name: plasma membrane-derived photosystem I
+name: cyanobacterial thylakoid photosystem I
 namespace: cellular_component
-def: "A protein complex located in the plasma membrane-derived thylakoid. The photosystem functions as a light-dependent plastocyanin-ferredoxin oxidoreductase, transferring electrons from plastocyanin to ferredoxin. Examples of this complex are found in bacterial species." [GOC:jid, GOC:mtg_sensu]
-synonym: "plasma membrane photosystem I" EXACT []
+def: "A photosystem I complex located in the cyanobacterial thylakoid membrane. The photosystem functions as a light-dependent plastocyanin-ferredoxin oxidoreductase, transferring electrons from plastocyanin to ferredoxin." [GOC:jid, GOC:mtg_sensu, PMID:20739411]
+synonym: "bacterial thylakoid photosystem I" EXACT []
+synonym: "plasma membrane photosystem I" RELATED []
+synonym: "plasma membrane-derived photosystem I" RELATED []
 intersection_of: GO:0009522 ! photosystem I
-intersection_of: part_of GO:0005886 ! plasma membrane
-relationship: part_of GO:0005737 ! cytoplasm
-relationship: part_of GO:0030075 ! bacterial thylakoid
+intersection_of: part_of GO:0031676 ! cyanobacterial thylakoid membrane
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0030095
@@ -164042,14 +164046,15 @@ relationship: part_of GO:0009535 ! chloroplast thylakoid membrane
 
 [Term]
 id: GO:0030096
-name: plasma membrane-derived thylakoid photosystem II
+name: cyanobacterial thylakoid photosystem II
 namespace: cellular_component
-def: "A protein complex, located in the membrane-derived thylakoid, containing the P680 reaction center. In the light, PSII functions as a water-plastoquinone oxidoreductase, transferring electrons from water to plastoquinone." [GOC:jid, GOC:mtg_sensu]
-synonym: "plasma membrane photosystem II" EXACT []
+def: "A photosystem II complex located in the cyanobacterial thylakoid membrane, containing the P680 reaction center. In the light, PSII functions as a water-plastoquinone oxidoreductase, transferring electrons from water to plastoquinone." [GOC:jid, GOC:mtg_sensu, PMID:20739411]
+synonym: "bacterial thylakoid photosystem II" EXACT []
+synonym: "plasma membrane photosystem II" RELATED []
+synonym: "plasma membrane-derived thylakoid photosystem II" RELATED []
 intersection_of: GO:0009523 ! photosystem II
-intersection_of: part_of GO:0030075 ! bacterial thylakoid
-relationship: part_of GO:0005737 ! cytoplasm
-relationship: part_of GO:0005886 ! plasma membrane
+intersection_of: part_of GO:0031676 ! cyanobacterial thylakoid membrane
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0030097
@@ -180987,15 +180992,15 @@ relationship: part_of GO:0043292 ! contractile muscle fiber
 
 [Term]
 id: GO:0031676
-name: plasma membrane-derived thylakoid membrane
+name: cyanobacterial thylakoid membrane
 namespace: cellular_component
-def: "The pigmented membrane of a plasma membrane-derived thylakoid." [GOC:mah, GOC:mtg_sensu]
-synonym: "plasma membrane thylakoid membrane" EXACT []
+def: "The pigmented membrane of a cyanobacterial thylakoid." [GOC:mah, GOC:mtg_sensu]
+synonym: "bacterial thylakoid membrane" EXACT []
+synonym: "plasma membrane thylakoid membrane" RELATED []
+synonym: "plasma membrane-derived thylakoid membrane" RELATED []
 is_a: GO:0042651 ! thylakoid membrane
-is_a: GO:0042717 ! plasma membrane-derived chromatophore membrane
-relationship: part_of GO:0005886 ! plasma membrane
-relationship: part_of GO:0030075 ! bacterial thylakoid
-relationship: part_of GO:0043226 ! organelle
+relationship: part_of GO:0030075 ! cyanobacterial thylakoid
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0031679
@@ -183825,14 +183830,15 @@ relationship: part_of GO:0031976 ! plastid thylakoid
 
 [Term]
 id: GO:0031979
-name: plasma membrane-derived thylakoid lumen
+name: cyanobacterial thylakoid lumen
 namespace: cellular_component
-def: "The volume enclosed by a plasma membrane-derived thylakoid." [GOC:mah, GOC:mtg_sensu]
-synonym: "plasma membrane thylakoid lumen" EXACT []
+def: "The volume enclosed by a cyanobacterial thylakoid membrane." [GOC:mah, GOC:mtg_sensu]
+synonym: "bacterial thylakoid lumen" EXACT []
+synonym: "plasma membrane thylakoid lumen" RELATED []
+synonym: "plasma membrane-derived thylakoid lumen" RELATED []
 is_a: GO:0031977 ! thylakoid lumen
-is_a: GO:0060205 ! cytoplasmic vesicle lumen
-relationship: part_of GO:0005886 ! plasma membrane
-relationship: part_of GO:0030075 ! bacterial thylakoid
+relationship: part_of GO:0030075 ! cyanobacterial thylakoid
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0031981
@@ -210892,7 +210898,7 @@ is_a: GO:0016020 ! membrane
 is_a: neverin:33208
 is_a: neverin:4751
 relationship: capable_of_part_of GO:0015979 ! photosynthesis
-relationship: part_of GO:0009579 ! thylakoid
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0034358
@@ -247258,6 +247264,7 @@ name: thylakoid membrane
 namespace: cellular_component
 def: "The pigmented membrane of any thylakoid." [GOC:jl, GOC:pr]
 is_a: GO:0034357 ! photosynthetic membrane
+relationship: part_of GO:0009579 ! thylakoid
 
 [Term]
 id: GO:0042652
@@ -247867,12 +247874,13 @@ is_obsolete: true
 id: GO:0042716
 name: plasma membrane-derived chromatophore
 namespace: cellular_component
-def: "A pigment-bearing structure that is derived from the cytoplasmic membrane, sometimes consisting of simple invaginations and sometimes a complete vesicle. This component is found in certain photosynthetic bacteria and cyanobacteria." [GOC:jl, ISBN:0395825172, PMID:11867431]
+def: "A pigment-bearing structure that is derived from the cytoplasmic membrane, sometimes consisting of simple invaginations and sometimes a complete vesicle. This component is found in purple bacteria and certain other anoxygenic photosynthetic bacteria; it is distinct from the thylakoids of cyanobacteria, which are not continuous with the plasma membrane." [GOC:jl, ISBN:0395825172, PMID:11867431, PMID:20739411]
 comment: Note that this structure is distinct from the chromoplast of plants, which is also sometimes called a chromatophore; it also should not be confused with the specialized pigment-producing cells known as chromatophores, found in fish and amphibian skin.
 synonym: "chromatophore vesicle" RELATED []
 is_a: GO:0110165 ! cellular anatomical structure
 is_a: onlyin:2
 relationship: part_of GO:0005737 ! cytoplasm
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0042717
@@ -291679,6 +291687,7 @@ id: GO:0046858
 name: chlorosome
 namespace: cellular_component
 def: "A large enclosure of aggregated pigment, typically bacteriochlorophyll c (BChl c), that acts as a light-harvesting antenna structure and is characteristic of green photosynthetic bacteria (e.g. Chlorobiaceae). The BChl aggregates are organized into lamellar elements by pigment-pigment rather than pigment-protein interactions. Chlorosomes also contain BChl a, carotenoids, quinones, lipids, and proteins, and are attached to the cytoplasmic membrane via a BChl a-containing protein baseplate." [ISBN:0198506732, PMID:14729689, PMID:15298919]
+comment: Chlorosomes are classified as membraneless organelles because they are enclosed by a lipid monolayer envelope (see GO:0033105 chlorosome envelope) rather than by a lipid bilayer membrane.
 xref: Wikipedia:Chlorosome
 is_a: GO:0043232 ! intracellular membraneless organelle
 is_a: onlyin:Union_0000004
@@ -313494,18 +313503,17 @@ relationship: part_of GO:0005737 ! cytoplasm
 
 [Term]
 id: GO:0048493
-name: plasma membrane-derived thylakoid ribulose bisphosphate carboxylase complex
+name: obsolete plasma membrane-derived thylakoid ribulose bisphosphate carboxylase complex
 namespace: cellular_component
-def: "A complex, located in the plasma membrane-derived thylakoid, containing either both large and small subunits or just small subunits. It carries out the activity of producing 3-phosphoglycerate from carbon dioxide and ribulose-1,5-bisphosphate." [GOC:mlg, GOC:mtg_sensu]
+def: "OBSOLETE. A complex, located in the plasma membrane-derived thylakoid, containing either both large and small subunits or just small subunits. It carries out the activity of producing 3-phosphoglycerate from carbon dioxide and ribulose-1,5-bisphosphate." [GOC:mlg, GOC:mtg_sensu]
+comment: The reason for obsoletion is that ribulose bisphosphate carboxylase is not located in the thylakoid; in cyanobacteria it is found in the cytoplasm and in carboxysomes.
 synonym: "plasma membrane ribulose bisphosphate carboxylase complex" EXACT []
 synonym: "ribulose bisphosphate carboxylase complex" BROAD []
 synonym: "RubisCO complex" BROAD []
-is_a: GO:0048494 ! chromatophore ribulose bisphosphate carboxylase complex
-is_a: onlyin:1117
-intersection_of: GO:0048492 ! ribulose bisphosphate carboxylase complex
-intersection_of: part_of GO:0030075 ! bacterial thylakoid
-relationship: part_of GO:0005886 ! plasma membrane
-relationship: part_of GO:0030075 ! bacterial thylakoid
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
+is_obsolete: true
+consider: GO:0031470
+consider: GO:0048492
 
 [Term]
 id: GO:0048494
@@ -379784,8 +379792,8 @@ namespace: cellular_component
 def: "The lipid bilayer membrane of any thylakoid within an organellar chromatophore." [GOC:mah]
 synonym: "Paulinella-type chromatophore thylakoid membrane" EXACT [GOC:mah]
 is_a: GO:0042651 ! thylakoid membrane
-relationship: part_of GO:0031410 ! cytoplasmic vesicle
 relationship: part_of GO:0070116 ! organellar chromatophore thylakoid
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33126" xsd:anyURI
 
 [Term]
 id: GO:0070119
