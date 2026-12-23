@@ -400,8 +400,8 @@ http://purl.obolibrary.org/obo/GO_0042728	flavin-containing compound catabolic p
 http://purl.obolibrary.org/obo/GO_0046275	flavonoid catabolic process	http://purl.obolibrary.org/obo/CHEBI_47916	flavonoid
 http://purl.obolibrary.org/obo/GO_0046286	flavonoid phytoalexin catabolic process	http://purl.obolibrary.org/obo/CHEBI_60951	flavonoid phytoalexin
 http://purl.obolibrary.org/obo/GO_0019429	fluorene catabolic process	http://purl.obolibrary.org/obo/CHEBI_28266	fluorene
-http://purl.obolibrary.org/obo/GO_0046657	folic acid catabolic process	http://purl.obolibrary.org/obo/CHEBI_62501	folate(2-)
-http://purl.obolibrary.org/obo/GO_0009397	folic acid-containing compound catabolic process	http://purl.obolibrary.org/obo/CHEBI_37445	folic acids
+http://purl.obolibrary.org/obo/GO_0046657	folate catabolic process	http://purl.obolibrary.org/obo/CHEBI_62501	folate(2-)
+http://purl.obolibrary.org/obo/GO_0009397	folate-containing compound catabolic process	http://purl.obolibrary.org/obo/CHEBI_37445	folic acids
 http://purl.obolibrary.org/obo/GO_1900768	fonsecin catabolic process	http://purl.obolibrary.org/obo/CHEBI_64543	fonsecin
 http://purl.obolibrary.org/obo/GO_0046294	formaldehyde catabolic process	http://purl.obolibrary.org/obo/CHEBI_16842	formaldehyde
 http://purl.obolibrary.org/obo/GO_0042183	formate catabolic process	http://purl.obolibrary.org/obo/CHEBI_15740	formate

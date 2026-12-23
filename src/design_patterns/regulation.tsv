@@ -94,7 +94,6 @@ http://purl.obolibrary.org/obo/GO_0070372	regulation of ERK1 and ERK2 cascade	ht
 http://purl.obolibrary.org/obo/GO_0070376	regulation of ERK5 cascade	http://purl.obolibrary.org/obo/GO_0070375	ERK5 cascade
 http://purl.obolibrary.org/obo/GO_1900670	regulation of F-9775A biosynthetic process	http://purl.obolibrary.org/obo/GO_1900611	F-9775A biosynthetic process
 http://purl.obolibrary.org/obo/GO_1900675	regulation of F-9775B biosynthetic process	http://purl.obolibrary.org/obo/GO_1900614	F-9775B biosynthetic process
-http://purl.obolibrary.org/obo/GO_1905644	regulation of FACT complex assembly	http://purl.obolibrary.org/obo/GO_1905635	FACT complex assembly
 http://purl.obolibrary.org/obo/GO_1902044	regulation of Fas signaling pathway	http://purl.obolibrary.org/obo/GO_0036337	Fas signaling pathway
 http://purl.obolibrary.org/obo/GO_0060368	regulation of Fc receptor mediated stimulatory signaling pathway	http://purl.obolibrary.org/obo/GO_0002431	Fc receptor mediated stimulatory signaling pathway
 http://purl.obolibrary.org/obo/GO_0140710	regulation of Frizzled Nuclear Import pathway	http://purl.obolibrary.org/obo/GO_0140709	Frizzled Nuclear Import pathway
@@ -493,7 +492,6 @@ http://purl.obolibrary.org/obo/GO_1900154	regulation of bone trabecula formation
 http://purl.obolibrary.org/obo/GO_0030710	regulation of border follicle cell delamination	http://purl.obolibrary.org/obo/GO_0030709	border follicle cell delamination
 http://purl.obolibrary.org/obo/GO_1903684	regulation of border follicle cell migration	http://purl.obolibrary.org/obo/GO_0007298	border follicle cell migration
 http://purl.obolibrary.org/obo/GO_0031548	regulation of brain-derived neurotrophic factor receptor signaling pathway	http://purl.obolibrary.org/obo/GO_0031547	brain-derived neurotrophic factor receptor signaling pathway
-http://purl.obolibrary.org/obo/GO_0072095	regulation of branch elongation involved in ureteric bud branching	http://purl.obolibrary.org/obo/GO_0060681	branch elongation involved in ureteric bud branching
 http://purl.obolibrary.org/obo/GO_0061046	regulation of branching involved in lung morphogenesis	http://purl.obolibrary.org/obo/GO_0060441	epithelial tube branching involved in lung morphogenesis
 http://purl.obolibrary.org/obo/GO_0060762	regulation of branching involved in mammary gland duct morphogenesis	http://purl.obolibrary.org/obo/GO_0060444	branching involved in mammary gland duct morphogenesis
 http://purl.obolibrary.org/obo/GO_0060687	regulation of branching involved in prostate gland morphogenesis	http://purl.obolibrary.org/obo/GO_0060442	branching involved in prostate gland morphogenesis
@@ -608,7 +606,6 @@ http://purl.obolibrary.org/obo/GO_1901888	regulation of cell junction assembly	h
 http://purl.obolibrary.org/obo/GO_0031341	regulation of cell killing	http://purl.obolibrary.org/obo/GO_0001906	cell killing
 http://purl.obolibrary.org/obo/GO_1903429	regulation of cell maturation	http://purl.obolibrary.org/obo/GO_0048469	cell maturation
 http://purl.obolibrary.org/obo/GO_0030334	regulation of cell migration	http://purl.obolibrary.org/obo/GO_0016477	cell migration
-http://purl.obolibrary.org/obo/GO_0090249	regulation of cell migration involved in somitogenic axis elongation	http://purl.obolibrary.org/obo/GO_0090248	cell migration involved in somitogenic axis elongation
 http://purl.obolibrary.org/obo/GO_0090049	regulation of cell migration involved in sprouting angiogenesis	http://purl.obolibrary.org/obo/GO_0002042	cell migration involved in sprouting angiogenesis
 http://purl.obolibrary.org/obo/GO_0022604	regulation of cell morphogenesis	http://purl.obolibrary.org/obo/GO_0000902	cell morphogenesis
 http://purl.obolibrary.org/obo/GO_2000145	regulation of cell motility	http://purl.obolibrary.org/obo/GO_0048870	cell motility
@@ -784,8 +781,6 @@ http://purl.obolibrary.org/obo/GO_0031137	regulation of conjugation with cellula
 http://purl.obolibrary.org/obo/GO_0032643	regulation of connective tissue growth factor production	http://purl.obolibrary.org/obo/GO_0032601	connective tissue growth factor production
 http://purl.obolibrary.org/obo/GO_1905203	regulation of connective tissue replacement	http://purl.obolibrary.org/obo/GO_0097709	connective tissue replacement
 http://purl.obolibrary.org/obo/GO_1903433	regulation of constitutive secretory pathway	http://purl.obolibrary.org/obo/GO_0045054	constitutive secretory pathway
-http://purl.obolibrary.org/obo/GO_1901232	regulation of convergent extension involved in axis elongation	http://purl.obolibrary.org/obo/GO_0060028	convergent extension involved in axis elongation
-http://purl.obolibrary.org/obo/GO_1904103	regulation of convergent extension involved in gastrulation	http://purl.obolibrary.org/obo/GO_0060027	convergent extension involved in gastrulation
 http://purl.obolibrary.org/obo/GO_1902311	regulation of copper ion transmembrane transport	http://purl.obolibrary.org/obo/GO_0035434	copper ion transmembrane transport
 http://purl.obolibrary.org/obo/GO_1905715	regulation of cornification	http://purl.obolibrary.org/obo/GO_0070268	cornification
 http://purl.obolibrary.org/obo/GO_2000846	regulation of corticosteroid hormone secretion	http://purl.obolibrary.org/obo/GO_0035930	corticosteroid hormone secretion
@@ -2152,8 +2147,6 @@ http://purl.obolibrary.org/obo/GO_1903332	regulation of protein folding	http://p
 http://purl.obolibrary.org/obo/GO_0060904	regulation of protein folding in endoplasmic reticulum	http://purl.obolibrary.org/obo/GO_0034975	protein folding in endoplasmic reticulum
 http://purl.obolibrary.org/obo/GO_2000539	regulation of protein geranylgeranylation	http://purl.obolibrary.org/obo/GO_0018344	protein geranylgeranylation
 http://purl.obolibrary.org/obo/GO_0010732	regulation of protein glutathionylation	http://purl.obolibrary.org/obo/GO_0010731	protein glutathionylation
-http://purl.obolibrary.org/obo/GO_0032462	regulation of protein homooligomerization	http://purl.obolibrary.org/obo/GO_0051260	protein homooligomerization
-http://purl.obolibrary.org/obo/GO_1901093	regulation of protein homotetramerization	http://purl.obolibrary.org/obo/GO_0051289	protein homotetramerization
 http://purl.obolibrary.org/obo/GO_1904589	regulation of protein import	http://purl.obolibrary.org/obo/GO_0017038	protein import
 http://purl.obolibrary.org/obo/GO_1904215	regulation of protein import into chloroplast stroma	http://purl.obolibrary.org/obo/GO_0045037	protein import into chloroplast stroma
 http://purl.obolibrary.org/obo/GO_0042306	regulation of protein import into nucleus	http://purl.obolibrary.org/obo/GO_0006606	protein import into nucleus
@@ -2208,10 +2201,8 @@ http://purl.obolibrary.org/obo/GO_1903320	regulation of protein modification by 
 http://purl.obolibrary.org/obo/GO_0031399	regulation of protein modification process	http://purl.obolibrary.org/obo/GO_0036211	protein modification process
 http://purl.obolibrary.org/obo/GO_1902525	regulation of protein monoubiquitination	http://purl.obolibrary.org/obo/GO_0006513	protein monoubiquitination
 http://purl.obolibrary.org/obo/GO_2000434	regulation of protein neddylation	http://purl.obolibrary.org/obo/GO_0045116	protein neddylation
-http://purl.obolibrary.org/obo/GO_0032459	regulation of protein oligomerization	http://purl.obolibrary.org/obo/GO_0051259	protein complex oligomerization
 http://purl.obolibrary.org/obo/GO_1904806	regulation of protein oxidation	http://purl.obolibrary.org/obo/GO_0018158	protein oxidation
 http://purl.obolibrary.org/obo/GO_0001932	regulation of protein phosphorylation	http://purl.obolibrary.org/obo/GO_0006468	protein phosphorylation
-http://purl.obolibrary.org/obo/GO_1903344	regulation of protein polyglycylation	http://purl.obolibrary.org/obo/GO_0018094	protein polyglycylation
 http://purl.obolibrary.org/obo/GO_0032271	regulation of protein polymerization	http://purl.obolibrary.org/obo/GO_0051258	protein polymerization
 http://purl.obolibrary.org/obo/GO_1902914	regulation of protein polyubiquitination	http://purl.obolibrary.org/obo/GO_0000209	protein polyubiquitination
 http://purl.obolibrary.org/obo/GO_0070613	regulation of protein processing	http://purl.obolibrary.org/obo/GO_0016485	protein processing
@@ -2223,7 +2214,6 @@ http://purl.obolibrary.org/obo/GO_0033233	regulation of protein sumoylation	http
 http://purl.obolibrary.org/obo/GO_1903533	regulation of protein targeting	http://purl.obolibrary.org/obo/GO_0006605	protein targeting
 http://purl.obolibrary.org/obo/GO_0090313	regulation of protein targeting to membrane	http://purl.obolibrary.org/obo/GO_0006612	protein targeting to membrane
 http://purl.obolibrary.org/obo/GO_1900483	regulation of protein targeting to vacuolar membrane	http://purl.obolibrary.org/obo/GO_0044395	protein targeting to vacuolar membrane
-http://purl.obolibrary.org/obo/GO_1901090	regulation of protein tetramerization	http://purl.obolibrary.org/obo/GO_0051262	protein tetramerization
 http://purl.obolibrary.org/obo/GO_0051223	regulation of protein transport	http://purl.obolibrary.org/obo/GO_0015031	protein transport
 http://purl.obolibrary.org/obo/GO_0061097	regulation of protein tyrosine kinase activity	http://purl.obolibrary.org/obo/GO_0004713	protein tyrosine kinase activity
 http://purl.obolibrary.org/obo/GO_0031396	regulation of protein ubiquitination	http://purl.obolibrary.org/obo/GO_0016567	protein ubiquitination
@@ -2297,10 +2287,6 @@ http://purl.obolibrary.org/obo/GO_0060263	regulation of respiratory burst	http:/
 http://purl.obolibrary.org/obo/GO_0060264	regulation of respiratory burst involved in inflammatory response	http://purl.obolibrary.org/obo/GO_0002536	respiratory burst involved in inflammatory response
 http://purl.obolibrary.org/obo/GO_0043576	regulation of respiratory gaseous exchange	http://purl.obolibrary.org/obo/GO_0007585	respiratory gaseous exchange by respiratory system
 http://purl.obolibrary.org/obo/GO_0044065	regulation of respiratory system process	http://purl.obolibrary.org/obo/GO_0003016	respiratory system process
-http://purl.obolibrary.org/obo/GO_1902153	regulation of response to DNA damage checkpoint signaling	http://purl.obolibrary.org/obo/GO_0072423	response to DNA damage checkpoint signaling
-http://purl.obolibrary.org/obo/GO_1902151	regulation of response to DNA integrity checkpoint signaling	http://purl.obolibrary.org/obo/GO_0072402	response to DNA integrity checkpoint signaling
-http://purl.obolibrary.org/obo/GO_1902155	regulation of response to G1 DNA damage checkpoint signaling	http://purl.obolibrary.org/obo/GO_0072432	response to G1 DNA damage checkpoint signaling
-http://purl.obolibrary.org/obo/GO_1902157	regulation of response to G2 DNA damage checkpoint signaling	http://purl.obolibrary.org/obo/GO_0072426	response to G2 DNA damage checkpoint signaling
 http://purl.obolibrary.org/obo/GO_1901457	regulation of response to acetate	http://purl.obolibrary.org/obo/GO_0010034	response to acetate
 http://purl.obolibrary.org/obo/GO_1901419	regulation of response to alcohol	http://purl.obolibrary.org/obo/GO_0097305	response to alcohol
 http://purl.obolibrary.org/obo/GO_1900521	regulation of response to amylopectin	http://purl.obolibrary.org/obo/GO_0044591	response to amylopectin
@@ -2308,10 +2294,8 @@ http://purl.obolibrary.org/obo/GO_1901451	regulation of response to benzene	http
 http://purl.obolibrary.org/obo/GO_0002831	regulation of response to biotic stimulus	http://purl.obolibrary.org/obo/GO_0009607	response to biotic stimulus
 http://purl.obolibrary.org/obo/GO_1901448	regulation of response to butan-1-ol	http://purl.obolibrary.org/obo/GO_1901422	response to butan-1-ol
 http://purl.obolibrary.org/obo/GO_1905945	regulation of response to calcium ion	http://purl.obolibrary.org/obo/GO_0051592	response to calcium ion
-http://purl.obolibrary.org/obo/GO_1902145	regulation of response to cell cycle checkpoint signaling	http://purl.obolibrary.org/obo/GO_0072396	response to cell cycle checkpoint signaling
 http://purl.obolibrary.org/obo/GO_1901431	regulation of response to cycloalkane	http://purl.obolibrary.org/obo/GO_0014071	response to cycloalkane
 http://purl.obolibrary.org/obo/GO_0060759	regulation of response to cytokine stimulus	http://purl.obolibrary.org/obo/GO_0034097	response to cytokine
-http://purl.obolibrary.org/obo/GO_1902147	regulation of response to cytokinesis checkpoint signaling	http://purl.obolibrary.org/obo/GO_0072399	response to cytokinesis checkpoint signaling
 http://purl.obolibrary.org/obo/GO_2001023	regulation of response to drug	http://purl.obolibrary.org/obo/GO_0009410	response to xenobiotic stimulus
 http://purl.obolibrary.org/obo/GO_1905897	regulation of response to endoplasmic reticulum stress	http://purl.obolibrary.org/obo/GO_0034976	response to endoplasmic reticulum stress
 http://purl.obolibrary.org/obo/GO_1901416	regulation of response to ethanol	http://purl.obolibrary.org/obo/GO_0045471	response to ethanol
