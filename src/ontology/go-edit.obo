@@ -624328,8 +624328,8 @@ xref: EC:4.4.1.29 {source="skos:narrowMatch"}
 is_a: GO:0016846 ! carbon-sulfur lyase activity
 is_a: GO:0140096 ! catalytic activity, acting on a protein
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33146" xsd:anyURI
-created_by: pg
-creation_date: 2026-12-23T12:00:00Z
+created_by: ai4c-agent
+creation_date: 2026-12-23T11:56:05Z
 
 [Term]
 id: GO:7770192
@@ -624352,8 +624352,8 @@ xref: RHEA:45516 {source="skos:narrowMatch"}
 xref: RHEA:45524 {source="skos:narrowMatch"}
 is_a: GO:7770191 ! phycobiliprotein cysteine phycobilin lyase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33146" xsd:anyURI
-created_by: pg
-creation_date: 2026-12-23T12:00:00Z
+created_by: ai4c-agent
+creation_date: 2026-12-23T11:56:05Z
 
 [Term]
 id: GO:7770193
@@ -624373,8 +624373,8 @@ xref: RHEA:68624 {source="skos:narrowMatch"}
 xref: RHEA:68628 {source="skos:narrowMatch"}
 is_a: GO:7770191 ! phycobiliprotein cysteine phycobilin lyase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33146" xsd:anyURI
-created_by: pg
-creation_date: 2026-12-23T12:00:00Z
+created_by: ai4c-agent
+creation_date: 2026-12-23T11:56:05Z
 
 [Term]
 id: GO:7770194
@@ -624389,8 +624389,8 @@ xref: EC:4.4.1.31 {source="skos:narrowMatch"}
 xref: RHEA:45520 {source="skos:narrowMatch"}
 is_a: GO:7770191 ! phycobiliprotein cysteine phycobilin lyase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33146" xsd:anyURI
-created_by: pg
-creation_date: 2026-12-23T12:00:00Z
+created_by: ai4c-agent
+creation_date: 2026-12-23T11:56:05Z
 
 [Term]
 id: GO:7770195
@@ -624404,8 +624404,8 @@ xref: EC:4.4.1.33 {source="skos:narrowMatch"}
 xref: RHEA:45548 {source="skos:narrowMatch"}
 is_a: GO:7770191 ! phycobiliprotein cysteine phycobilin lyase activity
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33146" xsd:anyURI
-created_by: pg
-creation_date: 2026-12-23T12:00:00Z
+created_by: ai4c-agent
+creation_date: 2026-12-23T11:56:05Z
 
 [Typedef]
 id: acts_on_population_of
