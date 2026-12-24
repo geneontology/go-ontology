@@ -1,12 +1,12 @@
 # Textual diff for go.obo
 
 ```diff
---- go-lastrelease.obo	2026-12-23 05:34:21.467696916 +0000
-+++ go.obo	2026-12-23 05:50:14.826832085 +0000
+--- go-lastrelease.obo	2026-12-24 05:34:57.712280370 +0000
++++ go.obo	2026-12-24 05:51:22.705909594 +0000
 @@ -1,5 +1,5 @@
  format-version: 1.2
 -data-version: releases/2026-07-26
-+data-version: releases/2026-12-23
++data-version: releases/2026-12-24
  subsetdef: chebi_ph7_3 "Rhea list of ChEBI terms representing the major species at pH 7.3."
  subsetdef: gocheck_do_not_annotate "Term not to be used for direct annotation"
  subsetdef: gocheck_obsoletion_candidate "Terms planned for obsoletion"
@@ -24,7 +24,7 @@
  property_value: has_ontology_root_term GO:0005575
  property_value: has_ontology_root_term GO:0008150
 -property_value: owl:versionInfo "2026-07-26" xsd:string
-+property_value: owl:versionInfo "2026-12-23" xsd:string
++property_value: owl:versionInfo "2026-12-24" xsd:string
  property_value: terms:license http://creativecommons.org/licenses/by/4.0/
  
  [Term]
@@ -43338,7 +43338,7 @@
  synonym: "sodium channel inactivation inhibitor activity" NARROW []
  synonym: "voltage-gated sodium channel activator activity" NARROW []
  synonym: "voltage-gated sodium channel inactivation inhibitor activity" NARROW []
-@@ -651420,6 +647192,1613 @@
+@@ -651420,6 +647192,1726 @@
  created_by: dragon-ai-agent
  creation_date: 2026-07-22T21:20:31Z
  
@@ -44948,6 +44948,119 @@
 +property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/32199" xsd:anyURI
 +created_by: ai4c-agent
 +creation_date: 2026-12-21T21:59:43Z
++
++[Term]
++id: GO:7770191
++name: phycobiliprotein cysteine phycobilin lyase activity
++namespace: molecular_function
++def: "Catalysis of the reaction: apo-L-cysteinyl-[phycobiliprotein] + a phycobilin = a phycobilin-L-cysteinyl-[phycobiliprotein]. Covalently attaches a phycobilin chromophore via one or two thioether bonds to specific cysteine residues of an apo-phycobiliprotein." [PMID:18284595]
++comment: This term is intended for annotation when the chromophore attached is not known; otherwise, consider one of its child terms.
++synonym: "bilin lyase activity" BROAD []
++synonym: "phycobilin lyase activity" EXACT []
++synonym: "phycobiliprotein cysteine-84 phycobilin lyase activity" NARROW [EC:4.4.1.29]
++synonym: "phycobiliprotein lyase activity" EXACT []
++xref: EC:4.4.1.29
++is_a: GO:0016846 ! carbon-sulfur lyase activity
++is_a: GO:0140096 ! catalytic activity, acting on a protein
++property_value: skos:narrowMatch EC:4.4.1.29
++property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33146" xsd:anyURI
++created_by: ai4c-agent
++creation_date: 2026-12-23T11:56:05Z
++
++[Term]
++id: GO:7770192
++name: phycobiliprotein cysteine phycocyanobilin lyase activity
++namespace: molecular_function
++def: "Catalysis of the reaction: apo-L-cysteinyl-[phycobiliprotein] + (2R,3E)-phycocyanobilin = phycocyanobilin-L-cysteinyl-[phycobiliprotein]. Covalently attaches the chromophore (2R,3E)-phycocyanobilin (PCB) via a thioether bond to a specific cysteine residue of an apo-phycobiliprotein." [PMID:1495995, PMID:17726096, PMID:17895251]
++comment: Substrates include the alpha and beta subunits of C-phycocyanin (CpcA, CpcB), the beta subunit of phycoerythrocyanin (PecB), and the alpha and beta subunits of allophycocyanin and their variants (ApcA, ApcD, ApcB, ApcF). As the target cysteine residue is not specified, different enzymes with this activity can act on the same protein to chromophorylate different cysteine residues; for example, in Nostoc sp. PCC 7120, CpcS1 attaches PCB to Cys-83 of CpcB and CpcT1 attaches PCB to Cys-154. The C-phycocyanin alpha subunit lyase CpcE/CpcF also catalyzes the reverse reaction. For attachment of PCB coupled to its isomerization to phycoviolobilin, consider GO:7770194 phycobiliprotein cysteine phycocyanobilin lyase/isomerase activity. Gene names are from cyanobacteria.
++synonym: "C-phycocyanin alpha-cysteine-84 phycocyanobilin lyase activity" NARROW [EC:4.4.1.32]
++synonym: "PCB lyase activity" EXACT []
++synonym: "phycobiliprotein beta-cysteine-155 phycobilin lyase activity" NARROW [EC:4.4.1.30]
++synonym: "phycocyanobilin lyase activity" EXACT []
++xref: EC:4.4.1.30
++xref: EC:4.4.1.32
++xref: RHEA:45488
++xref: RHEA:45492
++xref: RHEA:45496
++xref: RHEA:45500
++xref: RHEA:45512
++xref: RHEA:45516
++xref: RHEA:45524
++is_a: GO:7770191 ! phycobiliprotein cysteine phycobilin lyase activity
++property_value: skos:narrowMatch EC:4.4.1.30
++property_value: skos:narrowMatch EC:4.4.1.32
++property_value: skos:narrowMatch RHEA:45488
++property_value: skos:narrowMatch RHEA:45492
++property_value: skos:narrowMatch RHEA:45496
++property_value: skos:narrowMatch RHEA:45500
++property_value: skos:narrowMatch RHEA:45512
++property_value: skos:narrowMatch RHEA:45516
++property_value: skos:narrowMatch RHEA:45524
++property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33146" xsd:anyURI
++created_by: ai4c-agent
++creation_date: 2026-12-23T11:56:05Z
++
++[Term]
++id: GO:7770193
++name: phycobiliprotein cysteine phycoerythrobilin lyase activity
++namespace: molecular_function
++def: "Catalysis of the reaction: apo-L-cysteinyl-[phycobiliprotein] + (2R,3E)-phycoerythrobilin = phycoerythrobilin-L-cysteinyl-[phycobiliprotein]. Covalently attaches the chromophore (2R,3E)-phycoerythrobilin (PEB) via one or two thioether bonds to specific cysteine residues of an apo-phycobiliprotein." [PMID:21865169, PMID:30670589, PMID:31173730, PMID:32777305]
++comment: Substrates include the alpha and beta subunits of C-phycoerythrin (CpeA, CpeB). Some of these enzymes attach a single PEB to two cysteine residues. As the target cysteine residue is not specified, different enzymes with this activity can act on the same protein to chromophorylate different cysteine residues; for example, in Microchaete diplosiphon UTEX 481, CpeF attaches a doubly linked PEB to Cys-48/Cys-59 of CpeB, CpeS attaches PEB to Cys-80 and CpeT attaches PEB to Cys-165. For attachment of PEB coupled to its isomerization to phycourobilin, consider GO:7770195 phycobiliprotein cysteine phycoerythrobilin lyase/isomerase activity. Gene names are from cyanobacteria.
++synonym: "C-phycoerythrin alpha-cysteine-82 phycoerythrobilin lyase activity" NARROW [EC:4.4.1.39]
++synonym: "C-phycoerythrin beta-cysteine-48/59 phycoerythrobilin lyase activity" NARROW [EC:4.4.1.40]
++synonym: "PEB lyase activity" EXACT []
++synonym: "phycoerythrobilin lyase activity" EXACT []
++xref: EC:4.4.1.39
++xref: EC:4.4.1.40
++xref: RHEA:45504
++xref: RHEA:45508
++xref: RHEA:68624
++xref: RHEA:68628
++is_a: GO:7770191 ! phycobiliprotein cysteine phycobilin lyase activity
++property_value: skos:narrowMatch EC:4.4.1.39
++property_value: skos:narrowMatch EC:4.4.1.40
++property_value: skos:narrowMatch RHEA:45504
++property_value: skos:narrowMatch RHEA:45508
++property_value: skos:narrowMatch RHEA:68624
++property_value: skos:narrowMatch RHEA:68628
++property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33146" xsd:anyURI
++created_by: ai4c-agent
++creation_date: 2026-12-23T11:56:05Z
++
++[Term]
++id: GO:7770194
++name: phycobiliprotein cysteine phycocyanobilin lyase/isomerase activity
++namespace: molecular_function
++def: "Catalysis of the reaction: apo-L-cysteinyl-[phycobiliprotein] + (2R,3E)-phycocyanobilin = phycoviolobilin-L-cysteinyl-[phycobiliprotein]. Covalently attaches the chromophore (2R,3E)-phycocyanobilin (PCB) via a thioether bond to a specific cysteine residue of an apo-phycobiliprotein and isomerizes it to phycoviolobilin." [PMID:10708746, PMID:11591166, PMID:12230566, PMID:15924432, PMID:29180420]
++comment: An example substrate is the alpha subunit of phycoerythrocyanin (PecA), chromophorylated by the PecE/PecF heterodimer. Gene names are from cyanobacteria.
++synonym: "phycoerythrocyanin alpha-cysteine-84 phycoviolobilin lyase/isomerase activity" NARROW [EC:4.4.1.31]
++synonym: "phycoviolobilin lyase/isomerase activity" EXACT []
++synonym: "phycoviolobilin phycoerythrocyanin-alpha84-cystein-lyase (isomerizing) activity" NARROW [EC:4.4.1.31]
++xref: EC:4.4.1.31
++xref: RHEA:45520
++is_a: GO:7770191 ! phycobiliprotein cysteine phycobilin lyase activity
++property_value: skos:narrowMatch EC:4.4.1.31
++property_value: skos:narrowMatch RHEA:45520
++property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33146" xsd:anyURI
++created_by: ai4c-agent
++creation_date: 2026-12-23T11:56:05Z
++
++[Term]
++id: GO:7770195
++name: phycobiliprotein cysteine phycoerythrobilin lyase/isomerase activity
++namespace: molecular_function
++def: "Catalysis of the reaction: apo-L-cysteinyl-[phycobiliprotein] + (2R,3E)-phycoerythrobilin = phycourobilin-L-cysteinyl-[phycobiliprotein]. Covalently attaches the chromophore (2R,3E)-phycoerythrobilin (PEB) via a thioether bond to a specific cysteine residue of an apo-phycobiliprotein and isomerizes it to phycourobilin." [PMID:19182270]
++comment: An example substrate is the alpha subunit of R-phycocyanin (RpcA), chromophorylated by RpcG. Gene names are from cyanobacteria.
++synonym: "phycourobilin lyase/isomerase activity" EXACT []
++synonym: "R-phycocyanin alpha-cysteine-84 phycourobilin lyase/isomerase activity" NARROW [EC:4.4.1.33]
++xref: EC:4.4.1.33
++xref: RHEA:45548
++is_a: GO:7770191 ! phycobiliprotein cysteine phycobilin lyase activity
++property_value: skos:narrowMatch EC:4.4.1.33
++property_value: skos:narrowMatch RHEA:45548
++property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/33146" xsd:anyURI
++created_by: ai4c-agent
++creation_date: 2026-12-23T11:56:05Z
 +
  [Typedef]
  id: ends_during
