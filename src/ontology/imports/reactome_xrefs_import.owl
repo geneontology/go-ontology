@@ -8,7 +8,7 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/go/imports/reactome_xrefs_import.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/go/releases/2026-11-09/imports/reactome_xrefs_import.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/go/releases/2026-12-20/imports/reactome_xrefs_import.owl"/>
     </owl:Ontology>
     
 
@@ -4235,13 +4235,22 @@
         <rdfs:label>Differentiation of T cells</rdfs:label>
     </owl:Axiom>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0030224">
-        <oboInOwl:hasDbXref>Reactome:R-HSA-9968734</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>Reactome:R-HSA-9994572</oboInOwl:hasDbXref>
     </rdf:Description>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0030224"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
-        <owl:annotatedTarget>Reactome:R-HSA-9968734</owl:annotatedTarget>
-        <rdfs:label>Differentiation of Circulating Monocytes</rdfs:label>
+        <owl:annotatedTarget>Reactome:R-HSA-9994572</owl:annotatedTarget>
+        <rdfs:label>Differentiation of Monocytes and Monocyte-Derived Cells in Peripheral Blood</rdfs:label>
+    </owl:Axiom>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0030225">
+        <oboInOwl:hasDbXref>Reactome:R-HSA-9987678</oboInOwl:hasDbXref>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0030225"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>Reactome:R-HSA-9987678</owl:annotatedTarget>
+        <rdfs:label>Differentiation of Monocyte-Derived Macrophages (Mo-Macs)</rdfs:label>
     </owl:Axiom>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0030330">
         <oboInOwl:hasDbXref>Reactome:R-HSA-6791312</oboInOwl:hasDbXref>
@@ -5134,6 +5143,15 @@
         <owl:annotatedTarget>Reactome:R-HSA-427652</owl:annotatedTarget>
         <rdfs:label>Sodium-coupled phosphate cotransporters</rdfs:label>
     </owl:Axiom>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0035556">
+        <oboInOwl:hasDbXref>Reactome:R-HSA-9992347</oboInOwl:hasDbXref>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0035556"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>Reactome:R-HSA-9992347</owl:annotatedTarget>
+        <rdfs:label>Signaling by STK16</rdfs:label>
+    </owl:Axiom>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0035567">
         <oboInOwl:hasDbXref>Reactome:R-HSA-3858494</oboInOwl:hasDbXref>
     </rdf:Description>
@@ -5922,6 +5940,15 @@
         <owl:annotatedTarget>Reactome:R-HSA-5633008</owl:annotatedTarget>
         <rdfs:label>TP53 Regulates Transcription of Cell Death Genes</rdfs:label>
     </owl:Axiom>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0043011">
+        <oboInOwl:hasDbXref>Reactome:R-HSA-9987681</oboInOwl:hasDbXref>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0043011"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>Reactome:R-HSA-9987681</owl:annotatedTarget>
+        <rdfs:label>Differentiation of Monocyte-Derived Dendritic Cells (Mo-DCs)</rdfs:label>
+    </owl:Axiom>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0043043">
         <oboInOwl:hasDbXref>Reactome:R-HSA-9037628</oboInOwl:hasDbXref>
     </rdf:Description>
@@ -6236,6 +6263,15 @@
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
         <owl:annotatedTarget>Reactome:R-HSA-9824443</owl:annotatedTarget>
         <rdfs:label>Parasitic Infection Pathways</rdfs:label>
+    </owl:Axiom>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0044458">
+        <oboInOwl:hasDbXref>Reactome:R-HSA-9969543</oboInOwl:hasDbXref>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0044458"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>Reactome:R-HSA-9969543</owl:annotatedTarget>
+        <rdfs:label>Assembly of the epithelial motile cilia</rdfs:label>
     </owl:Axiom>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0044528">
         <oboInOwl:hasDbXref>Reactome:R-HSA-9837092</oboInOwl:hasDbXref>
@@ -7182,6 +7218,7 @@
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0051607">
         <oboInOwl:hasDbXref>Reactome:R-HSA-8983711</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>Reactome:R-HSA-9684482</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>Reactome:R-HSA-9958598</oboInOwl:hasDbXref>
     </rdf:Description>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0051607"/>
@@ -7194,6 +7231,12 @@
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
         <owl:annotatedTarget>Reactome:R-HSA-9684482</owl:annotatedTarget>
         <rdfs:label>IFIT antiviral response</rdfs:label>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0051607"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>Reactome:R-HSA-9958598</owl:annotatedTarget>
+        <rdfs:label>MX antiviral response</rdfs:label>
     </owl:Axiom>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0051701">
         <oboInOwl:hasDbXref>Reactome:R-HSA-9635486</oboInOwl:hasDbXref>
@@ -7766,6 +7809,15 @@
         <owl:annotatedTarget>Reactome:R-HSA-9960525</owl:annotatedTarget>
         <rdfs:label>CASP5-mediated substrate cleavage</rdfs:label>
     </owl:Axiom>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0070286">
+        <oboInOwl:hasDbXref>Reactome:R-HSA-9998910</oboInOwl:hasDbXref>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0070286"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>Reactome:R-HSA-9998910</owl:annotatedTarget>
+        <rdfs:label>DNAAF-dependent dynein assembly in the cytosol</rdfs:label>
+    </owl:Axiom>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0070317">
         <oboInOwl:hasDbXref>Reactome:R-HSA-8953750</oboInOwl:hasDbXref>
     </rdf:Description>
@@ -8106,6 +8158,15 @@
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
         <owl:annotatedTarget>Reactome:R-HSA-4641258</owl:annotatedTarget>
         <rdfs:label>Degradation of DVL</rdfs:label>
+    </owl:Axiom>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0090251">
+        <oboInOwl:hasDbXref>Reactome:R-HSA-4608870</oboInOwl:hasDbXref>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_0090251"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>Reactome:R-HSA-4608870</owl:annotatedTarget>
+        <rdfs:label>Asymmetric localization of PCP proteins</rdfs:label>
     </owl:Axiom>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_0090263">
         <oboInOwl:hasDbXref>Reactome:R-HSA-4641257</oboInOwl:hasDbXref>
@@ -8609,14 +8670,23 @@
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_1903779"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
-        <owl:annotatedTarget>Reactome:R-HSA-5578775</owl:annotatedTarget>
-        <rdfs:label>Ion homeostasis</rdfs:label>
+        <owl:annotatedTarget>Reactome:R-HSA-5578768</owl:annotatedTarget>
+        <rdfs:label>Physiological factors</rdfs:label>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_1903779"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
-        <owl:annotatedTarget>Reactome:R-HSA-5578768</owl:annotatedTarget>
-        <rdfs:label>Physiological factors</rdfs:label>
+        <owl:annotatedTarget>Reactome:R-HSA-5578775</owl:annotatedTarget>
+        <rdfs:label>Ion homeostasis</rdfs:label>
+    </owl:Axiom>
+    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_1904158">
+        <oboInOwl:hasDbXref>Reactome:R-HSA-9997539</oboInOwl:hasDbXref>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/GO_1904158"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>Reactome:R-HSA-9997539</owl:annotatedTarget>
+        <rdfs:label>Assembly of the central apparatus</rdfs:label>
     </owl:Axiom>
     <rdf:Description rdf:about="http://purl.obolibrary.org/obo/GO_1904177">
         <oboInOwl:hasDbXref>Reactome:R-HSA-9843745</oboInOwl:hasDbXref>
