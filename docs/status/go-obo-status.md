@@ -1,10 +1,10 @@
 ---
-id: obo:go/releases/2026-12-25go.owl-statistics
+id: obo:go/releases/2026-12-26go.owl-statistics
 ontologies:
 - id: go
-  version: obo:go/releases/2026-12-25go.owl
+  version: obo:go/releases/2026-12-26go.owl
 was_generated_by:
-  started_at_time: '2026-12-25T05:52:32.518726'
+  started_at_time: '2026-12-26T05:52:23.267011'
   was_associated_with: OAK
   acted_on_behalf_of: root
 partitions:
@@ -47,17 +47,17 @@ partitions:
     synonym_statement_count: 94513
     change_summary:
       EdgeCreation: 1119
-      NodeRename: 447
-      NodeTextDefinitionChange: 575
-      NodeUnobsoletion: 382
-      MappingCreation: 59
-      RemoveSynonym: 222
-      NewSynonym: 206
       NodeDeletion: 48
       EdgeDeletion: 305
+      NodeTextDefinitionChange: 575
+      NodeRename: 447
+      NodeUnobsoletion: 382
       RemoveNodeFromSubset: 30
-      AddNodeToSubset: 33
+      MappingCreation: 59
+      RemoveSynonym: 222
       RemoveMapping: 85
+      NewSynonym: 206
+      AddNodeToSubset: 33
       NodeObsoletion: 1
       All_Obsoletion: 1
       All_Synonym: 428
@@ -95,10 +95,10 @@ partitions:
     synonym_statement_count: 30050
     change_summary:
       MappingCreation: 6775
-      EdgeCreation: 125
-      NodeRename: 112
       NodeTextDefinitionChange: 198
+      NodeRename: 112
       NodeUnobsoletion: 43
+      EdgeCreation: 125
       NodeDeletion: 78
       EdgeDeletion: 198
       RemoveMapping: 237
@@ -129,17 +129,17 @@ partitions:
     distinct_synonym_count: 5150
     synonym_statement_count: 5349
     change_summary:
-      NodeTextDefinitionChange: 34
+      NodeDeletion: 13
       EdgeDeletion: 33
-      EdgeCreation: 20
+      NodeTextDefinitionChange: 34
+      RemoveNodeFromSubset: 1
       NodeRename: 9
       RemoveSynonym: 12
-      NodeDeletion: 13
-      RemoveMapping: 2
-      MappingCreation: 2
-      RemoveNodeFromSubset: 1
+      EdgeCreation: 20
       NewSynonym: 6
       NodeUnobsoletion: 3
+      RemoveMapping: 2
+      MappingCreation: 2
       All_Obsoletion: 0
       All_Synonym: 18
     edge_count: 6692
