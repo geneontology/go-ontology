@@ -62,7 +62,7 @@ env:
   # Same model as MODEL in ai-agent.yml; bump the two together.
   # If this id is wrong the "Verify the review agent actually ran" step below
   # fails loudly rather than silently posting nothing.
-  REVIEW_MODEL: claude-opus-5-5
+  REVIEW_MODEL: claude-opus-5-6
 
 jobs:
   claude-review:
