@@ -91,7 +91,10 @@ R-HSA-446203	Asparagine N-linked glycosylation	GO:0006487
 R-HSA-8963693	Aspartate and asparagine metabolism	GO:0006520
 R-HSA-175474	Assembly Of The HIV Virion	GO:0019068
 R-HSA-168316	Assembly of Viral Components at the Budding Site	GO:0019068
+R-HSA-9997539	Assembly of the central apparatus	GO:1904158
+R-HSA-9969543	Assembly of the epithelial motile cilia	GO:0044458
 R-HSA-68867	Assembly of the pre-replicative complex	GO:0036388
+R-HSA-4608870	Asymmetric localization of PCP proteins	GO:0090251
 R-HSA-162791	Attachment of GPI anchor to uPAR	GO:0016255
 R-HSA-9638630	Attachment of bacteria to epithelial cells	GO:0044406
 R-HSA-9612973	Autophagy	GO:0006914
@@ -221,6 +224,7 @@ R-HSA-69306	DNA Replication	GO:0006261
 R-HSA-5334118	DNA methylation	GO:0031507
 R-HSA-68952	DNA replication initiation	GO:0006270
 R-HSA-69190	DNA strand elongation	GO:0006271
+R-HSA-9998910	DNAAF-dependent dynein assembly in the cytosol	GO:0070286
 R-HSA-2022923	DS-GAG biosynthesis	GO:0050651
 R-HSA-429947	Deadenylation of mRNA	GO:0000289
 R-HSA-429914	Deadenylation-dependent mRNA decay	GO:0000288
@@ -239,8 +243,10 @@ R-HSA-73927	Depurination	GO:0045007
 R-HSA-73928	Depyrimidination	GO:0045008
 R-HSA-3299685	Detoxification of Reactive Oxygen Species	GO:0034599
 R-HSA-5688426	Deubiquitination	GO:0016579
-R-HSA-9968734	Differentiation of Circulating Monocytes	GO:0030224
 R-HSA-9725554	Differentiation of Keratinocytes in Interfollicular Epidermis in Mammalian Skin	GO:0003334
+R-HSA-9987681	Differentiation of Monocyte-Derived Dendritic Cells (Mo-DCs)	GO:0043011
+R-HSA-9987678	Differentiation of Monocyte-Derived Macrophages (Mo-Macs)	GO:0030225
+R-HSA-9994572	Differentiation of Monocytes and Monocyte-Derived Cells in Peripheral Blood	GO:0030224
 R-HSA-9945266	Differentiation of T cells	GO:0030217
 R-HSA-9942503	Differentiation of naive CD4+ T cells to T helper 1 cells (Th1 cells)	GO:0045063
 R-HSA-8935690	Digestion	GO:0007586
@@ -484,6 +490,7 @@ R-HSA-450294	MAP kinase activation	GO:0051403
 R-HSA-2465910	MASTL Facilitates Mitotic Progression	GO:0007346
 R-HSA-5657655	MGMT-mediated DNA damage reversal	GO:0006307
 R-HSA-2132295	MHC class II antigen presentation	GO:0019886
+R-HSA-9958598	MX antiviral response	GO:0051607
 R-HSA-1632852	Macroautophagy	GO:0016236
 R-HSA-9856872	Malate-aspartate shuttle	GO:0043490
 R-HSA-9636667	Manipulation of host energy metabolism	GO:0044003
@@ -823,6 +830,7 @@ R-HSA-8852405	Signaling by MST1	GO:0048012
 R-HSA-157118	Signaling by NOTCH	GO:0007219
 R-HSA-166520	Signaling by NTRKs	GO:0048011
 R-HSA-194315	Signaling by Rho GTPases	GO:0007264
+R-HSA-9992347	Signaling by STK16	GO:0035556
 R-HSA-170834	Signaling by TGF-beta Receptor Complex	GO:0007179
 R-HSA-2404192	Signaling by Type 1 Insulin-like Growth Factor 1 Receptor (IGF1R)	GO:0048009
 R-HSA-194138	Signaling by VEGF	GO:0048010
