@@ -1,10 +1,10 @@
 ---
-id: obo:go/releases/2026-12-29go.owl-statistics
+id: obo:go/releases/2026-12-30go.owl-statistics
 ontologies:
 - id: go
-  version: obo:go/releases/2026-12-29go.owl
+  version: obo:go/releases/2026-12-30go.owl
 was_generated_by:
-  started_at_time: '2026-12-29T06:00:38.329695'
+  started_at_time: '2026-12-30T05:54:49.204175'
   was_associated_with: OAK
   acted_on_behalf_of: root
 partitions:
@@ -46,18 +46,18 @@ partitions:
     distinct_synonym_count: 93723
     synonym_statement_count: 94513
     change_summary:
-      NodeDeletion: 48
-      EdgeDeletion: 305
       NodeRename: 447
+      NodeUnobsoletion: 382
       NodeTextDefinitionChange: 575
       EdgeCreation: 1119
-      NodeUnobsoletion: 382
-      AddNodeToSubset: 33
-      RemoveMapping: 85
-      RemoveSynonym: 222
+      EdgeDeletion: 305
       RemoveNodeFromSubset: 30
+      RemoveSynonym: 222
       NewSynonym: 206
+      NodeDeletion: 48
       MappingCreation: 59
+      RemoveMapping: 85
+      AddNodeToSubset: 33
       NodeObsoletion: 1
       All_Obsoletion: 1
       All_Synonym: 428
@@ -97,15 +97,15 @@ partitions:
       MappingCreation: 6775
       NodeDeletion: 78
       EdgeDeletion: 198
-      RemoveMapping: 237
-      NodeTextDefinitionChange: 198
-      RemoveSynonym: 150
-      NewSynonym: 62
-      EdgeCreation: 125
       NodeRename: 112
       NodeUnobsoletion: 43
-      RemoveNodeFromSubset: 1
+      NodeTextDefinitionChange: 198
+      EdgeCreation: 125
+      RemoveMapping: 237
+      RemoveSynonym: 150
+      NewSynonym: 62
       NodeObsoletionWithDirectReplacement: 1
+      RemoveNodeFromSubset: 1
       All_Obsoletion: 1
       All_Synonym: 212
     edge_count: 13601
@@ -129,16 +129,16 @@ partitions:
     distinct_synonym_count: 5150
     synonym_statement_count: 5349
     change_summary:
-      RemoveNodeFromSubset: 1
-      NodeTextDefinitionChange: 34
       EdgeCreation: 20
-      NodeRename: 9
-      NodeUnobsoletion: 3
-      NodeDeletion: 13
+      NodeTextDefinitionChange: 34
       EdgeDeletion: 33
+      NodeDeletion: 13
+      NodeRename: 9
+      RemoveSynonym: 12
+      RemoveNodeFromSubset: 1
+      NodeUnobsoletion: 3
       RemoveMapping: 2
       MappingCreation: 2
-      RemoveSynonym: 12
       NewSynonym: 6
       All_Obsoletion: 0
       All_Synonym: 18
