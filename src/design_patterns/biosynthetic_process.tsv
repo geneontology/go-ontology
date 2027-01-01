@@ -452,8 +452,8 @@ http://purl.obolibrary.org/obo/GO_0051553	flavone biosynthetic process	http://pu
 http://purl.obolibrary.org/obo/GO_0009813	flavonoid biosynthetic process	http://purl.obolibrary.org/obo/CHEBI_47916	flavonoid
 http://purl.obolibrary.org/obo/GO_0009716	flavonoid phytoalexin biosynthetic process	http://purl.obolibrary.org/obo/CHEBI_60951	flavonoid phytoalexin
 http://purl.obolibrary.org/obo/GO_0051555	flavonol biosynthetic process	http://purl.obolibrary.org/obo/CHEBI_5078	flavonol
-http://purl.obolibrary.org/obo/GO_0046656	folic acid biosynthetic process	http://purl.obolibrary.org/obo/CHEBI_62501	folate(2-)
-http://purl.obolibrary.org/obo/GO_0009396	folic acid-containing compound biosynthetic process	http://purl.obolibrary.org/obo/CHEBI_37445	folic acids
+http://purl.obolibrary.org/obo/GO_0046656	folate biosynthetic process	http://purl.obolibrary.org/obo/CHEBI_62501	folate(2-)
+http://purl.obolibrary.org/obo/GO_0009396	folate-containing compound biosynthetic process	http://purl.obolibrary.org/obo/CHEBI_37445	folic acids
 http://purl.obolibrary.org/obo/GO_1900769	fonsecin biosynthetic process	http://purl.obolibrary.org/obo/CHEBI_64543	fonsecin
 http://purl.obolibrary.org/obo/GO_0046293	formaldehyde biosynthetic process	http://purl.obolibrary.org/obo/CHEBI_16842	formaldehyde
 http://purl.obolibrary.org/obo/GO_0015943	formate biosynthetic process	http://purl.obolibrary.org/obo/CHEBI_15740	formate

@@ -81,7 +81,6 @@ http://purl.obolibrary.org/obo/GO_0070373	negative regulation of ERK1 and ERK2 c
 http://purl.obolibrary.org/obo/GO_0070377	negative regulation of ERK5 cascade	http://purl.obolibrary.org/obo/GO_0070375	ERK5 cascade
 http://purl.obolibrary.org/obo/GO_1900671	negative regulation of F-9775A biosynthetic process	http://purl.obolibrary.org/obo/GO_1900611	F-9775A biosynthetic process
 http://purl.obolibrary.org/obo/GO_1900676	negative regulation of F-9775B biosynthetic process	http://purl.obolibrary.org/obo/GO_1900614	F-9775B biosynthetic process
-http://purl.obolibrary.org/obo/GO_1905645	negative regulation of FACT complex assembly	http://purl.obolibrary.org/obo/GO_1905635	FACT complex assembly
 http://purl.obolibrary.org/obo/GO_1902045	negative regulation of Fas signaling pathway	http://purl.obolibrary.org/obo/GO_0036337	Fas signaling pathway
 http://purl.obolibrary.org/obo/GO_1905450	negative regulation of Fc-gamma receptor signaling pathway involved in phagocytosis	http://purl.obolibrary.org/obo/GO_0038096	Fc-gamma receptor signaling pathway involved in phagocytosis
 http://purl.obolibrary.org/obo/GO_0140712	negative regulation of Frizzled Nuclear Import pathway	http://purl.obolibrary.org/obo/GO_0140709	Frizzled Nuclear Import pathway
@@ -1946,8 +1945,6 @@ http://purl.obolibrary.org/obo/GO_0046826	negative regulation of protein export 
 http://purl.obolibrary.org/obo/GO_1903333	negative regulation of protein folding	http://purl.obolibrary.org/obo/GO_0006457	protein folding
 http://purl.obolibrary.org/obo/GO_2000540	negative regulation of protein geranylgeranylation	http://purl.obolibrary.org/obo/GO_0018344	protein geranylgeranylation
 http://purl.obolibrary.org/obo/GO_0010734	negative regulation of protein glutathionylation	http://purl.obolibrary.org/obo/GO_0010731	protein glutathionylation
-http://purl.obolibrary.org/obo/GO_0032463	negative regulation of protein homooligomerization	http://purl.obolibrary.org/obo/GO_0051260	protein homooligomerization
-http://purl.obolibrary.org/obo/GO_1901094	negative regulation of protein homotetramerization	http://purl.obolibrary.org/obo/GO_0051289	protein homotetramerization
 http://purl.obolibrary.org/obo/GO_1904590	negative regulation of protein import	http://purl.obolibrary.org/obo/GO_0017038	protein import
 http://purl.obolibrary.org/obo/GO_0042308	negative regulation of protein import into nucleus	http://purl.obolibrary.org/obo/GO_0006606	protein import into nucleus
 http://purl.obolibrary.org/obo/GO_0090038	negative regulation of protein kinase C signaling	http://purl.obolibrary.org/obo/GO_0070528	protein kinase C signaling
@@ -1992,10 +1989,8 @@ http://purl.obolibrary.org/obo/GO_1903321	negative regulation of protein modific
 http://purl.obolibrary.org/obo/GO_0031400	negative regulation of protein modification process	http://purl.obolibrary.org/obo/GO_0036211	protein modification process
 http://purl.obolibrary.org/obo/GO_1902526	negative regulation of protein monoubiquitination	http://purl.obolibrary.org/obo/GO_0006513	protein monoubiquitination
 http://purl.obolibrary.org/obo/GO_2000435	negative regulation of protein neddylation	http://purl.obolibrary.org/obo/GO_0045116	protein neddylation
-http://purl.obolibrary.org/obo/GO_0032460	negative regulation of protein oligomerization	http://purl.obolibrary.org/obo/GO_0051259	protein complex oligomerization
 http://purl.obolibrary.org/obo/GO_1904807	negative regulation of protein oxidation	http://purl.obolibrary.org/obo/GO_0018158	protein oxidation
 http://purl.obolibrary.org/obo/GO_0001933	negative regulation of protein phosphorylation	http://purl.obolibrary.org/obo/GO_0006468	protein phosphorylation
-http://purl.obolibrary.org/obo/GO_1903345	negative regulation of protein polyglycylation	http://purl.obolibrary.org/obo/GO_0018094	protein polyglycylation
 http://purl.obolibrary.org/obo/GO_0032272	negative regulation of protein polymerization	http://purl.obolibrary.org/obo/GO_0051258	protein polymerization
 http://purl.obolibrary.org/obo/GO_1902915	negative regulation of protein polyubiquitination	http://purl.obolibrary.org/obo/GO_0000209	protein polyubiquitination
 http://purl.obolibrary.org/obo/GO_0010955	negative regulation of protein processing	http://purl.obolibrary.org/obo/GO_0016485	protein processing
@@ -2006,7 +2001,6 @@ http://purl.obolibrary.org/obo/GO_0071901	negative regulation of protein serine/
 http://purl.obolibrary.org/obo/GO_0033234	negative regulation of protein sumoylation	http://purl.obolibrary.org/obo/GO_0016925	protein sumoylation
 http://purl.obolibrary.org/obo/GO_0090315	negative regulation of protein targeting to membrane	http://purl.obolibrary.org/obo/GO_0006612	protein targeting to membrane
 http://purl.obolibrary.org/obo/GO_1900484	negative regulation of protein targeting to vacuolar membrane	http://purl.obolibrary.org/obo/GO_0044395	protein targeting to vacuolar membrane
-http://purl.obolibrary.org/obo/GO_1901091	negative regulation of protein tetramerization	http://purl.obolibrary.org/obo/GO_0051262	protein tetramerization
 http://purl.obolibrary.org/obo/GO_0051224	negative regulation of protein transport	http://purl.obolibrary.org/obo/GO_0015031	protein transport
 http://purl.obolibrary.org/obo/GO_0061099	negative regulation of protein tyrosine kinase activity	http://purl.obolibrary.org/obo/GO_0004713	protein tyrosine kinase activity
 http://purl.obolibrary.org/obo/GO_0031397	negative regulation of protein ubiquitination	http://purl.obolibrary.org/obo/GO_0016567	protein ubiquitination
