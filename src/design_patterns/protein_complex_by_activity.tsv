@@ -112,7 +112,7 @@ http://purl.obolibrary.org/obo/GO_0017071	intracellular cyclic nucleotide activa
 http://purl.obolibrary.org/obo/GO_1990233	intramolecular phosphotransferase complex	http://purl.obolibrary.org/obo/GO_0016868	intramolecular phosphotransferase activity
 http://purl.obolibrary.org/obo/GO_1902937	inward rectifier potassium channel complex	http://purl.obolibrary.org/obo/GO_0005242	inward rectifier potassium channel activity
 http://purl.obolibrary.org/obo/GO_0008328	ionotropic glutamate receptor complex	http://purl.obolibrary.org/obo/GO_0004970	glutamate-gated receptor activity
-http://purl.obolibrary.org/obo/GO_1990230	iron-sulfur cluster transfer complex	http://purl.obolibrary.org/obo/GO_0036455	iron-sulfur transferase activity
+http://purl.obolibrary.org/obo/GO_1990230	iron-sulfur cluster transfer complex	http://purl.obolibrary.org/obo/GO_0140132	iron-sulfur cluster chaperone activity
 http://purl.obolibrary.org/obo/GO_0043033	isoamylase complex	http://purl.obolibrary.org/obo/GO_0019156	isoamylase activity
 http://purl.obolibrary.org/obo/GO_0045242	isocitrate dehydrogenase complex (NAD+)	http://purl.obolibrary.org/obo/GO_0004449	isocitrate dehydrogenase (NAD+) activity
 http://purl.obolibrary.org/obo/GO_0032983	kainate selective glutamate receptor complex	http://purl.obolibrary.org/obo/GO_0015277	kainate selective glutamate receptor activity

@@ -83,7 +83,6 @@ http://purl.obolibrary.org/obo/GO_0070374	positive regulation of ERK1 and ERK2 c
 http://purl.obolibrary.org/obo/GO_0070378	positive regulation of ERK5 cascade	http://purl.obolibrary.org/obo/GO_0070375	ERK5 cascade
 http://purl.obolibrary.org/obo/GO_1900672	positive regulation of F-9775A biosynthetic process	http://purl.obolibrary.org/obo/GO_1900611	F-9775A biosynthetic process
 http://purl.obolibrary.org/obo/GO_1900677	positive regulation of F-9775B biosynthetic process	http://purl.obolibrary.org/obo/GO_1900614	F-9775B biosynthetic process
-http://purl.obolibrary.org/obo/GO_1905646	positive regulation of FACT complex assembly	http://purl.obolibrary.org/obo/GO_1905635	FACT complex assembly
 http://purl.obolibrary.org/obo/GO_1902046	positive regulation of Fas signaling pathway	http://purl.obolibrary.org/obo/GO_0036337	Fas signaling pathway
 http://purl.obolibrary.org/obo/GO_0060369	positive regulation of Fc receptor mediated stimulatory signaling pathway	http://purl.obolibrary.org/obo/GO_0002431	Fc receptor mediated stimulatory signaling pathway
 http://purl.obolibrary.org/obo/GO_1905451	positive regulation of Fc-gamma receptor signaling pathway involved in phagocytosis	http://purl.obolibrary.org/obo/GO_0038096	Fc-gamma receptor signaling pathway involved in phagocytosis
@@ -709,7 +708,6 @@ http://purl.obolibrary.org/obo/GO_0032723	positive regulation of connective tiss
 http://purl.obolibrary.org/obo/GO_1905205	positive regulation of connective tissue replacement	http://purl.obolibrary.org/obo/GO_0097709	connective tissue replacement
 http://purl.obolibrary.org/obo/GO_1904598	positive regulation of connective tissue replacement involved in inflammatory response wound healing	http://purl.obolibrary.org/obo/GO_0002248	connective tissue replacement involved in inflammatory response wound healing
 http://purl.obolibrary.org/obo/GO_1903435	positive regulation of constitutive secretory pathway	http://purl.obolibrary.org/obo/GO_0045054	constitutive secretory pathway
-http://purl.obolibrary.org/obo/GO_1904105	positive regulation of convergent extension involved in gastrulation	http://purl.obolibrary.org/obo/GO_0060027	convergent extension involved in gastrulation
 http://purl.obolibrary.org/obo/GO_1902313	positive regulation of copper ion transmembrane transport	http://purl.obolibrary.org/obo/GO_0035434	copper ion transmembrane transport
 http://purl.obolibrary.org/obo/GO_1904798	positive regulation of core promoter binding	http://purl.obolibrary.org/obo/GO_0001046	core promoter sequence-specific DNA binding
 http://purl.obolibrary.org/obo/GO_1905717	positive regulation of cornification	http://purl.obolibrary.org/obo/GO_0070268	cornification
@@ -1930,8 +1928,6 @@ http://purl.obolibrary.org/obo/GO_0046827	positive regulation of protein export 
 http://purl.obolibrary.org/obo/GO_1903334	positive regulation of protein folding	http://purl.obolibrary.org/obo/GO_0006457	protein folding
 http://purl.obolibrary.org/obo/GO_2000541	positive regulation of protein geranylgeranylation	http://purl.obolibrary.org/obo/GO_0018344	protein geranylgeranylation
 http://purl.obolibrary.org/obo/GO_0010733	positive regulation of protein glutathionylation	http://purl.obolibrary.org/obo/GO_0010731	protein glutathionylation
-http://purl.obolibrary.org/obo/GO_0032464	positive regulation of protein homooligomerization	http://purl.obolibrary.org/obo/GO_0051260	protein homooligomerization
-http://purl.obolibrary.org/obo/GO_1901095	positive regulation of protein homotetramerization	http://purl.obolibrary.org/obo/GO_0051289	protein homotetramerization
 http://purl.obolibrary.org/obo/GO_1904591	positive regulation of protein import	http://purl.obolibrary.org/obo/GO_0017038	protein import
 http://purl.obolibrary.org/obo/GO_1904216	positive regulation of protein import into chloroplast stroma	http://purl.obolibrary.org/obo/GO_0045037	protein import into chloroplast stroma
 http://purl.obolibrary.org/obo/GO_0042307	positive regulation of protein import into nucleus	http://purl.obolibrary.org/obo/GO_0006606	protein import into nucleus
@@ -1980,10 +1976,8 @@ http://purl.obolibrary.org/obo/GO_1903322	positive regulation of protein modific
 http://purl.obolibrary.org/obo/GO_0031401	positive regulation of protein modification process	http://purl.obolibrary.org/obo/GO_0036211	protein modification process
 http://purl.obolibrary.org/obo/GO_1902527	positive regulation of protein monoubiquitination	http://purl.obolibrary.org/obo/GO_0006513	protein monoubiquitination
 http://purl.obolibrary.org/obo/GO_2000436	positive regulation of protein neddylation	http://purl.obolibrary.org/obo/GO_0045116	protein neddylation
-http://purl.obolibrary.org/obo/GO_0032461	positive regulation of protein oligomerization	http://purl.obolibrary.org/obo/GO_0051259	protein complex oligomerization
 http://purl.obolibrary.org/obo/GO_1904808	positive regulation of protein oxidation	http://purl.obolibrary.org/obo/GO_0018158	protein oxidation
 http://purl.obolibrary.org/obo/GO_0001934	positive regulation of protein phosphorylation	http://purl.obolibrary.org/obo/GO_0006468	protein phosphorylation
-http://purl.obolibrary.org/obo/GO_1903346	positive regulation of protein polyglycylation	http://purl.obolibrary.org/obo/GO_0018094	protein polyglycylation
 http://purl.obolibrary.org/obo/GO_0032273	positive regulation of protein polymerization	http://purl.obolibrary.org/obo/GO_0051258	protein polymerization
 http://purl.obolibrary.org/obo/GO_1902916	positive regulation of protein polyubiquitination	http://purl.obolibrary.org/obo/GO_0000209	protein polyubiquitination
 http://purl.obolibrary.org/obo/GO_0010954	positive regulation of protein processing	http://purl.obolibrary.org/obo/GO_0016485	protein processing
@@ -1994,7 +1988,6 @@ http://purl.obolibrary.org/obo/GO_0071902	positive regulation of protein serine/
 http://purl.obolibrary.org/obo/GO_0033235	positive regulation of protein sumoylation	http://purl.obolibrary.org/obo/GO_0016925	protein sumoylation
 http://purl.obolibrary.org/obo/GO_0090314	positive regulation of protein targeting to membrane	http://purl.obolibrary.org/obo/GO_0006612	protein targeting to membrane
 http://purl.obolibrary.org/obo/GO_1900485	positive regulation of protein targeting to vacuolar membrane	http://purl.obolibrary.org/obo/GO_0044395	protein targeting to vacuolar membrane
-http://purl.obolibrary.org/obo/GO_1901092	positive regulation of protein tetramerization	http://purl.obolibrary.org/obo/GO_0051262	protein tetramerization
 http://purl.obolibrary.org/obo/GO_0051222	positive regulation of protein transport	http://purl.obolibrary.org/obo/GO_0015031	protein transport
 http://purl.obolibrary.org/obo/GO_0061098	positive regulation of protein tyrosine kinase activity	http://purl.obolibrary.org/obo/GO_0004713	protein tyrosine kinase activity
 http://purl.obolibrary.org/obo/GO_0031398	positive regulation of protein ubiquitination	http://purl.obolibrary.org/obo/GO_0016567	protein ubiquitination
@@ -2059,10 +2052,6 @@ http://purl.obolibrary.org/obo/GO_2000243	positive regulation of reproductive pr
 http://purl.obolibrary.org/obo/GO_0060267	positive regulation of respiratory burst	http://purl.obolibrary.org/obo/GO_0045730	respiratory burst
 http://purl.obolibrary.org/obo/GO_0060265	positive regulation of respiratory burst involved in inflammatory response	http://purl.obolibrary.org/obo/GO_0002536	respiratory burst involved in inflammatory response
 http://purl.obolibrary.org/obo/GO_1903942	positive regulation of respiratory gaseous exchange	http://purl.obolibrary.org/obo/GO_0007585	respiratory gaseous exchange by respiratory system
-http://purl.obolibrary.org/obo/GO_1902154	positive regulation of response to DNA damage checkpoint signaling	http://purl.obolibrary.org/obo/GO_0072423	response to DNA damage checkpoint signaling
-http://purl.obolibrary.org/obo/GO_1902152	positive regulation of response to DNA integrity checkpoint signaling	http://purl.obolibrary.org/obo/GO_0072402	response to DNA integrity checkpoint signaling
-http://purl.obolibrary.org/obo/GO_1902156	positive regulation of response to G1 DNA damage checkpoint signaling	http://purl.obolibrary.org/obo/GO_0072432	response to G1 DNA damage checkpoint signaling
-http://purl.obolibrary.org/obo/GO_1902158	positive regulation of response to G2 DNA damage checkpoint signaling	http://purl.obolibrary.org/obo/GO_0072426	response to G2 DNA damage checkpoint signaling
 http://purl.obolibrary.org/obo/GO_1901459	positive regulation of response to acetate	http://purl.obolibrary.org/obo/GO_0010034	response to acetate
 http://purl.obolibrary.org/obo/GO_1901421	positive regulation of response to alcohol	http://purl.obolibrary.org/obo/GO_0097305	response to alcohol
 http://purl.obolibrary.org/obo/GO_1900523	positive regulation of response to amylopectin	http://purl.obolibrary.org/obo/GO_0044591	response to amylopectin
@@ -2070,10 +2059,8 @@ http://purl.obolibrary.org/obo/GO_1901453	positive regulation of response to ben
 http://purl.obolibrary.org/obo/GO_0002833	positive regulation of response to biotic stimulus	http://purl.obolibrary.org/obo/GO_0009607	response to biotic stimulus
 http://purl.obolibrary.org/obo/GO_1901450	positive regulation of response to butan-1-ol	http://purl.obolibrary.org/obo/GO_1901422	response to butan-1-ol
 http://purl.obolibrary.org/obo/GO_1905947	positive regulation of response to calcium ion	http://purl.obolibrary.org/obo/GO_0051592	response to calcium ion
-http://purl.obolibrary.org/obo/GO_1902146	positive regulation of response to cell cycle checkpoint signaling	http://purl.obolibrary.org/obo/GO_0072396	response to cell cycle checkpoint signaling
 http://purl.obolibrary.org/obo/GO_1901433	positive regulation of response to cycloalkane	http://purl.obolibrary.org/obo/GO_0014071	response to cycloalkane
 http://purl.obolibrary.org/obo/GO_0060760	positive regulation of response to cytokine stimulus	http://purl.obolibrary.org/obo/GO_0034097	response to cytokine
-http://purl.obolibrary.org/obo/GO_1902148	positive regulation of response to cytokinesis checkpoint signaling	http://purl.obolibrary.org/obo/GO_0072399	response to cytokinesis checkpoint signaling
 http://purl.obolibrary.org/obo/GO_2001025	positive regulation of response to drug	http://purl.obolibrary.org/obo/GO_0009410	response to xenobiotic stimulus
 http://purl.obolibrary.org/obo/GO_1905898	positive regulation of response to endoplasmic reticulum stress	http://purl.obolibrary.org/obo/GO_0034976	response to endoplasmic reticulum stress
 http://purl.obolibrary.org/obo/GO_1901418	positive regulation of response to ethanol	http://purl.obolibrary.org/obo/GO_0045471	response to ethanol

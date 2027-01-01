@@ -258,8 +258,8 @@ http://purl.obolibrary.org/obo/GO_0042726	flavin-containing compound metabolic p
 http://purl.obolibrary.org/obo/GO_0051552	flavone metabolic process	http://purl.obolibrary.org/obo/CHEBI_24043	flavones
 http://purl.obolibrary.org/obo/GO_0009812	flavonoid metabolic process	http://purl.obolibrary.org/obo/CHEBI_47916	flavonoid
 http://purl.obolibrary.org/obo/GO_0051554	flavonol metabolic process	http://purl.obolibrary.org/obo/CHEBI_5078	flavonol
-http://purl.obolibrary.org/obo/GO_0046655	folic acid metabolic process	http://purl.obolibrary.org/obo/CHEBI_62501	folate(2-)
-http://purl.obolibrary.org/obo/GO_0006760	folic acid-containing compound metabolic process	http://purl.obolibrary.org/obo/CHEBI_37445	folic acids
+http://purl.obolibrary.org/obo/GO_0046655	folate metabolic process	http://purl.obolibrary.org/obo/CHEBI_62501	folate(2-)
+http://purl.obolibrary.org/obo/GO_0006760	folate-containing compound metabolic process	http://purl.obolibrary.org/obo/CHEBI_37445	folic acids
 http://purl.obolibrary.org/obo/GO_0046292	formaldehyde metabolic process	http://purl.obolibrary.org/obo/CHEBI_16842	formaldehyde
 http://purl.obolibrary.org/obo/GO_0015942	formate metabolic process	http://purl.obolibrary.org/obo/CHEBI_15740	formate
 http://purl.obolibrary.org/obo/GO_0030388	fructose 1,6-bisphosphate metabolic process	http://purl.obolibrary.org/obo/CHEBI_16905	keto-D-fructose 1,6-bisphosphate
